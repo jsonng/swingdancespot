@@ -449,6 +449,22 @@ export function createApp({
       "/assets",
       express.static(path.join(staticDir, "assets"), { immutable: true, maxAge: "1y", fallthrough: false }),
     );
+    // PWA files: always revalidate the service worker so updates roll out promptly,
+    // and serve the manifest with its proper media type.
+    app.get("/sw.js", (_req, res, next) => {
+      const file = path.join(staticDir, "sw.js");
+      if (!fs.existsSync(file)) return next();
+      res.setHeader("Cache-Control", "no-cache");
+      res.type("application/javascript");
+      res.sendFile(file);
+    });
+    app.get("/manifest.webmanifest", (_req, res, next) => {
+      const file = path.join(staticDir, "manifest.webmanifest");
+      if (!fs.existsSync(file)) return next();
+      res.setHeader("Cache-Control", "no-cache");
+      res.type("application/manifest+json");
+      res.sendFile(file);
+    });
     app.use(express.static(staticDir, { index: false, maxAge: "1h" }));
     app.use((req, res, next) => {
       if (req.method !== "GET" && req.method !== "HEAD") return next();
