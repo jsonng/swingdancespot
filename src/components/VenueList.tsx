@@ -1,5 +1,5 @@
 import { CalendarSearch, MapPinned, Plus, RotateCcw, X } from "lucide-react";
-import { formatLongDate, formatRange, type CentralNow } from "../../shared/schedule";
+import { formatLongDate, formatRange, formatShortDate, type CentralNow } from "../../shared/schedule";
 import { activeFilterCount, type FilterState, type Results } from "../lib/filters";
 import { distanceMiles, regionByKey } from "../lib/regions";
 import { stateName } from "../../shared/states";
@@ -91,7 +91,44 @@ export function VenueList(props: VenueListProps) {
 
   return (
     <div className="flex h-full flex-col" data-testid="venue-list">
-      <div className="shrink-0 border-b border-line bg-paper px-4 pb-3 pt-4 lg:px-5">
+      {/* Mobile: one compact summary line */}
+      <div
+        className="flex shrink-0 items-center justify-between gap-2 border-b border-line bg-paper px-4 py-1.5 text-xs font-medium text-ink-3 lg:hidden"
+        data-testid="mobile-list-header"
+      >
+        <p className="min-w-0 truncate">
+          <span className="font-semibold text-ink-2" data-testid="mobile-result-count">
+            {dateActive ? confirmed.length : results.listed.length}
+          </span>{" "}
+          {dateActive
+            ? `dance${confirmed.length === 1 ? "" : "s"} ${windowLabel}`
+            : `swing night${results.listed.length === 1 ? "" : "s"}`}
+          {where !== "across the USA" ? ` ${where}` : ""} ·{" "}
+          {results.window
+            ? results.window.from === results.window.to
+              ? formatShortDate(results.window.from)
+              : formatRange(results.window)
+            : formatShortDate(now.date).replace(" ", ", ")}
+          {dateActive && possible.length > 0 ? ` · +${possible.length} select-date` : ""}
+        </p>
+        {(filters.bounds || regionActive || filterCount > 0 || filters.query) && (
+          <button
+            type="button"
+            data-testid="mobile-clear-filters"
+            onClick={() => {
+              props.onClearFilters();
+              props.onClearArea();
+              props.onClearRegion();
+              if (dateActive) props.onAnyDay();
+            }}
+            className="shrink-0 font-semibold text-ember"
+          >
+            Clear
+          </button>
+        )}
+      </div>
+
+      <div className="hidden shrink-0 border-b border-line bg-paper px-4 pb-3 pt-4 lg:block lg:px-5">
         <p className="eyebrow">{eyebrow} · Central Time</p>
         <h2 className="mt-1 font-display text-[26px] font-semibold leading-tight tracking-tight" data-testid="result-heading">
           {dateActive ? (
@@ -201,7 +238,7 @@ export function VenueList(props: VenueListProps) {
             </div>
           </div>
         ) : (
-          <div className="space-y-3 p-4 lg:px-5">
+          <div className="space-y-2.5 p-3 lg:space-y-3 lg:p-4 lg:px-5">
             {byDistance(confirmed).map(renderCard)}
             {possible.length > 0 && (
               <>

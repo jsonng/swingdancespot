@@ -1,4 +1,4 @@
-import { BadgeCheck, Check, ChevronDown, LocateFixed, Loader2, RotateCcw } from "lucide-react";
+import { Check, ChevronDown, LocateFixed, Loader2, RotateCcw } from "lucide-react";
 import { useRef, useState, type ReactNode } from "react";
 import { DANCE_STYLES, MUSIC_TYPES, SIZE_TIERS } from "../../shared/constants";
 import type { MusicType, SizeTier } from "../../shared/types";
@@ -133,7 +133,7 @@ export function FilterBar({ filters, onChange, regions, onState, onMetro, onNear
   const total = regions.totalVenues;
   const areaActive = Boolean(filters.bounds);
   return (
-    <div className="flex flex-col gap-2 px-4 py-2.5 lg:px-6" data-testid="filter-bar">
+    <div className="hidden flex-col gap-2 px-4 py-2.5 lg:flex lg:px-6" data-testid="filter-bar">
       <div className="flex min-w-0 flex-wrap items-center gap-2" data-testid="filter-bar-regions">
       <label className="relative inline-flex shrink-0 items-center">
         <span className="sr-only">State</span>
@@ -231,16 +231,6 @@ export function FilterBar({ filters, onChange, regions, onState, onMetro, onNear
         selected={filters.sizes}
         onChange={(sizes) => onChange({ sizes })}
       />
-      <button
-        type="button"
-        className={chipClass(filters.beginner)}
-        aria-pressed={filters.beginner}
-        data-testid="filter-beginner"
-        onClick={() => onChange({ beginner: !filters.beginner })}
-      >
-        <BadgeCheck className="size-3.5" />
-        Beginner lesson
-      </button>
       {count > 0 && (
         <button
           type="button"

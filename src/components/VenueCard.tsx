@@ -82,7 +82,7 @@ function VenueCardInner({ result, now, selected, dateActive, distanceMiles, onSe
       onMouseEnter={() => onHover(venue.id)}
       onMouseLeave={() => onHover(null)}
       onClick={() => onSelect(venue.id)}
-      className={`group cursor-pointer rounded-2xl border bg-card p-4 shadow-[var(--shadow-card)] transition hover:border-ink-3/60 hover:shadow-md ${
+      className={`group cursor-pointer rounded-2xl border bg-card p-3.5 shadow lg:p-4-[var(--shadow-card)] transition hover:border-ink-3/60 hover:shadow-md ${
         selected ? "border-ink ring-2 ring-mustard/60" : "border-line"
       }`}
     >
@@ -97,7 +97,7 @@ function VenueCardInner({ result, now, selected, dateActive, distanceMiles, onSe
         )}
       </div>
 
-      <h3 className="mt-2.5 font-display text-[19px] font-semibold leading-snug tracking-tight text-ink">
+      <h3 className="mt-2 font-display lg:mt-2.5 text-[19px] font-semibold leading-snug tracking-tight text-ink">
         <button
           type="button"
           className="text-left outline-none group-hover:underline group-hover:decoration-line-2 group-hover:underline-offset-4 focus-visible:underline"
@@ -121,7 +121,22 @@ function VenueCardInner({ result, now, selected, dateActive, distanceMiles, onSe
         </span>
       </p>
 
-      <div className="mt-3 flex flex-wrap items-center gap-1.5">
+      {/* Mobile: single-line metadata (music + size + top styles) */}
+      <div className="mt-2 flex flex-wrap items-center gap-1.5 lg:hidden" data-testid="card-meta-mobile">
+        <span className="shrink-0"><MusicBadge type={venue.musicType} /></span>
+        <span className="shrink-0"><SizeBadge tier={venue.sizeTier} /></span>
+        {venue.beginnerLesson && <span className="shrink-0"><BeginnerBadge time={lesson} /></span>}
+        <div className="flex flex-wrap items-center gap-1">
+          {venue.styles.slice(0, 2).map((style) => (
+            <span key={style} className="shrink-0 rounded-md border border-line px-1.5 py-0.5 text-[11px] font-medium text-ink-2">
+              {style}
+            </span>
+          ))}
+          {venue.styles.length > 2 && <span className="shrink-0 text-[11px] font-medium text-ink-3">+{venue.styles.length - 2}</span>}
+        </div>
+      </div>
+
+      <div className="mt-3 hidden flex-wrap items-center gap-1.5 lg:flex">
         <MusicBadge type={venue.musicType} />
         <SizeBadge tier={venue.sizeTier} />
         {venue.beginnerLesson && <BeginnerBadge time={lesson} />}
@@ -133,7 +148,7 @@ function VenueCardInner({ result, now, selected, dateActive, distanceMiles, onSe
         )}
       </div>
 
-      <div className="mt-2.5">
+      <div className="mt-2.5 hidden lg:block">
         <StyleTags styles={venue.styles} />
       </div>
 
@@ -174,7 +189,7 @@ function VenueCardInner({ result, now, selected, dateActive, distanceMiles, onSe
       )}
 
       <div
-        className="mt-3.5 flex flex-wrap items-center gap-1.5 border-t border-dashed border-line pt-3"
+        className="mt-3.5 hidden flex-wrap items-center gap-1.5 border-t border-dashed border-line pt-3 lg:flex"
         onClick={(event) => event.stopPropagation()}
       >
         <ConfirmButton venue={venue} onConfirm={actions.confirm} />

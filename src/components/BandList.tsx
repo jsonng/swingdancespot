@@ -56,7 +56,7 @@ export function ViewToggle({
   onChange: (view: "venues" | "bands") => void;
 }) {
   return (
-    <div className="flex shrink-0 items-center gap-2 border-b border-line bg-paper px-4 py-2 lg:px-5" role="tablist" aria-label="Browse venues or bands">
+    <div className="hidden shrink-0 items-center gap-2 border-b border-line bg-paper px-4 py-2 lg:flex lg:px-5" role="tablist" aria-label="Browse venues or bands">
       {(
         [
           ["venues", "Venues", venueCount],
@@ -222,7 +222,15 @@ export function BandList({ bands, venues, filters, status, activeBandId, onOpenV
       : "across the USA";
   return (
     <div className="flex min-h-0 flex-1 flex-col" data-testid="band-list">
-      <div className="shrink-0 border-b border-line bg-paper px-4 pb-3 pt-3 lg:px-5">
+      <div
+        className="flex shrink-0 items-center justify-between border-b border-line bg-paper px-4 py-1.5 text-xs font-medium text-ink-3 lg:hidden"
+        data-testid="mobile-band-header"
+      >
+        <p>
+          <span className="font-semibold text-ink-2">{shown.length}</span> swing band{shown.length === 1 ? "" : "s"} {where}
+        </p>
+      </div>
+      <div className="hidden shrink-0 border-b border-line bg-paper px-4 pb-3 pt-3 lg:block lg:px-5">
         <p className="eyebrow">Swing bands across the USA · verified Dec 2026</p>
         <h2 className="mt-1 font-display text-[26px] font-semibold leading-tight tracking-tight" data-testid="band-heading">
           <span data-testid="band-count">{shown.length}</span> swing band{shown.length === 1 ? "" : "s"}

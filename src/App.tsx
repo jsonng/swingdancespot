@@ -6,6 +6,9 @@ import { ContactModal } from "./components/ContactModal";
 import { DateControls } from "./components/DateControls";
 import { FilterBar } from "./components/FilterBar";
 import { Header } from "./components/Header";
+import { MobileFilterSheet } from "./components/MobileFilterSheet";
+import { MobileQuickStrip } from "./components/MobileQuickStrip";
+import { filterBands } from "./components/BandList";
 import { MapView, type ViewRequest } from "./components/MapView";
 import { ReportModal } from "./components/ReportModal";
 import { SubmitDanceModal } from "./components/SubmitDanceModal";
@@ -15,7 +18,7 @@ import { VenueList } from "./components/VenueList";
 import { BandList, ViewToggle } from "./components/BandList";
 import { Music, X } from "lucide-react";
 import { ApiError } from "./lib/api";
-import { computeResults, DEFAULT_FILTERS, windowLabel, type BoundsBox, type FilterState } from "./lib/filters";
+import { activeFilterCount, computeResults, DEFAULT_FILTERS, windowLabel, type BoundsBox, type FilterState } from "./lib/filters";
 import { boundsOf, regionsFromVenues, venueState } from "./lib/regions";
 import { useCentralNow } from "./lib/useCentralNow";
 import { useVenueData } from "./lib/useVenueData";
@@ -36,6 +39,7 @@ export function App() {
   const [viewRequest, setViewRequest] = useState<ViewRequest | null>(null);
   const [submitOpen, setSubmitOpen] = useState(false);
   const [contactOpen, setContactOpen] = useState(false);
+  const [filtersOpen, setFiltersOpen] = useState(false);
   const [reportTarget, setReportTarget] = useState<{ venueId: string; field?: MissingField } | null>(null);
   const [view, setView] = useState<"venues" | "bands">("venues");
   /** True while a history entry we pushed for the open venue sheet is on the stack. */
@@ -281,6 +285,45 @@ export function App() {
     [],
   );
 
+  // Mobile Filters badge: every non-default filter (date, location, attributes, band, search).
+  const mobileFilterCount =
+    activeFilterCount(filters) +
+    (filters.dateMode !== "any" ? 1 : 0) +
+    (filters.state ? 1 : 0) +
+    (filters.metro ? 1 : 0) +
+    (filters.bounds ? 1 : 0) +
+    (filters.bandId ? 1 : 0) +
+    (filters.query ? 1 : 0) +
+    (nearMe === "active" ? 1 : 0);
+  const drawerOnlyCount =
+    activeFilterCount(filters) +
+    (filters.metro ? 1 : 0) +
+    (filters.dateMode === "date" || filters.dateMode === "range" ? 1 : 0) +
+    (filters.bounds ? 1 : 0);
+  const drawerSummary = drawerOnlyCount > 0 ? `${drawerOnlyCount} more filter${drawerOnlyCount === 1 ? "" : "s"}` : null;
+  const clearDrawerFilters = useCallback(
+    () =>
+      setFilters((f) => ({
+        ...f,
+        styles: [],
+        music: [],
+        sizes: [],
+        beginner: false,
+        college: false,
+        metro: null,
+        metroState: null,
+        bounds: null,
+        dateMode: f.dateMode === "date" || f.dateMode === "range" ? "any" : f.dateMode,
+      })),
+    [],
+  );
+  const clearAllMobile = useCallback(() => {
+    setFilters({ ...DEFAULT_FILTERS });
+    setNearMe((s) => (s === "active" ? "idle" : s));
+    setUserLocation(null);
+  }, []);
+  const bandShown = useMemo(() => filterBands(data.bands, filters).length, [data.bands, filters]);
+
   return (
     <div className="flex h-dvh flex-col overflow-hidden">
       <Header
@@ -288,8 +331,29 @@ export function App() {
         onQuery={(query) => patchFilters({ query })}
         onSubmitDance={() => setSubmitOpen(true)}
         onContact={() => setContactOpen(true)}
+        filterCount={mobileFilterCount}
+        onOpenFilters={() => setFiltersOpen(true)}
         dateControls={<DateControls filters={filters} now={now} onChange={patchFilters} />}
         filterBar={
+          <>
+          <MobileQuickStrip
+            filters={filters}
+            onChange={patchFilters}
+            regions={regions}
+            onState={goToState}
+            onMetro={goToMetro}
+            onNearMe={locateNearMe}
+            nearMeStatus={nearMe}
+            view={view}
+            venueCount={results.listed.length}
+            bandCount={data.bands.length}
+            onView={(next) => {
+              setView(next);
+              setMobileTab("list");
+            }}
+            drawerSummary={drawerSummary}
+            onClearDrawerFilters={clearDrawerFilters}
+          />
           <FilterBar
             filters={filters}
             onChange={patchFilters}
@@ -300,6 +364,7 @@ export function App() {
             nearMeStatus={nearMe}
             onClear={clearAttributeFilters}
           />
+          </>
         }
       />
 
@@ -438,6 +503,22 @@ export function App() {
           </div>
         </div>
       </main>
+
+      <MobileFilterSheet
+        open={filtersOpen}
+        onClose={() => setFiltersOpen(false)}
+        filters={filters}
+        now={now}
+        onChange={patchFilters}
+        regions={regions}
+        onState={goToState}
+        onMetro={goToMetro}
+        onNearMe={locateNearMe}
+        nearMeStatus={nearMe}
+        onClearAll={clearAllMobile}
+        view={view}
+        resultCount={view === "bands" ? bandShown : results.listed.length}
+      />
 
       <ContactModal open={contactOpen} onClose={() => setContactOpen(false)} />
       <SubmitDanceModal open={submitOpen} onClose={() => setSubmitOpen(false)} onSubmit={submitDance} />

@@ -1,16 +1,16 @@
-import { Mail, Plus, Search, X } from "lucide-react";
+import { Mail, Plus, Search, SlidersHorizontal, X } from "lucide-react";
 import type { ReactNode } from "react";
 import { BrandLogo } from "./BrandLogo";
 
 function Logo() {
   return (
     <a href="/" className="flex shrink-0 items-center gap-2.5" aria-label="SwingDanceSpot home">
-      <BrandLogo className="h-[38px] w-auto drop-shadow-sm" />
+      <BrandLogo className="h-8 w-auto drop-shadow-sm lg:h-[38px]" />
       <span className="leading-none">
         <span className="block whitespace-nowrap font-display text-[19px] min-[375px]:text-[21px] sm:text-[22px] font-semibold italic tracking-tight">
           SwingDance<span className="not-italic text-ember">Spot</span>
         </span>
-        <span className="mt-0.5 block whitespace-nowrap text-[10px] font-medium tracking-wide text-ink-3 sm:text-[11px]">
+        <span className="mt-0.5 hidden whitespace-nowrap text-[10px] sm:block font-medium tracking-wide text-ink-3 sm:text-[11px]">
           Swing dancing across the USA
         </span>
       </span>
@@ -22,10 +22,12 @@ export function SearchBox({
   value,
   onChange,
   className = "",
+  testId = "search",
 }: {
   value: string;
   onChange: (value: string) => void;
   className?: string;
+  testId?: string;
 }) {
   return (
     <label className={`relative flex items-center ${className}`}>
@@ -34,7 +36,7 @@ export function SearchBox({
       <input
         type="search"
         value={value}
-        data-testid="search"
+        data-testid={testId}
         onChange={(event) => onChange(event.target.value)}
         placeholder="Search venue, city, band…"
         className={`h-10 w-full rounded-full border border-line-2 bg-card pl-9 ${value ? "pr-9" : "pr-2"} text-sm outline-none transition placeholder:text-ink-3/80 focus:border-ink focus:shadow-[0_0_0_3px_rgb(30_26_22/0.08)] [&::-webkit-search-cancel-button]:hidden`}
@@ -60,29 +62,58 @@ interface HeaderProps {
   filterBar: ReactNode;
   onSubmitDance: () => void;
   onContact: () => void;
+  /** Mobile (< lg) Filters button: active filter count + open handler. */
+  filterCount?: number;
+  onOpenFilters?: () => void;
 }
 
-export function Header({ query, onQuery, dateControls, filterBar, onSubmitDance, onContact }: HeaderProps) {
+export function MobileFiltersButton({ count, onClick }: { count: number; onClick: () => void }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      data-testid="open-filters"
+      aria-haspopup="dialog"
+      aria-label={count > 0 ? `Filters, ${count} active` : "Filters"}
+      className={`inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full border px-3.5 text-sm font-semibold transition ${
+        count > 0 ? "border-ink bg-ink text-white" : "border-line-2 bg-card text-ink hover:border-ink"
+      }`}
+    >
+      <SlidersHorizontal className="size-4" />
+      Filters
+      {count > 0 && (
+        <span
+          data-testid="filters-badge"
+          className="grid h-5 min-w-5 place-items-center rounded-full bg-ember px-1.5 text-[11px] font-bold leading-none text-white"
+        >
+          {count}
+        </span>
+      )}
+    </button>
+  );
+}
+
+export function Header({ query, onQuery, dateControls, filterBar, onSubmitDance, onContact, filterCount = 0, onOpenFilters }: HeaderProps) {
   return (
     <header className="relative z-30 shrink-0 border-b border-line bg-paper">
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-2 px-4 pb-2.5 pt-3 lg:gap-x-3 lg:px-4">
+      <div className="flex flex-wrap items-center gap-x-2 gap-y-2 px-4 py-2 lg:gap-x-3 lg:px-4 lg:pb-2.5 lg:pt-3">
         <div className="order-1">
           <Logo />
         </div>
-        <div className="scrollbar-none order-4 -mx-4 w-[calc(100%+2rem)] overflow-x-auto px-4 xl:order-2 xl:mx-0 xl:w-auto xl:px-0">
+        <div className="scrollbar-none order-4 -mx-4 hidden w-[calc(100%+2rem)] overflow-x-auto px-4 lg:block xl:order-2 xl:mx-0 xl:w-auto xl:px-0">
           {dateControls}
         </div>
         <SearchBox
           value={query}
           onChange={onQuery}
-          className="order-3 w-full md:order-2 md:ml-auto md:w-auto md:max-w-sm md:flex-1 xl:order-3"
+          className="order-3 hidden w-full lg:order-2 lg:ml-auto lg:flex lg:w-auto lg:max-w-sm lg:flex-1 xl:order-3"
         />
         <button
           type="button"
           onClick={onContact}
           data-testid="open-contact"
           aria-label="Contact SwingDanceSpot"
-          className="order-2 ml-auto inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full border border-line-2 bg-card px-3 text-sm font-semibold text-ink-2 transition hover:border-ink hover:text-ink md:order-3 md:px-3.5 xl:order-4"
+          className="order-2 ml-auto inline-flex h-9 shrink-0 lg:h-10 items-center gap-1.5 rounded-full border border-line-2 bg-card px-3 text-sm font-semibold text-ink-2 transition hover:border-ink hover:text-ink md:order-3 md:px-3.5 xl:order-4"
         >
           <Mail className="size-4" />
           <span className="hidden sm:inline">Contact</span>
@@ -91,12 +122,16 @@ export function Header({ query, onQuery, dateControls, filterBar, onSubmitDance,
           type="button"
           onClick={onSubmitDance}
           data-testid="open-submit"
-          className="order-2 inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full bg-ember px-4 text-sm font-semibold text-white shadow-sm transition hover:bg-ember-dark md:order-3 xl:order-4"
+          className="order-2 inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full bg-ember px-3.5 lg:h-10 lg:px-4 text-sm font-semibold text-white shadow-sm transition hover:bg-ember-dark md:order-3 xl:order-4"
         >
           <Plus className="size-4" strokeWidth={2.5} />
           <span className="hidden sm:inline">Submit a Dance</span>
           <span className="sm:hidden">Add</span>
         </button>
+      </div>
+      <div className="flex items-center gap-2 px-4 pb-2 lg:hidden" data-testid="mobile-search-row">
+        <SearchBox value={query} onChange={onQuery} testId="mobile-search" className="min-w-0 flex-1" />
+        {onOpenFilters && <MobileFiltersButton count={filterCount} onClick={onOpenFilters} />}
       </div>
       <div className="border-t border-line/70">{filterBar}</div>
     </header>
