@@ -10,6 +10,7 @@ import {
 } from "../../shared/schedule";
 import { isCollegeClub } from "../../shared/venue-utils";
 import type { VenueResult } from "../lib/filters";
+import { cityState } from "../lib/regions";
 import { BeginnerBadge, CommunityBadge, MusicBadge, SizeBadge, StyleTags } from "./Badges";
 import { ConfirmButton, TagChip, type CommunityActions } from "./Community";
 import { headlineReport, ReportBanner } from "./Reports";
@@ -19,6 +20,7 @@ interface VenueCardProps {
   now: CentralNow;
   selected: boolean;
   dateActive: boolean;
+  distanceMiles?: number | null;
   onSelect: (id: string) => void;
   onHover: (id: string | null) => void;
   actions: CommunityActions;
@@ -65,7 +67,7 @@ export function DateChip({ result, now, dateActive }: { result: VenueResult; now
   );
 }
 
-function VenueCardInner({ result, now, selected, dateActive, onSelect, onHover, actions }: VenueCardProps) {
+function VenueCardInner({ result, now, selected, dateActive, distanceMiles, onSelect, onHover, actions }: VenueCardProps) {
   const { venue, occurrence } = result;
   const report = headlineReport(venue);
   const holiday = occurrence ? holidayName(occurrence.date) : null;
@@ -110,7 +112,12 @@ function VenueCardInner({ result, now, selected, dateActive, onSelect, onHover, 
       <p className="mt-0.5 flex items-center gap-1 text-[13px] text-ink-3">
         <MapPin className="size-3.5 shrink-0" />
         <span className="truncate">
-          {venue.organizer} · {venue.city}
+          {venue.organizer} · {cityState(venue.city, venue.state)}
+          {distanceMiles != null && (
+            <span className="ml-1.5 shrink-0 rounded-full bg-ocean-soft px-1.5 py-0.5 text-[11px] font-semibold text-ocean" data-testid="distance">
+              {distanceMiles < 10 ? distanceMiles.toFixed(1) : Math.round(distanceMiles)} mi
+            </span>
+          )}
         </span>
       </p>
 

@@ -1,3 +1,3 @@
 # SwingDanceSpot
 
-SwingDanceSpot: discover swing dancing venues and social dances across Texas.
+SwingDanceSpot: discover swing dancing venues and live swing bands across the USA.

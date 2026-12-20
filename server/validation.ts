@@ -2,6 +2,7 @@ import { z } from "zod";
 import { CROWD_OPTIONS, FLOOR_OPTIONS, REPORT_KINDS, SUBMIT_STYLES, VENUE_TYPES } from "../shared/constants";
 import { isCivilDate } from "../shared/schedule";
 import { parseYouTubeId } from "../shared/youtube";
+import { normalizeState } from "../shared/states";
 
 export const CLIENT_ID_PATTERN = /^[A-Za-z0-9_-]{8,64}$/;
 
@@ -71,6 +72,16 @@ export const submitSchema = z
     name: z.string().trim().min(3, "Add the dance or venue name").max(120),
     organizer: z.string().trim().min(2, "Who runs it?").max(120),
     city: z.string().trim().min(2, "Which city?").max(60),
+    state: z
+      .preprocess(
+        (value) => (value === undefined || value === null || (typeof value === "string" && value.trim() === "") ? "TX" : value),
+        z
+          .string()
+          .trim()
+          .refine((value) => normalizeState(value) !== null, "Pick a US state")
+          .transform((value) => normalizeState(value) as string),
+      ),
+    metro: optionalText(60),
     address: z.string().trim().min(5, "Add a street address").max(200),
     lat: optionalCoord(-90, 90),
     lng: optionalCoord(-180, 180),

@@ -2,7 +2,7 @@ import type { DatabaseSync } from "node:sqlite";
 import bandsFile from "./data/texas-swing-bands.json";
 import type { Band, BandGig, VenueBandSummary } from "../shared/types";
 
-type SeedBand = Omit<Band, "gigs"> & { gigs: BandGig[] };
+type SeedBand = Omit<Band, "gigs" | "state"> & { state?: string; gigs: BandGig[] };
 
 export const SEED_BANDS = bandsFile as unknown as SeedBand[];
 
@@ -84,11 +84,12 @@ export interface BandQuery {
   q?: string | null;
   metro?: string | null;
   style?: string | null;
+  state?: string | null;
 }
 
 export function createBandStore(db: DatabaseSync) {
-  const allBands = db.prepare("SELECT id, data FROM bands ORDER BY sort_order ASC, rowid ASC");
-  const oneBand = db.prepare("SELECT id, data FROM bands WHERE id = ?");
+  const allBands = db.prepare("SELECT id, data, state FROM bands ORDER BY sort_order ASC, rowid ASC");
+  const oneBand = db.prepare("SELECT id, data, state FROM bands WHERE id = ?");
   const gigsOf = db.prepare("SELECT data FROM band_gigs WHERE band_id = ? ORDER BY sort_order ASC, id ASC");
   const linkedGigs = db.prepare(
     `SELECT g.band_id, g.venue_id, g.data, b.data AS band_data
@@ -97,19 +98,23 @@ export function createBandStore(db: DatabaseSync) {
      ORDER BY b.sort_order ASC, g.sort_order ASC, g.id ASC`,
   );
 
-  function loadBand(row: { id: string; data: string }): Band {
+  function loadBand(row: { id: string; data: string; state?: string | null }): Band {
     const meta = JSON.parse(row.data) as Omit<Band, "gigs">;
     const gigs = (gigsOf.all(row.id) as { data: string }[]).map((g) => JSON.parse(g.data) as BandGig);
-    return { ...meta, gigs };
+    return { ...meta, state: (row.state || meta.state || "TX").toUpperCase(), gigs };
   }
 
   function getBand(id: string): Band | null {
-    const row = oneBand.get(id) as { id: string; data: string } | undefined;
+    const row = oneBand.get(id) as { id: string; data: string; state?: string | null } | undefined;
     return row ? loadBand(row) : null;
   }
 
   function listBands(query: BandQuery = {}): Band[] {
-    let bands = (allBands.all() as { id: string; data: string }[]).map(loadBand);
+    let bands = (allBands.all() as { id: string; data: string; state?: string | null }[]).map(loadBand);
+    if (query.state) {
+      const state = query.state.trim().toUpperCase();
+      bands = bands.filter((b) => b.state === state);
+    }
     if (query.metro) {
       const key = metroKey(query.metro);
       bands = bands.filter((b) => metroKey(b.metro) === key || metroKey(b.city) === key);

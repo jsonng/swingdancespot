@@ -16,7 +16,7 @@ import { BandList, ViewToggle } from "./components/BandList";
 import { Music, X } from "lucide-react";
 import { ApiError } from "./lib/api";
 import { computeResults, DEFAULT_FILTERS, windowLabel, type BoundsBox, type FilterState } from "./lib/filters";
-import { boundsOf, regionByKey, type RegionKey } from "./lib/regions";
+import { boundsOf, regionsFromVenues, venueState } from "./lib/regions";
 import { useCentralNow } from "./lib/useCentralNow";
 import { useVenueData } from "./lib/useVenueData";
 
@@ -40,6 +40,9 @@ export function App() {
   const [view, setView] = useState<"venues" | "bands">("venues");
   /** True while a history entry we pushed for the open venue sheet is on the stack. */
   const detailHistoryRef = useRef(false);
+  const [nearMe, setNearMe] = useState<"idle" | "locating" | "active">("idle");
+  const [userLocation, setUserLocation] = useState<{ lat: number; lng: number } | null>(null);
+  const fittedRef = useRef(false);
 
   const activeBand = filters.bandId ? (data.bands.find((b) => b.id === filters.bandId) ?? null) : null;
 
@@ -55,17 +58,93 @@ export function App() {
 
   const patchFilters = useCallback((patch: Partial<FilterState>) => setFilters((f) => ({ ...f, ...patch })), []);
 
-  const goToRegion = useCallback(
-    (key: RegionKey) => {
-      // Clicking the active "College Scenes" pill toggles it back to all of Texas.
-      if (key === "college" && filters.region === "college") key = "all";
-      setFilters((f) => ({ ...f, region: key, bounds: null }));
-      const venues = key === "all" ? data.venues : data.venues.filter(regionByKey(key).match);
+  const regions = data.regions.states.length ? data.regions : regionsFromVenues(data.venues);
+
+  // Initial load: center smoothly on the active venues once they arrive.
+  useEffect(() => {
+    if (fittedRef.current || data.status !== "ready" || data.venues.length === 0) return;
+    fittedRef.current = true;
+    const states = new Set(data.venues.map(venueState));
+    const bounds = boundsOf(data.venues);
+    if (bounds) requestView({ bounds, maxZoom: states.size > 1 ? 6 : 7 });
+  }, [data.status, data.venues, requestView]);
+
+  const fitVenues = useCallback(
+    (venues: Venue[], maxZoom: number) => {
       const bounds = boundsOf(venues);
-      if (bounds) requestView({ bounds, maxZoom: key === "all" ? 7 : 12 });
+      if (!bounds) return;
+      if (venues.length === 1) requestView({ center: [venues[0].lat, venues[0].lng], zoom: 12 });
+      else requestView({ bounds, maxZoom });
     },
-    [data.venues, requestView, filters.region],
+    [requestView],
   );
+
+  const goToState = useCallback(
+    (state: string | null) => {
+      setFilters((f) => ({ ...f, state, metro: null, metroState: null, bounds: null, region: "all" }));
+      setNearMe((s) => (s === "active" ? "idle" : s));
+      fitVenues(state ? data.venues.filter((v) => venueState(v) === state) : data.venues, state ? 8 : 6);
+    },
+    [data.venues, fitVenues],
+  );
+
+  const goToMetro = useCallback(
+    (metro: { name: string; state: string } | null) => {
+      setFilters((f) => ({
+        ...f,
+        metro: metro?.name ?? null,
+        metroState: metro && !f.state ? metro.state : null,
+        bounds: null,
+        region: "all",
+      }));
+      const state = metro?.state ?? filters.state;
+      const venues = metro
+        ? data.venues.filter((v) => v.metro === metro.name && (!state || venueState(v) === state))
+        : filters.state
+          ? data.venues.filter((v) => venueState(v) === filters.state)
+          : data.venues;
+      fitVenues(venues, metro ? 12 : filters.state ? 8 : 6);
+    },
+    [data.venues, filters.state, fitVenues],
+  );
+
+  const clearRegion = useCallback(() => {
+    setFilters((f) => ({ ...f, region: "all", state: null, metro: null, metroState: null }));
+  }, []);
+
+  const locateNearMe = useCallback(() => {
+    if (nearMe === "active") {
+      setNearMe("idle");
+      setUserLocation(null);
+      fitVenues(data.venues, 6);
+      return;
+    }
+    if (typeof navigator === "undefined" || !navigator.geolocation) {
+      toast.show("Location isn't available in this browser — pick a state or metro instead.", "error");
+      return;
+    }
+    setNearMe("locating");
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        const { latitude, longitude } = pos.coords;
+        setNearMe("active");
+        setUserLocation({ lat: latitude, lng: longitude });
+        setFilters((f) => ({ ...f, state: null, metro: null, metroState: null, bounds: null, region: "all" }));
+        requestView({ center: [latitude, longitude], zoom: 10 });
+        toast.show("Centered on your location — dances are sorted by distance.");
+      },
+      (err) => {
+        setNearMe("idle");
+        toast.show(
+          err.code === err.PERMISSION_DENIED
+            ? "Location permission was denied — pick a state or metro instead."
+            : "Couldn't get your location right now — pick a state or metro instead.",
+          "error",
+        );
+      },
+      { enableHighAccuracy: false, timeout: 10_000, maximumAge: 5 * 60_000 },
+    );
+  }, [nearMe, data.venues, fitVenues, requestView, toast]);
 
   const selectVenue = useCallback(
     (id: string, fly: boolean) => {
@@ -194,7 +273,7 @@ export function App() {
   );
 
   const onSearchArea = useCallback((bounds: BoundsBox) => {
-    setFilters((f) => ({ ...f, bounds, region: "all" }));
+    setFilters((f) => ({ ...f, bounds, region: "all", state: null, metro: null, metroState: null }));
   }, []);
   const clearArea = useCallback(() => setFilters((f) => ({ ...f, bounds: null })), []);
   const clearAttributeFilters = useCallback(
@@ -211,7 +290,16 @@ export function App() {
         onContact={() => setContactOpen(true)}
         dateControls={<DateControls filters={filters} now={now} onChange={patchFilters} />}
         filterBar={
-          <FilterBar filters={filters} onChange={patchFilters} onRegion={goToRegion} onClear={clearAttributeFilters} />
+          <FilterBar
+            filters={filters}
+            onChange={patchFilters}
+            regions={regions}
+            onState={goToState}
+            onMetro={goToMetro}
+            onNearMe={locateNearMe}
+            nearMeStatus={nearMe}
+            onClear={clearAttributeFilters}
+          />
         }
       />
 
@@ -242,7 +330,7 @@ export function App() {
               onFilterByBand={filterByBand}
               onClearFilters={() => {
                 clearAttributeFilters();
-                patchFilters({ query: "", region: "all" });
+                patchFilters({ query: "", region: "all", state: null, metro: null, metroState: null });
               }}
             />
           ) : (
@@ -276,11 +364,12 @@ export function App() {
             onHover={setHoverId}
             actions={actions}
             onClearArea={clearArea}
-            onClearRegion={() => goToRegion("all")}
+            onClearRegion={clearRegion}
             onClearFilters={clearAttributeFilters}
             onAnyDay={() => patchFilters({ dateMode: "any" })}
             onRetry={data.reload}
             onSubmitDance={() => setSubmitOpen(true)}
+            nearLocation={nearMe === "active" ? userLocation : null}
           />
           </div>
           </>
@@ -309,6 +398,7 @@ export function App() {
             onInactiveModeChange={setInactiveMode}
             selectedId={selectedId}
             hoverId={hoverId}
+            userLocation={nearMe === "active" ? userLocation : null}
             onSelect={onSelectFromMap}
             viewRequest={viewRequest}
             onSearchArea={onSearchArea}

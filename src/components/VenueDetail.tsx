@@ -34,6 +34,7 @@ import {
   venueTypeLabel,
 } from "../../shared/venue-utils";
 import type { VenueResult } from "../lib/filters";
+import { cityState } from "../lib/regions";
 import { formatVerified, hostname, timeAgo, topVote } from "../lib/format";
 import { CROWD_OPTIONS, FLOOR_OPTIONS } from "../../shared/constants";
 import { BeginnerBadge, CollegeBadge, CommunityBadge, MusicBadge, SizeBadge, StyleTags } from "./Badges";
@@ -220,7 +221,7 @@ export function VenueDetail({ result, now, dateActive, onClose, actions, onRepor
             {venue.name}
           </h2>
           <p className="mt-1.5 text-sm text-ink-2">
-            <span className="font-semibold text-ink">{venue.organizer}</span> · {venue.city}
+            <span className="font-semibold text-ink">{venue.organizer}</span> · {cityState(venue.city, venue.state)}
             {venue.metro !== venue.city ? ` · ${venue.metro}` : ""}
           </p>
           {venue.description && <p className="mt-3 text-[15px] leading-relaxed text-ink-2">{venue.description}</p>}

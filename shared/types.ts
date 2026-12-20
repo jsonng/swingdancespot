@@ -26,6 +26,7 @@ export interface VenueRecord {
   organizer: string;
   city: string;
   metro: string;
+  /** 2-letter US state code, e.g. 'TX', 'NY', 'CA'. */
   state: string;
   address: string;
   lat: number;
@@ -114,12 +115,14 @@ export interface BandGig {
   notes: string | null;
 }
 
-/** A verified Texas swing band and where it plays. */
+/** A verified swing band and where it plays. */
 export interface Band {
   id: string;
   name: string;
   city: string;
   metro: string;
+  /** 2-letter US state code, e.g. 'TX'. */
+  state: string;
   styles: string[];
   subgenre: string;
   bio: string | null;
@@ -143,6 +146,10 @@ export interface SubmitDanceInput {
   name: string;
   organizer: string;
   city: string;
+  /** 2-letter US state code; defaults to 'TX' when omitted. */
+  state?: string | null;
+  /** Optional metro / scene name; defaults to the city (or a known Texas metro). */
+  metro?: string | null;
   address: string;
   lat?: number | null;
   lng?: number | null;
@@ -194,4 +201,20 @@ export interface AdminReport extends CommunityReport {
   venueName: string;
   venueCity: string;
   venueVisible: boolean;
+}
+
+/** GET /api/regions response: active states and their metros (approved venues only). */
+export interface RegionMetro {
+  name: string;
+  count: number;
+}
+export interface RegionState {
+  code: string;
+  name: string;
+  count: number;
+  metros: RegionMetro[];
+}
+export interface RegionsResponse {
+  states: RegionState[];
+  totalVenues: number;
 }

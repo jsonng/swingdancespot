@@ -10,8 +10,8 @@ function Logo() {
         <span className="block whitespace-nowrap font-display text-[19px] min-[375px]:text-[21px] sm:text-[22px] font-semibold italic tracking-tight">
           SwingDance<span className="not-italic text-ember">Spot</span>
         </span>
-        <span className="mt-0.5 hidden text-[11px] font-medium tracking-wide text-ink-3 sm:block">
-          Swing dancing across Texas
+        <span className="mt-0.5 block whitespace-nowrap text-[10px] font-medium tracking-wide text-ink-3 sm:text-[11px]">
+          Swing dancing across the USA
         </span>
       </span>
     </a>

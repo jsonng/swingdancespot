@@ -146,7 +146,7 @@ function SubmissionCard({
             <span>
               {sub.address}
               <br />
-              {sub.city}, TX
+              {sub.city}, {sub.state || "TX"}
               {sub.locationApproximate && <span className="text-ink-3"> (approx. location)</span>}
             </span>
           </span>
@@ -264,7 +264,7 @@ function ReportCard({ report }: { report: AdminReport }) {
         <div>
           <h3 className="font-semibold">{report.venueName}</h3>
           <p className="text-xs text-ink-3">
-            {report.venueCity}, TX{!report.venueVisible && " · venue not public"}
+            {report.venueCity}{!report.venueVisible && " · venue not public"}
           </p>
         </div>
         <span className="rounded-full bg-ocean-soft px-2 py-0.5 text-xs font-semibold text-ocean">

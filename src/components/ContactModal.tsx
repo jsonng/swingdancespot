@@ -63,7 +63,7 @@ export function ContactModal({ open, onClose }: ContactModalProps) {
       open={open}
       onClose={onClose}
       title="Contact SwingDanceSpot"
-      subtitle="Questions about Texas swing venues, band updates, partnerships, or feedback? Send a note below."
+      subtitle="Questions about swing venues anywhere in the USA, band updates, partnerships, or feedback? Send a note below."
       testId="contact-modal"
       footer={
         sent ? undefined : (

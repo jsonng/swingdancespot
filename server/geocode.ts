@@ -1,4 +1,4 @@
-import { isInTexas } from "../shared/cities";
+import { isInUSA } from "../shared/states";
 
 export interface GeocodeResult {
   lat: number;
@@ -6,13 +6,13 @@ export interface GeocodeResult {
 }
 
 /** Looks up a street address; resolves null on any failure so submissions never fail. */
-export type Geocoder = (address: string, city: string) => Promise<GeocodeResult | null>;
+export type Geocoder = (address: string, city: string, state?: string) => Promise<GeocodeResult | null>;
 
 const NOMINATIM = "https://nominatim.openstreetmap.org/search";
 
-export const nominatimGeocode: Geocoder = async (address, city) => {
+export const nominatimGeocode: Geocoder = async (address, city, state = "TX") => {
   try {
-    const q = [address, city, "TX"].map((s) => s.trim()).filter(Boolean).join(", ");
+    const q = [address, city, state || "TX"].map((s) => s.trim()).filter(Boolean).join(", ");
     const url = `${NOMINATIM}?format=json&limit=1&countrycodes=us&q=${encodeURIComponent(q)}`;
     const res = await fetch(url, {
       headers: { "User-Agent": "SwingDanceSpot/1.0", Accept: "application/json" },
@@ -24,7 +24,7 @@ export const nominatimGeocode: Geocoder = async (address, city) => {
     if (!first) return null;
     const lat = Number(first.lat);
     const lng = Number(first.lon);
-    if (!Number.isFinite(lat) || !Number.isFinite(lng) || !isInTexas(lat, lng)) return null;
+    if (!Number.isFinite(lat) || !Number.isFinite(lng) || !isInUSA(lat, lng)) return null;
     return { lat, lng };
   } catch {
     return null;

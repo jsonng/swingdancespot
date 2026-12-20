@@ -1,6 +1,8 @@
 import { randomBytes } from "node:crypto";
 import type { DatabaseSync } from "node:sqlite";
 import { findCity, resolveLocation } from "../shared/cities";
+import { isInUSA, stateName } from "../shared/states";
+import type { RegionsResponse } from "../shared/types";
 import { buildScheduleSummary, centralNow, formatHHMM } from "../shared/schedule";
 import type {
   AdminReport,
@@ -31,9 +33,10 @@ interface VenueRow {
   moderation_status: ModerationStatus;
   reviewed_at: string | null;
   review_note: string | null;
+  state?: string | null;
 }
 
-const VENUE_COLUMNS = "id, origin, data, created_at, moderation_status, reviewed_at, review_note";
+const VENUE_COLUMNS = "id, origin, data, created_at, moderation_status, reviewed_at, review_note, state";
 const ADMIN_REPORTS_LIMIT = 100;
 
 export class NotFoundError extends Error {}
@@ -127,7 +130,7 @@ export function createStore(db: DatabaseSync) {
        VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
     ),
     insertVenue: db.prepare(
-      "INSERT INTO venues (id, origin, data, created_at, moderation_status) VALUES (?, 'community', ?, ?, 'pending')",
+      "INSERT INTO venues (id, origin, data, created_at, moderation_status, state) VALUES (?, 'community', ?, ?, 'pending', ?)",
     ),
   };
 
@@ -145,8 +148,10 @@ export function createStore(db: DatabaseSync) {
 
   function toVenue(row: VenueRow, community: CommunityInfo): Venue {
     const record = JSON.parse(row.data) as VenueRecord;
+    const state = (record.state || row.state || "TX").toUpperCase();
     return {
       ...record,
+      state,
       origin: row.origin,
       submittedAt: row.origin === "community" ? row.created_at : null,
       community,
@@ -249,14 +254,29 @@ export function createStore(db: DatabaseSync) {
   }
 
   function addSubmission(input: SubmitPayload, clientId: string, now = new Date()): Venue & { moderationStatus: ModerationStatus } {
-    const location = resolveLocation(input.city, input.lat, input.lng);
+    const state = (input.state || "TX").toUpperCase();
+    const hasCoords =
+      typeof input.lat === "number" && typeof input.lng === "number" && Number.isFinite(input.lat) && Number.isFinite(input.lng);
+    let location: { lat: number; lng: number; metro: string; approximate: boolean } | null;
+    if (state === "TX") {
+      location = resolveLocation(input.city, input.lat, input.lng);
+    } else if (hasCoords) {
+      location = isInUSA(input.lat as number, input.lng as number)
+        ? { lat: input.lat as number, lng: input.lng as number, metro: input.metro?.trim() || input.city.trim(), approximate: false }
+        : null;
+    } else {
+      location = null;
+    }
     if (!location) {
       throw new LocationError(
-        input.lat != null
-          ? "Those coordinates aren't in Texas — double-check latitude and longitude."
-          : "We don't know that city's location yet — add latitude and longitude, or pick a listed city.",
+        hasCoords
+          ? "Those coordinates aren't in the USA — double-check latitude and longitude."
+          : state === "TX"
+            ? "We don't know that city's location yet — add latitude and longitude, or pick a listed city."
+            : `We couldn't find that address in ${stateName(state)} — check the street address, city, and state.`,
       );
     }
+    if (input.metro?.trim() && state !== "TX") location = { ...location, metro: input.metro.trim() };
     const lessonTime = timeRange(input.lessonStart, input.lessonEnd);
     const socialTime = timeRange(input.socialStart, input.socialEnd);
     const weekOfMonth = input.frequency === "monthly" && input.weekOfMonth?.length ? input.weekOfMonth : undefined;
@@ -267,9 +287,9 @@ export function createStore(db: DatabaseSync) {
       id,
       name: input.name,
       organizer: input.organizer,
-      city: findCity(input.city)?.name ?? input.city,
+      city: (state === "TX" ? findCity(input.city)?.name : null) ?? input.city,
       metro: location.metro,
-      state: "TX",
+      state,
       address: input.address,
       lat: Number(location.lat.toFixed(6)),
       lng: Number(location.lng.toFixed(6)),
@@ -312,7 +332,7 @@ export function createStore(db: DatabaseSync) {
       submittedBy: input.submittedBy ?? null,
     };
     // Community submissions are held for review and stay off the public map until approved.
-    stmts.insertVenue.run(id, JSON.stringify(record), now.toISOString());
+    stmts.insertVenue.run(id, JSON.stringify(record), now.toISOString(), state);
     const row = stmts.venueAny.get(id) as unknown as VenueRow;
     return { ...toVenue(row, communityFor(id, clientId)), moderationStatus: "pending" };
   }
@@ -382,11 +402,39 @@ export function createStore(db: DatabaseSync) {
     });
   }
 
+  function listRegions(): RegionsResponse {
+    const rows = db
+      .prepare("SELECT data, state FROM venues WHERE moderation_status = 'approved'")
+      .all() as { data: string; state: string | null }[];
+    const states = new Map<string, { count: number; metros: Map<string, number> }>();
+    for (const row of rows) {
+      const record = JSON.parse(row.data) as VenueRecord;
+      const code = (record.state || row.state || "TX").toUpperCase();
+      const metro = (record.metro || record.city || "Other").trim();
+      const entry = states.get(code) ?? { count: 0, metros: new Map<string, number>() };
+      entry.count += 1;
+      entry.metros.set(metro, (entry.metros.get(metro) ?? 0) + 1);
+      states.set(code, entry);
+    }
+    const list = [...states]
+      .map(([code, entry]) => ({
+        code,
+        name: stateName(code),
+        count: entry.count,
+        metros: [...entry.metros]
+          .map(([name, count]) => ({ name, count }))
+          .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)),
+      }))
+      .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+    return { states: list, totalVenues: rows.length };
+  }
+
   const bands = createBandStore(db);
   const contact = createContactStore(db);
 
   return {
     listVenues,
+    listRegions,
     getVenue,
     listBands: bands.listBands,
     getBand: bands.getBand,

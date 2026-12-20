@@ -13,7 +13,7 @@ import {
   type Occurrence,
 } from "../../shared/schedule";
 import { isCollegeClub } from "../../shared/venue-utils";
-import { regionByKey, type RegionKey } from "./regions";
+import { regionByKey, venueState, type RegionKey } from "./regions";
 
 export type DateMode = "any" | "tonight" | "weekend" | "date" | "range";
 
@@ -35,6 +35,12 @@ export interface FilterState {
   college: boolean;
   query: string;
   region: RegionKey;
+  /** Selected US state code, or null for All USA. */
+  state: string | null;
+  /** Selected metro within the state (or across the USA); null = all metros. */
+  metro: string | null;
+  /** Metro's state when picked from the All-USA top metros (metros can share names across states). */
+  metroState: string | null;
   bounds: BoundsBox | null;
   /** Show only venues where this swing band plays. */
   bandId: string | null;
@@ -51,6 +57,9 @@ export const DEFAULT_FILTERS: FilterState = {
   college: false,
   query: "",
   region: "all",
+  state: null,
+  metro: null,
+  metroState: null,
   bounds: null,
   bandId: null,
 };
@@ -190,7 +199,11 @@ export function computeResults(venues: Venue[], filters: FilterState, now: Centr
     if (window) status = occurrence ? occurrence.certainty : "inactive";
     else status = occurrence?.certainty === "possible" ? "possible" : "confirmed";
     const passes = passesAttributes(venue, filters);
-    const inRegion = region.match(venue);
+    const inState = !filters.state || venueState(venue) === filters.state;
+    const inMetro =
+      !filters.metro ||
+      (venue.metro === filters.metro && (!filters.metroState || venueState(venue) === filters.metroState));
+    const inRegion = region.match(venue) && inState && inMetro;
     const inArea = inBounds(venue, filters.bounds);
     return {
       venue,

@@ -69,6 +69,7 @@ export function openDatabase(file: string): DatabaseSync {
   seedVenues(db);
   migrateBands(db);
   seedBands(db);
+  migrateStates(db);
   return db;
 }
 
@@ -113,4 +114,30 @@ export function seedVenues(db: DatabaseSync, venues: VenueRecord[] = SEED_VENUES
     db.exec("ROLLBACK");
     throw error;
   }
+}
+
+/**
+ * Nationwide upgrade: adds a `state` column (2-letter US code) to venues and bands.
+ * Existing rows are Texas, so they are backfilled to 'TX'. Venue state is kept in sync
+ * with the JSON record; band seed data has no state, so bands default to 'TX'.
+ */
+export function migrateStates(db: DatabaseSync): void {
+  const cols = (table: string) =>
+    new Set((db.prepare(`PRAGMA table_info(${table})`).all() as { name: string }[]).map((c) => c.name));
+  if (!cols("venues").has("state")) {
+    db.exec("ALTER TABLE venues ADD COLUMN state TEXT NOT NULL DEFAULT 'TX'");
+  }
+  if (!cols("bands").has("state")) {
+    db.exec("ALTER TABLE bands ADD COLUMN state TEXT NOT NULL DEFAULT 'TX'");
+  }
+  db.exec(
+    "UPDATE venues SET state = UPPER(COALESCE(NULLIF(json_extract(data, '$.state'), ''), 'TX')) " +
+      "WHERE state IS NULL OR state = '' OR state <> UPPER(COALESCE(NULLIF(json_extract(data, '$.state'), ''), 'TX'))",
+  );
+  db.exec(
+    "UPDATE bands SET state = UPPER(COALESCE(NULLIF(json_extract(data, '$.state'), ''), state, 'TX')) " +
+      "WHERE state IS NULL OR state = ''",
+  );
+  db.exec("CREATE INDEX IF NOT EXISTS venues_state ON venues(state)");
+  db.exec("CREATE INDEX IF NOT EXISTS bands_state ON bands(state)");
 }

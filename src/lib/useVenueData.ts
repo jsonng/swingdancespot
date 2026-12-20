@@ -1,22 +1,26 @@
 import { useCallback, useEffect, useState } from "react";
-import type { Band, CommunityInfo, ReportInput, SubmitDanceInput, TagKind, Venue } from "../../shared/types";
+import type { Band, CommunityInfo, RegionsResponse, ReportInput, SubmitDanceInput, TagKind, Venue } from "../../shared/types";
 import { api, ApiError } from "./api";
+import { regionsFromVenues } from "./regions";
 
 export function useVenueData() {
   const [venues, setVenues] = useState<Venue[]>([]);
   const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
   const [error, setError] = useState<string | null>(null);
   const [bands, setBands] = useState<Band[]>([]);
+  const [regions, setRegions] = useState<RegionsResponse>({ states: [], totalVenues: 0 });
 
   const load = useCallback(async () => {
     setStatus((s) => (s === "ready" ? s : "loading"));
     try {
-      const [{ venues }, bandResult] = await Promise.all([
+      const [{ venues }, bandResult, regionResult] = await Promise.all([
         api.venues(),
         api.bands().catch(() => ({ bands: [] as Band[] })),
+        api.regions().catch(() => null),
       ]);
       setVenues(venues);
       setBands(bandResult.bands);
+      setRegions(regionResult && Array.isArray(regionResult.states) ? regionResult : regionsFromVenues(venues));
       setStatus("ready");
       setError(null);
     } catch (err) {
@@ -66,5 +70,5 @@ export function useVenueData() {
     return venue;
   }, []);
 
-  return { venues, bands, status, error, reload: load, confirm, vote, report, submit };
+  return { venues, bands, regions, status, error, reload: load, confirm, vote, report, submit };
 }

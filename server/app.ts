@@ -3,6 +3,7 @@ import path from "node:path";
 import express, { type NextFunction, type Request, type Response } from "express";
 import { z } from "zod";
 import type { SubmissionFilter, Venue } from "../shared/types";
+import { normalizeState } from "../shared/states";
 import { passcodeMatches } from "./admin";
 import { CONTACT_STATUSES, CONTACT_TOPICS, type ContactStatus, type ContactTopic } from "./contact";
 import { createAdminScraper, type AdminScraper } from "./scraperAdmin";
@@ -25,6 +26,84 @@ interface AppOptions {
   geocoder?: Geocoder | null;
   /** Admin "Run Scraper" runner; defaults to the hybrid scraper writing server/scraper/last-run.json. */
   adminScraper?: AdminScraper;
+}
+
+
+const PUBLIC_CACHE = "public, max-age=60, stale-while-revalidate=300";
+
+/**
+ * Public reads are edge-cacheable, except per-visitor responses: /api/venues includes the
+ * caller's own votes/confirmations when an x-client-id header is sent, so those stay uncached.
+ */
+function setPublicCache(req: Request, res: Response): void {
+  res.setHeader("Cache-Control", req.get("x-client-id") ? "no-store" : PUBLIC_CACHE);
+  res.setHeader("Vary", "x-client-id");
+}
+
+interface VenueQuery {
+  state: string | null;
+  metro: string | null;
+  style: string | null;
+  q: string | null;
+  bounds: { south: number; west: number; north: number; east: number } | null;
+}
+
+const qs = (value: unknown): string | null =>
+  typeof value === "string" && value.trim() ? value.trim().slice(0, 120) : null;
+
+function normMetro(value: string): string {
+  const v = value.toLowerCase().replace(/[\s–—]+/g, " ").trim();
+  if (/^(dfw|dallas|fort worth|dallas[- ]fort worth|dallas\/fort worth)$/.test(v)) return "dallas-fort worth";
+  return v;
+}
+
+function parseVenueQuery(query: Record<string, unknown>): VenueQuery | { error: string } {
+  const rawState = qs(query.state);
+  let state: string | null = null;
+  if (rawState && rawState.toLowerCase() !== "all") {
+    state = normalizeState(rawState);
+    if (!state) return { error: "state must be a 2-letter US state code, e.g. TX or NY" };
+  }
+  let bounds: VenueQuery["bounds"] = null;
+  const rawBounds = qs(query.bounds);
+  if (rawBounds) {
+    const parts = rawBounds.split(",").map((p) => Number(p.trim()));
+    if (parts.length !== 4 || parts.some((n) => !Number.isFinite(n))) {
+      return { error: "bounds must be south,west,north,east" };
+    }
+    const [south, west, north, east] = parts;
+    bounds = { south, west, north, east };
+  }
+  return { state, metro: qs(query.metro), style: qs(query.style), q: qs(query.q), bounds };
+}
+
+function filterVenues<T extends Venue>(venues: T[], query: VenueQuery): T[] {
+  let out = venues;
+  if (query.state) out = out.filter((v) => (v.state || "TX").toUpperCase() === query.state);
+  if (query.metro) {
+    const key = normMetro(query.metro);
+    out = out.filter((v) => normMetro(v.metro) === key || normMetro(v.city) === key);
+  }
+  if (query.style) {
+    const style = query.style.toLowerCase();
+    out = out.filter((v) => v.styles.some((s) => s.toLowerCase() === style));
+  }
+  if (query.q) {
+    const terms = query.q.toLowerCase().split(/\s+/).filter(Boolean);
+    out = out.filter((v) => {
+      const text = [v.name, v.organizer, v.city, v.metro, v.state, v.address, v.styles.join(" "), v.description ?? ""]
+        .join(" | ")
+        .toLowerCase();
+      return terms.every((t) => text.includes(t));
+    });
+  }
+  if (query.bounds) {
+    const { south, west, north, east } = query.bounds;
+    out = out.filter(
+      (v) => v.lat >= south && v.lat <= north && (west <= east ? v.lng >= west && v.lng <= east : v.lng >= west || v.lng <= east),
+    );
+  }
+  return out;
 }
 
 const SUBMISSION_FILTERS: SubmissionFilter[] = ["pending", "approved", "rejected", "all"];
@@ -136,10 +215,18 @@ export function createApp({
   });
 
   app.get("/api/venues", (req, res) => {
-    res.setHeader("Cache-Control", "no-store");
+    const query = parseVenueQuery(req.query as Record<string, unknown>);
+    if ("error" in query) return res.status(400).json({ error: query.error });
+    setPublicCache(req, res);
     const byVenue = store.bandsByVenue();
-    const venues = store.listVenues(readClientId(req)).map((venue) => ({ ...venue, bands: byVenue.get(venue.id) ?? [] }));
+    let venues = store.listVenues(readClientId(req)).map((venue) => ({ ...venue, bands: byVenue.get(venue.id) ?? [] }));
+    venues = filterVenues(venues, query);
     res.json({ venues });
+  });
+
+  app.get("/api/regions", (_req, res) => {
+    res.setHeader("Cache-Control", PUBLIC_CACHE);
+    res.json(store.listRegions());
   });
 
   app.get("/api/venues/:id", (req, res) => {
@@ -153,12 +240,13 @@ export function createApp({
     typeof value === "string" && value.trim() ? value.trim().slice(0, 120) : null;
 
   app.get("/api/bands", (req, res) => {
-    res.setHeader("Cache-Control", "no-store");
+    res.setHeader("Cache-Control", PUBLIC_CACHE);
     res.json({
       bands: store.listBands({
         q: queryString(req.query.q),
         metro: queryString(req.query.metro),
         style: queryString(req.query.style),
+        state: queryString(req.query.state),
       }),
     });
   });
@@ -202,7 +290,7 @@ export function createApp({
     let input = parsed.data;
     // No manual pin any more: look the street address up, falling back to the city center.
     if (geocoder && (input.lat == null || input.lng == null)) {
-      const hit = await geocoder(input.address, input.city).catch(() => null);
+      const hit = await geocoder(input.address, input.city, input.state ?? "TX").catch(() => null);
       if (hit) input = { ...input, lat: hit.lat, lng: hit.lng };
     }
     res.status(201).json({ venue: store.addSubmission(input, clientId) });

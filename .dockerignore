@@ -1,0 +1,12 @@
+node_modules
+dist
+data
+.git
+.e2e
+e2e
+*.log
+.admin-passcode
+cloudflared
+.env
+.env.*
+.DS_Store

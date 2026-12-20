@@ -2,7 +2,8 @@ import { CalendarDays, ExternalLink, MapPin, Music, Ticket, Users, X } from "luc
 import { useMemo } from "react";
 import type { Band, BandGig, Venue } from "../../shared/types";
 import type { FilterState } from "../lib/filters";
-import { regionByKey, type RegionKey } from "../lib/regions";
+import { cityState, regionByKey } from "../lib/regions";
+import { stateName } from "../../shared/states";
 
 export function normalizeText(value: string): string {
   return value
@@ -12,20 +13,17 @@ export function normalizeText(value: string): string {
     .replace(/[’']/g, "");
 }
 
-function bandMetroKey(band: Band): RegionKey | null {
-  const m = normalizeText(band.metro);
-  if (m === "austin") return "austin";
-  if (m === "dfw" || m.includes("dallas") || m.includes("fort worth")) return "dfw";
-  if (m === "houston") return "houston";
-  if (m === "san antonio") return "san-antonio";
-  return null;
-}
-
 /** Bands tab filtering: shared search box, metro pills and dance-style filter. */
 export function filterBands(bands: Band[], filters: FilterState): Band[] {
   const terms = normalizeText(filters.query).split(/\s+/).filter(Boolean);
   return bands.filter((band) => {
-    if (filters.region !== "all" && filters.region !== "college" && bandMetroKey(band) !== filters.region) return false;
+    if (filters.region !== "all" && filters.region !== "college" && !regionByKey(filters.region).match({ metro: band.metro } as never)) return false;
+    const bandState = (band.state || "TX").toUpperCase();
+    if (filters.state && bandState !== filters.state) return false;
+    if (filters.metro) {
+      const st = filters.metroState ?? filters.state;
+      if (band.metro !== filters.metro || (st && bandState !== st)) return false;
+    }
     if (filters.styles.length && !filters.styles.some((s) => band.styles.includes(s))) return false;
     if (terms.length) {
       const text = normalizeText(
@@ -145,7 +143,7 @@ export function BandCard({
         </span>
         <span className="inline-flex items-center gap-1 rounded-full bg-paper-2 px-2 py-0.5 text-[11px] font-semibold text-ink-2">
           <MapPin className="size-3" />
-          {band.city}
+          {cityState(band.city, band.state)}
           {band.metro !== band.city ? ` · ${band.metro}` : ""}
         </span>
       </div>
@@ -217,12 +215,15 @@ interface BandListProps {
 
 export function BandList({ bands, venues, filters, status, activeBandId, onOpenVenue, onFilterByBand, onClearFilters }: BandListProps) {
   const shown = useMemo(() => filterBands(bands, filters), [bands, filters]);
-  const region = regionByKey(filters.region);
-  const where = filters.region === "all" || filters.region === "college" ? "across Texas" : `in ${region.label}`;
+  const where = filters.metro
+    ? `in ${filters.metro}${(filters.metroState ?? filters.state) ? `, ${filters.metroState ?? filters.state}` : ""}`
+    : filters.state
+      ? `in ${stateName(filters.state)}`
+      : "across the USA";
   return (
     <div className="flex min-h-0 flex-1 flex-col" data-testid="band-list">
       <div className="shrink-0 border-b border-line bg-paper px-4 pb-3 pt-3 lg:px-5">
-        <p className="eyebrow">Texas swing bands · verified Dec 2026</p>
+        <p className="eyebrow">Swing bands across the USA · verified Dec 2026</p>
         <h2 className="mt-1 font-display text-[26px] font-semibold leading-tight tracking-tight" data-testid="band-heading">
           <span data-testid="band-count">{shown.length}</span> swing band{shown.length === 1 ? "" : "s"}
           <span className="font-normal italic text-ink-3"> {where}</span>

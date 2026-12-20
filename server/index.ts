@@ -8,7 +8,8 @@ import { createStore } from "./store";
 const port = Number(process.env.PORT ?? 3000);
 const host = process.env.HOST ?? "0.0.0.0";
 const dataDir = path.resolve(process.env.DATA_DIR ?? path.join(process.cwd(), "data"));
-const dbFile = path.join(dataDir, "swingmap.db");
+// DB_PATH wins (e.g. a Railway volume mount like /app/data/swingmap.db); otherwise DATA_DIR/swingmap.db.
+const dbFile = process.env.DB_PATH?.trim() ? path.resolve(process.env.DB_PATH.trim()) : path.join(dataDir, "swingmap.db");
 
 function resolveStaticDir(): string | null {
   const candidates = [

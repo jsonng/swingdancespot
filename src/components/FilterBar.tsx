@@ -1,16 +1,21 @@
-import { BadgeCheck, Check, ChevronDown, GraduationCap, RotateCcw } from "lucide-react";
+import { BadgeCheck, Check, ChevronDown, LocateFixed, Loader2, RotateCcw } from "lucide-react";
 import { useRef, useState, type ReactNode } from "react";
 import { DANCE_STYLES, MUSIC_TYPES, SIZE_TIERS } from "../../shared/constants";
 import type { MusicType, SizeTier } from "../../shared/types";
 import { activeFilterCount, type FilterState } from "../lib/filters";
-import { REGIONS, type RegionKey } from "../lib/regions";
+import type { RegionsResponse } from "../../shared/types";
+import { metroOptions, metroShortName } from "../lib/regions";
 import { MusicDot } from "./Badges";
 import { Popover } from "./Popover";
 
 interface FilterBarProps {
   filters: FilterState;
   onChange: (patch: Partial<FilterState>) => void;
-  onRegion: (region: RegionKey) => void;
+  regions: RegionsResponse;
+  onState: (state: string | null) => void;
+  onMetro: (metro: { name: string; state: string } | null) => void;
+  onNearMe: () => void;
+  nearMeStatus: "idle" | "locating" | "active";
   onClear: () => void;
 }
 
@@ -122,30 +127,77 @@ function MultiSelectChip<T extends string>({
   );
 }
 
-export function FilterBar({ filters, onChange, onRegion, onClear }: FilterBarProps) {
+export function FilterBar({ filters, onChange, regions, onState, onMetro, onNearMe, nearMeStatus, onClear }: FilterBarProps) {
   const count = activeFilterCount(filters);
+  const metros = metroOptions(regions, filters.state);
+  const total = regions.totalVenues;
+  const areaActive = Boolean(filters.bounds);
   return (
     <div className="scrollbar-none flex items-center gap-2 overflow-x-auto px-4 py-2.5 lg:px-6" data-testid="filter-bar">
-      <div className="flex shrink-0 items-center gap-1.5" role="group" aria-label="Jump to a metro">
-        {REGIONS.map((region) => {
-          const active = filters.region === region.key && !filters.bounds;
-          return (
-            <button
-              key={region.key}
-              type="button"
-              data-testid={`region-${region.key}`}
-              aria-pressed={active}
-              onClick={() => onRegion(region.key)}
-              className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-[13px] font-semibold transition ${
-                active ? "bg-ember text-white shadow-sm" : "text-ink-2 hover:bg-paper-2 hover:text-ink"
-              }`}
-            >
-              {region.key === "college" && <GraduationCap className="-mt-0.5 mr-1 inline size-3.5" />}
-              {region.label}
-            </button>
-          );
-        })}
-      </div>
+      <label className="relative inline-flex shrink-0 items-center">
+        <span className="sr-only">State</span>
+        <select
+          data-testid="state-select"
+          aria-label="Filter by state"
+          value={filters.state ?? ""}
+          onChange={(e) => onState(e.target.value || null)}
+          className={`h-[34px] shrink-0 appearance-none rounded-full border py-0 pl-3 pr-8 text-[13px] font-semibold outline-none transition ${
+            filters.state && !areaActive
+              ? "border-ember bg-ember text-white"
+              : "border-line-2 bg-card text-ink hover:border-ink-3"
+          }`}
+        >
+          <option value="">All USA ({total})</option>
+          {regions.states.map((s) => (
+            <option key={s.code} value={s.code}>
+              {s.name} ({s.count})
+            </option>
+          ))}
+        </select>
+        <ChevronDown
+          className={`pointer-events-none absolute right-2.5 size-3.5 ${filters.state && !areaActive ? "text-white" : "text-ink-3"}`}
+        />
+      </label>
+      <button
+        type="button"
+        data-testid="near-me"
+        aria-pressed={nearMeStatus === "active"}
+        onClick={onNearMe}
+        disabled={nearMeStatus === "locating"}
+        className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-[13px] font-semibold transition ${
+          nearMeStatus === "active"
+            ? "border-ocean bg-ocean text-white"
+            : "border-line-2 bg-card text-ink-2 hover:border-ink-3 hover:text-ink"
+        }`}
+      >
+        {nearMeStatus === "locating" ? <Loader2 className="size-3.5 animate-spin" /> : <LocateFixed className="size-3.5" />}
+        Near me
+      </button>
+      {metros.length > 0 && (
+        <div className="flex shrink-0 items-center gap-1.5" role="group" aria-label="Jump to a metro">
+          {!filters.state && <span className="shrink-0 pl-1 text-[11px] font-semibold uppercase tracking-wide text-ink-3">Top metros</span>}
+          {metros.map((m) => {
+            const active =
+              filters.metro === m.name && (filters.metroState ?? filters.state) === m.state && !areaActive;
+            return (
+              <button
+                key={`${m.state}|${m.name}`}
+                type="button"
+                data-testid={`metro-${m.state}-${m.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
+                aria-pressed={active}
+                onClick={() => onMetro(active ? null : { name: m.name, state: m.state })}
+                className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-[13px] font-semibold transition ${
+                  active ? "bg-ember text-white shadow-sm" : "text-ink-2 hover:bg-paper-2 hover:text-ink"
+                }`}
+              >
+                {metroShortName(m.name)}
+                {!filters.state && regions.states.length > 1 ? <span className="opacity-70">, {m.state}</span> : null}
+                <span className={`ml-1 text-[11px] ${active ? "text-white/80" : "text-ink-3"}`}>{m.count}</span>
+              </button>
+            );
+          })}
+        </div>
+      )}
       <span className="mx-1 h-6 w-px shrink-0 bg-line-2" aria-hidden />
       <MultiSelectChip
         label="Dance style"

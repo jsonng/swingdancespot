@@ -1,7 +1,8 @@
 import { CalendarSearch, MapPinned, Plus, RotateCcw, X } from "lucide-react";
 import { formatLongDate, formatRange, type CentralNow } from "../../shared/schedule";
 import { activeFilterCount, type FilterState, type Results } from "../lib/filters";
-import { regionByKey } from "../lib/regions";
+import { distanceMiles, regionByKey } from "../lib/regions";
+import { stateName } from "../../shared/states";
 import type { CommunityActions } from "./Community";
 import { VenueCard } from "./VenueCard";
 
@@ -22,6 +23,17 @@ interface VenueListProps {
   onAnyDay: () => void;
   onRetry: () => void;
   onSubmitDance: () => void;
+  /** When set ("Near me"), venues are sorted by distance from this point. */
+  nearLocation?: { lat: number; lng: number } | null;
+}
+
+function regionLabel(filters: FilterState): string {
+  if (filters.metro) {
+    const st = filters.metroState ?? filters.state;
+    return st ? `${filters.metro}, ${st}` : filters.metro;
+  }
+  if (filters.state) return stateName(filters.state);
+  return regionByKey(filters.region).label;
 }
 
 function Skeleton() {
@@ -45,10 +57,16 @@ function Skeleton() {
 export function VenueList(props: VenueListProps) {
   const { results, filters, now, windowLabel, status } = props;
   const dateActive = filters.dateMode !== "any";
-  const region = regionByKey(filters.region);
+  const regionActive = filters.region !== "all" || Boolean(filters.state) || Boolean(filters.metro);
+  const label = regionLabel(filters);
   const confirmed = results.listed.filter((r) => r.status === "confirmed");
   const possible = results.listed.filter((r) => r.status === "possible");
-  const where = filters.bounds ? "in this map area" : filters.region === "all" ? "across Texas" : `in ${region.label}`;
+  const where = filters.bounds ? "in this map area" : !regionActive ? "across the USA" : `in ${label}`;
+  const near = props.nearLocation ?? null;
+  const distanceOf = (r: { venue: { lat: number; lng: number } }) =>
+    near ? distanceMiles(near.lat, near.lng, r.venue.lat, r.venue.lng) : null;
+  const byDistance = <T extends { venue: { lat: number; lng: number } }>(list: T[]) =>
+    near ? [...list].sort((a, b) => (distanceOf(a) ?? 0) - (distanceOf(b) ?? 0)) : list;
   const filterCount = activeFilterCount(filters);
 
   const eyebrow = results.window
@@ -64,6 +82,7 @@ export function VenueList(props: VenueListProps) {
       now={now}
       selected={props.selectedId === r.venue.id}
       dateActive={dateActive}
+      distanceMiles={distanceOf(r)}
       onSelect={props.onSelect}
       onHover={props.onHover}
       actions={props.actions}
@@ -93,7 +112,7 @@ export function VenueList(props: VenueListProps) {
             + {possible.length} more that run on select dates — check their calendars
           </p>
         )}
-        {(filters.bounds || filters.region !== "all" || filterCount > 0 || filters.query) && (
+        {(filters.bounds || regionActive || filterCount > 0 || filters.query) && (
           <div className="mt-2.5 flex flex-wrap gap-1.5">
             {filters.bounds && (
               <button
@@ -107,13 +126,13 @@ export function VenueList(props: VenueListProps) {
                 <X className="size-3.5 opacity-70" />
               </button>
             )}
-            {filters.region !== "all" && !filters.bounds && (
+            {regionActive && !filters.bounds && (
               <button
                 type="button"
                 onClick={props.onClearRegion}
                 className="inline-flex items-center gap-1 rounded-full bg-ember-soft px-2.5 py-1 text-xs font-semibold text-ember"
               >
-                {region.label}
+                {label}
                 <X className="size-3.5 opacity-70" />
               </button>
             )}
@@ -160,7 +179,7 @@ export function VenueList(props: VenueListProps) {
                   Show any day
                 </button>
               )}
-              {(filterCount > 0 || filters.bounds || filters.region !== "all") && (
+              {(filterCount > 0 || filters.bounds || regionActive) && (
                 <button
                   type="button"
                   onClick={() => {
@@ -183,7 +202,7 @@ export function VenueList(props: VenueListProps) {
           </div>
         ) : (
           <div className="space-y-3 p-4 lg:px-5">
-            {confirmed.map(renderCard)}
+            {byDistance(confirmed).map(renderCard)}
             {possible.length > 0 && (
               <>
                 <div className="pb-1 pt-4">
@@ -194,7 +213,7 @@ export function VenueList(props: VenueListProps) {
                     These run monthly or on select dates the organizer announces — confirm on their calendar.
                   </p>
                 </div>
-                {possible.map(renderCard)}
+                {byDistance(possible).map(renderCard)}
               </>
             )}
             <div className="rounded-2xl border border-dashed border-line-2 px-4 py-5 text-center text-sm text-ink-2">

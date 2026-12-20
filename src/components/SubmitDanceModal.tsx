@@ -1,6 +1,7 @@
 import { Check, LoaderCircle } from "lucide-react";
 import { useEffect, useMemo, useState, type FormEvent, type ReactNode } from "react";
 import { findCity, TEXAS_CITIES } from "../../shared/cities";
+import { US_STATES } from "../../shared/states";
 import { MUSIC_TYPES, ORDINALS, SIZE_TIERS, SUBMIT_STYLES, VENUE_TYPES, WEEKDAY_SHORT } from "../../shared/constants";
 import { buildScheduleSummary, formatHHMM } from "../../shared/schedule";
 import type { Frequency, MusicType, SizeTier, SubmitDanceInput, Venue } from "../../shared/types";
@@ -16,6 +17,8 @@ interface Draft {
   isCollegeClub: boolean;
   venueType: string;
   city: string;
+  state: string;
+  metro: string;
   address: string;
   sizeTier: SizeTier;
   frequency: Frequency;
@@ -43,6 +46,8 @@ const EMPTY: Draft = {
   isCollegeClub: false,
   venueType: "studio",
   city: "",
+  state: "TX",
+  metro: "",
   address: "",
   sizeTier: "medium",
   frequency: "weekly",
@@ -76,9 +81,7 @@ function validate(d: Draft): Record<string, string> {
   if (d.organizer.trim().length < 2) errors.organizer = "Who runs it?";
   if (d.city.trim().length < 2) errors.city = "Which city?";
   if (d.address.trim().length < 5) errors.address = "Add a street address";
-  if (d.city.trim().length >= 2 && !findCity(d.city)) {
-    errors.city = "Pick a listed Texas city so we can place the pin";
-  }
+  if (!d.state) errors.state = "Pick a state";
   if (d.daysOfWeek.length === 0) errors.daysOfWeek = "Pick at least one day";
   if (!d.socialStart) errors.socialStart = "When does social dancing start?";
   if (d.lessonEnd && !d.lessonStart) errors.lessonStart = "Add a lesson start time";
@@ -178,7 +181,7 @@ export function SubmitDanceModal({ open, onClose, onSubmit }: SubmitDanceModalPr
   };
   const toggleIn = <T,>(list: T[], value: T) => (list.includes(value) ? list.filter((v) => v !== value) : [...list, value]);
 
-  const knownCity = findCity(draft.city);
+  const knownCity = draft.state === "TX" ? findCity(draft.city) : null;
   const videoId = parseYouTubeId(draft.youtubeUrl);
   const summary = useMemo(() => {
     if (draft.daysOfWeek.length === 0) return null;
@@ -203,6 +206,8 @@ export function SubmitDanceModal({ open, onClose, onSubmit }: SubmitDanceModalPr
       name: draft.name.trim(),
       organizer: draft.organizer.trim(),
       city: draft.city.trim(),
+      state: draft.state || "TX",
+      metro: draft.metro.trim() || null,
       address: draft.address.trim(),
       lat: null,
       lng: null,
@@ -333,10 +338,33 @@ export function SubmitDanceModal({ open, onClose, onSubmit }: SubmitDanceModalPr
 
         <Step n={2} title="Where">
           <div className="grid gap-4 sm:grid-cols-2">
+            <Field label="State" error={errors.state}>
+              <select
+                className="field"
+                name="state"
+                data-testid="submit-state"
+                value={draft.state}
+                onChange={(e) => set("state", e.target.value)}
+                autoComplete="address-level1"
+                aria-invalid={Boolean(errors.state)}
+              >
+                {Object.entries(US_STATES)
+                  .sort((a, b) => a[1].localeCompare(b[1]))
+                  .map(([code, name]) => (
+                    <option key={code} value={code}>
+                      {name}
+                    </option>
+                  ))}
+              </select>
+            </Field>
             <Field
               label="City"
               error={errors.city}
-              hint={knownCity ? `Pin goes at the center of ${knownCity.name} unless you add coordinates.` : "Start typing — e.g. Waco, Plano, Corpus Christi"}
+              hint={
+                  knownCity
+                    ? `We'll place the pin from the street address, or at the center of ${knownCity.name}.`
+                    : "We'll place the pin from the street address and city."
+                }
             >
               <input
                 className="field"
@@ -360,10 +388,21 @@ export function SubmitDanceModal({ open, onClose, onSubmit }: SubmitDanceModalPr
                 name="address"
                 value={draft.address}
                 onChange={(e) => set("address", e.target.value)}
-                placeholder="123 Main St, City, TX 78701"
+                placeholder="123 Main St, City, ST 00000"
                 autoComplete="street-address"
                 maxLength={200}
                 aria-invalid={Boolean(errors.address)}
+              />
+            </Field>
+            <Field label="Metro / scene (optional)" hint="e.g. New York City, Bay Area, Chicago — defaults to the city.">
+              <input
+                className="field"
+                name="metro"
+                data-testid="submit-metro"
+                value={draft.metro}
+                onChange={(e) => set("metro", e.target.value)}
+                placeholder="Metro area"
+                maxLength={60}
               />
             </Field>
             <div className="sm:col-span-2">
