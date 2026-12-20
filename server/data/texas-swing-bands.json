@@ -1,0 +1,385 @@
+[
+  {
+    "id": "golden-hour-quartet",
+    "name": "Golden Hour Quartet",
+    "city": "Austin",
+    "metro": "Austin",
+    "styles": [
+      "Lindy Hop",
+      "East Coast Swing"
+    ],
+    "subgenre": "Traditional Swing & Hot Jazz",
+    "bio": "Austin swing group led by tenor saxophonist and vocalist Lauryn Gould, playing swing inspired by 1930s–40s jazz artists such as Don Byas, Slam Stewart, Lester Young and Johnny Guarnieri. The lineup is flexible and has also appeared as a quintet and as the Golden Hour Heptet.",
+    "members": [
+      "Lauryn Gould (tenor sax & vocals)",
+      "Floyd Domino (piano)",
+      "Ryan Gould (string bass)",
+      "Jason Baczynski (drums)"
+    ],
+    "website": "https://lauryngould.com/bands",
+    "instagram": "https://www.instagram.com/goldenhouraustin/",
+    "gigs": [
+      {
+        "venueId": "radio-coffee-beer-south-austin",
+        "venueName": "Radio Coffee & Beer (South)",
+        "city": "Austin",
+        "frequency": "weekly",
+        "dayOfWeek": "Sunday",
+        "startTime": "20:00",
+        "endTime": "22:00",
+        "scheduleText": "Every Sunday, 8:00–10:00 PM",
+        "cover": "Free (tips appreciated)",
+        "notes": "Free weekly residency at Radio South, 4204 Menchaca Rd; the wood dance floor is open. Listed for Dec 20 & 27, 2026 and Jan 3 & 10, 2027."
+      }
+    ],
+    "sourceUrl": "https://heyaustin.com/events/golden-hour-quartet-every-sunday-3/",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "hot-texas-swing-band",
+    "name": "Hot Texas Swing Band",
+    "city": "Austin",
+    "metro": "Austin",
+    "styles": [
+      "East Coast Swing",
+      "Country Swing",
+      "West Coast Swing"
+    ],
+    "subgenre": "Western Swing",
+    "bio": "Austin Western swing band led by bassist and arranger Alex Dormont, blending traditional Western swing in the Bob Wills and Asleep at the Wheel tradition with rockabilly, Latin beats and originals. Its album \"Gotta Move\" won 2024 Western Swing Album of the Year from the International Western Music Association.",
+    "members": [
+      "Alex Dormont (band leader, arranger, bass & vocals)",
+      "Selena Rosanbalm (vocals & drums)",
+      "Liz Morphis (vocals)",
+      "JD Pendley (guitar)",
+      "Billy Curtis (fiddle, sax & vocals)",
+      "Steven Vague (tenor sax)",
+      "Joey Colarusso (tenor sax)",
+      "Jimmy Shortell (trumpet & accordion)"
+    ],
+    "website": "https://hottexasswingband.com/",
+    "instagram": null,
+    "gigs": [
+      {
+        "venueId": "central-market-westgate-austin",
+        "venueName": "Central Market Westgate (South Lamar) — Free Live Music",
+        "city": "Austin",
+        "frequency": "one-off",
+        "dayOfWeek": "Friday",
+        "startTime": "18:30",
+        "endTime": "21:00",
+        "scheduleText": "Friday, January 8, 2027, 6:30–9:00 PM",
+        "cover": "No cover",
+        "notes": "Listed on the band's official upcoming-shows page."
+      }
+    ],
+    "sourceUrl": "https://hottexasswingband.com/home",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "debra-watson-and-the-smokin-aces",
+    "name": "Debra Watson & the Smokin' Aces",
+    "city": "Austin",
+    "metro": "Austin",
+    "styles": [
+      "East Coast Swing",
+      "Lindy Hop"
+    ],
+    "subgenre": "Swingin' Jazz, Jump Blues & Western Swing",
+    "bio": "Austin vocalist Debra Watson fronts the Smokin' Aces, a 5–7 piece playing rockin' blues, swingin' jazz, rockabilly and Western swing that is a favorite of Austin dancers. She started the original Smokin' Aces in Los Angeles before moving back to Austin.",
+    "members": [],
+    "website": null,
+    "instagram": null,
+    "gigs": [
+      {
+        "venueId": "central-market-westgate-austin",
+        "venueName": "Central Market Westgate (South Lamar) — Free Live Music",
+        "city": "Austin",
+        "frequency": "occasional",
+        "dayOfWeek": "Saturday",
+        "startTime": null,
+        "endTime": null,
+        "scheduleText": "Upcoming Saturdays: Feb 20, Apr 17, Jun 26 and Aug 21, 2027 (June 26 listed 6:30–9:00 PM)",
+        "cover": "Free",
+        "notes": "Also played Central Market Westgate on Dec 19, 2026. Lineup size varies by venue."
+      }
+    ],
+    "sourceUrl": "https://www.bandsintown.com/a/2257337-debra-watson-and-the-smokin'-aces",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "hot-club-of-cowtown",
+    "name": "Hot Club of Cowtown",
+    "city": "Austin",
+    "metro": "Austin",
+    "styles": [
+      "East Coast Swing",
+      "Lindy Hop",
+      "Country Swing"
+    ],
+    "subgenre": "Western Swing & Hot Jazz",
+    "bio": "Texas trio blending Western swing with 1930s–40s Parisian hot jazz, with Elana James on violin and vocals, Whit Smith on guitar and Jake Erwin on bass. They hold a long-running Wednesday residency at Austin's Continental Club.",
+    "members": [
+      "Elana James (violin & vocals)",
+      "Whit Smith (guitar)",
+      "Jake Erwin (bass)"
+    ],
+    "website": "https://hotclubofcowtown.com/",
+    "instagram": null,
+    "gigs": [
+      {
+        "venueId": "continental-club-wednesday-western-swing",
+        "venueName": "The Continental Club — Wednesday Western Swing",
+        "city": "Austin",
+        "frequency": "weekly",
+        "dayOfWeek": "Wednesday",
+        "startTime": "18:30",
+        "endTime": "21:00",
+        "scheduleText": "Wednesday happy hour, 6:30–9:00 PM (listed Dec 23 & 30, 2026; Jan 27, 2027)",
+        "cover": "Free",
+        "notes": "Jan 6, 2027 slot is listed as an Elana James show."
+      },
+      {
+        "venueId": "gruene-hall-new-braunfels",
+        "venueName": "Gruene Hall — Texas' Oldest Dance Hall",
+        "city": "New Braunfels",
+        "frequency": "one-off",
+        "dayOfWeek": "Sunday",
+        "startTime": "15:00",
+        "endTime": "18:00",
+        "scheduleText": "Sunday, January 3, 2027, 3:00–6:00 PM",
+        "cover": "Free",
+        "notes": "Listed on the band's official tour page."
+      }
+    ],
+    "sourceUrl": "https://hotclubofcowtown.com/tour/",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "heybale",
+    "name": "Heybale!",
+    "city": "Austin",
+    "metro": "Austin",
+    "styles": [
+      "Country Swing",
+      "Two-Step"
+    ],
+    "subgenre": "Honky-Tonk Country (swing-dance friendly)",
+    "bio": "Honky-tonk country band that has held down Sunday nights at Austin's Continental Club since 2000, drawing dancers and musicians. The rotating lineup has featured pianist Earl Poole Ball and guitarist Redd Volkaert.",
+    "members": [],
+    "website": null,
+    "instagram": null,
+    "gigs": [
+      {
+        "venueId": "continental-club-wednesday-western-swing",
+        "venueName": "The Continental Club — Wednesday Western Swing",
+        "city": "Austin",
+        "frequency": "weekly",
+        "dayOfWeek": "Sunday",
+        "startTime": "18:30",
+        "endTime": "20:30",
+        "scheduleText": "Sunday nights, 6:30–8:30 PM (listed Dec 27, 2026)",
+        "cover": "$10 at the door",
+        "notes": "21+; no advance tickets. Honky-tonk rather than swing jazz, but a long-running dancers' night."
+      }
+    ],
+    "sourceUrl": "https://heyaustin.com/events/heybale-12/",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "buddys-big-band",
+    "name": "Buddy's Big Band",
+    "city": "Fort Worth",
+    "metro": "DFW",
+    "styles": [
+      "Lindy Hop",
+      "East Coast Swing"
+    ],
+    "subgenre": "Big Band Swing",
+    "bio": "Fort Worth big band that has played the First Friday public swing dance at Southside Preservation Hall since 1999.",
+    "members": [],
+    "website": null,
+    "instagram": null,
+    "gigs": [
+      {
+        "venueId": "southside-preservation-hall-first-friday",
+        "venueName": "Southside Preservation Hall — First Friday with Buddy's Big Band",
+        "city": "Fort Worth",
+        "frequency": "monthly",
+        "dayOfWeek": "Friday",
+        "startTime": "20:00",
+        "endTime": "23:00",
+        "scheduleText": "First Friday of each month, 8:00–11:00 PM (Dec 4, 2026; Jan 8, 2027)",
+        "cover": "$15 at the door",
+        "notes": "Monthly public swing dance at 1519 Lipscomb St."
+      }
+    ],
+    "sourceUrl": "https://www.southsidepreservation.com/calendar",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "kat-hackett-and-la-pompe",
+    "name": "Kat Hackett & La Pompe",
+    "city": "Dallas",
+    "metro": "DFW",
+    "styles": [
+      "Lindy Hop",
+      "East Coast Swing"
+    ],
+    "subgenre": "Gypsy Jazz & Swing",
+    "bio": "Dallas swing band led by vocalist Kathryn (Kat) Hackett, mixing French wartime classics, American jazz standards and gypsy jazz instrumentals with vocals, guitar, mandolin and bass. It has played for the Dallas Swing Dance Society and Fort Worth Swing Dance Syndicate.",
+    "members": [
+      "Kat Hackett (vocals)",
+      "Matt Banks (clarinet)",
+      "Matt Seppeler (trumpet)",
+      "Mark Deffebach (guitar)",
+      "Phil Minshew (bass)",
+      "Michael Plotkin (drums)"
+    ],
+    "website": "https://www.lapompedallas.com/",
+    "instagram": null,
+    "gigs": [
+      {
+        "venueId": "swingin-at-the-sons-dallas",
+        "venueName": "Swingin' at the Sons (Sons of Hermann Hall)",
+        "city": "Dallas",
+        "frequency": "one-off",
+        "dayOfWeek": "Thursday",
+        "startTime": "20:30",
+        "endTime": "01:00",
+        "scheduleText": "Thursday, December 31, 2026 (New Year's Eve), band 8:30 PM–1:00 AM; beginner lesson 8:00 PM",
+        "cover": "Ticketed (VIP $75)",
+        "notes": "The Rhythm Room's New Year's Eve Swing Dance. Members listed are the NYE lineup."
+      }
+    ],
+    "sourceUrl": "https://www.dallas-nightlife.com/events/new-years-eve-swing-dance-with-kat-hackett-la-pompe/",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "sassafras-swing-set",
+    "name": "The Sassafras Swing Set",
+    "city": "Houston",
+    "metro": "Houston",
+    "styles": [
+      "Lindy Hop",
+      "East Coast Swing"
+    ],
+    "subgenre": "Dixieland, Hot Jazz & Gypsy Jazz",
+    "bio": "Swing band fronted by vocalist and banjo player Stefanie Pepping, mixing Dixieland, gypsy jazz, hot jazz, blues and a little Western swing, mostly 1920s–30s songs. Currently playing Houston venues such as Under The Volcano and The Big Easy.",
+    "members": [],
+    "website": "https://sassafrasswing.wordpress.com/",
+    "instagram": null,
+    "gigs": [
+      {
+        "venueId": null,
+        "venueName": "Under The Volcano",
+        "city": "Houston",
+        "frequency": "one-off",
+        "dayOfWeek": "Wednesday",
+        "startTime": "20:00",
+        "endTime": "23:00",
+        "scheduleText": "Wednesday, December 23, 2026, 8:00–11:00 PM (Sugarplum Dance Party); also listed Dec 24, 2026",
+        "cover": "$10",
+        "notes": "2349 Bissonnet, Houston. Venue is not currently a SwingDanceSpot venue."
+      }
+    ],
+    "sourceUrl": "https://community.houstonpress.com/event/sassafras-swing-set-sugarplum-dance-party-22385973",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "boomtown-brass-band",
+    "name": "Boomtown Brass Band",
+    "city": "Houston",
+    "metro": "Houston",
+    "styles": [
+      "Lindy Hop",
+      "East Coast Swing",
+      "Charleston"
+    ],
+    "subgenre": "1920s Hot Jazz & New Orleans Jazz",
+    "bio": "Houston ensemble formed in 2015 playing authentic 1920s hot jazz, from New Orleans jazz and Chicago Dixieland to gypsy jazz guitar and second line. Known for drawing dancers.",
+    "members": [],
+    "website": null,
+    "instagram": null,
+    "gigs": [
+      {
+        "venueId": null,
+        "venueName": "Dan Electro's",
+        "city": "Houston",
+        "frequency": "monthly",
+        "dayOfWeek": "Monday",
+        "startTime": "19:00",
+        "endTime": "21:00",
+        "scheduleText": "Fourth Monday of each month, 7:00–9:00 PM (Dec 28, 2026; Jan 25 & Feb 22, 2027)",
+        "cover": "Free",
+        "notes": "Free hot jazz dance party residency, 1031 E 24th St. Venue is not currently a SwingDanceSpot venue."
+      }
+    ],
+    "sourceUrl": "https://ma.to/event/hot-jazz-dance-party-28-dec-2026",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "two-tons-of-steel",
+    "name": "Two Tons of Steel",
+    "city": "San Antonio",
+    "metro": "San Antonio",
+    "styles": [
+      "East Coast Swing",
+      "Country Swing",
+      "Two-Step"
+    ],
+    "subgenre": "Rockabilly & Texas Country",
+    "bio": "San Antonio rockabilly and Texas country band fronted by Kevin Geil, known for the long-running Two Ton Tuesday series at Gruene Hall that draws swing dancers and two-steppers.",
+    "members": [],
+    "website": "https://www.twotons.com/",
+    "instagram": null,
+    "gigs": [
+      {
+        "venueId": "gruene-hall-new-braunfels",
+        "venueName": "Gruene Hall — Texas' Oldest Dance Hall",
+        "city": "New Braunfels",
+        "frequency": "occasional",
+        "dayOfWeek": "Tuesday",
+        "startTime": "20:00",
+        "endTime": "23:00",
+        "scheduleText": "Two Ton Tuesday Holiday Shows: Tuesday, Dec 22 and Tuesday, Dec 29, 2026, 8:00–11:00 PM",
+        "cover": "$15",
+        "notes": "Swing dance lessons 6:00–7:00 PM ($12) before each holiday show."
+      }
+    ],
+    "sourceUrl": "https://gruenehall.com/events/",
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "dirty-river-jazz-band",
+    "name": "The Dirty River Jazz Band",
+    "city": "San Antonio",
+    "metro": "San Antonio",
+    "styles": [
+      "Lindy Hop",
+      "East Coast Swing",
+      "Charleston"
+    ],
+    "subgenre": "Traditional Jazz & Swing",
+    "bio": "San Antonio traditional jazz band led by drummer and vocalist Chris Alvarado, on the Texas Commission on the Arts touring roster. Played the Austin Swing Syndicate's Hot Rhythm Holiday kickoff dance in February 2026.",
+    "members": [],
+    "website": "https://www.dirtyriverjazzband.com/",
+    "instagram": null,
+    "gigs": [
+      {
+        "venueId": null,
+        "venueName": "Bohanan's",
+        "city": "San Antonio",
+        "frequency": "one-off",
+        "dayOfWeek": "Saturday",
+        "startTime": "19:00",
+        "endTime": "22:30",
+        "scheduleText": "Saturday, December 26, 2026, 7:00–10:30 PM, with Faith Evangeline",
+        "cover": null,
+        "notes": "From the band's public shows page. Venue is not currently a SwingDanceSpot venue."
+      }
+    ],
+    "sourceUrl": "https://www.dirtyriverjazzband.com/shows",
+    "lastVerified": "2026-12-20"
+  }
+]

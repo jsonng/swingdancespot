@@ -2,10 +2,23 @@ import fs from "node:fs";
 import path from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import seedFile from "./data/texas-swing-venues.json";
+import wave1File from "./data/us-wave1-research.json";
+import wave2File from "./data/us-wave2-research.json";
 import type { VenueRecord } from "../shared/types";
 import { migrateBands, seedBands } from "./bands";
 
-export const SEED_VENUES = (seedFile as unknown as { venues: VenueRecord[] }).venues;
+export const TEXAS_SEED_VENUES = (seedFile as unknown as { venues: VenueRecord[] }).venues;
+/** US research waves: Wave 1 (NYC, LA, Chicago, New Orleans) and Wave 2 (SF Bay Area, Seattle). */
+export const US_WAVE_VENUES: VenueRecord[][] = [wave1File, wave2File].map(
+  (f) => (f as unknown as { venues: VenueRecord[] }).venues,
+);
+/** All seed venues nationwide (Texas first, then US waves), de-duplicated by id. */
+export const SEED_VENUES: VenueRecord[] = dedupeById([...TEXAS_SEED_VENUES, ...US_WAVE_VENUES.flat()]);
+
+function dedupeById<T extends { id: string }>(items: T[]): T[] {
+  const seen = new Set<string>();
+  return items.filter((item) => (seen.has(item.id) ? false : (seen.add(item.id), true)));
+}
 
 const SCHEMA = `
   PRAGMA journal_mode = WAL;
@@ -134,9 +147,10 @@ export function migrateStates(db: DatabaseSync): void {
     "UPDATE venues SET state = UPPER(COALESCE(NULLIF(json_extract(data, '$.state'), ''), 'TX')) " +
       "WHERE state IS NULL OR state = '' OR state <> UPPER(COALESCE(NULLIF(json_extract(data, '$.state'), ''), 'TX'))",
   );
+  // Keep band state in sync with the seed/record JSON (bands without a state are Texas).
   db.exec(
-    "UPDATE bands SET state = UPPER(COALESCE(NULLIF(json_extract(data, '$.state'), ''), state, 'TX')) " +
-      "WHERE state IS NULL OR state = ''",
+    "UPDATE bands SET state = UPPER(COALESCE(NULLIF(json_extract(data, '$.state'), ''), 'TX')) " +
+      "WHERE state IS NULL OR state = '' OR state <> UPPER(COALESCE(NULLIF(json_extract(data, '$.state'), ''), 'TX'))",
   );
   db.exec("CREATE INDEX IF NOT EXISTS venues_state ON venues(state)");
   db.exec("CREATE INDEX IF NOT EXISTS bands_state ON bands(state)");

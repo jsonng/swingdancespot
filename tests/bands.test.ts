@@ -21,14 +21,16 @@ afterAll(() => {
 });
 
 describe("swing bands API", () => {
-  it("GET /api/bands returns the 11 verified bands, starting with Golden Hour Quartet", async () => {
+  it("GET /api/bands returns the 35 verified bands, starting with Golden Hour Quartet", async () => {
     const res = await request(app).get("/api/bands");
     expect(res.status).toBe(200);
     const bands = res.body.bands as Band[];
-    expect(bands).toHaveLength(11);
+    expect(bands).toHaveLength(35);
     expect(bands[0].id).toBe("golden-hour-quartet");
     expect(bands[0].gigs[0].venueId).toBe("radio-coffee-beer-south-austin");
-    expect(new Set(bands.map((b) => b.metro))).toEqual(new Set(["Austin", "DFW", "Houston", "San Antonio"]));
+    expect(new Set(bands.map((b) => b.metro))).toEqual(
+      new Set(["Austin", "DFW", "Houston", "San Antonio", "New York City", "Los Angeles", "Chicago", "New Orleans", "SF Bay Area", "Seattle"]),
+    );
   });
 
   it("GET /api/bands supports q, metro and style filters", async () => {
@@ -54,7 +56,7 @@ describe("swing bands API", () => {
     const res = await request(app).get("/api/venues");
     expect(res.status).toBe(200);
     const venues = res.body.venues as Venue[];
-    expect(venues).toHaveLength(44);
+    expect(venues).toHaveLength(92);
     const radio = venues.find((v) => v.id === "radio-coffee-beer-south-austin");
     expect(radio?.bands?.map((b) => b.id)).toEqual(["golden-hour-quartet"]);
     expect(radio?.bands?.[0].scheduleText).toBe("Every Sunday, 8:00–10:00 PM");
@@ -72,9 +74,9 @@ describe("swing bands API", () => {
     db = openDatabase(dbFile);
     app = createApp({ store: createStore(db) });
     const bands = (await request(app).get("/api/bands")).body.bands as Band[];
-    expect(bands).toHaveLength(11);
-    expect(bands.reduce((n, b) => n + b.gigs.length, 0)).toBe(12);
-    expect((await request(app).get("/api/health")).body.venues).toBe(44);
+    expect(bands).toHaveLength(35);
+    expect(bands.reduce((n, b) => n + b.gigs.length, 0)).toBe(51);
+    expect((await request(app).get("/api/health")).body.venues).toBe(92);
   });
 });
 

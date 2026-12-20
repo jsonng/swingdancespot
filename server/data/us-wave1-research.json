@@ -1,0 +1,2052 @@
+{
+  "generatedAt": "2026-12-20",
+  "wave": "US Wave 1 (NYC, LA, Chicago, New Orleans)",
+  "metros": [
+    "New York City",
+    "Los Angeles",
+    "Chicago",
+    "New Orleans"
+  ],
+  "venues": [
+    {
+      "metro": "New York City",
+      "state": "NY",
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "frim-fram-jam-nyc",
+      "name": "Frim Fram Jam (Thursday Lindy Hop at YSBD)",
+      "organizer": "Frim Fram Jam, LLC (hosted by Ryan Swift & Heather Flock)",
+      "city": "New York",
+      "address": "37 W 26th St, 2nd Floor, New York, NY 10010",
+      "lat": 40.744505,
+      "lng": -73.990443,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJs most Thursdays; live music every 3rd Thursday of the month (e.g., Molly Ryan & Manhattan Premier on Dec 17, 2026)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "8:30 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Every Thursday (holiday exceptions listed on calendar; no Fram Dec 24 & 31, 2026) · Free intro lesson 8:30–9:00 PM · Open dancing 9:00 PM–midnight"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free 30-minute intro lesson 8:30–9:00 PM before the dance",
+      "coverCharge": "$15 ($10 with student ID) DJ nights; $25 ($20 with student ID) live-band 3rd Thursdays; credit/cash at door",
+      "ageLimit": null,
+      "website": "http://frimframjam.com/",
+      "calendarUrl": "http://frimframjam.com/calendar",
+      "sourcePlatform": "official_website",
+      "description": "NYC's Thursday home for Lindy Hop since 2001, held at You Should Be Dancing…! on a sprung dance floor, with a free intro lesson and open dancing to swing DJs and monthly live bands."
+    },
+    {
+      "metro": "New York City",
+      "state": "NY",
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "midtown-swings-danznik-nyc",
+      "name": "Midtown Swings (Tuesday Lindy Hop Social at Danznik)",
+      "organizer": "Midtown Swings (Gaby Cook & AJ Howard) at Danznik Studios",
+      "city": "New York",
+      "address": "240 W 37th St, 2nd Floor, New York, NY 10018",
+      "lat": 40.753425,
+      "lng": -73.991043,
+      "venueType": "studio",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ dance with community DJs",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "9:00 PM – 9:30 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Every Tuesday (holiday break Dec 22 & 29, 2026; returns Jan 5, 2027) · Classes from 7:00 PM · Intro to Lindy Hop 9:00–9:30 PM (separate room) · Social 9:00 PM–midnight"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Intro to Lindy Hop crash course 9:00–9:30 PM included with social; Lindy 100/150/200 classes 7–9 PM",
+      "coverCharge": "$25 general / $20 Danznik members / $15 verified college students",
+      "ageLimit": null,
+      "website": "https://www.midtownswings.com/",
+      "calendarUrl": "https://www.danznik.com/e/midtown-swings-social/",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Tuesday Lindy Hop classes and DJ social in Midtown, described by its host as the largest regular swing dance in New York."
+    },
+    {
+      "metro": "New York City",
+      "state": "NY",
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "gotham-jazz-somewhere-nowhere-nyc",
+      "name": "Gotham Jazz (Wednesday Hot Jazz & Swing at Somewhere Nowhere)",
+      "organizer": "Prohibition Productions & Somewhere Nowhere NYC",
+      "city": "New York",
+      "address": "112 W 25th St, 38th Floor, New York, NY 10001",
+      "lat": 40.744309,
+      "lng": -73.992738,
+      "venueType": "bar",
+      "sizeTier": "large",
+      "crowdSizeLabel": "300–400 per night (per Hot Toddies Jazz Band)",
+      "floorType": "Wood floors",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live swing/hot jazz band in 3 sets 7:15–11:00 PM (often Hot Toddies Jazz Band) plus jazz DJ sets from 5:00 PM; burlesque/tap acts",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "8:00 PM",
+        "socialTime": "5:00 PM – 12:00 AM",
+        "scheduleSummary": "Every Wednesday 5:00 PM–midnight (occasional closures for private events, e.g., Dec 2, 9 & 16, 2026) · Jazz DJ from 5:00 PM · Free swing lesson ~8:00 PM · Band sets 7:15–11:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free swing dance lesson around 8:00 PM",
+      "coverCharge": "No cover or minimum (walk-ins welcome at bar/to dance; table reservations require $50 minimum per person)",
+      "ageLimit": "21+ with ID",
+      "website": "https://www.prohibitionproductions.com/gothamjazz",
+      "calendarUrl": "https://www.prohibitionproductions.com/gothamjazz",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Wednesday rooftop-speakeasy swing night on the 38th floor of Somewhere Nowhere in Chelsea, with live hot jazz bands, a free swing lesson, burlesque and no cover."
+    },
+    {
+      "metro": "New York City",
+      "state": "NY",
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "house-of-west-danznik-nyc",
+      "name": "House of West (Wednesday West Coast Swing Social at Danznik)",
+      "organizer": "House of West (hosted by Jes Ann Nail) at Danznik Studios",
+      "city": "New York",
+      "address": "240 W 37th St, 2nd Floor, New York, NY 10018",
+      "lat": 40.753425,
+      "lng": -73.991043,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Rotating DJs; theme nights such as J&J and Strictly Performance nights",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "8:30 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 11:45 PM",
+        "scheduleSummary": "Every Wednesday · Levelled WCS classes from 7:00 PM · Intro to WCS 8:30–9:00 PM · Social 9:00–11:45 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "30-minute Intro to WCS crash course 8:30 PM included with social admission",
+      "coverCharge": "$25 social/intro class; $15 verified college students; Danznik members 20% off",
+      "ageLimit": null,
+      "website": "https://www.danznik.com/e/house-of-west/",
+      "calendarUrl": "https://www.danznik.com/e/house-of-west/",
+      "sourcePlatform": "official_website",
+      "description": "NYC's weekly West Coast Swing party on Wednesday nights at Danznik Studios, with an included beginner intro class and rotating DJs."
+    },
+    {
+      "metro": "New York City",
+      "state": "NY",
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "swing-remix-good-shepherd-nyc",
+      "name": "Swing Remix Monthly Live Band Dance (Good Shepherd Church)",
+      "organizer": "Swing Remix NYC",
+      "city": "New York",
+      "address": "152 W 66th St, New York, NY 10023",
+      "lat": 40.77433,
+      "lng": -73.983916,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Smooth wooden dance floor (5,000 sq ft)",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing bands monthly (Grand Street Stompers Dec 5, 2026; Rob Dehlinger and His Alpha Rhythm Kings Jan 9, 2027; George Gee Swing Orchestra Feb 6, 2027); DJ Paul Okin on breaks",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "8:00 PM",
+        "socialTime": "8:30 PM – 11:30 PM",
+        "scheduleSummary": "Monthly Saturday (Dec 5, 2026; Jan 9, Feb 6, Mar 20, Apr 17, 2027) · Doors 7:45 PM · Free beginner East Coast Swing class 8:00 PM · Band 8:30–11:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner East Coast Swing class at 8:00 PM taught by Spencer",
+      "coverCharge": "$25 advance / $30 at door (cash only at door)",
+      "ageLimit": null,
+      "website": "https://swingremixnyc.com/events",
+      "calendarUrl": "https://swingremixnyc.com/events",
+      "sourcePlatform": "official_website",
+      "description": "Monthly Saturday live-band swing dance on the Upper West Side with a free beginner class and a 5,000 sq ft wooden floor."
+    },
+    {
+      "metro": "New York City",
+      "state": "NY",
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "friday-night-blues-bdny-nyc",
+      "name": "Friday Night Blues (Blues Dance New York at Hungarian House)",
+      "organizer": "Blues Dance New York (BDNY)",
+      "city": "New York",
+      "address": "Hungarian House of New York, 213 E 82nd St, New York, NY 10028",
+      "lat": 40.77611,
+      "lng": -73.954958,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live blues band each month (e.g., Binky Griptite Nov 27, 2026; Big Frank and the Healers Jan 29, 2027; Milkman & Sons Feb 26, 2027) plus late-night DJ set",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 1:00 AM",
+        "scheduleSummary": "Last Friday of the month (no dance Dec 25, 2026; next Jan 29, 2027 Community Jam, Feb 26, 2027) · All-levels blues lesson 8:00–9:00 PM · Live music 9:00 PM–midnight · Late DJ until 1:00 AM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-levels blues dance lesson 8:00–9:00 PM, new topic each month; no partner needed",
+      "coverCharge": "$30 dance only / $35 with lesson / $15 late night (after 11:30 PM)",
+      "ageLimit": null,
+      "website": "https://bluesdancenewyork.com/events",
+      "calendarUrl": "https://bluesdancenewyork.com/events",
+      "sourcePlatform": "official_website",
+      "description": "BDNY's monthly live-music blues dance on the last Friday of the month at Hungarian House on the Upper East Side, with an all-levels lesson and five hours of dancing."
+    },
+    {
+      "metro": "New York City",
+      "state": "NY",
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "back-room-monday-night-jazz-nyc",
+      "name": "Monday Night Jazz / Speakeasy Sessions at The Back Room",
+      "organizer": "The Back Room",
+      "city": "New York",
+      "address": "102 Norfolk St, New York, NY 10002",
+      "lat": 40.718746,
+      "lng": -73.986971,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Wood floor for dancing",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing jazz band every Monday 9:00 PM–12:30 AM, followed by a vocal/instrumental jam session (e.g., Svetlana & The Delancey Five Dec 21, 2026 & Jan 18, 2027; Myriam Phiro & her Orchestra Dec 28, 2026)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": null,
+        "socialTime": "9:00 PM – 12:30 AM",
+        "scheduleSummary": "Every Monday · Doors 6:00 PM · Band 9:00 PM–12:30 AM, then jam session"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "No cover (free); tip the band",
+      "ageLimit": "21+",
+      "website": "https://www.backroomnyc.com/jazz",
+      "calendarUrl": "https://www.backroomnyc.com/jazz",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Monday live swing-jazz night at The Back Room, a Prohibition-era speakeasy on the Lower East Side, with a wood dance floor and a late jam session."
+    },
+    {
+      "metro": "New York City",
+      "state": "NY",
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "saturday-night-swings-ysbd-nyc",
+      "name": "Saturday Night Swings (Monthly Live Band Swing at YSBD)",
+      "organizer": "Prohibition Productions & You Should Be Dancing…!",
+      "city": "New York",
+      "address": "37 W 26th St, 2nd Floor, New York, NY 10010",
+      "lat": 40.744505,
+      "lng": -73.990443,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live swing band each month (George Gee Swing All Stars Nov 28, 2026; Eyal Vilner Swing Band holiday edition Dec 19, 2026) with DJ during band breaks",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:15 PM",
+        "socialTime": "8:00 PM – 12:00 AM",
+        "scheduleSummary": "Monthly Saturday (Nov 28 & Dec 19, 2026) · Pre-party swing lesson 7:15 PM · Open dancing 8:00 PM–midnight"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Pre-party swing dance lesson at 7:15 PM included with admission",
+      "coverCharge": "$25 in advance / $30 day of",
+      "ageLimit": null,
+      "website": "https://www.youshouldbedancing.nyc/dance-parties-1",
+      "calendarUrl": "https://www.prohibitionproductions.com/events",
+      "sourcePlatform": "official_website",
+      "description": "Monthly Saturday live-band swing dance at YSBD's sprung-floor studio, hosted by Prohibition Productions with top NYC swing bands."
+    },
+    {
+      "metro": "New York City",
+      "state": "NY",
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "white-heat-balboa-ysbd-nyc",
+      "name": "White Heat Monthly Balboa Party (YSBD)",
+      "organizer": "White Heat (hosted by Yurina Shin) at You Should Be Dancing…!",
+      "city": "New York",
+      "address": "37 W 26th St, 2nd Floor, New York, NY 10010",
+      "lat": 40.744505,
+      "lng": -73.990443,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "styles": [
+        "Balboa",
+        "Lindy Hop"
+      ],
+      "musicType": "both",
+      "musicNotes": "Monthly NYC Balboa party with music for fast feet plus music for other swing styles; past editions featured live bands (e.g., Rafael & the Rhythm Ruckus)",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "weekOfMonth": [
+          4,
+          5
+        ],
+        "lessonTime": null,
+        "socialTime": "9:00 PM – 11:30 PM",
+        "scheduleSummary": "Last Tuesday of every month (Nov 24 & Dec 22, 2026) · New time: dancing 9:00–11:30 PM (mini Balboa workshop 8–9 PM in Nov & Dec)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Mini Balboa workshop 8–9 PM offered in Nov & Dec 2026 (separate workshop registration)",
+      "coverCharge": "$15 advance / $20 at door",
+      "ageLimit": null,
+      "website": "https://www.youshouldbedancing.nyc/dance-parties-1",
+      "calendarUrl": "https://www.youshouldbedancing.nyc/dance-parties-1",
+      "sourcePlatform": "official_website",
+      "description": "Monthly last-Tuesday Balboa party celebrating NYC's Balboa community at YSBD, with music for fast feet and other swing styles."
+    },
+    {
+      "id": "lindygroove-pasadena",
+      "name": "LindyGroove Thursday Social (Pasadena Masonic Temple)",
+      "organizer": "LindyGroove",
+      "city": "Pasadena",
+      "address": "Pasadena Masonic Temple, 200 S Euclid Ave, Pasadena, CA 91101",
+      "lat": 34.1423537,
+      "lng": -118.1427107,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Two DJs spin big band and swing in the Main Ballroom; a separate Blues Room opens on special nights such as the holiday party.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "8:10 PM – 9:00 PM (series classes); 9:10 PM – 9:40 PM (6-count drop-in)",
+        "socialTime": "9:00 PM – 11:55 PM",
+        "scheduleSummary": "Every Thursday · Doors 7:45 PM · Series classes 8:10–9:00 PM · 6-count drop-in 9:10–9:40 PM · Social dancing 9:00 PM–midnight"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "6-Count Basics drop-in (East Coast Swing basics, no prerequisites) 9:10–9:40 PM in the Balcony Room, $10 early bird / $15 standard; month-long Pre-Lindy, Lindy 01/02 and Elective series classes from 8:10 PM.",
+      "coverCharge": "$15 (cash & Venmo at the door), per the SwingDance.LA December 2026 calendar",
+      "ageLimit": null,
+      "parkingNotes": "Street parking on Euclid Ave or Cordova St, free after 6:00 PM including meters; nearby lots at 213 S Euclid Ave and Los Robles Garage (400 E Green St), about $8–$12.",
+      "website": "https://www.lindygroove.la/",
+      "calendarUrl": "https://www.lindygroove.la/",
+      "sourcePlatform": "official_website",
+      "description": "Southern California's long-running Lindy Hop dance hall (since 2001), held every Thursday at the Pasadena Masonic Temple on a 5,400 sq ft sprung hardwood floor with two DJs and series and drop-in classes before the social.",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "pbda-saturday-night-swing-pasadena",
+      "name": "PBDA Saturday Night Swing Out (Grace Hall)",
+      "organizer": "Pasadena Ballroom Dance Association (PBDA)",
+      "city": "Pasadena",
+      "address": "Grace Hall, 73 N Hill Ave, Pasadena, CA 91106",
+      "lat": 34.1474442,
+      "lng": -118.1221086,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing bands every Saturday night (e.g., Ashley Anne & The Carnations Dec 26, 2026; Dani & The Delinquents Jan 2, Dave Stuckey & The Hot House Gang Jan 9, Rob Dehlinger & His Alpha Rhythm Kings Jan 16, The Pepper Moons Jan 23, The Rip Masters Swing Band Jan 30, 2027).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:30 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Saturday · Complimentary East Coast Swing lesson 7:30–8:00 PM · Live band 8:00–11:00 PM (occasional dark nights, e.g., Dec 12, 2026)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Complimentary East Coast Swing lesson 7:30–8:00 PM included with admission; no partner needed, all levels.",
+      "coverCharge": "$25 (special event nights $30)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free parking in the church lot (hall is behind Hill Avenue Grace Lutheran Church).",
+      "website": "https://www.pbda.dance/dances",
+      "calendarUrl": "https://www.pbda.dance/dances",
+      "sourcePlatform": "official_website",
+      "description": "Pasadena Ballroom Dance Association, running since 1983, hosts weekly Saturday night swing dances with live bands in air-conditioned Grace Hall, with a free swing lesson beforehand, snacks and door prizes. Occasional Sunday West Coast Swing nights and ballroom nights too.",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "sdla-burbank-moose-lodge-friday",
+      "name": "SDLA at the Moose – Friday Swing Dance (Burbank Moose Lodge)",
+      "organizer": "Social Dance Los Angeles (SDLA)",
+      "city": "Burbank",
+      "address": "Burbank Moose Lodge, 1901 W Burbank Blvd, Burbank, CA 91506",
+      "lat": 34.1811287,
+      "lng": -118.331819,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Drop-in lesson, then a resident DJ (Sailor Mike, Dr. Nate or Little Red), then a live band 9:00–11:00 PM. January 2027 lineup: The Pepper Moons (Jan 8), Doña Oxford (Jan 15), The Secret Agents (Jan 22), The Soda Crackers (Jan 29). Dark on holiday Fridays such as Dec 25 and Jan 1.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "Most Fridays · Lesson 7:30 PM · DJ 8:30 PM · Live band 9:00–11:00 PM (to 11:30 PM)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly drop-in lesson at 7:30 PM with rotating LA swing teachers.",
+      "coverCharge": "$15–$25 (December 2026 calendar: $20, +$5 for lesson)",
+      "ageLimit": "17 and over (per December 2026 calendar listings)",
+      "parkingNotes": null,
+      "website": "https://socialdancela.net/sdla-at-the-moose/",
+      "calendarUrl": "https://socialdancela.net/",
+      "sourcePlatform": "official_website",
+      "description": "Social Dance LA's Friday night swing dance at the 1950s Burbank Moose Lodge, known for beginner lessons, resident swing DJs and a regular stage for local vintage jazz, swing, rockabilly and Western swing bands.",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "old-towne-swing-orange",
+      "name": "Old Towne Swing (Woman's Club of Orange)",
+      "organizer": "Old Towne Swing (Double Jay, LLC)",
+      "city": "Orange",
+      "address": "The Woman's Club Event Center, 121 S Center St, Orange, CA 92866",
+      "lat": 33.7874254,
+      "lng": -117.849736,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ social dance most Wednesdays; occasional live band nights, e.g., Dave Stuckey and the Hot House Gang at the Dec 23, 2026 Christmas party.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM (Int/Adv Lindy TLC); 7:45 PM (All Levels Lindy Hop)",
+        "socialTime": "8:30 PM",
+        "scheduleSummary": "Every Wednesday · Int/Adv Lindy TLC 7:00 PM · All Levels Lindy Hop 7:45 PM · Social dance from 8:30 PM (to about 11:20 PM per SwingDance.LA)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All Levels Lindy Hop & Fundamentals at 7:45 PM is beginner friendly; no experience or partner required. Int/Adv Lindy TLC at 7:00 PM.",
+      "coverCharge": "$15 lesson and dance / $10 dance only (live band nights $25)",
+      "ageLimit": null,
+      "parkingNotes": "Street and City Hall lot parking; can be tighter during Wednesday evening church services nearby.",
+      "website": "https://oldtowneswing.com/",
+      "calendarUrl": "https://oldtowneswing.com/",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Wednesday Lindy Hop classes and social dancing in Old Towne Orange, with upcoming dates listed through January 2027 and a live-band Christmas party.",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "atomic-ballroom-tuesday-shuffle-and-swing",
+      "name": "ATOMIC Ballroom Tuesday Shuffle & Swing (Lindy Hop & Balboa)",
+      "organizer": "ATOMIC Ballroom",
+      "city": "Irvine",
+      "address": "17961 Sky Park Circle, Suite C, Irvine, CA 92614",
+      "lat": 33.6900943,
+      "lng": -117.8629093,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Shag",
+        "Charleston",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed swing; SwingDance.LA lists it as 'Lindy Hop and Balboa Swing Dance with DJ'.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:45 PM (Intro to Swing)",
+        "socialTime": "8:30 PM – 11:55 PM",
+        "scheduleSummary": "Every Tuesday · Group classes from 6:15 PM · Intro to Swing 7:45 PM · Social dance 8:30–11:55 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Intro to Swing at 7:45 PM for new dancers; take a class and entry to the dance is free. No partner or experience needed.",
+      "coverCharge": "$15 (SwingDance.LA December 2026 calendar); ATOMIC pricing page lists social dances at $16, included with a group class",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://atomicballroom.com/swing-lindy-hop-program/",
+      "calendarUrl": "https://www.swingdance.la/",
+      "sourcePlatform": "official_website",
+      "description": "ATOMIC Ballroom's Tuesday 'Shuffle & Swing' night teaches Lindy Hop, Balboa and Collegiate Shag, followed by a DJed swing social. ATOMIC also runs Swing Shift Fridays (big band swing DJ in the main ballroom, 8:30 PM–midnight) and the Sunday Bobby McGee's Dance Party.",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "atomic-ballroom-thursday-swingin-the-blues-wcs",
+      "name": "Swingin' the Blues – West Coast Swing Thursdays (ATOMIC Ballroom)",
+      "organizer": "ATOMIC Ballroom (hosted by Ben Morris)",
+      "city": "Irvine",
+      "address": "17961 Sky Park Circle, Suite C, Irvine, CA 92614",
+      "lat": 33.6900943,
+      "lng": -117.8629093,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Rotating top West Coast Swing DJs.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "6:15 PM – 8:30 PM (WCS classes)",
+        "socialTime": "8:30 PM – 1:00 AM",
+        "scheduleSummary": "Every Thursday · WCS classes 6:15–8:30 PM · Westie Welcome Hour 8:30–9:30 PM · WCS social 9:30 PM–1:00 AM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "West Coast Swing 1 at 7:00 PM is the beginner starting point, no experience needed; free guided practice at 7:45 PM for Level 1 students.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://atomicballroom.com/swingin-the-blues/",
+      "calendarUrl": "https://atomicballroom.com/swingin-the-blues/",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Thursday West Coast Swing night in Orange County hosted by Ben Morris, with progressive WCS classes, a Westie Welcome Hour of shorter songs for newer dancers, and social dancing until about 1:00 AM. Students with ID can attend for $10.",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "rustys-rhythm-club-playa-del-rey",
+      "name": "Rusty's Rhythm Club (Elks Lodge, Playa Del Rey)",
+      "organizer": "Rusty's Rhythm Club (Rusty Frank)",
+      "city": "Playa Del Rey",
+      "address": "Elks Lodge, 8025 W Manchester Ave, Playa Del Rey, CA 90293",
+      "lat": 33.9595651,
+      "lng": -118.4365555,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live band plus DJ Robert 'The Professor' Vangor; e.g., The Fabulous Esquires Big Band (Dec 4, 2026) and The Pepper Moons (Jan 1, 2027).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "8:00 PM",
+        "socialTime": "8:30 PM – 12:00 AM",
+        "scheduleSummary": "Monthly, usually 1st Friday · Doors 7:30 PM · Beginner swing class 8:00 PM · Live music & DJ 8:30 PM–midnight (2027 dates: Jan 1, Feb 5, Mar 5, Apr 2…)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner swing dance class at 8:00 PM included in the cover; intermediate class also offered.",
+      "coverCharge": "$20 in advance / $25 at the door (Jan 1, 2027 dance: $23 advance)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Plenty of free parking in the back; park and enter at the back.",
+      "website": "https://rustyfrank.com/pages/whats-happening-at-rustys",
+      "calendarUrl": "http://rustysrhythmclub.com/rhythmclub-calendar.html",
+      "sourcePlatform": "official_website",
+      "description": "Rusty's Rhythm Club hosts monthly Friday swing dances with live music and a DJ on a roughly 2,200–2,300 sq ft wood floor at the Elks Lodge in Playa Del Rey, with a free beginner class before each dance.",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "club-velvet-motivo-la",
+      "name": "Club Velvet – Live Swing Band Social (Motivo LA)",
+      "organizer": "Motivo LA",
+      "city": "Los Angeles",
+      "address": "Motivo LA, 3509 Casitas Ave, Los Angeles (Atwater Village), CA 90039",
+      "lat": 34.1196306,
+      "lng": -118.2558918,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Shag"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing band each month, e.g., Dave Stuckey and The Hot House Gang (Nov 14, 2026) and Natalie Hanna Mendoza & The Tinsel Tigers (Dec 19, 2026).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Monthly, Saturday (Dec 19, 2026 and Jan 16, 2027 are 3rd Saturdays) · Beginner swing & intermediate workshops 8:00–9:00 PM · Live band & social 9:00 PM–midnight"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner Swing Workshop 8:00–9:00 PM (no experience or partner needed) plus an intermediate workshop, often Balboa.",
+      "coverCharge": "Social only $25 pre-sale / $30 door; beginner lesson + social $35 / $40; intermediate workshop + social $40 / $45",
+      "ageLimit": null,
+      "parkingNotes": "Limited on-site parking, lots of street parking.",
+      "website": "https://elmotivola.com/events",
+      "calendarUrl": "https://elmotivola.com/events",
+      "sourcePlatform": "official_website",
+      "description": "Motivo LA's monthly live swing band social in a vintage-inspired Atwater Village ballroom with 2,000 sq ft of sprung hardwood floor, Lindy Hop, Balboa and Collegiate Shag. Note: the event page text says 'every second Saturday' but Motivo's events overview and the Dec 19 / Jan 16 dates are third Saturdays.",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "fizz-monday-night-swing-chicago",
+      "name": "Fizz Monday Night Swing Dance (Dance Center Chicago)",
+      "organizer": "Fizz Swing Dance",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "Dance Center Chicago, 3868 N Lincoln Ave, 2nd Floor, Chicago, IL 60613",
+      "lat": 41.952243,
+      "lng": -87.677684,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Charleston",
+        "Shag",
+        "East Coast Swing",
+        "Blues"
+      ],
+      "musicType": "both",
+      "musicNotes": "Local DJs weekly; live band nights on select Mondays (higher admission)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 11:30 PM",
+        "scheduleSummary": "Every Monday · Beginner Lesson 8:00–9:00 PM · Social Dancing 9:00–11:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner lesson included with admission; no partner or experience necessary",
+      "coverCharge": "$10 general / $7 students (includes beginner lesson); $15 / $10 on live band nights",
+      "ageLimit": "18+ (21+ for alcohol; ID required)",
+      "parkingNotes": "Small metered parking lot; metered and free street parking available; 2 blocks from Irving Park Brown Line stop",
+      "website": "https://www.fizzswingdance.com/",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Chicago's longest-running weekly swing dance, held Monday nights since 1999 (originally at Fizz Bar & Grill), now at Dance Center Chicago, with a beginner lesson and social dancing to Lindy Hop, Balboa, Charleston, Shag, ECS and Blues."
+    },
+    {
+      "id": "traffic-jam-swing-chicago",
+      "name": "Traffic Jam! Swing Monthly Dance (Traffic Jam! Studio)",
+      "organizer": "Traffic Jam! Swing, Inc.",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "Traffic Jam! Studio, 4043 N Ravenswood Ave #115, Chicago, IL 60613",
+      "lat": 41.954919,
+      "lng": -87.674344,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ nights and live band nights",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:45 PM",
+        "socialTime": "8:30 PM – 12:00 AM",
+        "scheduleSummary": "Monthly Saturday social (Jan 9, 2027 listed) · Doors 7:30 PM · Beginner Lesson 7:45 PM · Social Dancing 8:30 PM–12:00 AM; separate Queer Swing Dance events also held at the studio"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner lesson included with dance admission",
+      "coverCharge": "$10 DJ night / $15 band night ($5 / $10 students with ID)",
+      "ageLimit": null,
+      "parkingNotes": "Plenty of free parking; near the Brown Line Irving Park stop",
+      "website": "https://trafficjamswing.com/",
+      "calendarUrl": "https://trafficjamswing.com/dances",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Chicago nonprofit dedicated to swing, Lindy Hop and Jazz Age dances, hosting monthly and quarterly social dances with a beginner lesson at its Ravenswood studio. BYO dance; alcohol allowed for 21+."
+    },
+    {
+      "id": "chicago-bluetopia-blues-dance",
+      "name": "Chicago Bluetopia Monthly Blues Dance (Hairpin Arts Center)",
+      "organizer": "Chicago Bluetopia",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "Hairpin Arts Center, 2810 N Milwaukee Ave, 2nd Floor, Chicago, IL 60618",
+      "lat": 41.932167,
+      "lng": -87.712688,
+      "venueType": "other",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "both",
+      "musicNotes": "Mostly DJ'd; live music several times a year (e.g., Gerry Hundt Quartet on Jan 30, 2027) and an annual Soul Night",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 12:00 AM",
+        "scheduleSummary": "Typically the last Saturday of the month (Dec 19, 2026 and Jan 30, 2027 listed) · Intro Lesson 7:00–8:00 PM · Social Dancing 8:00 PM–12:00 AM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Introductory blues lesson opens each event",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://chicagobluetopia.com/",
+      "calendarUrl": "https://chicagobluetopia.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Chicago's longest-running monthly blues dance, founded in 2008, held at Hairpin Arts Center in Logan Square/Avondale with an intro lesson and social dancing."
+    },
+    {
+      "id": "wonderful-wednesday-balboa-chicago",
+      "name": "Wonderful Wednesday Balboa & Shag Social (Mrs. Murphy & Sons)",
+      "organizer": "Chicago Balboa Underground",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "Mrs. Murphy and Sons Irish Bistro, 2nd Floor, 3905 N Lincoln Ave, Chicago, IL 60613",
+      "lat": 41.952688,
+      "lng": -87.677322,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Balboa",
+        "Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Monthly DJ'd Balboa and Shag social",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "3rd Wednesday of the month · Beginner Lesson 7:00–8:00 PM · Social Dance 8:00–10:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner lesson 7–8 PM",
+      "coverCharge": "$5–$15 sliding scale",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://chicagobalboaunderground.com/",
+      "calendarUrl": "https://chicagobalboaunderground.com/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Chicago Balboa Underground's monthly Balboa and Shag social. The group's homepage lists Mrs. Murphy & Sons (3905 N Lincoln); an older event page lists Dance Center Chicago (3868 N Lincoln), so confirm the location before going."
+    },
+    {
+      "id": "sos-swing-on-sundays-may-i-chicago",
+      "name": "SOS: Swing on Sundays – West Coast Swing & Hustle (May I Have This Dance)",
+      "organizer": "May I Have This Dance",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "May I Have This Dance Studio, 5941 N Milwaukee Ave, Chicago, IL 60646",
+      "lat": 41.989752,
+      "lng": -87.780246,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Open dancing to blues, pop, R&B, country and more",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Sunday · Doors 5:50 PM · Hustle lesson 6:00–6:30 PM · West Coast Swing lesson 6:30–7:00 PM · Open Dancing 7:00–9:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Basic through Intermediate Hustle and West Coast Swing lessons",
+      "coverCharge": "$20 same-day membership (VIP members free); $10 full-time students",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.mayihavethisdance.com/dance-party-chicago",
+      "calendarUrl": "https://www.mayihavethisdance.com/dance-party-chicago",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Sunday West Coast Swing and Hustle social at the May I Have This Dance studio in Norwood Park, with two levels of lessons before open dancing."
+    },
+    {
+      "id": "west-coast-wednesdays-downers-grove",
+      "name": "West Coast Wednesdays (Downers Sand Club)",
+      "organizer": "West Coast Wednesdays (April Prince & Ken Dillard)",
+      "city": "Downers Grove",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "Downers Sand Club Sports Bar & Grill, 1211 Butterfield Rd, Suite B, Downers Grove, IL 60515",
+      "lat": 41.833068,
+      "lng": -88.017799,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Local and convention DJs spin pop, R&B, blues, acoustic and remixes",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "Every Wednesday (holiday breaks excepted, e.g., no dance Dec 30, 2026) · Novice/Beginner 7:00–7:45 PM · Intermediate 7:45–8:30 PM · Open Social 8:30–11:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Novice/Beginner Basics at 7:00 PM, Intermediate at 7:45 PM; no partner needed",
+      "coverCharge": "$15 cash ($16 card), +$5 per lesson",
+      "ageLimit": "All ages (under 16 with a parent)",
+      "parkingNotes": "Free plaza parking lot (University Plaza)",
+      "website": "https://westcoastwednesdays.com/",
+      "calendarUrl": "https://westcoastwednesdays.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Chicagoland's weekly Wednesday West Coast Swing night, running 16+ years, with two group lessons and open social dancing on a custom dance floor."
+    },
+    {
+      "id": "chicago-rebels-wcs-franklin-park",
+      "name": "The Chicago Rebels West Coast Swing Dance (Centre at North Park)",
+      "organizer": "The Chicago Rebels",
+      "city": "Franklin Park",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "The Centre at North Park, 10040 W Addison Ave, Franklin Park, IL 60131",
+      "lat": 41.944266,
+      "lng": -87.877007,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Featured social DJ each dance",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": "8:30 PM – 11:30 PM",
+        "scheduleSummary": "1st and 3rd Saturdays · Doors 7:15 PM · Two levels of WCS lessons 7:30 PM · Open Social Dancing 8:30–11:30 PM (Jan 16, Feb 6, Feb 20, Mar 6, 2027 listed)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Two levels of WCS lessons at 7:30 PM; no partner required",
+      "coverCharge": "$20 lesson + dancing; $15 social dance only",
+      "ageLimit": null,
+      "parkingNotes": "Free on-site parking lot",
+      "website": "https://thechicagorebels.com/",
+      "calendarUrl": "https://thechicagorebels.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "West Coast Swing and Hustle social on the 1st and 3rd Saturdays in the upstairs ballroom at the Centre at North Park, continuing a long-running Franklin Park dance tradition."
+    },
+    {
+      "id": "green-mill-swing-chicago",
+      "name": "Green Mill Cocktail Lounge – Live Swing Nights",
+      "organizer": "Green Mill Cocktail Lounge",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "4802 N Broadway, Chicago, IL 60640",
+      "lat": 41.969183,
+      "lng": -87.659891,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Chicago Cellar Boys every Tuesday 8 PM–midnight; Alan Gresik's Swing Orchestra every Thursday 8 PM–midnight; Joel Paterson & Friends on Mondays",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2,
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 12:00 AM",
+        "scheduleSummary": "Tuesdays: Chicago Cellar Boys 8 PM–12 AM · Thursdays: Alan Gresik's Swing Orchestra 8 PM–12 AM (not a formal dance; small dance floor)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$10 (Tuesday Cellar Boys and Thursday Gresik nights)",
+      "ageLimit": "21+",
+      "parkingNotes": "Parking lot available after 6:30 PM; cash only (ATM on site)",
+      "website": "https://www.greenmilljazz.com/",
+      "calendarUrl": "https://greenmilljazz.com/calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Historic Uptown jazz club with live swing every Tuesday and Thursday. Not an organized dance, but it has a dance floor; Traffic Jam! Swing recommends Tuesday or Thursday nights for dancing."
+    },
+    {
+      "id": "allways-lounge-sunday-swing-nola",
+      "name": "AllWays Lounge — Sunday Swing",
+      "organizer": "Sunday Swing (AllWays Lounge & Cabaret)",
+      "city": "New Orleans",
+      "metro": "New Orleans",
+      "state": "LA",
+      "address": "2240 St. Claude Ave, New Orleans, LA 70117",
+      "lat": 29.968576,
+      "lng": -90.055282,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live traditional jazz band each Sunday (e.g., The Old Growth Jazz Band on Dec 20, 2026; The Ella Thomasine Quartet on Dec 27, 2026)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "8:00 PM",
+        "socialTime": "9:00 PM",
+        "scheduleSummary": "Every Sunday · 8:00 PM beginner-focused drop-in swing lesson, 9:00 PM live traditional jazz & dancing"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in community dance class, beginner focused, no partner required",
+      "coverCharge": "Sliding scale cover to support the band and performers (Gambit listed $15)",
+      "ageLimit": "21+",
+      "parkingNotes": null,
+      "website": "https://theallwayslounge.net/",
+      "calendarUrl": "https://nola.today/venues/the-allways-lounge",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Long-running Sunday Swing series at the AllWays Lounge & Cabaret in the Marigny: a beginner-focused drop-in swing lesson at 8 PM followed by live traditional jazz and social dancing from 9 PM. Listed weekly on the venue calendar for Dec 20 & 27, 2026 and Jan 3, 10, 17 & 24, 2027."
+    },
+    {
+      "id": "dance-quarter-wednesday-night-shuffle",
+      "name": "Dance Quarter — Wednesday Night Shuffle (Balboa)",
+      "organizer": "Wednesday Night Shuffle",
+      "city": "New Orleans",
+      "metro": "New Orleans",
+      "state": "LA",
+      "address": "1719 Toledano St, New Orleans, LA 70115",
+      "lat": 29.930211,
+      "lng": -90.090796,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Balboa",
+        "Lindy Hop"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ social after class, dancing to fast jazz",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "8:30 PM",
+        "socialTime": "9:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Wednesday · Balboa class 8:30–9:20 PM, DJ social 9:30–10:30 PM (no class Dec 30, 2026)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in, beginner-friendly Balboa class; first half covers basics, second half covers rotating moves",
+      "coverCharge": "$5 (paid at entry)",
+      "ageLimit": "Under 18 only with a parent or legal guardian",
+      "parkingNotes": "Free parking",
+      "website": "https://linktr.ee/wednesdaynightshuffle",
+      "calendarUrl": "https://www.eventbrite.com/e/wednesday-night-shuffle-swing-dance-class-and-social-tickets-2002172971254",
+      "sourcePlatform": "eventbrite",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Wednesday Balboa class and DJ social at Dance Quarter in Uptown/Central City. The organizer's public calendar lists it as a weekly Wednesday series, with Dec 30, 2026 skipped."
+    },
+    {
+      "id": "dance-quarter-swing-gateaux",
+      "name": "Dance Quarter — Swing Gâteaux",
+      "organizer": "Swing Gâteaux",
+      "city": "New Orleans",
+      "metro": "New Orleans",
+      "state": "LA",
+      "address": "1719 Toledano St, New Orleans, LA 70115",
+      "lat": 29.930211,
+      "lng": -90.090796,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Jukebox (BYOM) social dance",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "2:00 PM",
+        "socialTime": "3:00 PM – 4:30 PM",
+        "scheduleSummary": "Every Sunday · 2:00 PM intermediate drop-in swing class, 3:00–4:30 PM jukebox social"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Weekly intermediate-level drop-in swing class taught by Rastin with guest teachers; the curriculum restarts Jan 3, 2027, which the organizers say is a good time for newcomers to start",
+      "coverCharge": "$20 drop-in class + dance; $5 dance only; $60/month all access",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://swinggateaux.com",
+      "calendarUrl": "https://www.dancequarter.com/events-and-workshops-copy",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Sunday afternoon swing class and jukebox social at Dance Quarter covering Lindy Hop, Charleston, Balboa and blues. The organizer posted about the Sunday Dec 20, 2026 session."
+    },
+    {
+      "id": "fleur-de-dance-west-coast-wednesdays",
+      "name": "Fleur De Dance — West Coast Wednesdays",
+      "organizer": "Fleur De Dance / West Coast Swing Academy of New Orleans",
+      "city": "New Orleans",
+      "metro": "New Orleans",
+      "state": "LA",
+      "address": "6610 Fleur De Lis Dr, New Orleans, LA 70124",
+      "lat": 30.012422,
+      "lng": -90.118556,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Wednesday · classes 7:00 PM (Levels 1 & 3) and 7:45 PM (Levels 2 & 4), open social 8:30–10:30 PM (studio closed Dec 23, 2026 – Jan 3, 2027)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Level 1 beginner class at 7:00 PM; no partner needed; walk-ins welcome",
+      "coverCharge": "$15 per 45-min class; social $10 drop-in (free with any class)",
+      "ageLimit": null,
+      "parkingNotes": "Free front-lot parking",
+      "website": "https://fleurdedance.com/classes-events/",
+      "calendarUrl": "https://fleurdedance.com/classes-events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "West Coast Swing classes followed by an open social dance every Wednesday night at Fleur De Dance studio in Lakeview, hosted by the West Coast Swing Academy of New Orleans (Byron Bellew & Tammy Duke Bellew)."
+    },
+    {
+      "id": "bbs-stage-door-canteen-dine-and-dance",
+      "name": "BB's Stage Door Canteen — Dine & Dance with the Victory Swing Orchestra",
+      "organizer": "The National WWII Museum",
+      "city": "New Orleans",
+      "metro": "New Orleans",
+      "state": "LA",
+      "address": "945 Magazine St, New Orleans, LA 70130",
+      "lat": 29.942139,
+      "lng": -90.070771,
+      "venueType": "other",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Victory Swing Orchestra, the museum's own big band playing 1940s big band swing",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [],
+        "lessonTime": null,
+        "socialTime": null,
+        "scheduleSummary": "Select dates, August through May · dinner-and-dance shows with the Victory Swing Orchestra (e.g., NYE Bash Dec 31, 2026, 9:00 PM–1:00 AM; Swingin' into Springtime May 22, 2027, dinner 5:30 PM, show 7:00 PM)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Show only $30; show + dinner $85 ($82 members); NYE $235; Valentine's Day $140",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.nationalww2museum.org/programs/dine-dance-victory-swing-orchestra-26-27",
+      "calendarUrl": "https://www.nationalww2museum.org/events-programs/bbs-stage-door-canteen",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Ticketed dinner-and-dance shows at the WWII Museum's 1940s-style BB's Stage Door Canteen, where guests dance to the live Victory Swing Orchestra. Held on select dates from August through May, including themed Halloween, New Year's Eve and Valentine's Day shows."
+    },
+    {
+      "id": "spotted-cat-music-club-nola",
+      "name": "The Spotted Cat Music Club",
+      "organizer": "The Spotted Cat Music Club",
+      "city": "New Orleans",
+      "metro": "New Orleans",
+      "state": "LA",
+      "address": "623 Frenchmen St, New Orleans, LA 70116",
+      "lat": 29.964081,
+      "lng": -90.057633,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live traditional jazz and swing residencies: Smoking Time Jazz Club (Tue 9:30 PM), Shotgun Jazz Band (Wed 6 PM), Shake 'Em Up Jazz Band (2nd & 4th Sat 6 PM)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2,
+          3,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "6:00 PM (Wed & Sat sets); 9:30 PM (Tue sets)",
+        "scheduleSummary": "Weekly live swing/trad jazz sets: Tue 9:30 PM Smoking Time Jazz Club, Wed 6 PM Shotgun Jazz Band, 2nd & 4th Sat 6 PM Shake 'Em Up Jazz Band"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "One drink minimum",
+      "ageLimit": "21+",
+      "parkingNotes": null,
+      "website": "https://www.spottedcatmusicclub.com/",
+      "calendarUrl": "https://www.spottedcatmusicclub.com/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Small, intimate Frenchmen Street jazz club with live music daily. It has recurring traditional-jazz and swing residencies that local swing dancers go to; the room is small and mainly for listening."
+    },
+    {
+      "id": "dba-frenchmen-nola",
+      "name": "d.b.a. — Saturday Tuba Skinny Sets",
+      "organizer": "d.b.a. New Orleans",
+      "city": "New Orleans",
+      "metro": "New Orleans",
+      "state": "LA",
+      "address": "618 Frenchmen St, New Orleans, LA 70116",
+      "lat": 29.963941,
+      "lng": -90.058038,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Tuba Skinny (traditional jazz, blues & ragtime) every Saturday at 6 PM",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "6:00 PM",
+        "scheduleSummary": "Every Saturday · Tuba Skinny 6:00 PM"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.dbaneworleans.com/",
+      "calendarUrl": "https://nola.today/venues/dba",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Frenchmen Street bar and live-music club. Tuba Skinny plays a weekly Saturday 6 PM set, listed for Dec 26, 2026 and every Saturday through Feb 20, 2027 (plus Mar 13, 2027)."
+    }
+  ],
+  "bands": [
+    {
+      "id": "hot-toddies-jazz-band-nyc",
+      "name": "Hot Toddies Jazz Band",
+      "city": "New York",
+      "metro": "New York City",
+      "state": "NY",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Hot Jazz & Swing",
+      "bio": "Fun-loving NYC hot jazz & swing band led by drummer/composer Patrick Soluri (Prohibition Productions). Since May 2022 it has held a weekly Wednesday residency at Somewhere Nowhere (Gotham Jazz); it headlined Lincoln Center's outdoor swing dance in 2023 and has released several charting albums, including \"Live from Somewhere Nowhere\" (2025).",
+      "members": [
+        "Patrick Soluri (drums, leader)",
+        "Queen Esther (vocals)",
+        "Hannah Gill (vocals)",
+        "Alphonso Horne (trumpet)",
+        "Linus Wyrsch (reeds)",
+        "Jake Handelman (trombone)",
+        "Justin Poindexter (guitar)",
+        "Ian Hutchison"
+      ],
+      "website": "https://www.hottoddies.band/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "gotham-jazz-somewhere-nowhere-nyc",
+          "venueName": "Gotham Jazz at Somewhere Nowhere",
+          "city": "New York",
+          "frequency": "weekly (most Wednesdays)",
+          "dayOfWeek": "Wednesday",
+          "startTime": "19:15",
+          "endTime": "23:00",
+          "scheduleText": "Most Wednesdays at Gotham Jazz, band sets 7:15–11:00 PM (listed Nov 4, 11, 18 and Dec 23, 2026; Jan 6, 2027)",
+          "cover": "No cover",
+          "notes": "Rotating lineup of featured musicians; free swing lesson around 8 PM."
+        }
+      ],
+      "sourceUrl": "https://www.hottoddies.band/gigs2",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "eyal-vilner-big-band-nyc",
+      "name": "Eyal Vilner Big Band",
+      "city": "New York",
+      "metro": "New York City",
+      "state": "NY",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Swing big band led by Tel Aviv-born saxophonist, clarinetist and composer Eyal Vilner, who moved to NYC in 2007 and started the band in 2008. Known for original compositions and arrangements written with dancing in mind; musical director/co-creator of SW!NG OUT at the Joyce Theater. Also performs as the Eyal Vilner Swing Band and smaller combos.",
+      "members": [
+        "Eyal Vilner (saxophone, clarinet, flute, leader)"
+      ],
+      "website": "https://www.eyalvilner.com/",
+      "instagram": "https://www.instagram.com/eyal_vilner_big_band/",
+      "gigs": [
+        {
+          "venueId": "saturday-night-swings-ysbd-nyc",
+          "venueName": "Saturday Night Swings \"Holiday\" at YSBD",
+          "city": "New York",
+          "frequency": "one-off",
+          "dayOfWeek": "Saturday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Saturday, December 19, 2026 – Saturday Night Swings \"Holiday\" w/ Eyal Vilner",
+          "cover": null,
+          "notes": "Listed on Prohibition Productions events page."
+        },
+        {
+          "venueId": null,
+          "venueName": "Museum at Eldridge Street",
+          "city": "New York",
+          "frequency": "one-off",
+          "dayOfWeek": "Friday",
+          "startTime": "14:00",
+          "endTime": "15:45",
+          "scheduleText": "Friday, December 25, 2026, 2:00–3:45 PM",
+          "cover": null,
+          "notes": "Listed on the band's official Show Time page."
+        }
+      ],
+      "sourceUrl": "https://www.eyalvilner.com/show-time",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "george-gee-swing-orchestra-nyc",
+      "name": "George Gee Swing Orchestra",
+      "city": "New York",
+      "metro": "New York City",
+      "state": "NY",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Big band led by native New Yorker and bassist George Gee, rooted in the Count Basie, Duke Ellington and Benny Goodman traditions. For nearly three decades it held court weekly at Swing 46 in Times Square (closed January 2026); it also performs as the George Gee Swing All-Stars.",
+      "members": [
+        "George Gee (bandleader)",
+        "Naama Gheber (vocals)",
+        "John Dokes (vocals)",
+        "David Gibson (music director, trombone)",
+        "Steve Einerson (piano)",
+        "Chris Latona (drums)",
+        "Andy Gravish (trumpet)",
+        "Freddie Hendrix (trumpet)",
+        "Michael Hashim (saxophone)",
+        "Patience Higgins (saxophone)",
+        "Anthony Nelson Jr. (saxophone)",
+        "Malik McLaurine (bass)"
+      ],
+      "website": "https://www.georgegee.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "saturday-night-swings-ysbd-nyc",
+          "venueName": "Saturday Night Swings at YSBD",
+          "city": "New York",
+          "frequency": "one-off",
+          "dayOfWeek": "Saturday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Saturday, November 28, 2026 – George Gee Swing All Stars",
+          "cover": null,
+          "notes": "Listed on YSBD Nov/Dec 2026 party schedule and Prohibition Productions events page."
+        },
+        {
+          "venueId": "swing-remix-good-shepherd-nyc",
+          "venueName": "Swing Remix at The Good Shepherd Church",
+          "city": "New York",
+          "frequency": "one-off",
+          "dayOfWeek": "Saturday",
+          "startTime": "20:30",
+          "endTime": "23:30",
+          "scheduleText": "Saturday, February 6, 2027 – Swing Remix presents George Gee Swing Orchestra, 8:30–11:30 PM",
+          "cover": "$25 advance / $30 door (cash)",
+          "notes": "Listed on Swing Remix events page."
+        }
+      ],
+      "sourceUrl": "https://swingremixnyc.com/events",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "svetlana-and-the-delancey-five-nyc",
+      "name": "Svetlana & The Delancey Five",
+      "city": "New York",
+      "metro": "New York City",
+      "state": "NY",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Hot Jazz & Vintage Swing",
+      "bio": "Vintage swing/hot jazz band fronted by vocalist Svetlana, which originated in the NYC speakeasy The Back Room amid the vintage swing revival. Known for exuberant, danceable swing and pop-inflected jazz; its album \"Night at the Speakeasy\" was produced by Guy Eckstine and featured Wycliffe Gordon. Svetlana also leads Svetlana & The New York Collective.",
+      "members": [
+        "Svetlana (vocals, leader)"
+      ],
+      "website": "http://svetlanajazz.com/delanceyfive",
+      "instagram": "http://instagram.com/svetlanajazz",
+      "gigs": [
+        {
+          "venueId": "back-room-monday-night-jazz-nyc",
+          "venueName": "Monday Night Jazz at The Back Room",
+          "city": "New York",
+          "frequency": "recurring (select Mondays)",
+          "dayOfWeek": "Monday",
+          "startTime": "21:00",
+          "endTime": "00:30",
+          "scheduleText": "Mondays Dec 21, 2026 and Jan 18, 2027, band 9:00 PM–12:30 AM",
+          "cover": "No cover (tip the band)",
+          "notes": "Listed on The Back Room's Monday Night Jazz page."
+        }
+      ],
+      "sourceUrl": "https://www.backroomnyc.com/jazz",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "jonathan-stout-and-his-campus-five",
+      "name": "Jonathan Stout and his Campus Five featuring Hilary Alexander",
+      "city": "Los Angeles",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Shag"
+      ],
+      "subgenre": "Small-Group Swing & Django-Inspired Hot Jazz",
+      "bio": "Seven-piece LA swing band led by guitarist Jonathan Stout and vocalist Hilary Alexander, showcasing the small-group sound of the late 1930s and early 1940s with danceability for Lindy Hop, Balboa and Shag dancers. House band of Camp Hollywood; voted #1 in SwingDance.LA's 2013 LA Lindy Hop Desert Island Swing Band poll.",
+      "members": [
+        "Jonathan Stout (bandleader, guitar)",
+        "Hilary Alexander (co-bandleader, vocals)"
+      ],
+      "website": "https://www.campusfive.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Carrillo Recreation Center (Santa Barbara swing dance)",
+          "city": "Santa Barbara",
+          "frequency": "one-off",
+          "dayOfWeek": "Friday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Friday, December 11, 2026",
+          "cover": null,
+          "notes": "Listed on the band's official calendar."
+        },
+        {
+          "venueId": null,
+          "venueName": "Cheek to Cheek Swing Festival",
+          "city": "Taipei, Taiwan",
+          "frequency": "one-off",
+          "dayOfWeek": null,
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "January 8–10, 2027",
+          "cover": null,
+          "notes": "Listed on the band's official calendar."
+        }
+      ],
+      "sourceUrl": "https://www.campusfive.com/calendar",
+      "lastVerified": "2026-12-20",
+      "metro": "Los Angeles",
+      "state": "CA"
+    },
+    {
+      "id": "dave-stuckey-and-the-hot-house-gang",
+      "name": "Dave Stuckey & The Hot House Gang",
+      "city": "Los Angeles",
+      "styles": [
+        "Balboa",
+        "Lindy Hop"
+      ],
+      "subgenre": "1920s–30s Hot Jazz",
+      "bio": "Southern California band led by Dave 'Pappy' Stuckey playing authentic 1920s and 1930s tunes, a dancer favorite especially for Balboa. Voted #3 in SwingDance.LA's 2013 LA Lindy Hop Desert Island Swing Band poll.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "club-velvet-motivo-la",
+          "venueName": "Club Velvet at Motivo LA",
+          "city": "Los Angeles",
+          "frequency": "one-off",
+          "dayOfWeek": "Saturday",
+          "startTime": "21:00",
+          "endTime": "00:00",
+          "scheduleText": "Saturday, November 14, 2026, 9:00 PM–midnight (3 sets)",
+          "cover": null,
+          "notes": "From the Motivo LA Club Velvet event page."
+        },
+        {
+          "venueId": "old-towne-swing-orange",
+          "venueName": "Old Towne Swing Christmas Party (Woman's Club of Orange)",
+          "city": "Orange",
+          "frequency": "one-off",
+          "dayOfWeek": "Wednesday",
+          "startTime": "20:30",
+          "endTime": null,
+          "scheduleText": "Wednesday, December 23, 2026, band sets from 8:30 PM",
+          "cover": "$25",
+          "notes": "Listed on oldtowneswing.com."
+        },
+        {
+          "venueId": "pbda-saturday-night-swing-pasadena",
+          "venueName": "PBDA Saturday Night Swing Out (Grace Hall)",
+          "city": "Pasadena",
+          "frequency": "one-off",
+          "dayOfWeek": "Saturday",
+          "startTime": "20:00",
+          "endTime": "23:00",
+          "scheduleText": "Saturday, January 9, 2027, 8:00–11:00 PM",
+          "cover": "$25",
+          "notes": "Listed on PBDA's dances page."
+        }
+      ],
+      "sourceUrl": "https://oldtowneswing.com/",
+      "lastVerified": "2026-12-20",
+      "metro": "Los Angeles",
+      "state": "CA"
+    },
+    {
+      "id": "the-pepper-moons",
+      "name": "The Pepper Moons",
+      "city": "Los Angeles",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "Pre-Bop Swing Era Jazz",
+      "bio": "Southern California vintage swing band formed in 2022, focused on elegant pre-bop Swing Era styles, fronted by singer/songwriter Eva Mikhailovna (Postmodern Jukebox) with a quintet of LA jazz musicians.",
+      "members": [
+        "Eva Mikhailovna (vocals)",
+        "Mark San Filippo (drums)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "rustys-rhythm-club-playa-del-rey",
+          "venueName": "Rusty's Rhythm Club",
+          "city": "Playa Del Rey",
+          "frequency": "one-off",
+          "dayOfWeek": "Friday",
+          "startTime": "20:30",
+          "endTime": "00:00",
+          "scheduleText": "Friday, January 1, 2027, Silver & Gold New Year Dance, 8:30 PM–midnight",
+          "cover": "$23 advance / $25 door",
+          "notes": "Listed on Rusty's Rhythm Club lineup page."
+        },
+        {
+          "venueId": "sdla-burbank-moose-lodge-friday",
+          "venueName": "SDLA at the Moose (Burbank Moose Lodge)",
+          "city": "Burbank",
+          "frequency": "one-off",
+          "dayOfWeek": "Friday",
+          "startTime": "21:00",
+          "endTime": "23:00",
+          "scheduleText": "Friday, January 8, 2027, 9:00–11:00 PM",
+          "cover": "$15–$25",
+          "notes": "Listed on the Social Dance LA calendar."
+        },
+        {
+          "venueId": "pbda-saturday-night-swing-pasadena",
+          "venueName": "PBDA Saturday Night Swing Out (Grace Hall)",
+          "city": "Pasadena",
+          "frequency": "one-off",
+          "dayOfWeek": "Saturday",
+          "startTime": "20:00",
+          "endTime": "23:00",
+          "scheduleText": "Saturday, January 23, 2027, 8:00–11:00 PM",
+          "cover": "$25",
+          "notes": "Listed on PBDA's dances page."
+        }
+      ],
+      "sourceUrl": "http://rustysrhythmclub.com/rhythmclub-lineup.html",
+      "lastVerified": "2026-12-20",
+      "metro": "Los Angeles",
+      "state": "CA"
+    },
+    {
+      "id": "ashley-anne-and-the-carnations",
+      "name": "Ashley Anne and The Carnations",
+      "city": "Long Beach",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Golden Age Hollywood Jazz, Swing & 1950s Rock 'n' Roll",
+      "bio": "Southern California band playing Golden Age of Hollywood jazz, swing, 1920s–60s dance music, bossa nova, Latin and rock 'n' roll, with a weekly Tuesday residency aboard the Queen Mary.",
+      "members": [],
+      "website": "https://linktr.ee/ashleyannecarnations",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Queen Mary Observation Bar – 'Meet Me at The Mary'",
+          "city": "Long Beach",
+          "frequency": "weekly",
+          "dayOfWeek": "Tuesday",
+          "startTime": "16:00",
+          "endTime": "20:00",
+          "scheduleText": "Every Tuesday, 4:00–8:00 PM, free swing dance lesson at 6:30 PM",
+          "cover": "Free with reservation",
+          "notes": "Per SwingDance.LA listings for Dec 22 & 29, 2026 and into 2027; 1126 Queens Hwy, Long Beach. Small dance area."
+        },
+        {
+          "venueId": "pbda-saturday-night-swing-pasadena",
+          "venueName": "PBDA Pre-New Year's Black & White Swing Dance Ball (Grace Hall)",
+          "city": "Pasadena",
+          "frequency": "one-off",
+          "dayOfWeek": "Saturday",
+          "startTime": "20:00",
+          "endTime": "23:00",
+          "scheduleText": "Saturday, December 26, 2026, 8:00–11:00 PM",
+          "cover": "$30",
+          "notes": "Listed on PBDA's dances page."
+        }
+      ],
+      "sourceUrl": "https://www.swingdance.la/events/the-queen-mary-observation-bar-2026-12-22/",
+      "lastVerified": "2026-12-20",
+      "metro": "Los Angeles",
+      "state": "CA"
+    },
+    {
+      "id": "chicago-cellar-boys",
+      "name": "Chicago Cellar Boys",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "state": "IL",
+      "styles": [
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "subgenre": "1920s–30s Hot Jazz & Vintage Swing",
+      "bio": "Formed in 2017, the Chicago Cellar Boys take an authentic, bold approach to the jazz and hot dance styles of the 1920s and 1930s. Named \"Best Jazz Ensemble in Chicago – 2023\" by the Chicago Reader.",
+      "members": [
+        "Andy Schumm (cornet, clarinet, saxophone)",
+        "John Otto (clarinet, alto saxophone)",
+        "Natalie Scharf (tenor saxophone)",
+        "Jim Barrett (banjo)",
+        "Paul Asaro (piano, vocals)",
+        "Dan Anderson (tuba, string bass)"
+      ],
+      "website": "https://www.chicagocellarboys.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "green-mill-swing-chicago",
+          "venueName": "Green Mill Cocktail Lounge",
+          "city": "Chicago",
+          "frequency": "weekly",
+          "dayOfWeek": "Tuesday",
+          "startTime": "20:00",
+          "endTime": "00:00",
+          "scheduleText": "Every Tuesday, 8:00 PM–midnight",
+          "cover": "$10",
+          "notes": "Listed every Tuesday on the December 2026 Green Mill calendar."
+        },
+        {
+          "venueId": null,
+          "venueName": "Honky Tonk BBQ",
+          "city": "Chicago",
+          "frequency": "weekly",
+          "dayOfWeek": "Sunday",
+          "startTime": "19:00",
+          "endTime": "22:00",
+          "scheduleText": "Every Sunday, 7:00–10:00 PM",
+          "cover": null,
+          "notes": "1800 S Racine Ave, Pilsen. The band's About page says 6–9 PM, but its homepage says 7–10 PM; WindyHop lists 7:00 PM."
+        }
+      ],
+      "sourceUrl": "https://www.chicagocellarboys.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "alan-gresik-swing-orchestra",
+      "name": "Alan Gresik Swing Orchestra",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "state": "IL",
+      "styles": [
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "subgenre": "Big Band Swing (1930s–40s orchestra arrangements)",
+      "bio": "A 15-piece swing orchestra led by pianist Alan Gresik that has played the Green Mill every Thursday since 1998. Gresik reconstructs rare and 'lost' swing-era arrangements from library and estate collections.",
+      "members": [
+        "Alan Gresik (piano, leader)"
+      ],
+      "website": "https://alangresikmusic.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "green-mill-swing-chicago",
+          "venueName": "Green Mill Cocktail Lounge",
+          "city": "Chicago",
+          "frequency": "weekly",
+          "dayOfWeek": "Thursday",
+          "startTime": "20:00",
+          "endTime": "00:00",
+          "scheduleText": "Every Thursday, 8:00 PM–midnight",
+          "cover": "$10",
+          "notes": "Listed every Thursday in December 2026 on the Green Mill calendar, including NYE Dec 31."
+        }
+      ],
+      "sourceUrl": "https://alangresikmusic.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "joel-paterson-quartet",
+      "name": "Joel Paterson Quartet",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "state": "IL",
+      "styles": [
+        "Lindy Hop",
+        "Country Swing"
+      ],
+      "subgenre": "Swing, Jazz, Rockabilly & Western Swing Guitar",
+      "bio": "Chicago guitarist and steel guitarist Joel Paterson blends jazz, blues, rockabilly, country and western swing. His quartet plays weekly at the Green Mill.",
+      "members": [],
+      "website": "https://www.joelpaterson.com/",
+      "instagram": "https://www.instagram.com/thejoelpaterson/",
+      "gigs": [
+        {
+          "venueId": "green-mill-swing-chicago",
+          "venueName": "Green Mill Cocktail Lounge",
+          "city": "Chicago",
+          "frequency": "weekly",
+          "dayOfWeek": "Monday",
+          "startTime": "20:00",
+          "endTime": "00:00",
+          "scheduleText": "Mondays, 8:00 PM–midnight (\"Joel Paterson & Friends\")",
+          "cover": "$10",
+          "notes": "Green Mill calendar lists Joel Paterson & Friends on Mondays Dec 7, 14 and 28, 2026, and the Joel Paterson Organ Quartet on Sat Dec 26."
+        }
+      ],
+      "sourceUrl": "https://www.joelpaterson.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "shout-section-big-band",
+      "name": "Shout Section Big Band",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "state": "IL",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Chicago jazz orchestra formed in 2007 that plays big band swing for concerts, swing dances, weddings and events, often featuring vocalist Tatum Langley. It holds residencies at Andy's Jazz Club and Fitzgerald's Nightclub and plays regularly for swing dance communities at the ROXY in Lockport and The Venue in Aurora.",
+      "members": [],
+      "website": "https://shoutsection.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Fitzgerald's Nightclub",
+          "city": "Berwyn",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "19:00",
+          "endTime": null,
+          "scheduleText": "2nd Sunday residency (Jan 10, Feb 14, Mar 14, Apr 11, 2027 listed), 7:00 PM",
+          "cover": null,
+          "notes": "Promoted as 'Big Band & BBQ'."
+        },
+        {
+          "venueId": null,
+          "venueName": "Andy's Jazz Club",
+          "city": "Chicago",
+          "frequency": "monthly",
+          "dayOfWeek": "Monday",
+          "startTime": "18:00",
+          "endTime": "21:30",
+          "scheduleText": "Monthly Monday residency, 2 sets, 6:00–9:30 PM (Dec 28, 2026; Jan 25, Feb 22, Mar 22, Apr 26, 2027)",
+          "cover": null,
+          "notes": "Concert club setting."
+        }
+      ],
+      "sourceUrl": "https://shoutsection.com/calendar-tickets",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "tuba-skinny",
+      "name": "Tuba Skinny",
+      "city": "New Orleans",
+      "metro": "New Orleans",
+      "state": "LA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Traditional New Orleans Jazz, Blues & Ragtime",
+      "bio": "New Orleans street band formed in 2009, known for traditional jazz, ragtime, blues and other early American roots music. It has released more than a dozen albums and toured worldwide.",
+      "members": [
+        "Shaye Cohn",
+        "Barnabus Jones",
+        "Todd Burdick",
+        "Craig Flory",
+        "Gregory Sherman",
+        "Max Bien-Kahn",
+        "Jason Lawrence",
+        "Robin Rapuzzi",
+        "Erika Lewis"
+      ],
+      "website": "http://tubaskinny.com",
+      "instagram": "https://www.instagram.com/therealtubaskinny/",
+      "gigs": [
+        {
+          "venueId": "dba-frenchmen-nola",
+          "venueName": "d.b.a.",
+          "city": "New Orleans",
+          "frequency": "weekly",
+          "dayOfWeek": "Saturday",
+          "startTime": "18:00",
+          "endTime": null,
+          "scheduleText": "Every Saturday, 6:00 PM",
+          "cover": null,
+          "notes": "Listed for Dec 26, 2026 and Saturdays through Feb 20, 2027, plus Mar 13, 2027. End time not listed."
+        }
+      ],
+      "sourceUrl": "https://nola.today/artists/tuba-skinny",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "smoking-time-jazz-club",
+      "name": "Smoking Time Jazz Club",
+      "city": "New Orleans",
+      "metro": "New Orleans",
+      "state": "LA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Traditional Jazz & 1920s–30s Swing",
+      "bio": "New Orleans traditional jazz band that revives and refreshes the music of the 1920s and 30s for today's listeners, swing dancers and jazz fans.",
+      "members": [],
+      "website": "http://www.smokingtimejazzclub.com/",
+      "instagram": "https://www.instagram.com/smokingtimejazzclub/",
+      "gigs": [
+        {
+          "venueId": "spotted-cat-music-club-nola",
+          "venueName": "The Spotted Cat Music Club",
+          "city": "New Orleans",
+          "frequency": "weekly",
+          "dayOfWeek": "Tuesday",
+          "startTime": "21:30",
+          "endTime": "01:00",
+          "scheduleText": "Every Tuesday, 9:30 PM – 1:00 AM",
+          "cover": "One drink minimum",
+          "notes": "The band's site says 'See the band at the Spotted Cat Tuesdays at 9:30 pm'; listed Dec 22 & 29, 2026 and Jan 5, 12, 19 & 26, 2027."
+        }
+      ],
+      "sourceUrl": "http://www.smokingtimejazzclub.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "shotgun-jazz-band",
+      "name": "Shotgun Jazz Band",
+      "city": "New Orleans",
+      "metro": "New Orleans",
+      "state": "LA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Traditional New Orleans Jazz",
+      "bio": "Traditional New Orleans jazz band in the spirit of the revivalists, led by trumpeter and vocalist Marla Dixon, with stomping rhythm-section playing rooted in old New Orleans dance halls. It has played the Ultimate Lindy Hop Showdown.",
+      "members": [
+        "Marla Dixon (trumpet & vocals)"
+      ],
+      "website": "https://www.shotgunjazzband.com",
+      "instagram": "http://instagram.com/shotgunjazzband",
+      "gigs": [
+        {
+          "venueId": "spotted-cat-music-club-nola",
+          "venueName": "The Spotted Cat Music Club",
+          "city": "New Orleans",
+          "frequency": "weekly",
+          "dayOfWeek": "Wednesday",
+          "startTime": "18:00",
+          "endTime": null,
+          "scheduleText": "Wednesdays, 6:00 PM",
+          "cover": "One drink minimum",
+          "notes": "Listed Dec 23 & 30, 2026 and Jan 13, 20 & 27, 2027 (not listed Jan 6, 2027)."
+        },
+        {
+          "venueId": null,
+          "venueName": "The Maison",
+          "city": "New Orleans",
+          "frequency": "weekly",
+          "dayOfWeek": "Friday",
+          "startTime": "17:00",
+          "endTime": null,
+          "scheduleText": "Every Friday, 5:00 PM (per Maison's weekly calendar)",
+          "cover": null,
+          "notes": "Maison, 508 Frenchmen St. Taken from the venue's standing weekly schedule; not cross-checked against dated listings."
+        }
+      ],
+      "sourceUrl": "https://www.spottedcatmusicclub.com/calendar",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "shake-em-up-jazz-band",
+      "name": "Shake 'Em Up Jazz Band",
+      "city": "New Orleans",
+      "metro": "New Orleans",
+      "state": "LA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Traditional New Orleans Jazz & Swing",
+      "bio": "All-female New Orleans band formed in 2016 that plays early American music, including New Orleans traditional tunes and swing. It has released five albums and done six international tours.",
+      "members": [],
+      "website": "https://shakeemupjazzband.com/",
+      "instagram": "https://instagram.com/shakeemupjb",
+      "gigs": [
+        {
+          "venueId": "spotted-cat-music-club-nola",
+          "venueName": "The Spotted Cat Music Club",
+          "city": "New Orleans",
+          "frequency": "monthly (2nd & 4th Saturday)",
+          "dayOfWeek": "Saturday",
+          "startTime": "18:00",
+          "endTime": "22:00",
+          "scheduleText": "Every 2nd and 4th Saturday, 6:00–10:00 PM",
+          "cover": "One drink minimum",
+          "notes": "Listed Dec 26, 2026 and Jan 9, 2027."
+        }
+      ],
+      "sourceUrl": "https://shakeemupjazzband.com/calendar",
+      "lastVerified": "2026-12-20"
+    }
+  ]
+}

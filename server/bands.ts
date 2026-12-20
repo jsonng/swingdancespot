@@ -1,10 +1,20 @@
 import type { DatabaseSync } from "node:sqlite";
 import bandsFile from "./data/texas-swing-bands.json";
+import wave1File from "./data/us-wave1-research.json";
+import wave2File from "./data/us-wave2-research.json";
 import type { Band, BandGig, VenueBandSummary } from "../shared/types";
 
 type SeedBand = Omit<Band, "gigs" | "state"> & { state?: string; gigs: BandGig[] };
 
-export const SEED_BANDS = bandsFile as unknown as SeedBand[];
+export const TEXAS_SEED_BANDS = bandsFile as unknown as SeedBand[];
+const US_WAVE_BANDS: SeedBand[][] = [wave1File, wave2File].map((f) => (f as unknown as { bands: SeedBand[] }).bands);
+/** All seed bands nationwide (Texas first, then US waves), de-duplicated by id. */
+export const SEED_BANDS: SeedBand[] = (() => {
+  const seen = new Set<string>();
+  return [...TEXAS_SEED_BANDS, ...US_WAVE_BANDS.flat()].filter((b) =>
+    seen.has(b.id) ? false : (seen.add(b.id), true),
+  );
+})();
 
 export const BANDS_SCHEMA = `
   CREATE TABLE IF NOT EXISTS bands (

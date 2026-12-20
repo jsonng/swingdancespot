@@ -1,0 +1,997 @@
+{
+  "generatedAt": "2026-12-20",
+  "wave": "US Wave 2 (SF Bay Area, Seattle)",
+  "metros": [
+    "SF Bay Area",
+    "Seattle"
+  ],
+  "venues": [
+    {
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "lindy-in-the-park-sf",
+      "name": "Lindy in the Park",
+      "organizer": "Lindy in the Park (volunteer DJs; co-founded by Chad Kubo & Ken Watanabe)",
+      "city": "San Francisco",
+      "address": "JFK Promenade (John F. Kennedy Drive), Golden Gate Park, between 8th & 10th Avenues, San Francisco, CA 94122",
+      "lat": 37.77255,
+      "lng": -122.46699,
+      "venueType": "other",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Asphalt/concrete (outdoor)",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Volunteer DJs play jazz, blues and swing, often with themed sets",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "12:00 PM – 12:30 PM",
+        "socialTime": "11:00 AM – 2:00 PM",
+        "scheduleSummary": "Every Sunday (weather permitting; cancelled for rain), 11:00 AM – 2:00 PM, free beginner lesson at noon"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginning swing lesson 12:00–12:30 PM; no partner required",
+      "coverCharge": "Free",
+      "ageLimit": "All ages",
+      "parkingNotes": "No automobile traffic on this stretch of JFK Drive on Sundays; walk in from 8th Ave & Fulton and follow the music toward the de Young Museum",
+      "website": "https://lindyinthepark.com/",
+      "calendarUrl": "https://lindyinthepark.com/general-info/",
+      "sourcePlatform": "official_website",
+      "description": "Free outdoor social swing dancing every Sunday in Golden Gate Park since 1996 — the longest-running swing dance venue in the Bay Area. Recent rain cancellations: Nov 15 and Nov 29, 2026."
+    },
+    {
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "woodchoppers-ball-sf",
+      "name": "Woodchopper's Ball (Verdi Club)",
+      "organizer": "Woodchopper's Ball (Hep Jen & Ken Watanabe)",
+      "city": "San Francisco",
+      "address": "Verdi Club, 2424 Mariposa St, San Francisco, CA 94110",
+      "lat": 37.763226,
+      "lng": -122.407592,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood (2,500 sq ft ballroom)",
+      "styles": [
+        "Lindy Hop",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live band every week (e.g., Nick Rossi Swing Six Dec 22, 2026; Clint Baker's Golden Gate Swing Band Jan 5; Mitch Woods & His Rocket 88's Jan 12); after-hours musicians' jam last Tuesday of the month",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "9:00 PM – 9:15 PM (drop-in); monthly classes 7:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 11:30 PM",
+        "scheduleSummary": "Every Tuesday · Doors 6:30 PM · Monthly Lindy/Balboa classes 7:00–9:00 PM · Drop-in beginner lesson 9:00–9:15 PM · Live music dance party 9:00–11:30 PM · After-hours jam 11:30 PM–1:30 AM (last Tuesday)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in basic swing lesson 9:00–9:15 PM included with admission; monthly beginning & intermediate Lindy Hop and Balboa classes 7–9 PM",
+      "coverCharge": "$20 (students $10 with ID), cash only",
+      "ageLimit": "All ages welcome to the dance; bar & lounge 21+ only",
+      "parkingNotes": "Street parking nearby; avoid Hampshire St between 17th and Mariposa (break-ins reported); within ~20 min walk of 16th St Mission BART",
+      "website": "https://www.woodchoppersball.com/",
+      "calendarUrl": "https://www.woodchoppersball.com/",
+      "sourcePlatform": "official_website",
+      "description": "San Francisco's weekly Tuesday night live-music swing dance at the historic Verdi Club in the Mission. Closed Dec 29, 2026 for holidays and floor refinishing. (The site lists the January dates as 'January 5/12, 2026', evidently a typo for 2027.)"
+    },
+    {
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "cats-corner-sf",
+      "name": "Cat's Corner (435 Broadway)",
+      "organizer": "Cat's Corner San Francisco",
+      "city": "San Francisco",
+      "address": "435 Broadway St, San Francisco, CA 94133",
+      "lat": 37.79809,
+      "lng": -122.404444,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Charleston",
+        "Shag"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Rotating live bands every Wednesday (e.g., Harley White Jr. Jan 6, 2027; Macy Blackman & The Mighty Fines Jan 13, 2027)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 9:00 PM (series classes); 9:00 PM – 9:30 PM drop-in beginner lesson",
+        "socialTime": "9:00 PM – 11:30 PM",
+        "scheduleSummary": "Every Wednesday · Intermediate Lindy 7–8 PM · Beginning Lindy & Advanced Topics 8–9 PM · Live music dance party 9:00–11:30 PM with drop-in beginner lesson 9:00–9:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginning swing drop-in lesson 9:00–9:30 PM, no sign-up needed; monthly progressive series classes",
+      "coverCharge": "$15 general (includes 9 PM lesson); $10 before 8:30 PM or after 10 PM; $5 after 11 PM",
+      "ageLimit": "21+",
+      "parkingNotes": "Street parking (e.g., Sansome St between Broadway and Green); paid lots at 425 Broadway, 470 Broadway and 900 Sansome; ~15 min walk from Montgomery St BART",
+      "website": "https://www.catscornersf.com/",
+      "calendarUrl": "https://www.catscornersf.com/",
+      "sourcePlatform": "official_website",
+      "description": "San Francisco's long-running Wednesday swing dance party (founded 2001), now at 435 Broadway in North Beach, with live bands, classes and cocktails. Closed Dec 23 and Dec 30, 2026 for the holidays."
+    },
+    {
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "blondies-swing-social-sf",
+      "name": "Swing Social at Blondie's Bar",
+      "organizer": "Blondie's Bar",
+      "city": "San Francisco",
+      "address": "540 Valencia St, San Francisco, CA 94110",
+      "lat": 37.764191,
+      "lng": -122.42189,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing bands every Tuesday, alternating SF Syncopators and The Hot Baked Goods in December 2026",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:00 PM – 6:30 PM",
+        "socialTime": "6:30 PM – 9:30 PM",
+        "scheduleSummary": "Every Tuesday · Swing class 6:00–6:30 PM · Live swing band & dancing 6:30–9:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Swing class 6–6:30 PM before the band starts",
+      "coverCharge": "Free",
+      "ageLimit": "21+ (physical ID required)",
+      "parkingNotes": null,
+      "website": "https://blondiesbarsf.com/",
+      "calendarUrl": "https://blondiesbarsf.com/",
+      "sourcePlatform": "official_website",
+      "description": "Free weekly Tuesday swing social with live jazz and dancing at Blondie's Bar in the Mission."
+    },
+    {
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "breakaway-swing-oakland",
+      "name": "The Breakaway (Lake Merritt Dance Center)",
+      "organizer": "The Breakaway",
+      "city": "Oakland",
+      "address": "Lake Merritt Dance Center (Veterans' Memorial Building), 200 Grand Ave, Oakland, CA 94610",
+      "lat": 37.810959,
+      "lng": -122.262085,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ nights most Thursdays; live band on the last Thursday of every month (e.g., The Budhrani Brothers, Dec 17, 2026)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM series classes; 7:30 PM – 8:15 PM drop-in taster class",
+        "socialTime": "8:00 PM – 10:00 PM (to 10:30 PM on live band nights)",
+        "scheduleSummary": "Every Thursday · Series classes 7–8 PM · Drop-in taster 7:30–8:15 PM · Social dancing 8–10 PM · Live band last Thursday of the month, 8–10:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner taster lesson every Thursday, free with entry, no partner or experience required",
+      "coverCharge": "$10 DJ nights; $20 live band nights (card/mobile pay only)",
+      "ageLimit": "No age limit",
+      "parkingNotes": "Large parking lot (entrance from Bay Place near Montecito Ave) plus street parking; ~10 min walk from 19th St Oakland BART",
+      "website": "https://www.breakawayswing.com/",
+      "calendarUrl": "https://www.breakawayswing.com/live-band-nights-1",
+      "sourcePlatform": "official_website",
+      "description": "Oakland's Thursday night swing dance in the historic Lake Merritt Dance Center, with progressive Lindy Hop classes and monthly live band nights. Closed Dec 24 and Dec 31, 2026."
+    },
+    {
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "wednesday-night-hop-palo-alto",
+      "name": "Wednesday Night Hop",
+      "organizer": "Silicon Valley Swing Dance LLC (Wednesday Night Hop)",
+      "city": "Palo Alto",
+      "address": "First United Methodist Church, 625 Hamilton Ave, Palo Alto, CA 94301",
+      "lat": 37.44893,
+      "lng": -122.156604,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Shag"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJs most weeks; live music on the 1st Wednesday (e.g., Benny Amón New Orleans Pearls, Jan 20, 2027); 2nd Wednesday fast room; 3rd Wednesday theme party",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:10 PM – 9:20 PM (classes)",
+        "socialTime": "9:30 PM – 11:30 PM",
+        "scheduleSummary": "Every Wednesday · Doors 7:00 PM · Adventure & Balboa classes 7:10 PM · Fundamentals/Beginners + taster 8:20 PM · Dance party 9:30–11:30 PM with fast room"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Newcomer taster/beginner class at 8:20 PM; no experience or partner needed",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": "Street parking, Cowper/Webster parking structure, or church lot (avoid reserved spots); main entrance has stairs, elevator available on request",
+      "website": "https://wednesdaynighthop.com/",
+      "calendarUrl": "https://wednesdaynighthop.com/",
+      "sourcePlatform": "official_website",
+      "description": "Palo Alto's weekly Wednesday swing dance since 2005, with four levels of classes and a dance party. Closed Dec 23 & Dec 30, 2026 (back Jan 6); also closed Jan 13, 2027. Price is not published on the site (tickets bought online)."
+    },
+    {
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "mission-city-swing-sf",
+      "name": "Mission City Swing (Russian Center)",
+      "organizer": "Mission City Swing",
+      "city": "San Francisco",
+      "address": "Russian Center of San Francisco, 2460 Sutter St, San Francisco, CA 94115",
+      "lat": 37.785174,
+      "lng": -122.440905,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "West Coast Swing social dance party",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Weekly Wednesday · Leveled classes 7–9 PM · Dance party 9 PM – midnight (open to everyone)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Fundamentals (beginner) WCS series 8–9 PM; new students join at the start of a 6-week series (drop-in only in week 1 of Fundamentals)",
+      "coverCharge": "Dance only $10; Fundamentals drop-in $20 (prices listed as of April 10, 2024)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://missioncityswing.com/",
+      "calendarUrl": "https://missioncityswing.com/upcoming-class-and-event-schedule/",
+      "sourcePlatform": "official_website",
+      "description": "San Francisco's home for West Coast Swing: weekly Wednesday classes and social dance at the Russian Center. Last dance of 2026 on Dec 23; next series starts Jan 13, 2027; venue closed Feb 10, 2027."
+    },
+    {
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "groovy-tuesdays-wcs-san-jose",
+      "name": "Groovy Tuesdays West Coast Swing (Starlite Ballroom)",
+      "organizer": "Groovy Tuesdays WCS (Austin Kois & Starlite Ballroom)",
+      "city": "San Jose",
+      "address": "The Starlite Ballroom, 5178 Moorpark Ave #60, San Jose, CA 95129",
+      "lat": 37.309446,
+      "lng": -121.993938,
+      "venueType": "studio",
+      "sizeTier": "large",
+      "crowdSizeLabel": "100+",
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJs play WCS social music",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "Every Tuesday · Intermediate class 7:00–7:45 PM · Beginner drop-in class 7:45–8:30 PM · Social dancing 8:30–11:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in beginner class, no experience needed, no pre-registration",
+      "coverCharge": "Classes $20 (includes social dance); social dance only $10",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.groovytuesdayswcs.com/",
+      "calendarUrl": "https://www.groovytuesdayswcs.com/classes",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Tuesday West Coast Swing night in San Jose at the Starlite Ballroom, with beginner and intermediate lessons and 2.5 hours of social dancing. The homepage lists both classes at 7:00–7:45 PM, while the classes page lists beginner at 7:45–8:30 PM."
+    },
+    {
+      "id": "swing-it-seattle-wednesday-south-park-hall",
+      "name": "Swing It Wednesday – Live Music Swing Dance (South Park Hall)",
+      "organizer": "Swing It Seattle (Katie & Mark Kihara)",
+      "city": "Seattle",
+      "metro": "Seattle",
+      "state": "WA",
+      "address": "1253 S Cloverdale St, Seattle, WA 98108",
+      "lat": 47.526364,
+      "lng": -122.316794,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Always live music featuring local swing/jazz bands, e.g. Jumpin' Jennies (Jan 6, 2027), Swing 3PO (Jan 13), The Weather Birds (Jan 20), Birch Pereira & The Gin Joints (Jan 27), Baseless Accusation (Feb 4). Monthly Swing It Saturday live-band dances also held here (e.g. Jan 23, 2027 with Jumpin' Johnnys: beginner lesson 7:00 PM, live music & dancing 7:30–10:00 PM).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "8:15 PM – 10:15 PM",
+        "scheduleSummary": "Every Wednesday · Doors 8:00 PM · Live music & dancing & open practice 8:15–10:15 PM (no dances Dec 23 & Dec 30, 2026)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "No lesson on Wednesdays; beginner lesson offered at the monthly Swing It Saturday (7:00–7:30 PM)",
+      "coverCharge": "$15 early bird (until 24 hrs before); $18–$22 supporter tiers; $29 patron (sliding-scale ticketing)",
+      "ageLimit": "18+ only, ID required",
+      "parkingNotes": "Free parking in adjacent shared lot on west side of building; free street parking nearby. Entrance via gate on S Cloverdale St, up the stairs (2nd floor).",
+      "website": "https://www.swingitseattle.com/evenings",
+      "calendarUrl": "https://www.swingitseattle.com/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Swing It Seattle's weekly live-music Lindy Hop dance at historic South Park Hall (est. 1926), with a 3,900 sq ft floor, air conditioning and free parking."
+    },
+    {
+      "id": "reverie-ballroom-sunday-swing-seattle",
+      "name": "Reverie Ballroom Sunday Swing Dance",
+      "organizer": "Reverie Ballroom (former Century Ballroom)",
+      "city": "Seattle",
+      "metro": "Seattle",
+      "state": "WA",
+      "address": "915 E Pine St, Seattle, WA 98122",
+      "lat": 47.614989,
+      "lng": -122.319768,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "musicNotes": "Usually DJ'd (e.g. DJ Rachel Zuraek Dec 20, DJ Alex Yan Dec 27, 2026); occasional live-band Sunday swing nights (The Cloud Drops Nov 1, 2026; D'Vonne Lewis & Joe Doria Nov 29, 2026; $25 live nights).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM (from Jan 3, 2027)",
+        "socialTime": "7:00 PM – 10:30 PM (from Jan 3, 2027)",
+        "scheduleSummary": "Every Sunday. Through Dec 27, 2026: free beginner drop-in lesson 9:00–9:30 PM, dance 9:30 PM–12:00 AM. From Jan 3, 2027: 1-hr drop-in lesson 6:00–7:00 PM, dance 7:00–10:30 PM (Jan 31, 2027 dance-only from 7:00 PM)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in lesson before the dance (free with admission through Dec 2026; from Jan 2027 $25 lesson & dance vs $15 dance only)",
+      "coverCharge": "Through Dec 2026: $15 dance (lesson free), $5 students. From Jan 3, 2027: $25 dance & lesson / $15 dance only ($15 / $5 students)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.reverieballroom.com/",
+      "calendarUrl": "https://www.reverieballroom.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Sunday Lindy Hop social in the historic Oddfellows Building ballroom on Capitol Hill, formerly Century Ballroom, with a beginner drop-in lesson and occasional live swing bands."
+    },
+    {
+      "id": "reverie-ballroom-wednesday-swing-seattle",
+      "name": "Reverie Ballroom Wednesday Swing Dance",
+      "organizer": "Reverie Ballroom (former Century Ballroom)",
+      "city": "Seattle",
+      "metro": "Seattle",
+      "state": "WA",
+      "address": "915 E Pine St, Seattle, WA 98122",
+      "lat": 47.614989,
+      "lng": -122.319768,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Balboa"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing (e.g. DJ L84FLT Dec 23, DJ Ben White Dec 30, 2026). Blues dance held in the Emerald ballroom on 2nd & 4th Wednesdays (listed again from Feb 2027).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "9:00 PM – 9:30 PM",
+        "socialTime": "9:30 PM – 12:00 AM",
+        "scheduleSummary": "Every Wednesday · Free beginner drop-in lesson 9:00–9:30 PM · Dance 9:30 PM–12:00 AM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner drop-in lesson 9:00–9:30 PM included",
+      "coverCharge": "$15, $5 with valid student ID",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.reverieballroom.com/",
+      "calendarUrl": "https://www.reverieballroom.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Midweek Lindy Hop social at Reverie Ballroom on Capitol Hill with a free beginner drop-in lesson and DJ'd swing until midnight."
+    },
+    {
+      "id": "jazztime-seattle-thursday-night-swing",
+      "name": "Jazztime Seattle Thursday Night Swing Dance",
+      "organizer": "Jazztime Seattle (formerly Swing Dance SCT)",
+      "city": "Seattle",
+      "metro": "Seattle",
+      "state": "WA",
+      "address": "5751 33rd Ave NE, Seattle, WA 98115",
+      "lat": 47.671951,
+      "lng": -122.292971,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop"
+      ],
+      "musicType": "both",
+      "musicNotes": "Mostly DJ'd (e.g. DJ Andrew Jose Jan 7, DJ Rachel Zuraek Jan 21, DJ Stanely Hsu Jan 28, 2027); live Swing Jazz Jam roughly every six weeks (Jan 14, Feb 25, Apr 15, 2027), hosted by Jack Swiggett.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "8:30 PM – 10:45 PM",
+        "scheduleSummary": "Every Thursday · Thursday Night Swing Dance 8:30–10:45 PM (nothing scheduled Dec 24 & 31, 2026 for the holidays)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$15, free for members (accessible pricing available)",
+      "ageLimit": null,
+      "parkingNotes": "Plenty of free street parking in the surrounding residential neighborhood; bike rack across the street.",
+      "website": "https://www.jazztimeseattle.com/weekly-swing-dance-events-seattle",
+      "calendarUrl": "https://www.jazztimeseattle.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Thursday swing social at Jazztime Seattle (the successor to Swing Dance SCT) in NE Seattle, with partner rotation, periodic live swing jazz jams, and snacks from Cafe Blameless."
+    },
+    {
+      "id": "cloudland-dance-friday-swing-redmond",
+      "name": "Cloudland Dance Friday Night Swing (Gotta Dance, Redmond)",
+      "organizer": "Cloudland Dance (Lauren Smith & Peter Flahiff)",
+      "city": "Redmond",
+      "metro": "Seattle",
+      "state": "WA",
+      "address": "17945 NE 65th St #100, Redmond, WA 98052",
+      "lat": 47.663065,
+      "lng": -122.100969,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Shag",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd (often DJ Lauren Smith); live music at special events such as the Dec 18, 2026 Holiday Ball with The Cloud Drops.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "7:30 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 11:30 PM",
+        "scheduleSummary": "1st & 3rd Fridays · Workshop 7:30–9:00 PM · Social dance 9:00–11:30 PM. 3rd Fridays are 'Shuffle Club' (Balboa, Collegiate Shag, fast Lindy). Winter break Dec 19, 2026–Jan 8, 2027; next dance Jan 15, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "90-minute workshop before the dance (Lindy Hop topics on 1st Fridays; Balboa/Collegiate Shag alternating on 3rd Fridays)",
+      "coverCharge": "$15 dance only ($10 students); $35 workshop & social; $25 workshop only",
+      "ageLimit": null,
+      "parkingNotes": "Lots of free parking throughout the business park.",
+      "website": "https://www.cloudlanddance.com/",
+      "calendarUrl": "https://www.cloudlanddance.com/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Eastside swing school Cloudland Dance hosts twice-monthly Friday swing dances at Gotta Dance studio in Redmond, focused on Lindy Hop, Balboa and Collegiate Shag."
+    },
+    {
+      "id": "seattle-swing-dance-club-sunday-wcs",
+      "name": "SSDC Sundays – Seattle West Coast Swing (Alki Masonic Center)",
+      "organizer": "Seattle Swing Dance Club (SSDC)",
+      "city": "Seattle",
+      "metro": "Seattle",
+      "state": "WA",
+      "address": "4736 40th Ave SW, Seattle, WA 98116",
+      "lat": 47.560004,
+      "lng": -122.382468,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd social dancing (e.g. DJ James Atwill Dec 20, 2026).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "5:30 PM – 6:30 PM (free beginner lesson)",
+        "socialTime": "6:00 PM – 9:00 PM",
+        "scheduleSummary": "1st & 3rd Sundays · Open practice 2:00 PM · WCS workshops from ~3:00/4:00 PM · Free 1-hr beginner lesson 5:30 PM · Social dance ~6:00–9:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free one-hour newcomer West Coast Swing class at 5:30 PM",
+      "coverCharge": "$15 dance only for guests ($5 open practice); members dance free/discounted; workshops extra (card/Apple/Google Pay only)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://seattleswingdanceclub.com/ssdc-sundays",
+      "calendarUrl": "https://seattleswingdanceclub.com/seattlewcscalendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Seattle Swing Dance Club, a volunteer-run 501(c)(3), holds West Coast Swing workshops, a free beginner class and social dancing on the 1st & 3rd Sundays in West Seattle."
+    },
+    {
+      "id": "ttown-swing-thursday-tacoma",
+      "name": "T-Town Swing Thursday Night Swing Dance (Avelon Ballroom)",
+      "organizer": "T-Town Swing (Syncopation Foundation)",
+      "city": "Tacoma",
+      "metro": "Seattle",
+      "state": "WA",
+      "address": "2315 6th Ave, Tacoma, WA 98405",
+      "lat": 47.255631,
+      "lng": -122.467985,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "8:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "Every Thursday · Drop-in absolute beginner lesson 8:00–8:30 PM · Swing dancing 8:30–11:00 PM. Balboa social 'Bal to the Bone' on 2nd & 4th Fridays (lesson 8:00–8:30 PM, social from 8:30 PM)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in absolute beginner lesson 8:00–8:30 PM, free with paid admission",
+      "coverCharge": "$10–20 sliding scale ($7 with student ID)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.ttownswing.com/socials",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Tacoma's weekly all-ages swing social at the historic Avelon Ballroom (built 1928), with a free beginner lesson, plus a twice-monthly Balboa social."
+    },
+    {
+      "id": "blues-underground-dance-underground-seattle",
+      "name": "Blues Underground (BUG) – 3rd Friday Blues Dance",
+      "organizer": "Seattle Blues Dance Collective / Blues Underground",
+      "city": "Seattle",
+      "metro": "Seattle",
+      "state": "WA",
+      "address": "340 15th Ave E, Seattle, WA 98112",
+      "lat": 47.621701,
+      "lng": -122.312486,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd or live music depending on the month (e.g. live music by Stevie and the Blue Flames planned for the final 2026 dance).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "8:30 PM – 9:30 PM",
+        "socialTime": "9:30 PM – 12:00 AM",
+        "scheduleSummary": "3rd Friday monthly · All-levels drop-in lesson 8:30–9:30 PM · Dancing 9:30 PM–12:00 AM (Oct 16, 2026 cancelled; Dec 18, 2026 excluded)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly/all-levels drop-in lesson 8:30–9:30 PM",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://seattlebluesdancecollective.com/recurring-events",
+      "calendarUrl": "https://seattlebluesdance.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Affectionately known as BUG, Seattle's longest-running blues dance night (since 2005), held monthly at Dance Underground on Capitol Hill."
+    }
+  ],
+  "bands": [
+    {
+      "id": "le-jazz-hot",
+      "name": "Le Jazz Hot (Hot Club of San Francisco)",
+      "city": "San Francisco",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "Balboa"
+      ],
+      "subgenre": "Gypsy Jazz / Hot Club Swing",
+      "bio": "Le Jazz Hot is the dance-band project of guitarist Paul 'Pazzo' Mehling's Hot Club of San Francisco, celebrating the music of Django Reinhardt and Stéphane Grappelli's Quintette du Hot Club de France with violin, guitars and bass.",
+      "members": [
+        "Paul 'Pazzo' Mehling (solo guitar, vocals, leader)",
+        "Isabelle Fontaine (rhythm guitar, vocals)",
+        "Evan 'Zeppo' Price (violin)",
+        "Dexter 'DeWi' Williams (string bass)"
+      ],
+      "website": "https://www.hotclubsf.com/",
+      "instagram": "https://www.instagram.com/hotclubsf/",
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Local Edition",
+          "city": "San Francisco",
+          "frequency": "select_dates",
+          "dayOfWeek": "Monday",
+          "startTime": "20:00",
+          "endTime": "23:00",
+          "scheduleText": "Le Jazz Hot Quartet 'plays for DANCERS' at Local Edition, Mon Dec 14 & Mon Dec 28, 2026, 8–11 PM",
+          "cover": null,
+          "notes": "691 Market St; Local Edition is 21+. The band calls it its favorite dance venue with a huge dance floor."
+        },
+        {
+          "venueId": null,
+          "venueName": "Scopo Divino",
+          "city": "San Francisco",
+          "frequency": "weekly",
+          "dayOfWeek": "Wednesday",
+          "startTime": "18:00",
+          "endTime": "21:00",
+          "scheduleText": "Le Jazz Hot Trio every Wednesday, 6–9 PM (listed Dec 30, 2026 through Mar 2027)",
+          "cover": null,
+          "notes": "2800 California St; restaurant/wine-bar listening gig rather than a dance."
+        }
+      ],
+      "sourceUrl": "https://www.hotclubsf.com/events",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "hot-baked-goods",
+      "name": "The Hot Baked Goods",
+      "city": "San Francisco",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "subgenre": "Hot Jazz (1920s–30s)",
+      "bio": "Founded in October 2012 by swing-dancer friends on a staircase in Dolores Park, The Hot Baked Goods play energetic dance music primarily from the 1920s–30s. Their first album, Live at the Bootleggers Ball, was recorded in 2017.",
+      "members": [
+        "Ryan Calloway (co-creator)",
+        "Jessica King (vocals, washboard/guitar/banjo; co-creator)",
+        "Nirav Sanghani (guitar; founding member)",
+        "Alexander Fernandez (bass; founding member)",
+        "Riley Baker (drums/tuba)",
+        "Andrew 'Carnegie' Hall (piano)"
+      ],
+      "website": "https://www.thehotbakedgoods.com/",
+      "instagram": "https://instagram.com/thehotbakedgoods",
+      "gigs": [
+        {
+          "venueId": "blondies-swing-social-sf",
+          "venueName": "Blondie's Bar — Swing Social",
+          "city": "San Francisco",
+          "frequency": "biweekly",
+          "dayOfWeek": "Tuesday",
+          "startTime": "18:30",
+          "endTime": "21:30",
+          "scheduleText": "Alternating Tuesdays at Blondie's Swing Social, 6:30–9:30 PM (listed Dec 8 & Dec 22, 2026)",
+          "cover": "Free",
+          "notes": "Alternates with SF Syncopators"
+        }
+      ],
+      "sourceUrl": "https://blondiesbarsf.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "nick-rossi-swing-six",
+      "name": "Nick Rossi & His Swing Six",
+      "city": "San Francisco",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Shag"
+      ],
+      "subgenre": "1930s–40s Small-Group Swing",
+      "bio": "Jazz guitarist Nick Rossi leads small-group swing ensembles (Swing Trio/Four/Six) playing 1930s–40s swing for dancers, plus organ trios. He holds a monthly first-Saturday residency at Top of the Mark.",
+      "members": [],
+      "website": "https://nickrossimusic.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "woodchoppers-ball-sf",
+          "venueName": "Woodchopper's Ball (Verdi Club)",
+          "city": "San Francisco",
+          "frequency": "select_dates",
+          "dayOfWeek": "Tuesday",
+          "startTime": "21:00",
+          "endTime": "23:30",
+          "scheduleText": "Nick Rossi Swing Six, Woodchopper's Ball holiday special, Tue Dec 22, 2026, 9–11:30 PM",
+          "cover": "$20 (students $10)",
+          "notes": null
+        },
+        {
+          "venueId": null,
+          "venueName": "Top of the Mark (Mark Hopkins Hotel)",
+          "city": "San Francisco",
+          "frequency": "monthly",
+          "dayOfWeek": "Saturday",
+          "startTime": "20:00",
+          "endTime": "23:00",
+          "scheduleText": "Monthly residency, 1st Saturday, 8–11 PM (Dec 5, 2026; Jan 2, 2027) — as Nick Rossi & His Swing Four",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://nickrossimusic.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "lavay-smith-red-hot-skillet-lickers",
+      "name": "Lavay Smith & Her Red Hot Skillet Lickers",
+      "city": "San Francisco",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "Blues"
+      ],
+      "subgenre": "Swing & Jump Blues",
+      "bio": "Bay Area swing and blues vocalist Lavay Smith's band, performing swing, jump blues and classic jazz with an all-star group (often 8-piece).",
+      "members": [],
+      "website": "https://www.lavaysmith.com/",
+      "instagram": "https://www.instagram.com/lavay.smith/",
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Biscuits & Blues",
+          "city": "San Francisco",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Christmas Eve show Thu Dec 24, 2026 (6:30 & 9 PM); Valentine's Day Sun Feb 14, 2027 (5:30 & 8 PM)",
+          "cover": null,
+          "notes": "401 Mason St; concert/listening club"
+        },
+        {
+          "venueId": null,
+          "venueName": "Keys Jazz Bistro",
+          "city": "San Francisco",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "19:00",
+          "endTime": null,
+          "scheduleText": "New Year's Eve, Thu Dec 31, 2026, shows at 7, 9 & 11 PM (8-piece band)",
+          "cover": null,
+          "notes": "498 Broadway; listening venue"
+        }
+      ],
+      "sourceUrl": "https://www.lavaysmith.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "birch-pereira-and-the-gin-joints",
+      "name": "Birch Pereira & The Gin Joints",
+      "city": "Seattle",
+      "metro": "Seattle",
+      "state": "WA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Swing, Americana & Vintage Rock 'n' Roll",
+      "bio": "Seattle-based band led by tenor vocalist and bassist Birch Pereira, drawing on mid-20th-century American styles from swing and jazz to blues, soul and vintage rock 'n' roll. Their debut album Dream Man won Earshot Jazz's Northwest Jazz Recording of the Year (2016).",
+      "members": [
+        "Birch Pereira (vocals & bass)"
+      ],
+      "website": "https://www.theginjointsband.com/",
+      "instagram": "https://www.instagram.com/theginjointsband/",
+      "gigs": [
+        {
+          "venueId": "swing-it-seattle-wednesday-south-park-hall",
+          "venueName": "Swing It Seattle – South Park Hall",
+          "city": "Seattle",
+          "frequency": "select_dates",
+          "dayOfWeek": "Wednesday",
+          "startTime": "20:15",
+          "endTime": "22:15",
+          "scheduleText": "Swing It Wednesday, Jan 27, 2027, 8:15–10:15 PM",
+          "cover": "$15 early bird; $18–$22 supporter tiers",
+          "notes": "Listed on Swing It Seattle's January 2027 ticket page and calendar."
+        }
+      ],
+      "sourceUrl": "https://www.swingitseattle.com/register/events",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "the-cloud-drops-seattle",
+      "name": "The Cloud Drops",
+      "city": "Seattle",
+      "metro": "Seattle",
+      "state": "WA",
+      "styles": [
+        "Lindy Hop",
+        "Balboa"
+      ],
+      "subgenre": "Swing Dance Band / Small Big Band",
+      "bio": "All-star 8-piece (sometimes 7-piece) Seattle dance band formed for the first Stormy Weather Jazz Festival, later a favorite at Century Ballroom and Swing Dance SCT, with 60+ original arrangements and compositions by local favorites Jonathan Doyle, Jacob Zimmerman and Matt Weiner.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "reverie-ballroom-sunday-swing-seattle",
+          "venueName": "Reverie Ballroom",
+          "city": "Seattle",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "21:30",
+          "endTime": "00:00",
+          "scheduleText": "Live Sunday Swing Dance, Nov 1, 2026 (also Jun 7, 2026), 9:30 PM–12:00 AM",
+          "cover": "$25 dance, $15 students",
+          "notes": "Nov 1, 2026 show doubled as pianist Ray Skjelbred's 86th birthday party."
+        },
+        {
+          "venueId": "cloudland-dance-friday-swing-redmond",
+          "venueName": "Cloudland Dance Holiday Ball – Gotta Dance Studio",
+          "city": "Redmond",
+          "frequency": "annual",
+          "dayOfWeek": "Friday",
+          "startTime": "21:00",
+          "endTime": "00:00",
+          "scheduleText": "Cloudland Holiday Ball with live music, Fri Dec 18, 2026, 9:00 PM–12:00 AM",
+          "cover": "$25 ($20 presale; $15 students)",
+          "notes": "DJ Lauren Smith played band breaks."
+        }
+      ],
+      "sourceUrl": "https://www.earshot.org/event/the-cloud-drops/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "the-weather-birds-seattle",
+      "name": "The Weather Birds",
+      "city": "Seattle",
+      "metro": "Seattle",
+      "state": "WA",
+      "styles": [
+        "Lindy Hop"
+      ],
+      "subgenre": "Swing / Jazz",
+      "bio": null,
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "swing-it-seattle-wednesday-south-park-hall",
+          "venueName": "Swing It Seattle – South Park Hall",
+          "city": "Seattle",
+          "frequency": "select_dates",
+          "dayOfWeek": "Wednesday",
+          "startTime": "20:15",
+          "endTime": "22:15",
+          "scheduleText": "Swing It Wednesday: Sep 9 & Dec 16, 2026 (Annual Holiday Party) and Jan 20, 2027; also Mark's Birthday Party Mar 31, 2027 (Weather Birds Big Band)",
+          "cover": "$15 early bird; $18–$22 supporter tiers",
+          "notes": "Recurring booking on the Swing It Seattle live-music calendar."
+        }
+      ],
+      "sourceUrl": "https://www.swingitseattle.com/calendar",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "casey-macgill",
+      "name": "Casey MacGill",
+      "city": "Seattle",
+      "metro": "Seattle",
+      "state": "WA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Vintage Swing, Hot Jazz & Vocal Harmony",
+      "bio": "Seattle-based pianist, ukulele and cornet player and singer whose music swings from Nat King Cole and Fats Waller to the Mills Brothers; his career spans LA's Mood Indigo trio, Spokane's Spirits of Rhythm and Broadway's musical Swing.",
+      "members": [],
+      "website": "https://www.caseymacgill.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "swing-it-seattle-wednesday-south-park-hall",
+          "venueName": "Swing It Seattle – South Park Hall",
+          "city": "Seattle",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "With Arnie & His Rhythm: Swing It Wednesday Sep 2 & Nov 18, 2026; 'Casey & MacGill & Birch Pereira' Swing It Saturday Mar 13, 2027",
+          "cover": null,
+          "notes": "Dates from Swing It Seattle's public Google calendar."
+        }
+      ],
+      "sourceUrl": "https://www.swingitseattle.com/calendar",
+      "lastVerified": "2026-12-20"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { SEED_VENUES } from "../server/db";
+import { TEXAS_SEED_VENUES as SEED_VENUES } from "../server/db";
 import {
   buildScheduleSummary,
   centralNow,

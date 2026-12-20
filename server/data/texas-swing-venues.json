@@ -1,0 +1,2043 @@
+{
+  "generatedAt": "2026-12-20",
+  "region": "Texas",
+  "venues": [
+    {
+      "id": "austin-swing-syndicate-thursday",
+      "name": "Austin Swing Syndicate Thursday Dance (Cherrywood Center)",
+      "organizer": "Austin Swing Syndicate",
+      "city": "Austin",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "1605 E 38th 1/2 St, Austin, TX 78722",
+      "lat": 30.291748,
+      "lng": -97.714163,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": "200+ dancers",
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Blues",
+        "Shag"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJed weekly; live band on special event nights and Jazz Jam band on 3rd Thursdays; Blues room on 1st Thursdays",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "8:15 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Every Thursday · Style Sampler 7:30 PM · Intro to Swing 8:15 PM · Social 9:00 PM–12:00 AM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Intro to Swing 8:15–9:00 PM included; rotating Style Sampler 7:30–8:30 PM (1st Blues, 2nd Lindy, 3rd Balboa, 4th Shag)",
+      "coverCharge": "$8 non-members / $5 members ($20 / $15 on live band nights)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Plenty of street parking; Cherrywood Coffeehouse lot also available after 9:00 PM",
+      "website": "https://www.austinswingsyndicate.org/weekly-dancing",
+      "calendarUrl": "https://austindancesocials.com/swing",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "j0okQaY8pyc",
+          "title": "Austin Swing Syndicate: Where Dance Lives On",
+          "url": "https://www.youtube.com/watch?v=j0okQaY8pyc"
+        },
+        {
+          "videoId": "q3U4J00CHWY",
+          "title": "Austin Swing Syndicate Shag Workshop 2025",
+          "url": "https://www.youtube.com/watch?v=q3U4J00CHWY"
+        }
+      ],
+      "description": "Austin's flagship weekly swing social (now held at Cherrywood Center after moving from The Fed), drawing 200+ dancers every Thursday with beginner lessons, rotating style samplers, and monthly jazz jams."
+    },
+    {
+      "id": "austin-westie-academy-thursday",
+      "name": "Austin Westie Academy Thursday Social (Austin Uptown Dance)",
+      "organizer": "Austin Westie Academy",
+      "city": "Austin",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "8868 Research Blvd #706, Austin, TX 78758",
+      "lat": 30.368355,
+      "lng": -97.719957,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed West Coast Swing social music",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:45 PM – 8:45 PM",
+        "socialTime": "8:45 PM – 11:00 PM",
+        "scheduleSummary": "Every Thursday · Classes 7:45–8:45 PM · Social 8:45–11:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Level 0 Crash Course, Level 1 Foundations, and Level 2 Patterns & Concepts all run 7:45–8:45 PM",
+      "coverCharge": "$10",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.austinwestieacademy.com/",
+      "calendarUrl": "https://austindancesocials.com/swing",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Welcoming weekly West Coast Swing classes and social dance in North Austin at Austin Uptown Dance, with dedicated newcomer crash courses and leveled instruction."
+    },
+    {
+      "id": "rhythm-house-atx-wcs-social",
+      "name": "Rhythm House ATX — 2nd Friday West Coast Swing Social",
+      "organizer": "Rhythm House ATX",
+      "city": "Austin",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "4622 S Lamar Blvd, Suite D, Austin, TX 78745",
+      "lat": 30.23248,
+      "lng": -97.805365,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed West Coast Swing social; potluck and BYOB",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "8:30 PM – 9:10 PM",
+        "socialTime": "9:15 PM – 12:00 AM",
+        "scheduleSummary": "2nd Friday of each month · Workshop 8:30 PM · Social 9:15 PM–12:00 AM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "40-minute open-level WCS workshop at 8:30 PM with rotating monthly instructors",
+      "coverCharge": "$10 social only / $15 with workshop (free for Unlimited members)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free lot parking",
+      "website": "https://www.rhythmhouseatx.com/",
+      "calendarUrl": "https://austindancesocials.com/event/rhythm-house-wcs-social",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "South Lamar studio hosting a friendly 2nd Friday monthly West Coast Swing social with a rotating open-level workshop, BYOB, and community potluck."
+    },
+    {
+      "id": "donns-depot-live-swing",
+      "name": "Donn's Depot — Live Swing & Two-Step Nights",
+      "organizer": "Donn's Depot",
+      "city": "Austin",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "1600 W 5th St, Austin, TX 78703",
+      "lat": 30.273788,
+      "lng": -97.763324,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Small wood floor",
+      "styles": [
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live bands nightly from 9:00 PM (country, honky-tonk, swing); two dance floors",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Tue, Thu, Fri & Sat · Live band from 9:00 PM (Free Tue/Thu; cover Fri/Sat)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free Tue/Thu; ~$10 Fri/Sat",
+      "ageLimit": "21+",
+      "parkingNotes": "Small lot behind venue and street parking available",
+      "website": "https://austindancesocials.com/event/donns-depot-thursday",
+      "calendarUrl": "https://austindancesocials.com/swing",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "bf6P-y4-dEY",
+          "title": "Two-Stepping at Donn's Depot in Austin, Texas!",
+          "url": "https://www.youtube.com/watch?v=bf6P-y4-dEY"
+        }
+      ],
+      "description": "Iconic West Austin neighborhood piano bar and converted 1940s train car with two wood dance floors and nightly live bands for East Coast Swing and Two-Step."
+    },
+    {
+      "id": "continental-club-wednesday-western-swing",
+      "name": "The Continental Club — Wednesday Western Swing",
+      "organizer": "The Continental Club",
+      "city": "Austin",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "1315 S Congress Ave, Austin, TX 78704",
+      "lat": 30.250899,
+      "lng": -97.749114,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Blues"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live Western swing, roots, rockabilly, and blues bands (long-running Wednesday Hot Club of Cowtown & Sunday Heybale residencies)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0,
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "6:30 PM – 10:00 PM",
+        "scheduleSummary": "Wednesdays & Sundays · Live Western swing residencies (check calendar for set times)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Varies by show",
+      "ageLimit": "21+",
+      "parkingNotes": "South Congress street parking and nearby paid lots",
+      "website": "https://continentalclub.com/austin",
+      "calendarUrl": "https://continentalclub.com/austin",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "4khMo1ipE6U",
+          "title": "Live At Continental Club — The Hot Club Of Cowtown",
+          "url": "https://www.youtube.com/watch?v=4khMo1ipE6U"
+        }
+      ],
+      "description": "Legendary South Congress roots music club since 1955 featuring intimate live Western swing, rockabilly, and blues shows with an active front-of-stage dance floor."
+    },
+    {
+      "id": "sams-town-point-live-swing",
+      "name": "Sam's Town Point — Live Western Swing & Honky-Tonk",
+      "organizer": "Sam's Town Point",
+      "city": "Austin",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "2115 Allred Dr, Austin, TX 78748",
+      "lat": 30.172653,
+      "lng": -97.827379,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Blues"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live music 7 nights a week featuring Western swing, honky-tonk, blues, and rockabilly",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2,
+          5,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 12:00 AM",
+        "scheduleSummary": "Live music nightly (Tue Western swing & weekend bands · verify showtimes online)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Usually $10 cash",
+      "ageLimit": "21+",
+      "parkingNotes": "On-site gravel/surface lot",
+      "website": "https://www.samstownpointatx.com/",
+      "calendarUrl": "https://www.samstownpointatx.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "1fdClcB-S_Y",
+          "title": "Honky-Tonk Dancing & Lessons at Sam's Town Point",
+          "url": "https://www.youtube.com/watch?v=1fdClcB-S_Y"
+        }
+      ],
+      "description": "Beloved Far South Austin dive dance hall open since 1981, known for eclectic live Western swing, blues, and honky-tonk bookings and a loyal local dance crowd."
+    },
+    {
+      "id": "the-white-horse-austin",
+      "name": "The White Horse — Honky-Tonk & Swing Nights",
+      "organizer": "The White Horse",
+      "city": "Austin",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "500 Comal St, Austin, TX 78702",
+      "lat": 30.262225,
+      "lng": -97.727002,
+      "venueType": "bar",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live honky-tonk, Western swing, and roots bands nightly",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 1:00 AM",
+        "scheduleSummary": "Weekly live music & partner dance lessons (7:00 PM lessons on select nights; live bands nightly)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in partner dance lessons at 7:00 PM on select nights (donation/low cover)",
+      "coverCharge": "$5 – $10 (varies by night)",
+      "ageLimit": "21+",
+      "parkingNotes": "East Austin street parking",
+      "website": "https://www.thewhitehorseaustin.com/",
+      "calendarUrl": "https://www.thewhitehorseaustin.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "EG4X-U4hLAs",
+          "title": "Places to Dance in Austin, Texas (Two Step and Country Swing)",
+          "url": "https://www.youtube.com/watch?v=EG4X-U4hLAs"
+        }
+      ],
+      "description": "High-energy East Austin honky-tonk with nightly live bands, a busy dance floor, and regular evening partner dance lessons."
+    },
+    {
+      "id": "swingin-at-the-sons-dallas",
+      "name": "Swingin' at the Sons (Sons of Hermann Hall)",
+      "organizer": "Sons of Hermann Hall",
+      "city": "Dallas",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "3414 Elm St, Dallas, TX 75226",
+      "lat": 32.786132,
+      "lng": -96.776148,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Historic wood ballroom",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJed weekly by DJ Jerry, with live swing bands on select Wednesdays",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 11:30 PM",
+        "scheduleSummary": "Every Wednesday · Doors 7:00 PM · Beginner Lesson 8:00 PM · Social 9:00–11:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner swing lesson at 8:00 PM included with admission",
+      "coverCharge": "$10 regular nights / $18 live band nights",
+      "ageLimit": "All ages",
+      "parkingNotes": "Deep Ellum street and nearby paid parking lots",
+      "website": "https://www.sonsofhermannhall.com/",
+      "calendarUrl": "https://www.sonsofhermannhall.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "G16urb78Oko",
+          "title": "Swingin' at the Sons: A 20-year Dallas dance tradition lives on | NBCDFW",
+          "url": "https://www.youtube.com/watch?v=G16urb78Oko"
+        }
+      ],
+      "description": "Dallas's iconic 20+ year Wednesday swing tradition in the historic upstairs ballroom of Sons of Hermann Hall in Deep Ellum, complete with bar, kitchen, and regular live band nights."
+    },
+    {
+      "id": "dsds-saturday-swing-dallas",
+      "name": "Dallas Swing Dance Society (Sammons Center for the Arts)",
+      "organizer": "Dallas Swing Dance Society (DSDS)",
+      "city": "Dallas",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "3630 Harry Hines Blvd, Dallas, TX 75219",
+      "lat": 32.800145,
+      "lng": -96.816844,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Wood ballroom",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Charleston",
+        "Shag"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJed swing music with periodic live band nights (e.g. Joshua Ferrell's Ensemble)",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2,
+          3,
+          4
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 11:30 PM",
+        "scheduleSummary": "2nd, 3rd & 4th Saturdays · Workshops 6:00–8:00 PM · Intro 6-Count Lesson 8:00 PM · Social 9:00–11:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner 6-count basic lesson 8:00–9:00 PM free with dance admission; progressive workshops 6:00–8:00 PM ($9 non-members / $5 members)",
+      "coverCharge": "$14 non-members / $10 members",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free on-site parking lot at Sammons Center",
+      "website": "https://www.dsds.org/",
+      "calendarUrl": "https://www.dsds.org/dsdsCalendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "ShH6XE9hNDY",
+          "title": "The Waller Creek Vipers - Swingin' at the Sammons",
+          "url": "https://www.youtube.com/watch?v=ShH6XE9hNDY"
+        },
+        {
+          "videoId": "FUajm06MxbM",
+          "title": "Big D Lindy 2026 - Competition Warm Up",
+          "url": "https://www.youtube.com/watch?v=FUajm06MxbM"
+        }
+      ],
+      "description": "Nonprofit anchor of the Dallas Lindy Hop scene hosting 2nd, 3rd, and 4th Saturday dances at the historic Sammons Center for the Arts with progressive workshops and special live-band nights."
+    },
+    {
+      "id": "fwsds-friday-swing-fort-worth",
+      "name": "Fort Worth Swing Dance Syndicate (Arts 5th Avenue)",
+      "organizer": "Fort Worth Swing Dance Syndicate (FWSDS)",
+      "city": "Fort Worth",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "1628 5th Ave, Fort Worth, TX 76104",
+      "lat": 32.727493,
+      "lng": -97.339,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed swing social dancing; periodic community nights and special events",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Friday except 1st Friday · Beginner & Intermediate Lessons 8:00–9:00 PM · Social 9:00–11:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and intermediate swing lessons at 8:00 PM included in admission; no advance tickets needed",
+      "coverCharge": "$12 non-members / $10 members & students",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free parking lot across the street plus free street parking",
+      "website": "https://www.fwsds.net/",
+      "calendarUrl": "https://www.fwsds.net/general-9",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "uLsfuQJxlsU",
+          "title": "Trickeration Routine - Fort Worth Swing Dance Syndicate",
+          "url": "https://www.youtube.com/watch?v=uLsfuQJxlsU"
+        }
+      ],
+      "description": "Fort Worth's dedicated Lindy Hop and vintage swing nonprofit running Friday social dances at Arts 5th Avenue every Friday except 1st Fridays (when dancers head to Buddy's Big Band)."
+    },
+    {
+      "id": "southside-preservation-hall-first-friday",
+      "name": "Southside Preservation Hall — First Friday with Buddy's Big Band",
+      "organizer": "Southside Preservation Hall",
+      "city": "Fort Worth",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "1519 Lipscomb St, Fort Worth, TX 76104",
+      "lat": 32.727585,
+      "lng": -97.333238,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Historic wood floor",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live big band swing music performed by Buddy's Big Band",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "1st Friday of each month · Live Big Band Social 8:00–11:00 PM (shifts to 2nd Friday on holidays)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$15 at the door",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.southsidepreservation.com/",
+      "calendarUrl": "https://www.fwsds.net/general-9",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "ZjAtuUYMG-s",
+          "title": "Buddy's Big Band - A Foggy Day",
+          "url": "https://www.youtube.com/watch?v=ZjAtuUYMG-s"
+        },
+        {
+          "videoId": "QXeqD1ICP2I",
+          "title": "Buddy's Big Band - Summertime",
+          "url": "https://www.youtube.com/watch?v=QXeqD1ICP2I"
+        }
+      ],
+      "description": "Historic Fort Worth hall hosting a beloved monthly First Friday live big band dance with Buddy's Big Band, drawing swing dancers from across DFW."
+    },
+    {
+      "id": "jubilee-swing-dance-fort-worth",
+      "name": "Jubilee Swing Dance (DanceMakers of Texas)",
+      "organizer": "Jubilee Swing Dance",
+      "city": "Fort Worth",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "6125 SW Loop 820, Ste 140, Fort Worth, TX 76132",
+      "lat": 32.682675,
+      "lng": -97.417313,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed swing social music; check website calendar for holiday/2027 date updates",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "8:30 PM – 9:15 PM",
+        "socialTime": "9:15 PM – 11:00 PM",
+        "scheduleSummary": "Weekly Thursdays · Lesson 8:30 PM · Social until 11:00 PM (verify calendar — 1st 2027 dance listed Mon Jan 4)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in swing lesson included with admission",
+      "coverCharge": "$12 (includes lesson & dance)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free shopping center parking lot",
+      "website": "https://jubileeswingdance.com/",
+      "calendarUrl": "https://jubileeswingdance.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "rzMtFr_bo8U",
+          "title": "Swingin' the City | Jubilee Swing Dance",
+          "url": "https://www.youtube.com/watch?v=rzMtFr_bo8U"
+        }
+      ],
+      "description": "Community-focused Fort Worth swing dance held at DanceMakers of Texas featuring lessons and social dancing in Lindy Hop, East Coast Swing, Charleston, and Collegiate Shag."
+    },
+    {
+      "id": "the-rhythm-room-sunday-swing-dallas",
+      "name": "The Rhythm Room — Monthly Sunday Swing Social",
+      "organizer": "The Rhythm Room",
+      "city": "Dallas",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "2714 1/2 Greenville Ave, Dallas, TX 75206",
+      "lat": 32.82252,
+      "lng": -96.770082,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed swing social following Sunday workshops",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "6:00 PM – 6:30 PM",
+        "socialTime": "6:30 PM – 8:00 PM",
+        "scheduleSummary": "Monthly on Sundays · All-Level Workshop 5:00–6:00 PM · Beginner Lesson 6:00–6:30 PM · Social 6:00–8:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-level Lindy Hop workshop 5:00–6:00 PM and beginner swing lesson 6:00–6:30 PM",
+      "coverCharge": "$10",
+      "ageLimit": "All ages",
+      "parkingNotes": "Lower Greenville street and neighborhood parking (upstairs from EyeVenue, across from Terilli's)",
+      "website": "https://therhythmroomdancestudio.com/dance-events/",
+      "calendarUrl": "https://therhythmroomdancestudio.com/dance-events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "jzbJ51-FZmM",
+          "title": "Storytelling: Elaine Hewlett - Swing Dance Legends and the Sunset Shuffle",
+          "url": "https://www.youtube.com/watch?v=jzbJ51-FZmM"
+        }
+      ],
+      "description": "Longtime Lower Greenville swing and ballroom studio hosting monthly Sunday afternoon swing workshops and socials, plus annual festivals like Spring Fling."
+    },
+    {
+      "id": "denton-swing-first-saturday",
+      "name": "Denton Swing Dance Organization (Green Space Arts Collective)",
+      "organizer": "Denton Swing Dance Organization",
+      "city": "Denton",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "529 Malone St, Denton, TX 76201",
+      "lat": 33.219789,
+      "lng": -97.149996,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Wood dance floor (non-marking shoes required)",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed vintage swing jazz music",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "1st Saturday of each month · Beginner Lesson 7:00–8:00 PM · Social 8:00–10:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner East Coast Swing lesson 7:00–8:00 PM included with admission",
+      "coverCharge": "$7 cash only",
+      "ageLimit": "All ages (smoke & alcohol free)",
+      "parkingNotes": "Entrance is the red door on the left near the mailbox",
+      "website": "http://www.dentonswing.com/",
+      "calendarUrl": "http://www.dentonswing.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "All-ages, smoke- and alcohol-free 1st Saturday swing social near UNT and TWU in Denton, held at Green Space Arts Collective with a $7 cash-only beginner lesson and dance."
+    },
+    {
+      "id": "wcs-dallas-third-saturday-studio-22",
+      "name": "West Coast Swing Dallas — 3rd Saturday WCS Party (Studio 22)",
+      "organizer": "West Coast Swing Dallas",
+      "city": "Dallas",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "14902 Preston Rd, Suite 400, Dallas, TX 75254",
+      "lat": 32.951924,
+      "lng": -96.803441,
+      "venueType": "studio",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Ballroom hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed West Coast Swing party music",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "8:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 1:00 AM",
+        "scheduleSummary": "3rd Saturday of each month · Entry-Level Workshop 8:00–8:30 PM · Party 8:30 PM–1:00 AM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Entry-level West Coast Swing workshop 8:00–8:30 PM before the party",
+      "coverCharge": null,
+      "ageLimit": "All ages",
+      "parkingNotes": "Free shopping center parking lot at Studio 22",
+      "website": "https://www.westcoastswingdallas.com/events",
+      "calendarUrl": "https://www.westcoastswingdallas.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "BvsNx8CIY5g",
+          "title": "West Coast Swing @ Studio 22 with Wes Neese (Sep 2026)",
+          "url": "https://www.youtube.com/watch?v=BvsNx8CIY5g"
+        },
+        {
+          "videoId": "NeAHrEQMd-g",
+          "title": "West Coast Swing @ Studio 22 with Wes Neese (Jul 2026)",
+          "url": "https://www.youtube.com/watch?v=NeAHrEQMd-g"
+        }
+      ],
+      "description": "Late-night 3rd Saturday West Coast Swing party at North Dallas's Studio 22, running until 1:00 AM with an entry-level warm-up workshop."
+    },
+    {
+      "id": "wcs-dallas-sunday-social-studio-22",
+      "name": "West Coast Swing Dallas — Sunday Afternoon WCS Social (Studio 22)",
+      "organizer": "West Coast Swing Dallas",
+      "city": "Dallas",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "14902 Preston Rd, Suite 400, Dallas, TX 75254",
+      "lat": 32.951924,
+      "lng": -96.803441,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Ballroom hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed West Coast Swing afternoon social; BYOB",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          1,
+          4
+        ],
+        "lessonTime": "2:00 PM – 2:30 PM",
+        "socialTime": "2:30 PM – 6:00 PM",
+        "scheduleSummary": "1st & 4th Sundays · Entry-Level Workshop 2:00 PM · Social 2:30–6:00 PM (BYOB)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Opens with an entry-level WCS workshop at 2:00 PM",
+      "coverCharge": null,
+      "ageLimit": "All ages",
+      "parkingNotes": "Free shopping center parking lot at Studio 22",
+      "website": "https://www.westcoastswingdallas.com/events",
+      "calendarUrl": "https://www.westcoastswingdallas.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "zjRcLvFy5lg",
+          "title": "West Coast Swing Dallas at Studio 22",
+          "url": "https://www.youtube.com/watch?v=zjRcLvFy5lg"
+        }
+      ],
+      "description": "Relaxed Sunday afternoon BYOB West Coast Swing social at Studio 22 on the 1st and 4th Sundays of each month."
+    },
+    {
+      "id": "utd-stop-pretending-you-cant-dance",
+      "name": "Stop Pretending You Can't Dance — UT Dallas Social Dance Club",
+      "organizer": "Stop Pretending You Can't Dance (UT Dallas)",
+      "city": "Richardson",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "800 W Campbell Rd, Richardson, TX 75080",
+      "lat": 32.978327,
+      "lng": -96.74549,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": "Dozens of students",
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed West Coast Swing, Salsa, Bachata, and Country partner dance music",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2,
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "Evening (academic semesters)",
+        "scheduleSummary": "Tuesdays & Thursdays during UT Dallas academic semesters (verify room/times on club Instagram)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly collegiate partner dance lessons and social dancing; no partner required",
+      "coverCharge": "Free / student org",
+      "ageLimit": "College / campus community",
+      "parkingNotes": "UT Dallas campus visitor parking",
+      "website": "https://retrogradenews.com/2026/04/20/dancing-and-pretending-dont-tango-together-at-this-club/",
+      "calendarUrl": null,
+      "sourcePlatform": "instagram",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Active UT Dallas student partner-dance club meeting Tuesday and Thursday nights during fall and spring semesters for West Coast Swing, salsa, and social dancing."
+    },
+    {
+      "id": "hsds-sunday-swing-everton-hall",
+      "name": "Houston Swing Dance Society — Sunday Social (Everton Hall)",
+      "organizer": "Houston Swing Dance Society (HSDS)",
+      "city": "Houston",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "110 Milby St, Suite A1, Houston, TX 77003",
+      "lat": 29.749452,
+      "lng": -95.336149,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed swing and jazz social dancing every Sunday",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Every Sunday · Progressive Classes 5:00–7:00 PM · Drop-in Intro 7:00–7:30 PM · Social 7:30–9:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "30-minute Intro to Swing drop-in class 7:00–7:30 PM included with $15 social admission; Level 1 & 2 series 5:00–7:00 PM",
+      "coverCharge": "$15 social + drop-in class ($80/mo progressive series or $100/mo unlimited)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Enter on Everton Street at Everton Hall (East End)",
+      "website": "https://www.hsds.org/",
+      "calendarUrl": "https://hsds.punchpass.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "Wxjim_uvIbg",
+          "title": "Lindyfest 2026: Invitational Draw COMPLETE CONTEST (HSDS)",
+          "url": "https://www.youtube.com/watch?v=Wxjim_uvIbg"
+        },
+        {
+          "videoId": "LCN2svUQIpw",
+          "title": "Lindyfest 2026: Slow Dance Competition (HSDS)",
+          "url": "https://www.youtube.com/watch?v=LCN2svUQIpw"
+        }
+      ],
+      "description": "Houston's core Lindy Hop organization (also hosts of Lindyfest), running weekly Sunday classes and social dances at their dedicated East End space, Everton Hall."
+    },
+    {
+      "id": "hsds-monthly-saturday-everton-hall",
+      "name": "Houston Swing Dance Society — Monthly Saturday Dance (Everton Hall)",
+      "organizer": "Houston Swing Dance Society (HSDS)",
+      "city": "Houston",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "110 Milby St, Suite A1, Houston, TX 77003",
+      "lat": 29.749452,
+      "lng": -95.336149,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Blues"
+      ],
+      "musicType": "both",
+      "musicNotes": "Monthly Saturday swing dance with DJs or occasional live music; check Punchpass calendar for exact date",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 10:30 PM",
+        "scheduleSummary": "Monthly on Saturdays (typically 1st Saturday; check hsds.punchpass.com) · 7:00–10:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in lesson or themed event depending on the month; check Punchpass calendar",
+      "coverCharge": "$15 (included in $100/mo unlimited pass)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Enter on Everton Street at Everton Hall",
+      "website": "https://www.hsds.org/faq",
+      "calendarUrl": "https://hsds.punchpass.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "T0YwyHmLG4c",
+          "title": "Lindyfest - Jerry & Robin (HSDS Houston)",
+          "url": "https://www.youtube.com/watch?v=T0YwyHmLG4c"
+        }
+      ],
+      "description": "HSDS's monthly Saturday evening swing social at Everton Hall, complementing their weekly Sunday socials and Thursday classes."
+    },
+    {
+      "id": "swing-haven-wcs-everton-hall",
+      "name": "Swing Haven West Coast Swing Social (Everton Hall)",
+      "organizer": "Swing Haven",
+      "city": "Houston",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "110 Milby St, Suite A1, Houston, TX 77003",
+      "lat": 29.749452,
+      "lng": -95.336149,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed West Coast Swing social music spinning until midnight",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          0,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 12:00 AM",
+        "scheduleSummary": "Select Saturday/Sunday evenings (monthly) · ~7:00 PM–12:00 AM (verify dates on calendar)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$15",
+      "ageLimit": "All ages",
+      "parkingNotes": "Enter on Everton Street at Everton Hall",
+      "website": "https://thedanceatlas.com/events/swing-haven-wcs-social/124549",
+      "calendarUrl": "https://hsds.punchpass.com/",
+      "sourcePlatform": "eventbrite",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Late-night Houston West Coast Swing social held at Everton Hall with rotating guest DJs and a welcoming mix of partner dancers."
+    },
+    {
+      "id": "damico-dance-monday-wcs-houston",
+      "name": "D'Amico Dance — Monday West Coast Swing (Soundbox Studio)",
+      "organizer": "D'Amico Dance",
+      "city": "Houston",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "3300 Chimney Rock Rd #500, Houston, TX 77056",
+      "lat": 29.730157,
+      "lng": -95.476475,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed West Coast Swing music during guided practice/social sessions",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1,
+          4
+        ],
+        "lessonTime": "6:30 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:30 PM",
+        "scheduleSummary": "Mondays & Thursdays · Free WCS Crash Course 6:30 PM (Mon) · Classes & Practice 7:00–9:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free 30-minute WCS Crash Course Mondays 6:30–7:00 PM, followed by Beginner WCS 7:00–8:00 PM and Beginner Practice 8:00–8:30 PM",
+      "coverCharge": "Free crash course; paid drop-in classes",
+      "ageLimit": "All ages",
+      "parkingNotes": "Galleria-area studio lot parking",
+      "website": "https://www.meetup.com/d-amico-dance-west-coast-swing-two-step-houston-tx/",
+      "calendarUrl": "https://www.meetup.com/d-amico-dance-west-coast-swing-two-step-houston-tx/",
+      "sourcePlatform": "meetup",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "ZNHzJx5FHsc",
+          "title": "D'Amico Dance — West Coast Swing Class Recap",
+          "url": "https://www.youtube.com/watch?v=ZNHzJx5FHsc"
+        }
+      ],
+      "description": "Galleria-area Houston West Coast Swing and Two-Step hub at Soundbox Studio offering a free Monday crash course, leveled classes, and coached social practice."
+    },
+    {
+      "id": "sasds-swing-break-tuesday",
+      "name": "San Antonio Swing Dance Society — Tuesday Swing Break (Bright Coffee)",
+      "organizer": "San Antonio Swing Dance Society (SASDS)",
+      "city": "San Antonio",
+      "metro": "San Antonio",
+      "state": "TX",
+      "address": "1705 Blanco Rd, San Antonio, TX 78212",
+      "lat": 29.461638,
+      "lng": -98.507947,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa",
+        "Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed swing and jazz music",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 10:30 PM",
+        "scheduleSummary": "Every Tuesday · Classes 7:00–9:00 PM · Swing Break Social 9:00–10:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in beginner and progressive swing classes 7:00–9:00 PM ($15 non-members / $12 members); social free if taking a class",
+      "coverCharge": "$10 general / $8 members (free with Tuesday class)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Additional parking across the street, behind Julia's, and on surrounding residential streets",
+      "website": "https://www.sasds.org/",
+      "calendarUrl": "https://www.sasds.org/classes",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "San Antonio's weekly Tuesday swing dance night hosted by SASDS at Bright Coffee in Blanco Center, pairing two hours of Lindy Hop/vintage swing classes with a DJed social."
+    },
+    {
+      "id": "sasds-swing-shift-second-saturday",
+      "name": "San Antonio Swing Dance Society — 2nd Saturday Swing Shift (Bright Coffee)",
+      "organizer": "San Antonio Swing Dance Society (SASDS)",
+      "city": "San Antonio",
+      "metro": "San Antonio",
+      "state": "TX",
+      "address": "1705 Blanco Rd, San Antonio, TX 78212",
+      "lat": 29.461638,
+      "lng": -98.507947,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed swing and jazz social dance",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:15 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "2nd Saturday of each month · Intro Class 7:15 PM · Social 8:00–10:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Intro to Swing Dance class at 7:15 PM included in admission",
+      "coverCharge": "$10 general / $8 members",
+      "ageLimit": "All ages",
+      "parkingNotes": "Parking available across the street, behind Julia's, and on surrounding residential streets",
+      "website": "https://www.sasds.org/",
+      "calendarUrl": "https://www.sasds.org/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "SASDS's monthly 2nd Saturday swing social in San Antonio with an included beginner intro lesson and two and a half hours of classic swing and jazz."
+    },
+    {
+      "id": "san-antonio-social-tuesday-wcs",
+      "name": "San Antonio Social — Tuesday West Coast Swing (Sway Dance Club)",
+      "organizer": "San Antonio Social",
+      "city": "San Antonio",
+      "metro": "San Antonio",
+      "state": "TX",
+      "address": "8123 Broadway St, San Antonio, TX 78209",
+      "lat": 29.510749,
+      "lng": -98.466255,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed West Coast Swing social music; monthly Swing Antonio pro workshops also hosted here",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:45 PM – 7:45 PM",
+        "socialTime": "7:45 PM – 9:45 PM",
+        "scheduleSummary": "Every Tuesday · Classes & Crash Course 6:45 PM · WCS Social until 9:45 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Leveled West Coast Swing classes and beginner crash course before social dancing",
+      "coverCharge": "$12",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://swaydancesatx.com/",
+      "calendarUrl": "https://ma.to/venue/sanantonio_social",
+      "sourcePlatform": "instagram",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "San Antonio's active weekly Tuesday West Coast Swing night at Sway Dance Club on Broadway, plus monthly Swing Antonio weekend workshops."
+    },
+    {
+      "id": "utsa-swing-dance-society-thursday",
+      "name": "UTSA Swing Dance Society — Weekly Campus Swing Night",
+      "organizer": "UTSA Swing Dance Society",
+      "city": "San Antonio",
+      "metro": "San Antonio",
+      "state": "TX",
+      "address": "1 UTSA Circle, San Antonio, TX 78249",
+      "lat": 29.582841,
+      "lng": -98.61961,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Studio wood floor",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed swing music during weekly campus lessons and open practice",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:45 PM – 8:45 PM",
+        "socialTime": "8:45 PM – 9:45 PM",
+        "scheduleSummary": "Every Thursday during UTSA academic semesters · 7:45–9:45 PM (Blue Studio at UTSA Rec)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Weekly beginner & intermediate swing lessons in the Blue Studio at UTSA Campus Recreation Center",
+      "coverCharge": "Free / student org",
+      "ageLimit": "College / campus community",
+      "parkingNotes": "UTSA campus parking garages/visitor lots near Recreation Wellness Center",
+      "website": "https://utsaswingdance.wixsite.com/website",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Active University of Texas at San Antonio student club hosting weekly Thursday swing lessons and social practice in the UTSA Rec Blue Studio during fall and spring semesters."
+    },
+    {
+      "id": "swing-junction-new-braunfels",
+      "name": "Swing Junction — Weekly Swing & WCS (The Attic Dance Hall)",
+      "organizer": "Swing Junction",
+      "city": "New Braunfels",
+      "metro": "San Antonio",
+      "state": "TX",
+      "address": "134 Rusch Ln, New Braunfels, TX 78132",
+      "lat": 29.657382,
+      "lng": -98.185372,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed practice and social nights; easy I-35 access from San Antonio and San Marcos",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1,
+          2,
+          4
+        ],
+        "lessonTime": "6:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 9:30 PM",
+        "scheduleSummary": "Mon WCS · Tue Swing & Lindy Hop · Thu Swing & Salsa · Classes 6:30–8:30 PM + Practice/Social"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Walk-in friendly Level 1 & Level 2 classes in WCS (Mon) and Swing/Lindy Hop (Tue), plus Thursday Swing & Salsa socials",
+      "coverCharge": null,
+      "ageLimit": "All ages",
+      "parkingNotes": "Free on-site lot off I-35 Solms Exit",
+      "website": "https://www.swingjunction.org/",
+      "calendarUrl": "https://www.swingjunction.org/classes",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "9RqwMKz8iRo",
+          "title": "Swing Out Class at 'Swing Junction' New Braunfels TX",
+          "url": "https://www.youtube.com/watch?v=9RqwMKz8iRo"
+        },
+        {
+          "videoId": "t64FYXghpgM",
+          "title": "'LET'S SWING DANCE BABY' in New Braunfels (Swing Junction)",
+          "url": "https://www.youtube.com/watch?v=t64FYXghpgM"
+        }
+      ],
+      "description": "Popular I-35 corridor swing dance community serving New Braunfels, San Marcos, and North San Antonio from The Attic Dance Hall with weekly West Coast Swing and Lindy Hop nights."
+    },
+    {
+      "id": "aggiewesties-college-station",
+      "name": "AggieWesties — Wednesday West Coast Swing (Brazos Ballroom Dance)",
+      "organizer": "AggieWesties (Texas A&M University)",
+      "city": "College Station",
+      "metro": "College Station",
+      "state": "TX",
+      "address": "501 Graham Rd, College Station, TX 77845",
+      "lat": 30.567687,
+      "lng": -96.2978,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Ballroom wood floor",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed modern pop, R&B, and blues West Coast Swing social music",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "9:00 PM – 10:00 PM",
+        "socialTime": "10:00 PM – 11:30 PM",
+        "scheduleSummary": "Every Wednesday during TAMU Fall/Spring semesters · Lessons 9:00 PM · Social dancing follows"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "First 6 weeks of Level 1 Beginner WCS lessons are free for new dancers; open to TAMU, Blinn, and adult community",
+      "coverCharge": "Free first 6 weeks for beginners (low student/community rate thereafter)",
+      "ageLimit": "All ages (college & community)",
+      "parkingNotes": "Studio parking lot fills up quickly; overflow parking across the street (carpooling encouraged)",
+      "website": "https://www.aggiewesties.org/",
+      "calendarUrl": "https://www.aggiewesties.org/lessons-fall2026",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [
+        {
+          "videoId": "INQrRC6Jh14",
+          "title": "AggieWesties Social — KP and Bryn Demo",
+          "url": "https://www.youtube.com/watch?v=INQrRC6Jh14"
+        },
+        {
+          "videoId": "zainuwitMN4",
+          "title": "AggieWesties Social — Ben Morris & Victoria Henk Demo",
+          "url": "https://www.youtube.com/watch?v=zainuwitMN4"
+        }
+      ],
+      "description": "Texas A&M's thriving West Coast Swing student organization (founded 2014), welcoming both students and Bryan/College Station locals every Wednesday at Brazos Ballroom Dance."
+    },
+    {
+      "id": "texas-tech-country-swing-lubbock",
+      "name": "Texas Tech Country Swing — Weekly Campus Lessons & Dancing",
+      "organizer": "Texas Tech Country Swing",
+      "city": "Lubbock",
+      "metro": "Lubbock",
+      "state": "TX",
+      "address": "3219 Main St, Lubbock, TX 79409",
+      "lat": 33.585341,
+      "lng": -101.881345,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed country swing and partner dance music",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2,
+          4
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 8:30 PM",
+        "scheduleSummary": "Tuesdays & Thursdays during TTU academic semesters · Beginners 6:30 PM · Advanced 7:30 PM (TTU Rec Room 114)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner country swing 6:30–7:30 PM, Advanced 7:30–8:30 PM in TTU Student Rec Center Room 114",
+      "coverCharge": "Free / student org",
+      "ageLimit": "College / campus community",
+      "parkingNotes": "Texas Tech Rec Center campus parking",
+      "website": "https://www.instagram.com/ttucountryswing/",
+      "calendarUrl": null,
+      "sourcePlatform": "instagram",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Active Texas Tech University student club meeting every Tuesday and Thursday at the TTU Rec Center (Room 114) during fall and spring semesters for beginner and advanced country swing."
+    },
+    {
+      "id": "shundo-ballroom-sunday-swingin-social-el-paso",
+      "name": "Paso Del Norte Big Band — Sunday Swingin' Social (Shundo Ballroom)",
+      "organizer": "Paso Del Norte Big Band / Shundo Ballroom Dance Studio",
+      "city": "El Paso",
+      "metro": "El Paso",
+      "state": "TX",
+      "address": "120 Paragon Ln, Ste 201, El Paso, TX 79912",
+      "lat": 31.816472,
+      "lng": -106.513522,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Ballroom hardwood",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live big band swing music performed by the Paso Del Norte Big Band",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "2:00 PM – 5:00 PM",
+        "scheduleSummary": "Select Sunday afternoons · Live Big Band Social 2:00–5:00 PM MST (doors ~1:00 PM)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Ticketed via Eventbrite / at door",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free West El Paso studio parking lot",
+      "website": "https://www.eventbrite.com/e/sunday-swingin-social-feb15-tickets-1979523591349",
+      "calendarUrl": null,
+      "sourcePlatform": "eventbrite",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "West El Paso's premier live big band afternoon swing social featuring the Paso Del Norte Big Band on the spacious ballroom floor at Shundo Ballroom Dance Studio."
+    },
+    {
+      "id": "gruene-hall-new-braunfels",
+      "name": "Gruene Hall — Texas' Oldest Dance Hall",
+      "organizer": "Gruene Hall",
+      "city": "New Braunfels",
+      "metro": "San Antonio",
+      "state": "TX",
+      "address": "1281 Gruene Rd, New Braunfels, TX 78130",
+      "lat": 29.738309,
+      "lng": -98.104495,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Historic wood dance floor",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live Texas country, Americana, and roots music every day; afternoon free shows and ticketed evening shows",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": null,
+        "scheduleSummary": "Live music every day · Free afternoon/early-evening shows most days · Ticketed evening shows on weekends"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Varies by show; many daytime and weeknight shows are free",
+      "ageLimit": "All ages (unless noted for ticketed shows)",
+      "parkingNotes": "Free parking across the street from the hall",
+      "website": "https://gruenehall.com/",
+      "calendarUrl": "https://gruenehall.com/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Built in 1878, Gruene Hall is Texas' oldest continually operating dance hall, a 6,000 sq ft open-air hall in the Gruene Historic District with live music daily and a huge outdoor garden."
+    },
+    {
+      "id": "broken-spoke-austin",
+      "name": "Broken Spoke — Honky-Tonk & Dance Hall",
+      "organizer": "Broken Spoke",
+      "city": "Austin",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "3201 S Lamar Blvd, Austin, TX 78704",
+      "lat": 30.240878,
+      "lng": -97.78523,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Historic wood dance floor",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live Texas country and Western swing bands in the dancehall Tuesday–Saturday; early restaurant sets 6–8 PM",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM",
+        "scheduleSummary": "Tue–Sat · Dancehall doors 7:15 PM · Two-step lessons 8–9 PM Wed–Sat · Bands from 8 PM (Tue) / 9 PM (Wed–Sat)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Terri White's Texas two-step lessons Wed–Sat 8–9 PM ($10 + cover); arrive by 7:30 PM to sign up. Includes some Western swing and Cotton-Eyed Joe.",
+      "coverCharge": "Dancehall $10–$15 cash (higher for big weekend shows); lessons $10 + cover",
+      "ageLimit": "18+",
+      "parkingNotes": "Small on-site gravel lot plus reserved lot next door and S Lamar street parking; arrive early on weekends",
+      "website": "https://www.brokenspokeaustintx.net/",
+      "calendarUrl": "https://www.brokenspokeaustintx.net/events-calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Opened in 1964 by James and Annetta White and billed as the 'Last of the True Texas Dancehalls,' the Broken Spoke is Austin's legendary honky-tonk with nightly live bands and classic two-step lessons."
+    },
+    {
+      "id": "sagebrush-austin",
+      "name": "Sagebrush — South Congress Honky-Tonk",
+      "organizer": "Sagebrush",
+      "city": "Austin",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "5500 S Congress Ave, Austin, TX 78745",
+      "lat": 30.206184,
+      "lng": -97.774752,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Historic oak dance floor",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live country and honky-tonk bands most nights from about 7 PM",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "lessonTime": "6:00 PM",
+        "socialTime": "7:00 PM",
+        "scheduleSummary": "Open daily (Mon from 6 PM, other days from 3 PM) · Double or Nothing two-step lessons Tue (Beginner + Intermediate, 6 PM) & Sun (Advanced + Intermediate, 5–6 PM), some Fri/Sat · Live music after"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Double or Nothing Two-Step beginner lesson Tuesdays at 6 PM followed by live music; no partner needed",
+      "coverCharge": "$10 cash on lesson nights; other shows vary",
+      "ageLimit": "21+",
+      "parkingNotes": "On-site and nearby South Congress parking",
+      "website": "https://sagebrushaustin.com/",
+      "calendarUrl": "https://sagebrushaustin.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Spacious South Congress honky-tonk on a site that has been a dance hall since 1955, known for one of Austin's best dance floors and weekly Double or Nothing two-step lessons."
+    },
+    {
+      "id": "mercer-dancehall-driftwood",
+      "name": "Mercer Dancehall",
+      "organizer": "Mercer Dancehall",
+      "city": "Driftwood",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "23490 Ranch Road 12, Driftwood, TX 78619",
+      "lat": 30.13915,
+      "lng": -98.087495,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Wood dance floor",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live Texas country and dance bands",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          6,
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 11:30 PM",
+        "scheduleSummary": "Saturdays 7 PM–midnight (live music 8–11:30 PM) · Sundays 2–7 PM (live music 3–6 PM)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Ticketed entry, varies by show (e.g. $15); table reservations $50 (4-top) / $100 (8-top)",
+      "ageLimit": "18+",
+      "parkingNotes": "On-site parking at the hall; cabins on the same property",
+      "website": "https://www.mercerdancehall.com/",
+      "calendarUrl": "https://www.mercerdancehall.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Historic Hill Country dance hall on RR 12 about 3.5 miles from Dripping Springs, reopened with weekend live-band dances on a floor dancers rank among the best in Central Texas."
+    },
+    {
+      "id": "coupland-dancehall",
+      "name": "Coupland Dancehall (Old Coupland Inn & Dancehall)",
+      "organizer": "Coupland Dancehall / Lightstream Presents",
+      "city": "Coupland",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "101 Hoxie St, Coupland, TX 78615",
+      "lat": 30.459362,
+      "lng": -97.390248,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Original wide-plank wood floor",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Ticketed live country, honky-tonk, and Americana shows",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          4,
+          5,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": null,
+        "scheduleSummary": "Ticketed shows, mostly Thursday–Saturday · Check couplanddancehall.com for dates"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Ticketed via Etix; prices vary by act",
+      "ageLimit": "Varies by show",
+      "parkingNotes": "Small-town street parking in Coupland",
+      "website": "https://www.couplanddancehall.com/",
+      "calendarUrl": "https://www.couplanddancehall.com/shows",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "1890s dance hall in the tiny town of Coupland, about 45 minutes northeast of Austin; reopened under Lightstream Presents in November 2025 with ticketed live-music dance nights."
+    },
+    {
+      "id": "floores-country-store-helotes",
+      "name": "John T. Floore's Country Store — Sunday Dine and Dance",
+      "organizer": "John T. Floore's Country Store",
+      "city": "Helotes",
+      "metro": "San Antonio",
+      "state": "TX",
+      "address": "14492 Old Bandera Rd, Helotes, TX 78023",
+      "lat": 29.577936,
+      "lng": -98.690516,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live country/Western swing bands; free Sunday 'Dine and Dance' afternoons plus ticketed Fri/Sat concerts",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "3:00 PM",
+        "socialTime": "4:00 PM – 8:00 PM",
+        "scheduleSummary": "Sunday Dine and Dance (free, all ages), typically 1st & 3rd Sundays and most Sundays in winter · Doors 3 PM with free dance lessons · Dancing from 4 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free dance lessons at 3 PM before the Sunday Dine and Dance",
+      "coverCharge": "Free for Sunday Dine and Dance; concerts ticketed",
+      "ageLimit": "All ages (Sunday Dine and Dance)",
+      "parkingNotes": "On-site parking in Old Town Helotes",
+      "website": "https://liveatfloores.com/",
+      "calendarUrl": "https://liveatfloores.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Iconic Helotes honky-tonk open for over 80 years where Willie Nelson, Bob Wills, and Ernest Tubb played; hosts free all-ages Sunday 'Dine and Dance' afternoons with lessons, plus weekend concerts."
+    },
+    {
+      "id": "anhalt-hall-spring-branch",
+      "name": "Anhalt Hall (Anhalt Halle)",
+      "organizer": "Germania Farmer Verein",
+      "city": "Spring Branch",
+      "metro": "San Antonio",
+      "state": "TX",
+      "address": "2390 Anhalt Rd, Spring Branch, TX 78070",
+      "lat": 29.813894,
+      "lng": -98.47897,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Texas country and Western swing bands (e.g. Jody Nix, Bob Wills' Texas Playboys, Billy Mata)",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6,
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 11:00 PM",
+        "scheduleSummary": "Select Saturday-night dances 7–11 PM · Annual Maifest (3rd Sunday in May) and Oktoberfest (3rd Sunday in October) · Anhalt Western Roundup in April"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Ticketed; varies by event",
+      "ageLimit": null,
+      "parkingNotes": "Rural grounds parking; cross the cattle guard at the gate",
+      "website": "https://anhalthalle.com/",
+      "calendarUrl": "https://anhalthalle.com/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Historic German dance hall run by the Germania Farmer Verein (founded 1875) in the Hill Country between Boerne and New Braunfels, hosting Saturday-night Western swing and country dances and twice-yearly festivals."
+    },
+    {
+      "id": "twin-sisters-dance-hall-blanco",
+      "name": "Twin Sisters Dance Hall",
+      "organizer": "Twin Sisters Dance Hall (non-profit)",
+      "city": "Blanco",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "6720 Hwy 281 S, Blanco, TX 78606",
+      "lat": 30.004259,
+      "lng": -98.404235,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live country and dance bands",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 12:00 AM",
+        "scheduleSummary": "Public dance on the first Saturday of each month, 8 PM–midnight, plus special events (e.g. New Year's Eve)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Adults $15 / kids 11 & under $5",
+      "ageLimit": "All ages",
+      "parkingNotes": "On-site rural parking",
+      "website": "https://www.twinsistersdancehall.com/",
+      "calendarUrl": "https://www.twinsistersdancehall.com/calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Historic 1879 Hill Country dance hall 7 miles south of Blanco, now a non-profit that continues its tradition of a public dance on the first Saturday of each month."
+    },
+    {
+      "id": "luckenbach-dance-hall",
+      "name": "Luckenbach Dance Hall",
+      "organizer": "Luckenbach Texas",
+      "city": "Luckenbach",
+      "metro": "Fredericksburg",
+      "state": "TX",
+      "address": "412 Luckenbach Town Loop, Fredericksburg, TX 78624",
+      "lat": 30.17922,
+      "lng": -98.756433,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live country, Texas dance-hall, and Western swing bands; daily afternoon acoustic pickers circles",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5,
+          6,
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": null,
+        "scheduleSummary": "Dancehall shows with open dance floor most Fridays (~7 PM) and Saturday evenings (~6 PM), Saturday/Sunday afternoons, plus daily pickers circles"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free to enter town; dance hall shows typically $10–$25 (some ticketed higher)",
+      "ageLimit": "All ages outdoors; 21+ bar",
+      "parkingNotes": "On-site parking in Luckenbach",
+      "website": "https://www.luckenbachtexas.com/",
+      "calendarUrl": "https://www.luckenbachtexas.com/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "The famous Hill Country hamlet made legendary by Willie and Waylon, whose 1800s-era dance hall hosts open-dance-floor shows most weekends."
+    },
+    {
+      "id": "billy-bobs-texas-fort-worth",
+      "name": "Billy Bob's Texas",
+      "organizer": "Billy Bob's Texas",
+      "city": "Fort Worth",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "2520 Rodeo Plaza, Fort Worth, TX 76164",
+      "lat": 32.790876,
+      "lng": -97.347768,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "House bands on the Honky Tonk Stage Wed–Sat from 8 PM, plus main-stage concerts and line dancing",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0,
+          2,
+          3,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": null,
+        "scheduleSummary": "Open Tue–Sun · Sunday couples' country two-step/three-step classes (2, 3, 4 PM) · Free line dance lessons Tue & Wed 7 PM and Sat noon"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Sunday couples' classes with Bill & Bonnie: beginner CW 3-step/2-step at 2 PM and 3 PM, intermediate at 4 PM ($10/couple/class, 8-week series); free line dance lessons",
+      "coverCharge": "Typically $6 Sun–Wed; Thu $6 before/$8 after 6 PM; Fri–Sat vary (concert pricing)",
+      "ageLimit": "All ages (under 18 must be with parent/guardian)",
+      "parkingNotes": "Large paid lots across Stockyards Blvd; valet Fri–Sat",
+      "website": "https://www.billybobstexas.com/",
+      "calendarUrl": "https://www.billybobstexas.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "'The World's Largest Honky-Tonk' in the Fort Worth Stockyards, open since 1981, with live country music, a big dance floor, dance lessons, and live bull riding."
+    },
+    {
+      "id": "whiskey-river-north-houston",
+      "name": "Whiskey River North — Houston Country Dancehall",
+      "organizer": "Whiskey River North",
+      "city": "Houston",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "7637 FM 1960 W, Houston, TX 77070",
+      "lat": 29.962034,
+      "lng": -95.544574,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Two rooms of DJs (main room and patio), line dancing and country partner dancing",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4,
+          5,
+          6,
+          0
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": null,
+        "scheduleSummary": "Open Thu–Sun · Free country (partner) dance lessons Fri 7–8 PM · Free dance lessons Sun 8–9 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free country dance (not line) lessons Fridays 7–8 PM; free dance lessons Sundays 8–9 PM",
+      "coverCharge": "Guest list free entry until 10 PM (sign-up required); varies otherwise",
+      "ageLimit": "21+",
+      "parkingNotes": "Large lot off FM 1960 W near Hwy 249",
+      "website": "https://www.wrnorth.com/",
+      "calendarUrl": "https://www.wrnorth.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Large northwest Houston country dancehall open Thursday through Sunday with DJ country and line dancing and free dance lessons on Fridays and Sundays."
+    },
+    {
+      "id": "mavericks-dance-hall-buda",
+      "name": "Mavericks Dance Hall Buda",
+      "organizer": "Mavericks Dance Hall",
+      "city": "Buda",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "275 Old San Antonio Rd, Buda, TX 78610",
+      "lat": 30.084251,
+      "lng": -97.826012,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Large wood dance floor",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Country dance DJs most nights; live music on special occasions",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 2:00 AM",
+        "scheduleSummary": "Wed–Sat 7 PM–2 AM"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Cover at the door; varies by night",
+      "ageLimit": "21+",
+      "parkingNotes": "On-site parking lot",
+      "website": "https://buda.mavericksdancehall.com/",
+      "calendarUrl": "https://buda.mavericksdancehall.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Purpose-built 21+ country dance hall in Buda, about 15 miles south of downtown Austin, with a large wooden floor built for two-stepping and line dancing."
+    },
+    {
+      "id": "central-market-north-lamar-austin",
+      "name": "Central Market North Lamar — Free Live Music on the Patio",
+      "organizer": "Central Market",
+      "city": "Austin",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "4001 N Lamar Blvd, Austin, TX 78756",
+      "lat": 30.307313,
+      "lng": -97.739742,
+      "venueType": "other",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Outdoor patio (concrete)",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Free live bands on the cafe patio stage, mostly Thursday–Sunday; genres rotate (jazz, blues, Western swing, Americana, Latin, country), so swing-friendly nights are occasional",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4,
+          5,
+          6,
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "Evenings ~6:00 PM – 8:30 PM; Sunday sets often afternoons ~2:00/2:30 PM",
+        "scheduleSummary": "Free live music most Thu–Sun · Evenings usually ~6:00–8:30 PM (some listings say 5:30–8:00 PM) · Sunday sets often 2:00/2:30–5:00 PM · Check the monthly music calendar for swing/jazz nights"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free store parking lot at Central Market",
+      "website": "https://www.centralmarket.com/locations/austin-north-lamar",
+      "calendarUrl": "https://www.centralmarket.com/events/austin-north-lamar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Central Market's original Austin store (opened 1994) hosts free live music on the outdoor cafe patio stage behind the store, next to the playscape. There's an outdoor patio area where people dance when the band plays swing, jazz, or blues; bands and genres change nightly, so check the monthly music calendar for swing, jazz, and big-band nights."
+    },
+    {
+      "id": "central-market-westgate-austin",
+      "name": "Central Market Westgate (South Lamar) — Free Live Music",
+      "organizer": "Central Market",
+      "city": "Austin",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "4477 S Lamar Blvd, Austin, TX 78745",
+      "lat": 30.231285,
+      "lng": -97.797543,
+      "venueType": "other",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Free live bands about four days a week; eclectic lineup including Western swing (e.g. Hot Texas Swing Band), jazz (e.g. Mirage Jazz, which plays swing jazz when dancers show up), blues, bluegrass, and Latin",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4,
+          5,
+          6,
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "Thu–Sat evenings ~6:30 PM – 9:00 PM; Sunday sets often midday ~12:00 PM – 2:30 PM",
+        "scheduleSummary": "Free live music about four days a week, mostly Thu–Sun · Thu–Sat evenings ~6:30–9:00 PM · Sunday sets often 12:00–2:30 PM · Check the monthly music calendar for swing/jazz nights"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free parking in the Westgate shopping center lot",
+      "website": "https://www.centralmarket.com/locations/austin-westgate",
+      "calendarUrl": "https://www.centralmarket.com/events/austin-westgate",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Central Market's South Austin store at Westgate (opened 1999) has free live music about four days a week, with an eclectic calendar that includes Western swing and jazz. There's space by the music area where people dance when a swing or jazz band plays; check the monthly music calendar for swing, jazz, and big-band nights."
+    },
+    {
+      "id": "radio-coffee-beer-south-austin",
+      "name": "Radio Coffee & Beer (South) — Sunday Swing with Golden Hour Quartet",
+      "organizer": "Radio Coffee & Beer (South)",
+      "city": "Austin",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "4204 Menchaca Rd, Austin, TX 78704",
+      "lat": 30.23153,
+      "lng": -97.787775,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Wood dance floor (outdoor patio)",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Golden Hour Quartet, a 1930s–40s-style swing/hot jazz band, plays live every Sunday 8:00–10:00 PM. Other patio music includes Bluegrass Night with The Bluegrass Outfit on Mondays 7:00–9:00 PM (free) and rotating bands.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Sunday · Golden Hour Quartet live swing · 8:00 PM – 10:00 PM · Free (tips for the band appreciated)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://radiocoffeeandbeer.com",
+      "calendarUrl": "https://www.prekindle.com/events/radioeast",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Free weekly Sunday swing residency featuring Golden Hour Quartet (8–10 PM) on the South Austin outdoor patio at 4204 Menchaca Rd, with food trucks and craft beer/coffee. The Austin Social Swing Dancing to Live Music meetup lists these as \"Golden Hour Sundays,\" with the cozy wood dance floor open for dancing."
+    }
+  ]
+}
