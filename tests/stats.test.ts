@@ -190,7 +190,7 @@ describe("metro and state grouping", () => {
   });
 
   it("classifies state coverage as statewide (CA, TX) vs major_metro", () => {
-    expect([...STATEWIDE_STATES].sort()).toEqual(["AZ", "CA", "CO", "FL", "IL", "MI", "MN", "MO", "NC", "NM", "NV", "NY", "OH", "PA", "TN", "TX", "UT", "WA"]);
+    expect([...STATEWIDE_STATES].sort()).toEqual(["AZ", "CA", "CO", "DC", "FL", "GA", "IL", "LA", "MA", "MD", "MI", "MN", "MO", "NC", "NM", "NV", "NY", "OH", "OR", "PA", "TN", "TX", "UT", "VA", "WA"]);
     const s = computeStats(
       [venue({ state: "CA", metro: "San Diego" }), venue({ state: "TX" }), venue({ state: "NY", metro: "New York City" })],
       [],
@@ -238,7 +238,7 @@ describe("GET /api/stats", () => {
     const dfw = body.metros.find((m) => m.name === "Dallas-Fort Worth");
     expect(dfw?.bandCount).toBe(2);
     const dc = body.metros.find((m) => m.name === "Washington, DC");
-    expect(dc?.venueCount).toBe(8);
+    expect(dc?.venueCount).toBe(9);
     expect(dc?.bandCount).toBe(4);
     for (const s of [...body.metros, ...body.states]) {
       expect(s.score).toBeGreaterThanOrEqual(0);

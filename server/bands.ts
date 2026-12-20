@@ -11,12 +11,13 @@ import wave5File from "./data/us-wave5-research.json";
 import wave6File from "./data/us-wave6-research.json";
 import wave7File from "./data/us-wave7-research.json";
 import wave8File from "./data/us-wave8-research.json";
+import wave9File from "./data/us-wave9-research.json";
 import type { Band, BandGig, VenueBandSummary } from "../shared/types";
 
 type SeedBand = Omit<Band, "gigs" | "state"> & { state?: string; gigs: BandGig[] };
 
 export const TEXAS_SEED_BANDS = bandsFile as unknown as SeedBand[];
-const US_WAVE_BANDS: SeedBand[][] = [wave1File, wave2File, caRegionalFile, txRegionalFile, denverFile, wave4File, ocFile, wave5File, wave6File, wave7File, wave8File].map((f) => (f as unknown as { bands: SeedBand[] }).bands);
+const US_WAVE_BANDS: SeedBand[][] = [wave1File, wave2File, caRegionalFile, txRegionalFile, denverFile, wave4File, ocFile, wave5File, wave6File, wave7File, wave8File, wave9File].map((f) => (f as unknown as { bands: SeedBand[] }).bands);
 /** All seed bands nationwide (Texas first, then US waves), de-duplicated by id. */
 export const SEED_BANDS: SeedBand[] = (() => {
   const seen = new Set<string>();

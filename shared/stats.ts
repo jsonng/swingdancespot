@@ -7,7 +7,7 @@ import type { Band, MusicType, VenueRecord } from "./types";
 import { isCollegeClub } from "./venue-utils";
 
 /** States with completed statewide research (everything else is "major metro only"). Extend as research finishes. */
-export const STATEWIDE_STATES = new Set(["CA", "TX", "FL", "NC", "MN", "TN", "AZ", "UT", "NV", "NM", "PA", "MI", "OH", "MO", "NY", "IL", "WA", "CO"]);
+export const STATEWIDE_STATES = new Set(["CA", "TX", "FL", "NC", "MN", "TN", "AZ", "UT", "NV", "NM", "PA", "MI", "OH", "MO", "NY", "IL", "WA", "CO", "VA", "MD", "GA", "OR", "MA", "LA", "DC"]);
 
 /** Minimum verified venues for a metro to appear on the main leaderboard. */
 export const MIN_RANKED_VENUES = 3;
