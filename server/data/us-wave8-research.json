@@ -1,0 +1,3308 @@
+{
+  "wave": "us-wave8-statewide-upgrades",
+  "researchedAt": "2026-12-20",
+  "states": [
+    "NY",
+    "IL",
+    "WA",
+    "CO"
+  ],
+  "coverage": "statewide",
+  "venues": [
+    {
+      "state": "NY",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "musicNotes": "Mostly DJ'd swing, with occasional live-band Lindy Jam nights (e.g. The Djangoners, April 2026).",
+      "lessonNotes": "Free beginner lesson at 8:45 PM. Come with or without a partner.",
+      "coverCharge": "$10 · First-timers dance free",
+      "ageLimit": null,
+      "parkingNotes": "Park in the single strip next to the building entry, the nearby public lot on South Ave, or on the street (mind the signs).",
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "rochester-lindy-jam-wednesday-rose-room",
+      "name": "Rochester Lindy Jam (Groove Juice Swing)",
+      "organizer": "Groove Juice Swing, LLC",
+      "city": "Rochester",
+      "metro": "Rochester",
+      "address": "The Rose Room, 295 Gregory St, Rochester, NY 14620",
+      "lat": 43.141723,
+      "lng": -77.603781,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "8:45 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Wednesday · Social dancing 8:30–10:30 PM · Free beginner lesson at 8:45 PM · $10 (first-timers dance free)."
+      },
+      "beginnerLesson": true,
+      "website": "https://groovejuiceswing.com/events/rochester-lindy-jam.aspx",
+      "sourcePlatform": "official_website",
+      "description": "Running continuously since 1995, Lindy Jam is Rochester's weekly Lindy Hop and swing dance social, held on the ballroom floor of The Rose Room in the South Wedge and organized by Groove Juice Swing."
+    },
+    {
+      "state": "NY",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "musicNotes": "DJ Scott spins most Thursdays; live band nights roughly monthly (2026 bands included Moondance Band, Uptown Groove, the Bradley Brothers, and Dan Schmitt and the Shadows).",
+      "lessonNotes": "Free introductory swing lesson on the first Swing-In dance each month; free beginner/intermediate lessons on select other Thursdays.",
+      "coverCharge": "$7 DJ nights · $15 band nights & special events · Students with ID $5 DJ / $12 band · Cash please",
+      "ageLimit": null,
+      "parkingNotes": "Ample lot and street parking; corner of Highland Ave & Winton Rd, off Rts. 490 and 590.",
+      "calendarUrl": "https://rocswingin.com/events",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "thursday-nite-swing-in-rochester",
+      "name": "Thursday Nite Swing-In Dance",
+      "organizer": "Thursday Nite Swing-In (not-for-profit community group)",
+      "city": "Rochester",
+      "metro": "Rochester",
+      "address": "St. Thomas Episcopal Church, 2000 Highland Ave, Rochester, NY 14618",
+      "lat": 43.137235,
+      "lng": -77.560271,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "West Coast Swing",
+        "Balboa",
+        "Blues"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:15 PM – 8:00 PM (introductory lesson, first Swing-In dance of each month)",
+        "socialTime": "8:00 PM – 10:00 PM (band nights 7:30 PM – 10:00 PM)",
+        "scheduleSummary": "Every Thursday · DJ nights 8:00–10:00 PM · Band nights 7:30–10:00 PM · Free introductory lesson 7:15–8:00 PM on the first Swing-In dance of each month."
+      },
+      "beginnerLesson": true,
+      "website": "https://rocswingin.com/",
+      "sourcePlatform": "official_website",
+      "description": "A not-for-profit weekly swing dance running for more than 25 years at St. Thomas Episcopal Church, with DJ nights, regular live band nights, and an excellent wood dance floor. No alcohol; no lifts or jumps."
+    },
+    {
+      "state": "NY",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "musicNotes": "Swing Buffalo DJs most Tuesdays, with live band nights ('more when we have a band').",
+      "lessonNotes": "Weekly drop-in beginner class starts from scratch; no experience or partner needed. Monthly progressive classes in Lindy Hop, Charleston, Balboa, Shag and Blues.",
+      "coverCharge": "$5 donation on DJ nights · $10 on live band nights (lesson included)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "http://lindyfix.com/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "lindy-fix-swing-buffalo-tuesday-polish-cadets",
+      "name": "Lindy Fix (Swing Buffalo Tuesday Night Swing)",
+      "organizer": "Swing Buffalo",
+      "city": "Buffalo",
+      "metro": "Buffalo",
+      "address": "Polish Cadets Hall, 927 Grant St, Buffalo, NY 14207",
+      "lat": 42.937889,
+      "lng": -78.88913,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Charleston",
+        "Blues"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:45 PM – 8:30 PM (drop-in beginner lesson)",
+        "socialTime": "8:30 PM – 10:00 PM",
+        "scheduleSummary": "Every Tuesday · Drop-in beginner lesson about 7:45–8:30 PM · Social dance (Lindy Fix) 8:30–10:00 PM · Progressive Lindy/Balboa/Shag classes from 7:00 PM."
+      },
+      "beginnerLesson": true,
+      "website": "https://swingbuffalo.com/",
+      "sourcePlatform": "official_website",
+      "description": "Swing Buffalo's weekly swing dance in the upper hall of Polish Cadets Hall, whose floor is wood on joists. Classes in Lindy Hop, Balboa, Charleston, Solo Jazz, Collegiate Shag and Blues precede the social."
+    },
+    {
+      "state": "NY",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "musicNotes": "DJ Fastlane takes requests most Wednesdays; live music on the last Wednesday of the month (e.g. Rockabilly Steve and the BR3, Oct 28, 2026).",
+      "lessonNotes": "Free West Coast Swing lesson and feedback, except when there is live music.",
+      "coverCharge": "$10",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "community-swing-buffalo-wednesday-ukrainian-civic-center",
+      "name": "Community Swing (Wednesday West Coast Swing)",
+      "organizer": "Community Swing (hosts Elaine & Mike)",
+      "city": "Buffalo",
+      "metro": "Buffalo",
+      "address": "Ukrainian-American Civic Center (Narodnij Dim), 205 Military Rd, Buffalo, NY 14207",
+      "lat": 42.942593,
+      "lng": -78.891442,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "6:00 PM – 6:45 PM (free lesson)",
+        "socialTime": "6:00 PM – 9:00 PM",
+        "scheduleSummary": "Every Wednesday · Free West Coast Swing lesson from 6:00 PM (except live-music nights) · Dancing until 9:00 PM."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.facebook.com/communityswing",
+      "sourcePlatform": "official_website",
+      "description": "Buffalo weekly Wednesday social focused on West Coast Swing (plus some other styles), with a free lesson, DJ dancing, a cash bar, and live music on the last Wednesday of the month."
+    },
+    {
+      "state": "NY",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "musicNotes": "Live band every dance: 2026 featured Eight to the Bar, Bad Penny Pleasuremakers, Annie & the Fur Trappers, and Miss Paula Bradley & the Twangbusters; Jan 1, 2027 lists the Hammerhead Horns.",
+      "lessonNotes": "7–8 PM swing dance lesson, no partner needed; beginners start with East Coast Swing. Ambassador program welcomes newcomers.",
+      "coverCharge": "$25 general · $20 students, 65+ seniors, or DFO members · Pay-what-you-can option",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "albany-first-friday-swing-dance-elks",
+      "name": "Albany 1st Friday Swing Dance (DanceFlurry)",
+      "organizer": "DanceFlurry Organization (501(c)(3) nonprofit)",
+      "city": "Albany",
+      "metro": "Albany / Capital Region",
+      "address": "Albany Elks Lodge #49, 25 S Allen St, Albany, NY 12208",
+      "lat": 42.665242,
+      "lng": -73.792491,
+      "venueType": "lodge",
+      "sizeTier": "medium",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "live_band",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "1st Friday of each month, September–June (no dances July & August) · East Coast Swing lesson 7:00–8:00 PM · Live band dancing 8:00–10:30 PM."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.danceflurry.org/series/albany-1st-friday-swing-dance/",
+      "sourcePlatform": "official_website",
+      "description": "Monthly first-Friday swing dance with a live band and expert instructor in the Albany Elks spacious hall with a large wooden dance floor."
+    },
+    {
+      "state": "NY",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "DJ Natty Daddy and guests spin trad swing, blues, jump blues, Dixieland, gypsy jazz and rockabilly; the last Wednesday of every month features live local swing and blues bands (e.g. Randy Jennings Trio, Nov 25, 2026).",
+      "lessonNotes": "Free beginner lesson by local swing instructors covering East Coast Swing, Jitterbug, Lindy Hop, Charleston and Blues. No partner required.",
+      "coverCharge": "$10 · $15 on live music nights",
+      "ageLimit": null,
+      "parkingNotes": "Free parking after 5:00 PM in the lot on Howard & Wendell Sts.",
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "albany-wednesday-nite-swing-blues-city-beer-hall",
+      "name": "Wednesday Nite Swing & Blues Dance (Albany Swing Dancing)",
+      "organizer": "Albany Swing Dancing / The City Beer Hall",
+      "city": "Albany",
+      "metro": "Albany / Capital Region",
+      "address": "The City Beer Hall (2nd Floor Lounge/Bar), 42 Howard St, Albany, NY 12207",
+      "lat": 42.649604,
+      "lng": -73.754942,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Charleston",
+        "Blues"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "Every Wednesday · Free beginner lesson about 7:00–7:30 PM · Dancing until about 9:30–10:00 PM · Live band on the last Wednesday of the month."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.eventbrite.com/e/albany-wednesday-nite-swing-blues-dance-tickets-1985393909629",
+      "sourcePlatform": "eventbrite",
+      "description": "Albany's weekly Wednesday swing and blues dance, formerly at Lark Hall and now in the 2nd floor lounge of The City Beer Hall, with a free beginner lesson and monthly live bands."
+    },
+    {
+      "state": "NY",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "100% West Coast Swing DJ music.",
+      "lessonNotes": "Beginner West Coast Swing crash course at 7:00 PM.",
+      "coverCharge": "$10 · Free for first-time attendees or if you bring a friend",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "westie-wednesdays-salt-city-westie-syracuse",
+      "name": "Westie Wednesdays (Salt City Westie)",
+      "organizer": "Salt City Westie (formerly Syracuse Social; hosts Moriah & Mango)",
+      "city": "Syracuse",
+      "metro": "Syracuse",
+      "address": "Ukrainian National Home (3rd Floor), 1317 W Fayette St, Syracuse, NY 13204",
+      "lat": 43.047612,
+      "lng": -76.17817,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "biweekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM (beginner WCS crash course)",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every other Wednesday (e.g. Jan 6 & Jan 20, 2027) · Doors 6:45 PM · Beginner lesson 7:00 PM · Social dance 8:00–10:00 PM. Holiday break around Christmas."
+      },
+      "beginnerLesson": true,
+      "website": "https://syracusesocialdance.com/westie-wednesday",
+      "sourcePlatform": "regional_calendar",
+      "description": "Salt City Westie's beginner-friendly West Coast Swing lesson and social at the Ukrainian National Home on Tipperary Hill, held every other Wednesday."
+    },
+    {
+      "state": "NY",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "Dance mix about 80% West Coast Swing / 20% Hustle.",
+      "lessonNotes": "Thursday is a social; beginner WCS classes are held Mondays at Swing Dance Alley.",
+      "coverCharge": "$5",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "swing-dance-alley-thursday-wcs-syracuse",
+      "name": "Swing Dance Alley Thursday WCS Social (Steve Ryan Dance)",
+      "organizer": "Steve Ryan Dance",
+      "city": "Syracuse",
+      "metro": "Syracuse",
+      "address": "Swing Dance Alley, 6361 Thompson Rd, Syracuse, NY 13206",
+      "lat": 43.078637,
+      "lng": -76.090866,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "7:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Thursday · Social dance 7:30–10:30 PM · $5 (no dance Dec 24, 2026)."
+      },
+      "beginnerLesson": false,
+      "website": "http://fingerlakeswcs.com/events.html",
+      "sourcePlatform": "regional_calendar",
+      "description": "Weekly Thursday West Coast Swing social at Steve Ryan's Swing Dance Alley studio in Syracuse, listed on the Finger Lakes WCS regional calendar (updated Dec 11, 2026)."
+    },
+    {
+      "state": "NY",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "musicNotes": "DJ dance on first Wednesdays; ISDN also hosts live-band dances such as Djug Django (Nov 14, 2026) and Diana Leigh's annual Holiday Spectacular (Dec 20, 2026).",
+      "lessonNotes": "Introductory swing class at 7:00 PM before the social.",
+      "coverCharge": "$10 or pay-what-you-can · Volunteers get in free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://ithacaswing.org/my-calendar/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "ithaca-swing-dance-network-first-wednesday-treehouse",
+      "name": "All Swing DJ Dance & Class (Ithaca Swing Dance Network)",
+      "organizer": "Ithaca Swing Dance Network, Ltd.",
+      "city": "Ithaca",
+      "metro": "Ithaca",
+      "address": "TreeHouse Studio (3rd Floor), 119 S Cayuga St, Ithaca, NY 14850",
+      "lat": 42.438919,
+      "lng": -76.49876,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Lindy Hop",
+        "Charleston",
+        "Blues"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:00 PM",
+        "scheduleSummary": "First Wednesday of each month · Intro class 7:00 PM · Open dancing 7:30–9:00 PM · $10 or pay-what-you-can."
+      },
+      "beginnerLesson": true,
+      "website": "https://ithacaswing.org/",
+      "sourcePlatform": "official_website",
+      "description": "The Ithaca Swing Dance Network's monthly first-Wednesday all-swing social at TreeHouse Studio, a 3rd-floor walk-up with two wood-floored rooms."
+    },
+    {
+      "state": "NY",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "musicNotes": "A different live band most months: Swing Shift Orchestra (Jan 2, 2027), The Little Big Band (Feb 6, 2027), The Fabulous Versatones (Mar 6, 2027).",
+      "lessonNotes": "Beginner lesson included with admission; no partner or experience needed.",
+      "coverCharge": "$25",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.got2lindy.com/dance-events/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "got2lindy-big-monthly-swing-dance-kingston",
+      "name": "Big Monthly Swing Dance (Got2Lindy)",
+      "organizer": "Got2Lindy Dance Studios (Linda & Chester Freeman)",
+      "city": "Kingston",
+      "metro": "Hudson Valley",
+      "address": "White Eagle Hall, 487 Delaware Ave, Kingston, NY 12401",
+      "lat": 41.926398,
+      "lng": -73.982315,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:30 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Monthly, September–May, usually the first Saturday · Beginner lesson 7:30–8:00 PM · Band 8:00–10:00 PM · Optional technique clinic 6:00–7:30 PM."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.got2lindy.com/hudson-valley-dances/big-monthly-swing-dance/",
+      "sourcePlatform": "official_website",
+      "description": "Got2Lindy's big monthly swing dance draws dancers from across the Hudson Valley to White Eagle Hall's large wooden floor, with a beginner lesson and a live band or DJ."
+    },
+    {
+      "state": "NY",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "Live swing bands: The Fabulous Versatones (Nov 19, 2026), Krisha & the Krew (Jan 28, 2027), Grand Boubousse (Feb 18, 2027).",
+      "lessonNotes": "Free 1-hour absolute beginner Lindy Hop class at 7:15 PM with Emily Vail from Uptown Swing.",
+      "coverCharge": "$10 community / $15 standard / $25 supporter (lounge socials) · $15–$25 concert hall dances · Kids 12 & under free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "tempo-swing-social-kingston",
+      "name": "TEMPO Swing Social (monthly live-band swing)",
+      "organizer": "TEMPO Performing Arts Center (Kingston Music Initiative)",
+      "city": "Kingston",
+      "metro": "Hudson Valley",
+      "address": "TEMPO Performing Arts Center, 29 Wurts St, Kingston, NY 12401",
+      "lat": 41.918243,
+      "lng": -73.986419,
+      "venueType": "music_venue",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:15 PM (free absolute beginner Lindy Hop class)",
+        "socialTime": "8:15 PM – 10:00 PM",
+        "scheduleSummary": "One Thursday per month · Doors & free beginner Lindy Hop class 7:15 PM · Live music 8:15–10:00 PM · Weekly Lindy Hop classes with Brian Lawton on Thursdays at 6:00 PM."
+      },
+      "beginnerLesson": true,
+      "website": "https://tempokingston.org/events/",
+      "sourcePlatform": "venue_website",
+      "description": "Monthly Thursday swing social with live bands in the TEMPO Lounge (or Concert Hall), with a free beginner Lindy class beforehand."
+    },
+    {
+      "state": "NY",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "musicNotes": "Live bands every dance: Ahlfabet (Jan 10, 2027), Krisha & the Krew with the Hot Horns (Feb 7, 2027), GypZbilly (Mar 7, 2027), the Versatones (Apr 4, 2027). HVCD also holds occasional Saturday evening dances at White Eagle Hall, Kingston.",
+      "lessonNotes": "Free beginner swing lesson 3:00–3:30 PM; no partner or experience needed.",
+      "coverCharge": "$20 (cash or Venmo)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "hudson-valley-community-dances-sunday-swing-poughkeepsie",
+      "name": "HVCD Sunday Afternoon Swing Dance (Hudson Valley Community Dances)",
+      "organizer": "Hudson Valley Community Dances (HVCD)",
+      "city": "Poughkeepsie",
+      "metro": "Hudson Valley",
+      "address": "New Beginnings CMA Church, 35 DeGarmo Rd, Poughkeepsie, NY 12603",
+      "lat": 41.70203,
+      "lng": -73.866678,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "3:00 PM – 3:30 PM",
+        "socialTime": "3:30 PM – 6:00 PM",
+        "scheduleSummary": "Roughly monthly on a Sunday afternoon · Free beginner lesson 3:00–3:30 PM · Live band dancing 3:30–6:00 PM."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.hudsonvalleydance.org/swing-1",
+      "sourcePlatform": "official_website",
+      "description": "Hudson Valley Community Dances' monthly Sunday afternoon live-band swing dance in the New Beginnings CMA parish hall in Arlington (Poughkeepsie), with a beautiful wood floor."
+    },
+    {
+      "state": "NY",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "DJ nights most Tuesdays, with regular live band nights (e.g. Mess Around Band Dec 15, 2026; Gold Coast Jazz Band Dec 29, 2026).",
+      "lessonNotes": "Beginner swing lesson at 7:30 PM (often with Carol Fraser). No partner needed.",
+      "coverCharge": "DJ nights: $15 nonmembers · $10 members · $5 students · Band nights: $20 nonmembers · $15 members · $10 students",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "swing-dance-long-island-tuesday-greenlawn",
+      "name": "Swing Dance Long Island Tuesday Night Swing",
+      "organizer": "Swing Dance Long Island, Inc. (SDLI)",
+      "city": "Greenlawn",
+      "metro": "Long Island",
+      "address": "Huntington Moose Lodge, 631 Pulaski Rd, Greenlawn, NY 11740",
+      "lat": 40.867558,
+      "lng": -73.353674,
+      "venueType": "lodge",
+      "sizeTier": "medium",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "West Coast Swing",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Tuesday · Beginner lesson 7:30 PM · Social dancing 8:00–10:00 PM (some listings say until 10:30 PM)."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.sdli.org/",
+      "sourcePlatform": "official_website",
+      "description": "All-volunteer nonprofit hosting weekly Tuesday swing dances on Long Island, mixing East Coast Swing, Savoy Lindy Hop, West Coast Swing, Balboa and some ballroom."
+    },
+    {
+      "state": "NY",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "DJ'd swing mix for East Coast, West Coast and Lindy; STSDS also sponsors occasional live band dances.",
+      "lessonNotes": "Beginner East Coast Swing lesson at the start of each dance; no partner or experience needed.",
+      "coverCharge": "$5 donation",
+      "ageLimit": "Open to all ages",
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "southern-tier-swing-dance-society-tuesday-binghamton",
+      "name": "STSDS Swing Tuesday (Southern Tier Swing Dance Society)",
+      "organizer": "Southern Tier Swing Dance Society Ltd. (501(c)(3) nonprofit)",
+      "city": "Binghamton",
+      "metro": "Binghamton / Southern Tier",
+      "address": "Polish Community Center, 347 Prospect St, Binghamton, NY 13905",
+      "lat": 42.116467,
+      "lng": -75.942761,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 7:45 PM",
+        "socialTime": "7:45 PM – 9:30 PM",
+        "scheduleSummary": "Every Tuesday · Beginner lesson 7:00 PM (30 min) plus a 15-minute new move · Open dance 7:45–9:30 PM."
+      },
+      "beginnerLesson": true,
+      "website": "http://www.stnyswingdance.info/",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Tuesday swing dance of the Southern Tier Swing Dance Society (founded 2000), held above the Polish Community Center. Smoke- and alcohol-free."
+    },
+    {
+      "id": "bubble-city-swing-thursday-urbana",
+      "name": "Bubble City Swing Thursday Lessons & Weekly Social Dance (Illini Union)",
+      "organizer": "Bubble City Swing (formerly Illini Swing Society), UIUC Registered Student Organization",
+      "city": "Urbana",
+      "metro": "Champaign-Urbana",
+      "state": "IL",
+      "address": "Illini Union, 1401 W Green St, Urbana, IL 61801",
+      "lat": 40.109392,
+      "lng": -88.227221,
+      "venueType": "university_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Wood floors (Illini Union rooms; rooms change weekly)",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "Solo Jazz",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Free DJ'd social dance after lessons; live bands at special events (e.g., Holiday Dance with Radium City Rebels, Dec 5, 2026).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "6:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:00 PM",
+        "scheduleSummary": "Thursdays during University of Illinois semesters · Level 2 class 6:30–7:30 PM · Level 1 & free Level 0 beginner drop-in 7:30–8:30 PM · Free DJ'd social dance 8:30–10:00 PM (Fall 2026 dates ran through Dec 10)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free drop-in Level 0 beginner swing lesson 7:30–8:30 PM; Level 1 series $40 per 7 weeks. No partner needed; community members and students welcome.",
+      "coverCharge": "Free (social dance admission free to all)",
+      "ageLimit": null,
+      "parkingNotes": "Metered street and lot parking near the Illini Union.",
+      "website": "https://www.bubblecityswing.org/",
+      "calendarUrl": "https://www.bubblecityswing.org/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Champaign-Urbana's UIUC swing dance club (renamed from Illini Swing Society to Bubble City Swing), teaching Lindy Hop, Charleston and other swing styles. Weekly Thursday lessons followed by a free DJ'd social dance in the Illini Union during semesters, plus monthly dances and the Bubble City Bash and C-ULX workshop weekends."
+    },
+    {
+      "id": "bubble-city-swing-hamilton-walkers-champaign",
+      "name": "Lindy Hoppers at Hamilton Walker's Monthly Sunday Swing Dance",
+      "organizer": "Bubble City Swing (formerly Illini Swing Society) with Hamilton Walker's",
+      "city": "Champaign",
+      "metro": "Champaign-Urbana",
+      "state": "IL",
+      "address": "Hamilton Walker's, 201 N Neil St, Champaign, IL 61820",
+      "lat": 40.117492,
+      "lng": -88.243896,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd by Bubble City Swing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 9:00 PM",
+        "scheduleSummary": "Monthly Sunday swing dance (Nov 1 and Dec 13, 2026 editions listed) · 7:00–9:00 PM · Free."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "No lesson listed; no registration or experience needed, no partner needed.",
+      "coverCharge": "Free (no cover; food/drink purchase encouraged to support the event)",
+      "ageLimit": null,
+      "parkingNotes": "Street and garage parking free on weekends (per organizer).",
+      "website": "https://www.bubblecityswing.org/venue-hamilton-walkers",
+      "calendarUrl": "https://www.bubblecityswing.org/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Bubble City Swing's free monthly Sunday swing dance inside Hamilton Walker's, a circa-1880s steakhouse in downtown Champaign on the site of the historic Walker Opera House."
+    },
+    {
+      "id": "cu-west-coast-mondays-urbana",
+      "name": "West Coast Mondays Practice & Social (C-U West Coast Swing Dancers)",
+      "organizer": "C-U West Coast Swing Dancers",
+      "city": "Urbana",
+      "metro": "Champaign-Urbana",
+      "state": "IL",
+      "address": "First United Methodist Church (basement fellowship hall), 304 S Race St, Urbana, IL 61801",
+      "lat": 40.110343,
+      "lng": -88.208464,
+      "venueType": "community_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Volunteer DJs play West Coast Swing music, with some blues, Lindy or other styles on request.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:15 PM",
+        "socialTime": "8:00 PM – 9:30 PM",
+        "scheduleSummary": "Mondays · All-levels, beginner-friendly guided practice 7:00–8:15 PM · Social dance 8:00–9:30 PM (fall session ran through Dec 21)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly guided practice led by local dancers; no partner or experience needed.",
+      "coverCharge": "Suggested donation $5 (includes guided practice and social)",
+      "ageLimit": "Ages 10 and up (kids must be accompanied by a parent)",
+      "parkingNotes": "Parking on the east or southeast side of the building; enter by the east white \"kitchen\" door.",
+      "website": "https://sites.google.com/site/cuwestcoastdancers/west-coast-mondays-practice-and-social",
+      "calendarUrl": "https://sites.google.com/site/cuwestcoastdancers/workshops-and-dances-more-links",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "All-volunteer Champaign-Urbana West Coast Swing group hosting a weekly Monday guided practice and social dance in Urbana, plus monthly/annual workshops and the Bluestem Westie Fusion Fest."
+    },
+    {
+      "id": "swingout-central-illinois-monday-peoria",
+      "name": "Swingout Central Illinois – Swing Dance Every Monday (Contemporary Art Center)",
+      "organizer": "Swingout Central Illinois",
+      "city": "Peoria",
+      "metro": "Peoria",
+      "state": "IL",
+      "address": "Contemporary Art Center of Peoria, 305 SW Water St, Peoria, IL 61602",
+      "lat": 40.688284,
+      "lng": -89.590628,
+      "venueType": "arts_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Classic and current swing artists (DJ).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Monday · Beginner lesson 7:30 PM · Social dance 8:30 PM · Doors close 9:00 PM (dancing continues until about 10:30 PM)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner lesson at 7:30 PM (Charleston, 6-count and 8-count Lindy Hop rotate). First night free; no partner needed, partners rotate.",
+      "coverCharge": "$10 at the door (2nd floor); first night free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.facebook.com/swingoutcentralil",
+      "calendarUrl": null,
+      "sourcePlatform": "facebook",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Peoria's Charleston and Lindy Hop community. Weekly Monday beginner lesson and social dance in the Preston Jackson Art Gallery on the second floor of the Contemporary Art Center in downtown Peoria (previously at the 3300 Event Center)."
+    },
+    {
+      "id": "bring-back-dance-tuesday-normal",
+      "name": "Bring Back Dance Tuesday Night Social (Normal Community Activity Center)",
+      "organizer": "Bring Back Dance",
+      "city": "Normal",
+      "metro": "Bloomington-Normal",
+      "state": "IL",
+      "address": "Normal Community Activity Center, 1110 Douglas St, Normal, IL 61761",
+      "lat": 40.522059,
+      "lng": -88.976389,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Swing",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Varied social dance music suitable for swing, rumba, nightclub two-step, salsa and more. Occasional monthly weekend social dances at the same venue.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:00 PM",
+        "scheduleSummary": "Tuesday nights, September through April · Guest-instructor introductory lesson 7:00 PM · Open dancing 8:00–9:00 PM (calendar lists weekly Tuesday socials through spring 2027). Summer Tuesdays move to Crossroads Chapel, Bloomington, 7–9 PM.",
+        "excludedDates": [
+          "2026-11-24"
+        ]
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Introductory lesson at 7 PM taught by guest instructors covering swing and other social dances; no partner needed.",
+      "coverCharge": "$5 per person (summer: donation)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://bringbackdance.com/",
+      "calendarUrl": "https://bringbackdance.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Central Illinois social dance group hosting casual Tuesday night lessons and open dancing in Normal, with swing among the featured dances, plus monthly weekend social dances. Multi-style social dance rather than a swing-only night."
+    },
+    {
+      "id": "springfield-social-dance-club-wcs-practice",
+      "name": "West Coast Swing Practice Dance (Springfield Social Dance Club)",
+      "organizer": "Springfield Social Dance Club",
+      "city": "Springfield",
+      "metro": "Springfield",
+      "state": "IL",
+      "address": "Springfield Social Dance Club, 501 W Elliott Ave, Springfield, IL 62702",
+      "lat": 39.81466,
+      "lng": -89.66088,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ Sam spins West Coast Swing tunes ranging from classic swing and blues to contemporary hits.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 8:00 PM",
+        "scheduleSummary": "Wednesday evenings · One hour of West Coast Swing practice/social dancing 7:00–8:00 PM with a DJ and instructor on hand (Jan 6, 13, 20, 27, 2027 listed)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Not a formal lesson; an instructor is available to answer questions. All levels welcome.",
+      "coverCharge": "$10 per person",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.springfieldsocialdanceclub.com/",
+      "calendarUrl": "https://www.springfieldsocialdanceclub.com/event-details-registration/west-coast-swing-practice-dance-2027-01-06-19-00",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Springfield Social Dance Club's weekly Wednesday West Coast Swing practice dance. The club also hosts monthly social dances and teaches West Coast and East Coast Swing."
+    },
+    {
+      "id": "redbud-country-swing-springfield",
+      "name": "Redbud Country Swing Dance Lesson (Springfield)",
+      "organizer": "Redbud Country Swing",
+      "city": "Springfield",
+      "metro": "Springfield",
+      "state": "IL",
+      "address": "2211 Old Jacksonville Rd, Springfield, IL 62704",
+      "lat": 39.787537,
+      "lng": -89.693569,
+      "venueType": "other",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": null,
+        "scheduleSummary": "Recurring Wednesday country swing dance lessons/nights, 7:00–10:00 PM (listed Oct 7, Nov 11, Dec 2 and Dec 16, 2026)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Listed as a country swing dance lesson; details limited.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://allevents.in/org/redbud-country-swing/28199615",
+      "calendarUrl": "https://allevents.in/org/redbud-country-swing/28199615",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Country swing dance lessons/nights held on select Wednesday evenings in Springfield, IL."
+    },
+    {
+      "id": "forest-city-swing-rockford",
+      "name": "Forest City Swing – Third Thursday Swing Dance (Mt. Olive Lutheran Church)",
+      "organizer": "Forest City Swing (nonprofit)",
+      "city": "Rockford",
+      "metro": "Rockford",
+      "state": "IL",
+      "address": "Mt. Olive Lutheran Church, 2001 N Alpine Rd, Rockford, IL 61107",
+      "lat": 42.285551,
+      "lng": -89.0289,
+      "venueType": "community_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Swing",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Third Thursday of the month · Beginner swing lesson 7:00–8:00 PM · Social dancing 8:00–10:00 PM (May 21, 2026 edition listed)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner swing lesson 7–8 PM; no partner required.",
+      "coverCharge": "$5 admission",
+      "ageLimit": "All ages welcome (children under 5 free, per 2024 listing)",
+      "parkingNotes": "Wheelchair-accessible parking lot.",
+      "website": "https://www.facebook.com/ForestCItySwing",
+      "calendarUrl": null,
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Rockford nonprofit swing dance group running for over two decades. Its Third Thursday swing dances at Mt. Olive Lutheran Church pair a beginner lesson with social dancing, and net proceeds support local charities."
+    },
+    {
+      "id": "music-swing-dance-club-collinsville",
+      "name": "M.U.S.I.C. Swing Dance Club (Collinsville VFW Post 5691)",
+      "organizer": "Midwestern United States Imperial Club (M.U.S.I.C.) Swing Dance Club",
+      "city": "Collinsville",
+      "metro": "Metro East",
+      "state": "IL",
+      "address": "Collinsville VFW Post 5691, 1234 Vandalia St, Collinsville, IL 62234",
+      "lat": 38.683368,
+      "lng": -89.9768,
+      "venueType": "vfw_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Imperial Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Guest DJs each dance (e.g., Larry Williams on Dec 27, 2026).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "5:30 PM – 9:00 PM",
+        "scheduleSummary": "2nd and 4th Sunday of every month (plus Dec 27, 2026) · Doors 4:45 PM · Dancing 5:30–9:00 PM."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$10 admission",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://musicswingdance.com/",
+      "calendarUrl": "https://musicswingdance.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Founded in 1978 as Illinois's first swing dance club, M.U.S.I.C. (Midwestern United States Imperial Club) hosts public swing dances twice a month in Collinsville, dancing Imperial, East Coast and West Coast swing."
+    },
+    {
+      "id": "granite-city-swing-band-township-hall-dance",
+      "name": "Granite City Swing Band – Live Music & Ballroom Dancing (Granite City Township Hall)",
+      "organizer": "Granite City Community Concert & Swing Band",
+      "city": "Granite City",
+      "metro": "Metro East",
+      "state": "IL",
+      "address": "Granite City Township Hall, 2039 Delmar Ave, Granite City, IL 62040",
+      "lat": 38.702688,
+      "lng": -90.149197,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live Granite City Swing Band (16–20 pieces) playing Glenn Miller, Tommy Dorsey, Duke Ellington, Woody Herman and other big band charts.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "6:30 PM – 8:30 PM",
+        "scheduleSummary": "Roughly monthly Saturday dances, 6:30–8:30 PM (Sep 13, Oct 11 and Nov 8, 2025; Jan 10, Feb 14 and Mar 14, 2026 listed on the band's calendar)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://graniteband.com/wordpress/",
+      "calendarUrl": "https://graniteband.com/wordpress/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Free live swing band dances hosted by the Granite City Swing Band at Granite City Township Hall in the Metro East."
+    },
+    {
+      "id": "swinging-at-the-sands-downers-grove",
+      "name": "Swinging at the Sands (Downers Sand Club)",
+      "organizer": "Swinging at the Sands",
+      "city": "Downers Grove",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "Downers Sand Club Sports Bar & Grill, 1211 Butterfield Rd, Suite B, Downers Grove, IL 60515",
+      "lat": 41.833068,
+      "lng": -88.017799,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd mix of East Coast Swing and Lindy Hop; occasional live swing bands at anniversary/special nights.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "1st and 3rd Thursdays · Doors 6:45 PM · Beginner lesson 7:00 PM · Intermediate lesson 7:45 PM · Open dancing 8:30–10:30 PM (Dec 17, 2026 listed)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner/novice swing lesson 7:00 PM and intermediate lesson 7:45 PM ($5 each).",
+      "coverCharge": "$15 open dancing · $5 per lesson",
+      "ageLimit": "All ages (bar & restaurant setting)",
+      "parkingNotes": null,
+      "website": "http://www.swingingatthesands.com/",
+      "calendarUrl": "https://sunnysidedance.wordpress.com/upcoming/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Long-running East Coast Swing and Lindy Hop night in the western suburbs, held on the 1st and 3rd Thursdays at Downers Sand Club in Downers Grove."
+    },
+    {
+      "id": "chitown-country-downers-grove",
+      "name": "Chitown Country – Country Swing & Line Dance Night (Downers Sand Club)",
+      "organizer": "Chitown Country",
+      "city": "Downers Grove",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "Downers Sand Club Sports Bar & Grill, 1211 Butterfield Rd, Suite B, Downers Grove, IL 60515",
+      "lat": 41.833068,
+      "lng": -88.017799,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country and crossover hits; country swing, line dancing and two-step sets.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "1st and 3rd Tuesdays · Beginner Country Swing 7:00 PM · Workshop 7:45 PM · Open social dancing 8:30–10:30 PM (no dance Jan 5, 2027; resumes Jan 19).",
+        "excludedDates": [
+          "2027-01-05"
+        ]
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner country swing lesson at 7:00 PM; no partner needed.",
+      "coverCharge": "$15 per person (lessons + dancing)",
+      "ageLimit": "All ages welcome",
+      "parkingNotes": null,
+      "website": "https://chitowncountry.com/",
+      "calendarUrl": "https://chitowncountry.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Chicagoland country swing and line dance night on the 1st and 3rd Tuesdays at Downers Sand Club, with guest instructors and lessons before open social dancing."
+    },
+    {
+      "id": "sunny-side-swing-sturdy-shelter-batavia",
+      "name": "Sunny Side Swing Social with Live Music (Sturdy Shelter Brewing)",
+      "organizer": "Sunny Side Swing",
+      "city": "Batavia",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "Sturdy Shelter Brewing, 10 S Shumway Ave, Batavia, IL 60510",
+      "lat": 41.84992,
+      "lng": -88.308098,
+      "venueType": "brewery_bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing music, e.g., Thomas Gunther Trio + Deborah (Oct 2 and Dec 4, 2026) and Joshua Jern Swing Orchestra (2025).",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "6:15 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "Select Friday evenings · Complimentary beginner lesson 6:15 PM · Open dancing with live music 7:00–10:00 PM (Dec 4, 2026; next Jan 8, 2027)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Complimentary beginner-friendly lesson by Sunny Side Swing at 6:15 PM; no partner or experience needed.",
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://sunnysideswings.com/",
+      "calendarUrl": "https://sunnysidedance.wordpress.com/upcoming/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Sunny Side Swing, the Aurora-based Lindy Hop community, hosts free Friday swing socials with live bands at Sturdy Shelter Brewing in downtown Batavia. (Its former 1st & 3rd Wednesday socials at Ballydoyle in Aurora ended in November 2026.)"
+    },
+    {
+      "id": "woodside-swing-thursday-spokane",
+      "name": "Woodside Swing Thursday Evening Swing (Woman's Club of Spokane)",
+      "organizer": "Woodside Swing / The Hot Club of Spokane (501(c)(3) nonprofit)",
+      "city": "Spokane",
+      "metro": "Spokane",
+      "state": "WA",
+      "address": "Woman's Club of Spokane, 1428 W 9th Ave, Spokane, WA 99204",
+      "lat": 47.647698,
+      "lng": -117.433864,
+      "venueType": "historic_club_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Collegiate Shag",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd social dancing most Thursdays; live music from the Thursday Evening Swing Big Band (musicians from Zonky Jazz Band plus area music students) on 3rd Thursdays.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:00 PM",
+        "scheduleSummary": "Every Thursday · Doors 6:15 PM · Beginner drop-in lesson 6:30–7:30 PM · Social dancing 7:30–9:00 PM · Live Thursday Evening Swing Big Band on 3rd Thursdays."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner drop-in lesson 6:30–7:30 PM (6-count/8-count Lindy Hop, Charleston, Collegiate Shag depending on week) plus a progressive lesson. No partner or experience necessary.",
+      "coverCharge": "$10 lesson + dance ($5 dance only on some listings)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://hotclubofspokane.org/woodside-swing",
+      "calendarUrl": "https://hotclubofspokane.org/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Downtown Spokane's weekly vintage swing night run by Woodside Swing, part of the Hot Club of Spokane nonprofit. Beginner lesson followed by social dancing to swing-era jazz at the historic Woman's Club of Spokane, with a live big band on third Thursdays."
+    },
+    {
+      "id": "swing-dig-friday-wcs-spokane-valley",
+      "name": "Friday Night Swing Dig – West Coast Swing (East Spokane Grange)",
+      "organizer": "Swing Dig",
+      "city": "Spokane Valley",
+      "metro": "Spokane",
+      "state": "WA",
+      "address": "East Spokane Grange, 1621 N Park Rd, Spokane Valley, WA 99212",
+      "lat": 47.671622,
+      "lng": -117.304152,
+      "venueType": "grange_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1,
+          3,
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "1st, 3rd & 4th Fridays · Level 2 class 7:00 PM · Level 1 (beginner) class 7:45 PM · Open dancing 8:30–11:00 PM · No dance on 2nd Fridays."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Level 1 beginner West Coast Swing class at 7:45 PM and Level 2 class at 7:00 PM, structured so anyone can join.",
+      "coverCharge": "$10 for the whole night (classes + dance)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.swingdig.com/events",
+      "calendarUrl": "https://www.swingdig.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Spokane Valley's West Coast Swing social and lesson night, held three Fridays a month at the East Spokane Grange with beginner and intermediate classes before open dancing."
+    },
+    {
+      "id": "spokane-swing-dance-club-sunday-wcs",
+      "name": "Spokane Swing Dance Club Sunday West Coast Swing (East Spokane Grange)",
+      "organizer": "Spokane Swing Dance Club (nonprofit)",
+      "city": "Spokane Valley",
+      "metro": "Spokane",
+      "state": "WA",
+      "address": "East Spokane Grange, 1621 N Park Rd, Spokane Valley, WA 99212",
+      "lat": 47.671622,
+      "lng": -117.304152,
+      "venueType": "grange_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social; visiting champion instructors for workshops on select Sundays.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "6:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:00 PM",
+        "scheduleSummary": "1st & 3rd Sundays (generally) · Intermediate lesson 6:00 PM · Intro lesson 6:45–7:30 PM · Social dance 7:30–9:00 PM · Occasional daytime workshops."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Pre-dance lessons before each dance (West Coast Swing unless otherwise stated); no partner needed, all levels welcome.",
+      "coverCharge": "$5 members · $10 non-members",
+      "ageLimit": "All ages (kids welcome with adult supervision)",
+      "parkingNotes": "Free parking with plenty of space.",
+      "website": "https://www.spokaneswingdance.org/",
+      "calendarUrl": "https://www.spokaneswingdance.org/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Nonprofit West Coast Swing club serving Spokane and North Idaho with Sunday lessons, social dances, and guest-instructor workshops at the East Spokane Grange in Spokane Valley."
+    },
+    {
+      "id": "bham-hop-wednesday-swing-broadway-hall",
+      "name": "B'ham Hop Wednesday Swing Dance (Broadway Hall)",
+      "organizer": "B'ham Hop",
+      "city": "Bellingham",
+      "metro": "Bellingham",
+      "state": "WA",
+      "address": "Broadway Hall, 1300 Broadway St, Bellingham, WA 98225",
+      "lat": 48.75768,
+      "lng": -122.491005,
+      "venueType": "dance_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd social most Wednesdays; live band once a month (listed as every 2nd Wednesday), with dancing until 10 PM on live band nights.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Wednesday · Classes (beginner + intermediate) 7:00–8:00 PM · Social dance 8:00–9:30 PM (until 10:00 PM on monthly live band nights) · Holiday break Dec 2026; resumes Jan 6, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in beginner lesson rotating 6-count Lindy Hop, 8-count Lindy Hop, and Charleston, plus an intermediate series. No partner or experience required.",
+      "coverCharge": "DJ'd dance $10 ($5 students/seniors) · Live band night $20 ($10 students/seniors) · Lessons $20/class",
+      "ageLimit": "All ages",
+      "parkingNotes": "Easy street parking; paid downtown parking is free after 6 PM.",
+      "website": "https://bhamhop.com/",
+      "calendarUrl": "https://bhamhop.com/lindy-at-the-leo/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Bellingham's swing dance community built around swing-era jazz, hosting Wednesday classes and a social dance at Broadway Hall with monthly live bands; also runs the B'ham Swing Jam festival."
+    },
+    {
+      "id": "south-sound-stomp-monday-lindy-olympia",
+      "name": "South Sound Stomp Monday Night Lindy Hop (Olympia Ballroom)",
+      "organizer": "South Sound Stomp (women-run nonprofit)",
+      "city": "Olympia",
+      "metro": "Olympia",
+      "state": "WA",
+      "address": "Olympia Ballroom, 116 Legion Way SE, Olympia, WA 98501",
+      "lat": 47.043335,
+      "lng": -122.901116,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing-era jazz; guest DJs on Fancy Dance nights.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "6:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:00 PM",
+        "scheduleSummary": "Most Mondays · Level A 6:30–7:15 PM · Practica 7:15–7:45 PM · Level B 7:45–8:30 PM · Fancy Dance (usually 4th Monday): beginner intro 8:00–8:30 PM, social dance 8:30–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Level A monthly series for newcomers (fundamentals, 6 & 8 count, swing-outs, Charleston); beginner drop-in intro class on Fancy Dance nights. No partner needed.",
+      "coverCharge": "Donation-based: $50 suggested for a month of classes (includes socials); Fancy Dance $5–15 suggested donation; no one turned away for lack of funds",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.southsoundstomp.com/",
+      "calendarUrl": "https://www.southsoundstomp.com/classes-fancy-dance",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Olympia's women-run Lindy Hop nonprofit, offering Monday night series classes, a weekly practica, and a monthly Fancy Dance social upstairs at the Olympia Ballroom on a donation basis."
+    },
+    {
+      "id": "olydance-tuesday-swing-eagles-olympia",
+      "name": "OlyDance Tuesday Swing at the Eagles (Olympia Eagles Ballroom)",
+      "organizer": "OlyDance",
+      "city": "Olympia",
+      "metro": "Olympia",
+      "state": "WA",
+      "address": "Olympia Eagles Ballroom, 805 4th Ave E, Olympia, WA 98506",
+      "lat": 47.045259,
+      "lng": -122.892578,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd swing most Tuesdays; live music once a month (e.g., Anjali Silva Quartet on Jun 23 and Nov 24, 2026).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "Every Tuesday · Monthly series class 6:00–7:00 PM · Free intro lesson 7:00–7:30 PM · Social dance 7:30–10:00 PM · Live music once a month."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free intro to swing lesson 7:00–7:30 PM included with admission, plus optional monthly 4-week series class 6:00–7:00 PM. No partner necessary.",
+      "coverCharge": "$10 general admission (includes intro lesson) · $5 discount for anyone who needs it · Live band nights about $20",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.olydance.com/tuesday-swing",
+      "calendarUrl": "https://www.olydance.com/tuesday-swing",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Olympia's long-running Tuesday swing night at the Olympia Eagles Ballroom, with an included beginner intro lesson, social dancing, and monthly live music nights."
+    },
+    {
+      "id": "upbeat-events-second-saturday-wcs-olympia",
+      "name": "Upbeat Events 2nd Saturday West Coast Swing (Eagles Olympia)",
+      "organizer": "Upbeat Events, LLC",
+      "city": "Olympia",
+      "metro": "Olympia",
+      "state": "WA",
+      "address": "Eagles Olympia (3rd Floor), 805 4th Ave E, Olympia, WA 98506",
+      "lat": 47.045259,
+      "lng": -122.892578,
+      "venueType": "ballroom",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd modern West Coast Swing social (e.g., DJ Sonia).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 9:00 PM",
+        "scheduleSummary": "2nd Saturday monthly · Beginner lesson (always free) + Beyond Beginner lesson 6:00–7:00 PM · Social dance 7:00–9:00 PM · Next: Sat Jan 9, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner West Coast Swing lesson plus a Beyond Beginner lesson 6:00–7:00 PM. All levels welcome, no partner needed.",
+      "coverCharge": "$15 (includes social dancing and Beyond Beginner lesson; beginner lesson free)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://upbeateventswa.com/",
+      "calendarUrl": "https://upbeateventswa.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly second-Saturday modern West Coast Swing lessons and social dance in Olympia hosted by Upbeat Events on the third floor of the Olympia Eagles."
+    },
+    {
+      "id": "couve-swing-wednesday-vancouver-wa",
+      "name": "Couve Swing Wednesday Night Swing (Valiant Ballroom / Uniquely You Event Space)",
+      "organizer": "Couve Swing",
+      "city": "Vancouver",
+      "metro": "Vancouver WA",
+      "state": "WA",
+      "address": "The Valiant Ballroom, 109 W 9th St, Vancouver, WA 98660",
+      "lat": 45.627864,
+      "lng": -122.672246,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ social dance most Wednesdays; periodic live band nights (e.g., Rhythm Wrecker Dance Band on Dec 30, 2026; Gabbalina and her Quintet in Oct 2026).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "6:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Wednesday · Intermediate lesson 6:00–7:00 PM · Beginner lesson 7:00–8:00 PM · DJ social dance 8:00–9:30 PM · Live band nights: beginner lesson 6–7 PM, live band social 7–9:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Standalone beginner lessons rotating 6-count Lindy Hop, partnered Charleston, swing-outs, and Shim Sham; intermediate lesson at 6 PM. No partner or experience required.",
+      "coverCharge": "$10 lesson + DJ social · $5 DJ social only · $15 live band nights (includes beginner lesson) · Members free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.couveswing.com/",
+      "calendarUrl": "https://www.meetup.com/couve-swing-social-swing-dancing-in-vancouver-wa/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Vancouver, WA's vintage swing dance club, meeting every Wednesday in downtown Vancouver for Lindy Hop and East Coast Swing lessons and social dancing, with live band nights. NOTE: Couve Swing announced a move 'across the street' to Uniquely You Event Space, 903 Washington St, Vancouver, WA 98660, starting Dec 30, 2026, but its January–March 2027 Meetup listings still show the Valiant Ballroom; confirm the address before visiting."
+    },
+    {
+      "id": "tri-town-swing-thursday-kennewick",
+      "name": "Tri-Town Swing Thursday Night Swing (Shuffler Shanty)",
+      "organizer": "Tri-Town Swing",
+      "city": "Kennewick",
+      "metro": "Tri-Cities",
+      "state": "WA",
+      "address": "Shuffler Shanty, 717 N Irving St, Kennewick, WA 99336",
+      "lat": 46.218636,
+      "lng": -119.197834,
+      "venueType": "dance_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd vintage and modern swing music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:15 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Thursday · Beginner lesson 7:15–8:00 PM · Dancing 8:00–10:00 PM · Occasional bonus dances at Rhythm & Roots, Richland (e.g., Sun Dec 27, 2026)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner lesson 7:15–8:00 PM. No dance experience necessary.",
+      "coverCharge": "$5 per person",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "http://www.tritownswing.com/info",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "The Tri-Cities' weekly swing dance night, where Tri-Town Swing hosts a beginner lesson and social dancing to vintage and modern swing at the Shuffler Shanty in Kennewick (still active as of the Dec 2026 holiday schedule)."
+    },
+    {
+      "id": "sole-full-swing-monthly-bremerton-elks",
+      "name": "Sole-full Swing Monthly Swing & Country Dance (Bremerton Elks Lodge)",
+      "organizer": "Soleman & Angela Krebs (Sole-full Swing)",
+      "city": "Bremerton",
+      "metro": "Kitsap / Olympic Peninsula",
+      "state": "WA",
+      "address": "Bremerton Elks Lodge BPOE 1181, 162 NE Clearview Ln, Bremerton, WA 98310",
+      "lat": 47.604189,
+      "lng": -122.64707,
+      "venueType": "lodge_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing and country music for West Coast Swing, country swing, and line dancers.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:15 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Monthly Friday (Oct 16 & Nov 13, 2026) · Free beginner West Coast Swing lesson 7:15–8:00 PM · Swing/country dance 8:00–10:00 PM (may run to 11 PM) · No dance in December."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner West Coast Swing lesson 7:15–8:00 PM; 'Bring Your Own Beginner' encouraged.",
+      "coverCharge": "$15 dance cover (beginner lesson free)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": null,
+      "calendarUrl": null,
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly Friday swing and country dance at the Bremerton Elks Lodge hosted by Soleman and Angela Krebs, with a free beginner West Coast Swing lesson and room for line, WCS, and country swing dancers. Lodge is members-and-guests, but a member signs visitors in at the door."
+    },
+    {
+      "id": "yakima-west-coast-swing-wednesday",
+      "name": "Yakima West Coast Swing Wednesdays (Washington Fruit Community Center)",
+      "organizer": "Yakima West Coast Swing",
+      "city": "Yakima",
+      "metro": "Yakima",
+      "state": "WA",
+      "address": "Washington Fruit Community Center, 602 N 4th St, Yakima, WA 98901",
+      "lat": 46.610646,
+      "lng": -120.505282,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing practice and social dancing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:00 PM",
+        "scheduleSummary": "Weekly Wednesdays · Lesson 7:00–8:00 PM · Practice and social dancing 8:00–9:00 PM · 6-week Foundational Series begins Wed Jan 6, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Basic West Coast Swing lesson at 7 PM; foundational series covers rhythms, connection, patterns, and styling. No partner or experience needed.",
+      "coverCharge": "$5 drop-in ($25 for 6-week series) · First visit free (Dec 2026 listing)",
+      "ageLimit": "All are welcome",
+      "parkingNotes": null,
+      "website": null,
+      "calendarUrl": "https://allevents.in/org/yakima-west-coast-swing/28288534",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Yakima's weekly Wednesday West Coast Swing night at the Washington Fruit Community Center, pairing a beginner-friendly lesson with practice and social dancing."
+    },
+    {
+      "id": "finnriver-monthly-swing-dance-chimacum",
+      "name": "Finnriver Monthly Swing Dance with Jonathan Doyle",
+      "organizer": "Finnriver Farm & Cidery",
+      "city": "Chimacum",
+      "metro": "Kitsap / Olympic Peninsula",
+      "state": "WA",
+      "address": "Finnriver Farm & Cidery, 124 Center Rd, Chimacum, WA 98325",
+      "lat": 48.009988,
+      "lng": -122.769334,
+      "venueType": "cidery",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing music led by Port Townsend saxophonist/clarinetist Jonathan Doyle with rotating collaborators (e.g., Connor & Dirk; Connor & Rachael Contorer).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "5:00 PM – 7:00 PM",
+        "scheduleSummary": "Monthly swing dance (Fridays or Saturdays, varies) with live music by Jonathan Doyle · Typically 5:00–7:00 PM (some dates 6–8 or 7–9 PM) · Recent dates: Nov 7 & Dec 5, 2026."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Up to $5 music cover (collected 30 minutes before music starts; kids free)",
+      "ageLimit": "Family friendly / all ages",
+      "parkingNotes": null,
+      "website": "https://www.finnriver.com/",
+      "calendarUrl": "https://www.jonathandoylemusic.com/calendar-1",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "A monthly live-music swing dance in the Finnriver Cider Garden near Port Townsend, featuring Jonathan Doyle and friends playing for dancers on the Olympic Peninsula."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "All ages and skill levels welcome",
+      "parkingNotes": "Public parking behind the building (rear entrance); usually easy to find on Wednesday nights.",
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "swing-at-the-loft-colorado-springs-wednesday",
+      "name": "Swing at the Loft Wednesday Night Swing",
+      "organizer": "Swing at the Loft",
+      "city": "Colorado Springs",
+      "metro": "Colorado Springs",
+      "address": "The Loft Music Venue, 2506 W Colorado Ave Ste C, Colorado Springs, CO 80904",
+      "lat": 38.847545,
+      "lng": -104.86277,
+      "venueType": "music_venue",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Mostly DJ'd swing (DJ Steven); periodic live band nights have featured Pauli's Rug Cutters, The Moldy Figs and Katie Hale & the P-47s.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "6:45 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "Every Wednesday · Intermediate Lindy Hop lesson 6:45 PM, beginner East Coast Swing lesson 7:30 PM · Social dancing 8:00–10:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Paying admission includes a free lesson: intermediate Lindy Hop, then a beginner East Coast Swing lesson. No partner required.",
+      "coverCharge": "$10 per person at the door ($9 online); frequent dancer stamp card earns free admission",
+      "website": "https://www.facebook.com/swingattheloft/",
+      "sourcePlatform": "facebook",
+      "description": "Colorado Springs' long-running Wednesday night swing dance in Old Colorado City, relaunched in June 2026 with admission back at $10. Lessons in Lindy Hop and East Coast Swing precede social dancing, with occasional live swing band nights."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://719swingnjam.weebly.com/evening-schedule.html",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "719-swing-n-jam-colorado-springs-sunday",
+      "name": "719 Swing 'n Jam Sunday Swing",
+      "organizer": "719 Swing 'n Jam",
+      "city": "Colorado Springs",
+      "metro": "Colorado Springs",
+      "address": "Dance Wonderland, 2103 N Weber St, Colorado Springs, CO 80907",
+      "lat": 38.863284,
+      "lng": -104.818055,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing music for social dancing; occasional theme nights (e.g., glow parties).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "5:30 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 9:15 PM",
+        "scheduleSummary": "Every Sunday · Intermediate lesson 5:30–6:15 PM · Beginner lesson 6:15–7:00 PM · Social dancing 7:00–~9:15 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner lessons progress through the month, rotating between East Coast Swing and Lindy Hop; intermediate lesson covers Charleston, Balboa, Shag, musicality and more. No partner required.",
+      "coverCharge": "Sliding scale $5–$20 (pay what you want)",
+      "website": "https://719swingnjam.weebly.com/",
+      "sourcePlatform": "official_website",
+      "description": "A weekly Sunday evening swing dance and lesson night at Dance Wonderland in Colorado Springs, with beginner and intermediate lessons followed by social dancing. Welcoming to brand-new dancers; occasional Sunday workshops."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "cos-westies-friday-wcs-springs-dance",
+      "name": "COS Westies Friday West Coast Swing",
+      "organizer": "COS Westies, LLC",
+      "city": "Colorado Springs",
+      "metro": "Colorado Springs",
+      "address": "Springs Dance, 4175 Centennial Blvd, Colorado Springs, CO 80907",
+      "lat": 38.892146,
+      "lng": -104.850274,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd modern West Coast Swing mix.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 8:30 PM",
+        "scheduleSummary": "Every Friday · Level 1 & Level 2 WCS lessons from 6:30 PM · Social dance afterward (usually until 8:30 PM; occasionally extended). No class/social on Christmas Day.",
+        "excludedDates": [
+          "2026-12-25"
+        ]
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Level 1 beginner class plus Level 2; walk-ins welcome, no registration required. No partner or experience needed.",
+      "coverCharge": "$10 per class (cash or Venmo), including lesson and social dance afterward",
+      "website": "https://www.coswesties.com/",
+      "sourcePlatform": "official_website",
+      "description": "Colorado Springs' weekly Friday West Coast Swing class and social hosted by COS Westies, focused on beginner-friendly modern WCS. Also hosts occasional special events such as 'Swing in the Springs' nights."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "rocky-mountain-country-dancing-monday-meanwhile-block",
+      "name": "Rocky Mountain Country Dancing Monday Country Swing Night",
+      "organizer": "Rocky Mountain Country Dancing",
+      "city": "Colorado Springs",
+      "metro": "Colorado Springs",
+      "address": "Meanwhile Block, 119 W Costilla St, Colorado Springs, CO 80903",
+      "lat": 38.827483,
+      "lng": -104.828579,
+      "venueType": "event_venue",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd country music for country swing, line dancing and two-step.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Monday · Lessons 6:00–7:00 PM (country swing all levels, plus line dancing) · Social dancing 7:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Every night opens with a lesson; all-levels country swing lesson with Kyle. No partner needed.",
+      "coverCharge": "$15 with the lesson, $10 social dancing only",
+      "website": "https://www.rockymountaincountrydancing.com/",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Monday country swing and line dancing night in downtown Colorado Springs run by Rocky Mountain Country Dancing (est. 2025), with a lesson before every social. The group also runs Boulder Tuesday nights and free Ivywild School nights."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "whiskey-rose-friday-country-swing-colorado-springs",
+      "name": "Whiskey Rose Friday Country Swing",
+      "organizer": "Whiskey Rose Dance Hall & Saloon",
+      "city": "Colorado Springs",
+      "metro": "Colorado Springs",
+      "address": "Whiskey Rose Dance Hall & Saloon, 5781 N Academy Blvd, Colorado Springs, CO 80918",
+      "lat": 38.914471,
+      "lng": -104.787277,
+      "venueType": "honky_tonk",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country dance hall music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:15 PM",
+        "socialTime": null,
+        "scheduleSummary": "Every Friday · Country Swing class begins 7:15 PM, followed by open dancing (December dates listed: Dec 4, 11, 18; holiday schedule TBA)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Friday Country Swing class at 7:15 PM.",
+      "coverCharge": "$5 class",
+      "website": "https://www.thewhiskeyrose.com/dance-classes/",
+      "sourcePlatform": "venue_website",
+      "description": "Country dance hall on North Academy Boulevard offering a weekly Friday country swing class followed by dancing. Check the venue's calendar around holidays."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "legato-blues-colorado-springs-monthly",
+      "name": "Legato Blues Social Dance",
+      "organizer": "Legato Blues",
+      "city": "Colorado Springs",
+      "metro": "Colorado Springs",
+      "address": "525 E Fountain Blvd #150, Colorado Springs, CO 80903",
+      "lat": 38.821402,
+      "lng": -104.815893,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd blues music for blues dancing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Monthly, typically the 2nd Friday (2026 dates: Jul 10, Aug 14, Sep 11, Oct 9, Nov 13, Dec 11) · Blues lesson 8:00–9:00 PM · Social dance 9:00 PM–midnight."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly blues lesson before the social; no experience or partner required.",
+      "coverCharge": null,
+      "website": "https://allevents.in/org/legato-blues/25468021",
+      "sourcePlatform": "event_listing",
+      "description": "Colorado Springs' blues dance social, held monthly on Friday nights with a lesson followed by social dancing until midnight. Neither prior experience nor a partner is required."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "noco-swing-dance-club-tico-fort-collins",
+      "name": "NoCo Swing Dance at Club Tico",
+      "organizer": "NoCo Swing Dance (volunteer-run)",
+      "city": "Fort Collins",
+      "metro": "Fort Collins / Northern Colorado",
+      "address": "Club Tico, 1599 City Park Dr, Fort Collins, CO 80521",
+      "lat": 40.583677,
+      "lng": -105.105239,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing music at regular dances; live bands at special events such as the New Year's Eve Ball (Jeremy Mohney and His Band).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "2nd and 4th Friday of each month · Beginner swing lesson 6:00–7:00 PM · Social swing dance 7:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner swing dance lesson 6–7 PM; progressive class series offered separately. All levels welcome.",
+      "coverCharge": "Sliding scale $10–$20 (pay what you can afford)",
+      "website": "https://www.nocoswingdance.com/",
+      "sourcePlatform": "official_website",
+      "description": "Northern Colorado's volunteer-run swing dance community, hosting beginner-friendly swing dances at Club Tico in Fort Collins twice a month plus progressive classes and an annual New Year's Eve Ball."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.meetup.com/fort-collins-west-coast-swing-meetup/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "fort-collins-wcs-friday-genesis-club",
+      "name": "Fort Collins Friday West Coast Swing (Laura Koch)",
+      "organizer": "Smooth Dance Connection / Fort Collins West Coast Swing Meetup (Laura Koch)",
+      "city": "Fort Collins",
+      "metro": "Fort Collins / Northern Colorado",
+      "address": "Genesis Health Clubs – Fort Collins Club, 1307 E Prospect Rd, Fort Collins, CO 80525",
+      "lat": 40.566599,
+      "lng": -105.054131,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Friday · Drop-in WCS class 7:00–8:00 PM · Social dance 8:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner to intermediate drop-in class; no partner required. Club membership not required.",
+      "coverCharge": "$10 drop-in if not a club member; $5 if a Genesis club member",
+      "website": "https://www.smoothdanceconnection.com/classes.html",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Friday West Coast Swing drop-in class and social dance in Fort Collins run by instructor Laura Koch at the Genesis Fort Collins Club."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.meetup.com/fort-collins-west-coast-swing-meetup/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "fort-collins-wcs-tuesday-genesis-club",
+      "name": "Fort Collins Tuesday West Coast Swing (Laura Koch)",
+      "organizer": "Smooth Dance Connection / Fort Collins West Coast Swing Meetup (Laura Koch)",
+      "city": "Fort Collins",
+      "metro": "Fort Collins / Northern Colorado",
+      "address": "Genesis Health Clubs – Fort Collins Club, 1307 E Prospect Rd, Fort Collins, CO 80525",
+      "lat": 40.566599,
+      "lng": -105.054131,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Tuesday (listed weekly through April 15, 2027) · Drop-in WCS class 8:00–9:00 PM · Practice dance 9:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner to intermediate drop-in class; no partner required. Club membership not required.",
+      "coverCharge": "$10 drop-in if not a club member; $5 if a Genesis club member",
+      "website": "https://www.smoothdanceconnection.com/classes.html",
+      "sourcePlatform": "meetup",
+      "description": "Weekly Tuesday West Coast Swing drop-in class followed by a practice dance at the Genesis Fort Collins Club, run by instructor Laura Koch."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "mayas-ballroom-loveland-third-saturday-country-wcs",
+      "name": "Maya's Ballroom Dance 3rd Saturday Country & West Coast Swing Night",
+      "organizer": "Maya's Ballroom Dance",
+      "city": "Loveland",
+      "metro": "Fort Collins / Northern Colorado",
+      "address": "Maya's Ballroom Dance, 500 W 67th St, Loveland, CO 80538",
+      "lat": 40.461062,
+      "lng": -105.082774,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "styles": [
+        "Country Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd country and West Coast Swing music on two floors.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "6:30 PM",
+        "socialTime": "7:30 PM – 11:00 PM",
+        "scheduleSummary": "3rd Saturday of the month (e.g., Nov 21, Dec 19, 2026) · 6:30 PM lessons: Country 2-Step downstairs, West Coast Swing upstairs · Dance party 7:30–11:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Lessons at 6:30 PM: Country 2-Step downstairs and West Coast Swing upstairs.",
+      "coverCharge": "$15 for lesson and party, $10 for just the dance",
+      "website": "https://www.mayasballroomdance.com/group-classes--events.html",
+      "sourcePlatform": "official_website",
+      "description": "Monthly Saturday country dance night at Maya's Ballroom Dance studio in Loveland, with country two-step and West Coast Swing lessons followed by a dance party until 11 PM. The studio also teaches country swing and WCS classes."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Street parking downtown and a small lot west of the building; nearby public garages.",
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "goodtimes-dance-club-loveland-second-saturday",
+      "name": "Goodtimes Dance Club Live Band Social (Loveland)",
+      "organizer": "Goodtimes Dance Club",
+      "city": "Loveland",
+      "metro": "Fort Collins / Northern Colorado",
+      "address": "Pulliam Community Building – Rehme Ballroom, 545 Cleveland Ave, Loveland, CO 80537",
+      "lat": 40.396984,
+      "lng": -105.074631,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live bands every dance; swing bands include Colorado Swing Little Big Band (Dec 12, 2026) and the Kings of Swing (Oct 10, 2026). Music spans swing, ballroom and Latin.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "6:30 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "Usually the 2nd Saturday of the month, September through June · Doors 6:00 PM · Complimentary pre-dance lesson 6:30–7:00 PM · Live band and dancing 7:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Complimentary quick group dance lesson 6:30–7:00 PM before each dance.",
+      "coverCharge": "Guest admission; pre-registration and online payment recommended (cashless)",
+      "website": "https://www.goodtimesdanceclub.com/content.aspx?club_id=235792&module_id=647638&page_id=22",
+      "sourcePlatform": "official_website",
+      "description": "Northern Colorado social dance club holding monthly Saturday live-band dances in the renovated Rehme Ballroom at Loveland's Pulliam Community Building, frequently featuring swing bands. Mixed social dancing including swing, ballroom and Latin."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Free parking downtown near the studio.",
+      "calendarUrl": "https://www.westslopewesties.com/book-online",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "west-slope-westies-wednesday-durango-collective",
+      "name": "West Slope Westies Wednesday West Coast Swing Social",
+      "organizer": "West Slope Westies (501(c)(3) nonprofit)",
+      "city": "Durango",
+      "metro": "Durango",
+      "address": "The Durango Collective, 1315 Main Ave Unit 204, Durango, CO 81301",
+      "lat": 37.277921,
+      "lng": -107.87954,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd modern West Coast Swing mix.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:00 PM",
+        "scheduleSummary": "Every Wednesday · Open floor 5:45 PM · Core WCS class 6:30 PM · Weekly social dance 7:30 PM (about 1.5 hours)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Basics and Level 1 series classes on Wednesdays; social dance included for class registrants, social-only option available.",
+      "coverCharge": "$10 social dance only",
+      "website": "https://www.westslopewesties.com/",
+      "sourcePlatform": "official_website",
+      "description": "Durango's nonprofit West Coast Swing community, founded in 2017, hosting weekly Wednesday classes and social dancing at its home studio, The Durango Collective, in downtown Durango."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "buckwild-durango-monday-country-swing",
+      "name": "Buck Wild Durango Monday Country Swing",
+      "organizer": "Buck Wild Durango",
+      "city": "Durango",
+      "metro": "Durango",
+      "address": "The Durango Collective, 1315 Main Ave, Durango, CO 81301",
+      "lat": 37.277921,
+      "lng": -107.87954,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country music for country swing and two-step.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "6:00 PM",
+        "socialTime": null,
+        "scheduleSummary": "Every Monday night · Country swing and two-step classes (listed 6:00–9:00 PM on Nov 2, 2026); 3-week beginner series start the first Monday of the month (e.g., Dec 7, 2026)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Structured beginner country swing series (3 weeks); no partner, experience or boots needed.",
+      "coverCharge": null,
+      "website": "https://durangocollective.com/",
+      "sourcePlatform": "venue_website",
+      "description": "Weekly Monday country swing and two-step classes in downtown Durango at The Durango Collective, run by Buck Wild Durango with beginner series for new dancers."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "Minimum age 15",
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "durango-dancing-friday-vfw",
+      "name": "Durango Dancing Friday Dance at the VFW",
+      "organizer": "Durango Dancing (Ed Ferrigan)",
+      "city": "Durango",
+      "metro": "Durango",
+      "address": "VFW Post 4031, 1550 Main Ave, Durango, CO 81301",
+      "lat": 37.28036,
+      "lng": -107.877983,
+      "venueType": "vfw_hall",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd mix of swing, country two-step, salsa, cha cha, waltz, tango and bachata.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "~7:50 PM – 10:00 PM",
+        "scheduleSummary": "Every Friday · Leads club 6:00 PM · Public lesson 7:00 PM (about 50 minutes, a new dance each month) · Dancing until 10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Public lesson at 7 PM with a guest instructor each month; styles include West Coast Swing and East Coast Swing.",
+      "coverCharge": "$10 single, $15 couple",
+      "website": "https://www.durango.org/event/durango-dancing-vfw-friday-dance/8693/",
+      "sourcePlatform": "tourism_calendar",
+      "description": "Weekly Friday multi-style partner dance at the Durango VFW organized by Durango Dancing, with a lesson and two hours of dancing including East Coast and West Coast Swing."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://steamboatswings.com/events/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "steamboat-swings-schmiggitys",
+      "name": "Steamboat Swings at Schmiggity's",
+      "organizer": "Steamboat Swings (501(c)(3) nonprofit)",
+      "city": "Steamboat Springs",
+      "metro": "Mountain Towns",
+      "address": "Schmiggity's, 821 Lincoln Ave, Steamboat Springs, CO 80487",
+      "lat": 40.486264,
+      "lng": -106.835398,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country, line dances and West Coast Swing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:00 PM",
+        "scheduleSummary": "Seasonal weekly nights at Schmiggity's: Two Step Tuesdays in December 2026 (Dec 1, 22, 29), then Swing 'n Things Thursdays Jan 7 – Apr 15, 2027 · Free lesson 7:00–7:30 PM · Dancing 7:30–9:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free lesson before dancing; no partner or experience needed.",
+      "coverCharge": "Free lesson (Schmiggity's nights)",
+      "website": "https://steamboatswings.com/",
+      "sourcePlatform": "official_website",
+      "description": "Steamboat Springs' nonprofit partner-dance community with West Coast Swing at its heart, hosting free-lesson social dance nights at Schmiggity's plus classes, parties and a New Year's Eve dance."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "montrose-association-croonatics-swing-dance",
+      "name": "Swing Dance & Class with The Croonatics at The Association",
+      "organizer": "The Association Montrose (with instructor John Unger)",
+      "city": "Montrose",
+      "metro": "Grand Junction / Western Slope",
+      "address": "The Association, 39 W Main St, Montrose, CO 81401",
+      "lat": 38.476491,
+      "lng": -107.881311,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing music by The Croonatics, a Western Slope band blending jazz, pop and vintage swing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "6:30 PM",
+        "socialTime": "7:00 PM – 8:30 PM",
+        "scheduleSummary": "1st and 3rd Tuesday of every month (2026 dates include Oct 6, Oct 20, Nov 3, Nov 17, Dec 1, Dec 15) · Dance instruction 6:30 PM · Live band and dancing 7:00–8:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Swing dance instruction from John Unger at 6:30 PM before live-band dancing.",
+      "coverCharge": null,
+      "website": "https://www.theassociationmontrose.com/event-details/swing-dance-and-class-with-the-croonatics-john-unger-2026-12-15-18-30",
+      "sourcePlatform": "venue_website",
+      "description": "Twice-monthly Tuesday swing dance night at The Association in the historic Potato Growers Building in downtown Montrose, with a swing lesson and live music from The Croonatics."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "21+ (bar)",
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "mama-rees-monument-country-swing-grand-junction",
+      "name": "Monument Country Dance Club Lessons at Mama Ree's",
+      "organizer": "Monument Country Dance Club (Monument Events)",
+      "city": "Grand Junction",
+      "metro": "Grand Junction / Western Slope",
+      "address": "Mama Ree's Cowboy Bar, 664 North Ave, Grand Junction, CO 81501",
+      "lat": 39.077957,
+      "lng": -108.561902,
+      "venueType": "honky_tonk",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country music; country swing, two-step and line dancing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5,
+          6
+        ],
+        "lessonTime": "7:30 PM – 9:00 PM",
+        "socialTime": null,
+        "scheduleSummary": "Friday and Saturday · Free line and swing dance lessons 7:30–9:00 PM, then dancing at the country bar (as reported Jan–Apr 2026; Mama Ree's posted 'dance lessons every Friday & Saturday' in July 2026)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free line and swing classes; no experience required, solo swing dancers welcome.",
+      "coverCharge": "Free lessons (per spring 2026 reporting)",
+      "website": "https://www.monumenteventsgj.com/",
+      "sourcePlatform": "news_article",
+      "description": "Grand Junction country dance club founded in 2024 that teaches free country swing and line dance lessons several nights a week, including Friday and Saturday at Mama Ree's Cowboy Bar. Schedule details come from 2026 news coverage; confirm current times with the club."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "elevation-wcs-littleton-third-saturday",
+      "name": "Elevation WCS Dance (3rd Saturday)",
+      "organizer": "Elevation WCS / JP Swing Productions",
+      "city": "Littleton",
+      "metro": "Denver",
+      "address": "Colorado Dancesport, 5120 S Lowell Blvd, Littleton, CO 80123",
+      "lat": 39.623423,
+      "lng": -105.034244,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing (often DJ Marsha).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "8:00 PM",
+        "scheduleSummary": "3rd Saturday of the month (e.g., Jan 16 and Feb 20, 2027) · Intermediate lesson 7:00 PM · Dance 8:00 PM."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Intermediate lesson at 7 PM.",
+      "coverCharge": "$10 for the dance, $5 for the intermediate lesson",
+      "website": "https://denverdancecal.com/venue/colorado-dancesport",
+      "sourcePlatform": "community_calendar",
+      "description": "Monthly third-Saturday West Coast Swing dance at Colorado Dancesport in Littleton with an intermediate lesson and DJ'd social dancing."
+    },
+    {
+      "state": "CO",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "jonathans-free-late-night-wcs-littleton-first-saturday",
+      "name": "Jonathan's Free Late Night WCS (1st Saturday)",
+      "organizer": "Jonathan (JP Swing Productions)",
+      "city": "Littleton",
+      "metro": "Denver",
+      "address": "Colorado Dancesport, 5120 S Lowell Blvd, Littleton, CO 80123",
+      "lat": 39.623423,
+      "lng": -105.034244,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing (DJs have included Marsha, LaWanna, MaryKelley and Jalene).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 12:00 AM",
+        "scheduleSummary": "1st Saturday of the month (e.g., Jan 2, Feb 6, Mar 6, 2027) · Free WCS dancing from 8:00 PM until around midnight."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "No lesson listed on the current calendar; sign a liability waiver on arrival.",
+      "coverCharge": "Free",
+      "website": "https://denverdancecal.com/venue/colorado-dancesport",
+      "sourcePlatform": "community_calendar",
+      "description": "Free monthly first-Saturday late-night West Coast Swing dance at Colorado Dancesport in Littleton, hosted by Jonathan."
+    }
+  ],
+  "bands": [
+    {
+      "id": "hammerhead-horns-hudson-valley",
+      "name": "The Hammerhead Horns",
+      "city": "Hudson Valley",
+      "metro": "Albany / Capital Region",
+      "state": "NY",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues"
+      ],
+      "subgenre": "Roots, Ragtime, Barrelhouse Blues, Boogie Woogie & Swing",
+      "bio": "Five-piece Hudson Valley quintet playing roots, ragtime, barrelhouse blues, New Orleans boogie woogie, swing and gospel; voted Blues Artist(s) of the Year 2026 at the Capital District Eddie's Music Awards. A regular at upstate swing dances.",
+      "members": [
+        "Mike Kelley (piano)",
+        "Bob Assini (drums)",
+        "Bob Button (trumpet)",
+        "Jeff Roberts (trombone/tuba)",
+        "Leslie Barkman (lead vocals)"
+      ],
+      "website": "https://hhhorns.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "albany-first-friday-swing-dance-elks",
+          "venueName": "Albany Elks Lodge #49",
+          "city": "Albany",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "7:00 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "Swing Dance, Friday Jan 1, 2027 (listed on band schedule; DanceFlurry lists Jan 1 band as TBA) and Saturday Feb 6, 2027",
+          "cover": null,
+          "notes": "Per hhhorns.com show schedule."
+        },
+        {
+          "venueId": "hudson-valley-community-dances-sunday-swing-poughkeepsie",
+          "venueName": "New Beginnings CMA Church (HVCD)",
+          "city": "Poughkeepsie",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "3:00 PM",
+          "endTime": "6:00 PM",
+          "scheduleText": "HVCD swing dance, Sun June 7, 2026",
+          "cover": "$20",
+          "notes": null
+        },
+        {
+          "venueId": null,
+          "venueName": "White Eagle Club / Hall (HVCD swing dances)",
+          "city": "Kingston",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "7:00 PM",
+          "endTime": null,
+          "scheduleText": "Swing dances Sat Jan 23, May 1 & Nov 27, 2027",
+          "cover": null,
+          "notes": "HVCD Saturday dances in Kingston."
+        }
+      ],
+      "sourceUrl": "https://hhhorns.com/shows",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "krisha-and-the-krew-hudson-valley",
+      "name": "Krisha & the Krew",
+      "city": "Hudson Valley",
+      "metro": "Hudson Valley",
+      "state": "NY",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Swing, Jazz, Soul & Motown",
+      "bio": "Hudson Valley band built around vocalist Krisha Patenaude and bassist Robert Bard, described by TEMPO as a favorite local band among the Hudson Valley swing dance community, known for energetic swing and sassy vocal duets.",
+      "members": [
+        "Krisha Patenaude (lead vocals)",
+        "Jon Ahmadjian (lead vocals/guitar)",
+        "Robert Bard (upright bass)",
+        "Ryan Perrone (trombone/trumpet/piano)",
+        "Vini Miranda (drums)"
+      ],
+      "website": "https://www.krisha.rocks/krisha-and-the-crew",
+      "instagram": "https://www.instagram.com/krishapatenaude/",
+      "gigs": [
+        {
+          "venueId": "tempo-swing-social-kingston",
+          "venueName": "TEMPO Performing Arts Center",
+          "city": "Kingston",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "8:15 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Swing Social with Krisha & the Krew, Thu Jan 28, 2027",
+          "cover": "$10–$25",
+          "notes": null
+        },
+        {
+          "venueId": "hudson-valley-community-dances-sunday-swing-poughkeepsie",
+          "venueName": "New Beginnings CMA Church (HVCD)",
+          "city": "Poughkeepsie",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "3:00 PM",
+          "endTime": "6:00 PM",
+          "scheduleText": "HVCD swing dance with Krisha & the Krew with the Hot Horns, Sun Feb 7, 2027",
+          "cover": "$20",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://tempokingston.org/events/swing_social_with_krisha/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "fabulous-versatones-hudson-valley",
+      "name": "The Fabulous Versatones",
+      "city": "Hudson Valley",
+      "metro": "Hudson Valley",
+      "state": "NY",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "1930s–1950s Swing & Big Band Sounds",
+      "bio": "Hudson Valley swing band (featuring Hudson guitarist Peter Jung) playing swing music from the 1930s–1950s for today's swing dancers; a recurring act at Got2Lindy, TEMPO and HVCD swing dances.",
+      "members": [],
+      "website": null,
+      "instagram": "https://www.instagram.com/fabversatones/",
+      "gigs": [
+        {
+          "venueId": "tempo-swing-social-kingston",
+          "venueName": "TEMPO Performing Arts Center",
+          "city": "Kingston",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "8:15 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Swing Social with The Fabulous Versatones, Thu Nov 19, 2026",
+          "cover": null,
+          "notes": null
+        },
+        {
+          "venueId": "got2lindy-big-monthly-swing-dance-kingston",
+          "venueName": "White Eagle Hall (Got2Lindy)",
+          "city": "Kingston",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Big Monthly Swing Dance featuring The Fabulous Versatones, Sat Mar 6, 2027",
+          "cover": "$25",
+          "notes": null
+        },
+        {
+          "venueId": "hudson-valley-community-dances-sunday-swing-poughkeepsie",
+          "venueName": "New Beginnings CMA Church (HVCD)",
+          "city": "Poughkeepsie",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "3:00 PM",
+          "endTime": "6:00 PM",
+          "scheduleText": "HVCD swing dance with the Versatones, Sun Apr 4, 2027",
+          "cover": "$20",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.got2lindy.com/event/big-monthly-swing-dance-w-the-fabulous-versatones-and-lesson/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "ahlfabet-swing-group-nyack",
+      "name": "Ahlfabet Swing Group",
+      "city": "Nyack",
+      "metro": "Hudson Valley",
+      "state": "NY",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "1920s–40s Swing Jazz",
+      "bio": "Led by pianist and arranger Albert Ahlf, this Nyack-based group began as a trio in 2018 and grew into a 7–8 piece swing band featuring three female singers, specializing in jazz and swing from the 20s through the 40s.",
+      "members": [
+        "Albert Ahlf (piano/arranger, leader)"
+      ],
+      "website": "https://www.gigsalad.com/ahlfabet_swing_group",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "hudson-valley-community-dances-sunday-swing-poughkeepsie",
+          "venueName": "New Beginnings CMA Church (HVCD)",
+          "city": "Poughkeepsie",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "3:00 PM",
+          "endTime": "6:00 PM",
+          "scheduleText": "HVCD swing dance with Ahlfabet, Sun Jan 10, 2027 (also Feb 8 & Oct 2025/2026)",
+          "cover": "$20",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.arnb.org/Northeast.php?genre=swing",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "diana-leigh-shorty-georges-ithaca",
+      "name": "Diana Leigh & the Shorty Georges",
+      "city": "Ithaca",
+      "metro": "Ithaca",
+      "state": "NY",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues"
+      ],
+      "subgenre": "Swing-Dance Jazz",
+      "bio": "Ithaca vocalist Diana Leigh's five-piece swing-dance band, 'delighting dancers in the Ithaca region for years' with swing standards, blues and lesser-known gems. Leigh's ensembles play the Ithaca Swing Dance Network's annual holiday dance and Swingin' on Cayuga.",
+      "members": [
+        "Diana Leigh (vocals)"
+      ],
+      "website": "https://dianaleigh.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "ithaca-swing-dance-network-first-wednesday-treehouse",
+          "venueName": "TreeHouse Studio (ISDN)",
+          "city": "Ithaca",
+          "frequency": "annual",
+          "dayOfWeek": null,
+          "startTime": "4:00 PM",
+          "endTime": "6:30 PM",
+          "scheduleText": "Diana Leigh's 10th Annual Holiday Spectacular, Sun Dec 20, 2026, 4:00–6:30 PM (performed by the Diana Leigh Quartet)",
+          "cover": "$12 advance / $15 door",
+          "notes": "Annual ISDN holiday swing dance."
+        }
+      ],
+      "sourceUrl": "https://dianaleigh.com/ensembles/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "djangoners-rochester",
+      "name": "The Djangoners",
+      "city": "Rochester",
+      "metro": "Rochester",
+      "state": "NY",
+      "styles": [
+        "Lindy Hop",
+        "Balboa"
+      ],
+      "subgenre": "Gypsy Jazz (Django Reinhardt style)",
+      "bio": "Rochester/Ithaca-area gypsy jazz quartet carrying on Django Reinhardt's Hot Club legacy; described by Groove Juice Swing as 'Rochester's favorite gypsy jazz band' and a recurring live act at Lindy Jam and Groove Juice specials.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "rochester-lindy-jam-wednesday-rose-room",
+          "venueName": "The Rose Room (Lindy Jam)",
+          "city": "Rochester",
+          "frequency": "select_dates",
+          "dayOfWeek": "Wednesday",
+          "startTime": "8:30 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "Live Band Lindy Jam with The Djangoners, Wed Apr 15, 2026; also Groove Juice Swing specials",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://allevents.in/rochester/live-band-lindy-jam-with-the-djangoners/200029847448612",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "granite-city-swing-band",
+      "name": "Granite City Swing Band",
+      "city": "Granite City",
+      "metro": "Metro East",
+      "state": "IL",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "subgenre": "Big Band Swing (1930s–40s)",
+      "bio": "The swing ensemble of the Granite City Community Concert & Swing Band, usually 16–20 musicians drawn from the community band and the Metro area. It plays charts by Glenn Miller, Tommy Dorsey, Duke Ellington and Woody Herman, hosts free dances at Granite City Township Hall, and plays dances and benefits across the St. Louis Metro East.",
+      "members": [
+        "Butch Mestermacher (music director)"
+      ],
+      "website": "https://graniteband.com/wordpress/bands/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "granite-city-swing-band-township-hall-dance",
+          "venueName": "Granite City Township Hall",
+          "city": "Granite City",
+          "frequency": "monthly",
+          "dayOfWeek": "Saturday",
+          "startTime": "6:30 PM",
+          "endTime": "8:30 PM",
+          "scheduleText": "Roughly monthly Saturday live music and ballroom dancing, 6:30–8:30 PM",
+          "cover": "Free",
+          "notes": "Also played the Alton Community Service League Speakeasy Swing Dance in Wood River."
+        }
+      ],
+      "sourceUrl": "https://graniteband.com/wordpress/bands/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "river-valley-big-band-peoria",
+      "name": "River Valley Big Band",
+      "city": "Peoria",
+      "metro": "Peoria",
+      "state": "IL",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "West Coast Swing",
+        "Ballroom"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "16-piece Peoria big band, now in its seventh-plus season, playing Glenn Miller, Benny Goodman and other big band favorites. It has played swing dances for Central Illinois dancers, including the 'From Big Band to Broadway' dance in Lincoln (2025) and Young Dance Inc's USO / Swing N Salute dances at the Lindenhof of Peoria (Nov 15, 2026).",
+      "members": [
+        "Tony Jones (director)",
+        "Susie Dunnan (manager/co-founder)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "The Lindenhof of Peoria (Young Dance Inc USO Dance)",
+          "city": "Peoria",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "6:30 PM",
+          "endTime": "8:00 PM",
+          "scheduleText": "Live set 6:30–8:00 PM at the 5th anniversary USO dance, Nov 15, 2026",
+          "cover": "$10",
+          "notes": "Social ballroom, Latin and swing dance."
+        }
+      ],
+      "sourceUrl": "https://archives.lincolndailynews.com/2025/Oct/03/Features/comm100925_LCTBIGBAND.shtml",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "django-wrangle-urbana",
+      "name": "Django Wrangle",
+      "city": "Urbana",
+      "metro": "Champaign-Urbana",
+      "state": "IL",
+      "styles": [
+        "Swing",
+        "Lindy Hop"
+      ],
+      "subgenre": "Gypsy Jazz / Western Swing",
+      "bio": "Champaign-Urbana band led by multi-instrumentalist Jordan Kaye (guitar, banjo, fiddle, washboard), blending Django Reinhardt gypsy jazz with western swing influences. Played Bubble City Swing's free Holiday Live Band Dance in Urbana (Dec 6, 2025) and holds a recurring first-Friday gig at the Rose Bowl Tavern.",
+      "members": [
+        "Jordan Kaye (bandleader)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Wesley Foundation Great Hall (Bubble City Swing Holiday Live Band Dance)",
+          "city": "Urbana",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "7:30 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Holiday live band dance, Dec 6, 2025",
+          "cover": "Free",
+          "notes": null
+        },
+        {
+          "venueId": null,
+          "venueName": "Rose Bowl Tavern",
+          "city": "Urbana",
+          "frequency": "monthly",
+          "dayOfWeek": "Friday",
+          "startTime": "5:00 PM",
+          "endTime": "7:00 PM",
+          "scheduleText": "First Friday live, 5–7 PM (Dec 4, 2026 listed)",
+          "cover": "No cover",
+          "notes": "Happy hour performance, not a dance."
+        }
+      ],
+      "sourceUrl": "https://www.bubblecityswing.org/events/2025-holiday-dance",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "the-flat-cats-westmont",
+      "name": "The Flat Cats",
+      "city": "Westmont",
+      "metro": "Chicago",
+      "state": "IL",
+      "styles": [
+        "Swing",
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Swing, Big Band & Rhythm & Blues",
+      "bio": "Six-piece Chicago-area swing band from Westmont performing big band hits, standards and rollicking rhythm & blues. Played the Swinging at the Sands 8-year anniversary dance in Downers Grove (April 2025).",
+      "members": [],
+      "website": "https://www.flatcatsmusic.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "swinging-at-the-sands-downers-grove",
+          "venueName": "Downers Sand Club (Swinging at the Sands)",
+          "city": "Downers Grove",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Swinging at the Sands 8-year anniversary with The Flat Cats (April 2025)",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.flatcatsmusic.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "zonky-jazz-band-spokane",
+      "name": "Zonky Jazz Band",
+      "city": "Spokane",
+      "metro": "Spokane",
+      "state": "WA",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Collegiate Shag",
+        "Charleston"
+      ],
+      "subgenre": "1930s–40s Small-Group Swing (Kansas City / Goodman Sextet style)",
+      "bio": "Spokane swing dance band formed under the Hot Club of Spokane nonprofit and built with swing dancers in mind, playing music for Lindy Hop, Balboa, Shim Sham, and Collegiate Shag, influenced by the Kansas City small groups, Benny Goodman Sextet, and Fats Waller, and celebrating Spokane jazz icons Bing Crosby, Mildred Bailey, and Al Rinker.",
+      "members": [],
+      "website": "https://hotclubofspokane.org/zonky-jazz-band",
+      "instagram": "https://www.instagram.com/zonkyjazzband/",
+      "gigs": [
+        {
+          "venueId": "woodside-swing-thursday-spokane",
+          "venueName": "Woman's Club of Spokane (Thursday Evening Swing)",
+          "city": "Spokane",
+          "frequency": "monthly",
+          "dayOfWeek": "Thursday",
+          "startTime": "7:30 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "3rd Thursdays: the Thursday Evening Swing Big Band, featuring musicians from Zonky Jazz Band, plays live for Woodside Swing (e.g., Dec 17, 2026 and Jan 21, 2027)",
+          "cover": "$10",
+          "notes": "Live music and social dancing 7:30–9:00 PM after the 6:30 PM lesson."
+        },
+        {
+          "venueId": null,
+          "venueName": "Hamilton Studio Listening Room",
+          "city": "Spokane",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "6:00 PM",
+          "endTime": "8:00 PM",
+          "scheduleText": "Hot Jazz Sunday Night (monthly) at Hamilton Studio, 1427 W Dean Ave, with a dance lesson at 5:30 PM",
+          "cover": "$25 advance / $30 door",
+          "notes": "Concert/listening-room format with a pre-show dance lesson."
+        }
+      ],
+      "sourceUrl": "https://hotclubofspokane.org/calendar",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "jonathan-doyle-swing-bands-port-townsend",
+      "name": "Jonathan Doyle (Swingtet / Quartet)",
+      "city": "Port Townsend",
+      "metro": "Kitsap / Olympic Peninsula",
+      "state": "WA",
+      "styles": [
+        "Lindy Hop",
+        "Collegiate Shag",
+        "Balboa",
+        "East Coast Swing"
+      ],
+      "subgenre": "Traditional & Small-Group Swing / Hot Jazz",
+      "bio": "Port Townsend-based reed player, composer, and arranger with roots in Chicago and Austin swing scenes (Mighty Blue Kings, Tuba Skinny, Asleep at the Wheel) who leads the Jonathan Doyle Swingtet and Quartet and co-leads Seattle's The Cloud Drops, playing swing dance gigs around the Pacific Northwest.",
+      "members": [
+        "Jonathan Doyle (reeds)"
+      ],
+      "website": "https://www.jonathandoylemusic.com/",
+      "instagram": "https://www.instagram.com/jonathandoylemusic/",
+      "gigs": [
+        {
+          "venueId": "finnriver-monthly-swing-dance-chimacum",
+          "venueName": "Finnriver Farm & Cidery",
+          "city": "Chimacum",
+          "frequency": "monthly",
+          "dayOfWeek": null,
+          "startTime": "5:00 PM",
+          "endTime": "7:00 PM",
+          "scheduleText": "Monthly Finnriver Swing Dance with Jonathan Doyle and friends (e.g., Sat Nov 7 & Sat Dec 5, 2026)",
+          "cover": "Up to $5",
+          "notes": "Day and time vary by month."
+        },
+        {
+          "venueId": null,
+          "venueName": "Port Townsend American Legion Post #26",
+          "city": "Port Townsend",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Select swing dances at the PT American Legion, 209 Monroe St (e.g., Sat Aug 15, 2026 Jonathan Doyle Quartet; Sat Dec 19, 2026 Holiday Swing Dance 8–11 PM)",
+          "cover": "$25 (Holiday Swing Dance)",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.jonathandoylemusic.com/calendar-1",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "hot-club-of-port-townsend",
+      "name": "Hot Club of Port Townsend",
+      "city": "Port Townsend",
+      "metro": "Kitsap / Olympic Peninsula",
+      "state": "WA",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "East Coast Swing"
+      ],
+      "subgenre": "Jazz Manouche / Hot Club Swing",
+      "bio": "Ensemble led by guitarist and vocalist Jessica Logan playing Django Reinhardt-style hot club jazz, harmony vocals in English and French, and French waltzes, performing around Port Townsend and the Olympic Peninsula, including hosting a swing jam at Finnriver in Chimacum.",
+      "members": [
+        "Jessica Logan (guitar/vocals)",
+        "Bobbi Nikles (violin/vocals)",
+        "Tracy Grisman (bass/vocals)",
+        "Ryan Hoffman (guitar)"
+      ],
+      "website": "http://www.jessicaswingjazz.com/hot-club-of-port-townsend.html",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Port Townsend American Legion Post #26 (Holiday Swing Dance)",
+          "city": "Port Townsend",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Holiday Swing Dance, Sat Dec 19, 2026, 8–11 PM, with Jonathan Doyle, Jessica Logan, Ryan Hoffman, Connor Forsyth, and Rachael Contorer",
+          "cover": "$25",
+          "notes": null
+        },
+        {
+          "venueId": "finnriver-monthly-swing-dance-chimacum",
+          "venueName": "Finnriver Farm & Cidery",
+          "city": "Chimacum",
+          "frequency": "monthly",
+          "dayOfWeek": "Friday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Hosts a swing jam the 2nd Friday of the month at Finnriver (per band website)",
+          "cover": "$5",
+          "notes": "Musician jam session open to the public."
+        }
+      ],
+      "sourceUrl": "http://www.jessicaswingjazz.com/hot-club-of-port-townsend.html",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "christian-casolary-quartet-bellingham",
+      "name": "Christian Casolary Quartet",
+      "city": "Bellingham",
+      "metro": "Bellingham",
+      "state": "WA",
+      "styles": [
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "subgenre": "Swing-Era Jazz Quartet",
+      "bio": "Quartet led by Bellingham jazz drummer, educator, and bandleader Christian Casolary, who organizes the Connection Jazz Series at the Firehouse Arts & Events Center; played the live band set at B'ham Hop's annual Holiday Ball.",
+      "members": [
+        "Christian Casolary (drums/bandleader)"
+      ],
+      "website": "https://www.christiancasolary.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "bham-hop-wednesday-swing-broadway-hall",
+          "venueName": "Broadway Hall (B'ham Hop Holiday Ball)",
+          "city": "Bellingham",
+          "frequency": "select_dates",
+          "dayOfWeek": "Wednesday",
+          "startTime": "8:00 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Live band for B'ham Hop's Holiday Ball, Wed Dec 9, 2026, 8–10 PM",
+          "cover": "$20 dance ($10 students/seniors)",
+          "notes": "B'ham Hop hosts a live band once a month."
+        }
+      ],
+      "sourceUrl": "https://www.meetup.com/bellingham-social-dancing/events/317487799/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "anjali-silva-quartet-olympia",
+      "name": "Anjali Silva Quartet",
+      "city": "Olympia",
+      "metro": "Olympia",
+      "state": "WA",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "subgenre": "Jazz & Brazilian-Influenced Swing",
+      "bio": "South Puget Sound quartet fronted by singer-songwriter Anjali Silva, whose music blends Brazilian, Latin, and West Coast jazz; a recurring live-music act for OlyDance's monthly live swing nights at the Olympia Eagles Ballroom.",
+      "members": [
+        "Anjali Silva (vocals/leader)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "olydance-tuesday-swing-eagles-olympia",
+          "venueName": "Olympia Eagles Ballroom (OlyDance Tuesday Swing)",
+          "city": "Olympia",
+          "frequency": "select_dates",
+          "dayOfWeek": "Tuesday",
+          "startTime": "7:30 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Live Music Swing Night at OlyDance Tuesday Swing (e.g., Tue Jun 23 & Tue Nov 24, 2026)",
+          "cover": "$20 (includes intro lesson)",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://allevents.in/olympia/live-music-night-anjali-silva-quartet/200030983483514",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "moldy-figs-colorado-springs",
+      "name": "The Moldy Figs",
+      "city": "Colorado Springs",
+      "metro": "Colorado Springs",
+      "state": "CO",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "1930s–40s Swing",
+      "bio": "Colorado Springs swing band led by clarinetist Boyd Sweeney, performing authentic 1930s and 1940s swing in configurations from duo to quintet. Longtime house band for the Wednesday swing dances at The Loft, and advocates for swing dance in the Springs.",
+      "members": [
+        "Boyd Sweeney (clarinet, leader)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "swing-at-the-loft-colorado-springs-wednesday",
+          "dayOfWeek": "Wednesday",
+          "startTime": null,
+          "endTime": null,
+          "cover": null,
+          "notes": "Band also played Wayfinder Coffee Co. in June 2026",
+          "venueName": "Swing at the Loft – The Loft Music Venue",
+          "city": "Colorado Springs",
+          "frequency": "select_dates",
+          "scheduleText": "House band for Wednesday swing dances at The Loft (since 2017); live band nights rotate among local swing bands"
+        }
+      ],
+      "sourceUrl": "https://shoutoutcolorado.com/meet-boyd-sweeney-swing-musician-bandleader-of-the-moldy-figs/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "paulis-rug-cutters",
+      "name": "Pauli's Rug Cutters",
+      "city": "Colorado Springs",
+      "metro": "Colorado Springs",
+      "state": "CO",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues"
+      ],
+      "subgenre": "Vintage Dance Americana / Traditional Jazz",
+      "bio": "Colorado Springs quartet of dancers-turned-musicians playing vintage dance Americana, blues and traditional jazz, primarily swing music for Lindy Hoppers. A favorite of the Colorado Springs Lindy Hop scene that started at The Loft and now plays across the Front Range.",
+      "members": [
+        "Archie Carreon (guitar, vocals, suitcase drum)",
+        "Brendan Burke (piano/keyboard, vocals)",
+        "Nick Novotny (bass, vocals)",
+        "Conrad Joseph (trombone)"
+      ],
+      "website": "https://bio.site/Paulisrugcutters",
+      "instagram": "https://www.instagram.com/paulisrugcutters/",
+      "gigs": [
+        {
+          "venueId": "swing-at-the-loft-colorado-springs-wednesday",
+          "dayOfWeek": "Wednesday",
+          "startTime": null,
+          "endTime": null,
+          "cover": "$25 per person or $40 per couple (Mar 25, 2026 live band night)",
+          "notes": "Band formed out of the local swing-and-jam scene",
+          "venueName": "Swing at the Loft – The Loft Music Venue",
+          "city": "Colorado Springs",
+          "frequency": "select_dates",
+          "scheduleText": "Live Band Night at The Loft, e.g., Wed Mar 25, 2026: beginner East Coast Swing lesson 6:30–7:00 PM, live music and dancing 7:00–10:00 PM"
+        }
+      ],
+      "sourceUrl": "https://peakradar.com/artist/paulis-rug-cutters/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "colorado-swing-big-band",
+      "name": "Colorado Swing",
+      "city": "Fort Collins",
+      "metro": "Fort Collins / Northern Colorado",
+      "state": "CO",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Swing Big Band",
+      "bio": "Northern Colorado's premier big band, performing swing and jazz standards for over 20 years in an 18-piece big band, 11-piece Little Big Band and smaller combos, for dances, festivals and galas across the region.",
+      "members": [],
+      "website": "https://www.coloradoswing.com/",
+      "instagram": "https://www.instagram.com/coloradoswingmusic/",
+      "gigs": [
+        {
+          "venueId": "goodtimes-dance-club-loveland-second-saturday",
+          "dayOfWeek": "Saturday",
+          "startTime": "19:00",
+          "endTime": "22:00",
+          "cover": null,
+          "notes": "Also plays Estes Park Friday Niters dances (Jan 1 and Mar 12, 2027)",
+          "venueName": "Goodtimes Dance Club – Pulliam Community Building, Rehme Ballroom",
+          "city": "Loveland",
+          "frequency": "select_dates",
+          "scheduleText": "Colorado Swing Little Big Band played the Goodtimes Dance Club social 'It's a Winter Wonderland!' on Sat Dec 12, 2026, 7–10 PM; also listed for Feb 6 and Apr 10, 2027"
+        },
+        {
+          "venueId": null,
+          "dayOfWeek": null,
+          "startTime": null,
+          "endTime": null,
+          "cover": null,
+          "notes": null,
+          "venueName": "Estes Park Friday Niters",
+          "city": "Estes Park",
+          "frequency": "select_dates",
+          "scheduleText": "Listed for Jan 1 and Mar 12, 2027"
+        }
+      ],
+      "sourceUrl": "https://www.coloradoswing.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "crystal-swing-band",
+      "name": "The Crystal Swing Band",
+      "city": "Boulder",
+      "metro": "Denver",
+      "state": "CO",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "1930s–40s Big Band Swing",
+      "bio": "Swing band formed in 1988 by drummer Kristin Anderson-Bohan, playing 1930s and 1940s big band swing from Glenn Miller, Benny Goodman, Duke Ellington and Harry James, in sizes from a 13-piece big band to a quartet.",
+      "members": [
+        "Kristin Anderson-Bohan (drums, founder)"
+      ],
+      "website": "https://crystalswingband.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "dayOfWeek": "Saturday",
+          "startTime": "19:00",
+          "endTime": "21:00",
+          "cover": null,
+          "notes": null,
+          "venueName": "Little Man Ice Cream – Old Town Churn / Fort Collins",
+          "city": "Fort Collins",
+          "frequency": "select_dates",
+          "scheduleText": "Saturday Swing with the quartet, e.g., Aug 1 and Sep 12, 2026, 7–9 PM"
+        },
+        {
+          "venueId": null,
+          "dayOfWeek": "Monday",
+          "startTime": "18:30",
+          "endTime": "21:00",
+          "cover": null,
+          "notes": null,
+          "venueName": "Chilson Senior Center community dance",
+          "city": "Loveland",
+          "frequency": "select_dates",
+          "scheduleText": "Community dance with the quartet, Mon Dec 14, 2026, 6:30–9 PM (swing, Latin, waltz and more)"
+        },
+        {
+          "venueId": null,
+          "dayOfWeek": "Sunday",
+          "startTime": "14:00",
+          "endTime": "17:00",
+          "cover": null,
+          "notes": null,
+          "venueName": "Denver Jazz Club – Westminster Elks Club",
+          "city": "Westminster",
+          "frequency": "monthly",
+          "scheduleText": "Denver Jazz Club dance/concert, Sun Jan 17, 2027, 2–5 PM (6-piece band)"
+        }
+      ],
+      "sourceUrl": "https://crystalswingband.com/events",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "the-croonatics-montrose",
+      "name": "The Croonatics",
+      "city": "Montrose",
+      "metro": "Grand Junction / Western Slope",
+      "state": "CO",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Modern Swing / Postmodern Jukebox-style",
+      "bio": "High-energy swing band from Colorado's Western Slope bringing a fresh take on swing with a modern twist, blending jazz, pop and vintage vibes in a Postmodern Jukebox-inspired style.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "montrose-association-croonatics-swing-dance",
+          "dayOfWeek": "Tuesday",
+          "startTime": "19:00",
+          "endTime": "20:30",
+          "cover": null,
+          "notes": null,
+          "venueName": "The Association (Historic Potato Growers Building)",
+          "city": "Montrose",
+          "frequency": "monthly",
+          "scheduleText": "1st and 3rd Tuesday swing dance: lesson 6:30 PM, live band and dancing 7:00–8:30 PM (2026 dates include Oct 6, Oct 20, Nov 3, Nov 17, Dec 1, Dec 15)"
+        }
+      ],
+      "sourceUrl": "https://www.theassociationmontrose.com/event-details/swing-dance-and-class-with-the-croonatics-john-unger-2026-12-15-18-30",
+      "lastVerified": "2026-12-20"
+    }
+  ]
+}

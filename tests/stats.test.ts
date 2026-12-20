@@ -190,13 +190,13 @@ describe("metro and state grouping", () => {
   });
 
   it("classifies state coverage as statewide (CA, TX) vs major_metro", () => {
-    expect([...STATEWIDE_STATES].sort()).toEqual(["AZ", "CA", "FL", "MI", "MN", "MO", "NC", "NM", "NV", "OH", "PA", "TN", "TX", "UT"]);
+    expect([...STATEWIDE_STATES].sort()).toEqual(["AZ", "CA", "CO", "FL", "IL", "MI", "MN", "MO", "NC", "NM", "NV", "NY", "OH", "PA", "TN", "TX", "UT", "WA"]);
     const s = computeStats(
       [venue({ state: "CA", metro: "San Diego" }), venue({ state: "TX" }), venue({ state: "NY", metro: "New York City" })],
       [],
     );
     const cov = Object.fromEntries(s.states.map((x) => [x.key, x.coverage]));
-    expect(cov).toEqual({ CA: "statewide", TX: "statewide", NY: "major_metro" });
+    expect(cov).toEqual({ CA: "statewide", TX: "statewide", NY: "statewide" });
   });
 
   it("uses higher state caps than metro caps", () => {
