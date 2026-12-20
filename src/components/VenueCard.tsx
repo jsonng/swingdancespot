@@ -174,7 +174,7 @@ function VenueCardInner({ result, now, selected, dateActive, distanceMiles, onSe
       )}
 
       <div
-        className="mt-3.5 flex items-center gap-1.5 border-t border-dashed border-line pt-3"
+        className="mt-3.5 flex flex-wrap items-center gap-1.5 border-t border-dashed border-line pt-3"
         onClick={(event) => event.stopPropagation()}
       >
         <ConfirmButton venue={venue} onConfirm={actions.confirm} />

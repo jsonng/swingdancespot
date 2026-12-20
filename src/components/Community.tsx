@@ -50,8 +50,8 @@ export function ConfirmButton({
           setPending(false);
         }
       }}
-      className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border font-semibold transition ${
-        size === "lg" ? "px-4 py-2 text-sm" : "px-2.5 py-1 text-xs"
+      className={`inline-flex min-h-[34px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border font-semibold transition ${
+        size === "lg" ? "px-4 py-2 text-sm" : "px-2.5 py-1.5 text-xs"
       } ${
         done
           ? "border-sage/30 bg-sage-soft text-sage"
@@ -212,12 +212,12 @@ export function TagChip({ venue, kind, onVote }: { venue: Venue; kind: TagKind; 
         aria-haspopup="dialog"
         aria-expanded={open}
         title={`${meta.label}${label ? `: ${label}` : " — unconfirmed"}`}
-        className={`inline-flex min-w-0 items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-medium transition ${
+        className={`inline-flex min-h-[34px] shrink-0 items-center gap-1 whitespace-nowrap rounded-full border px-2.5 py-1.5 text-xs font-medium transition ${
           mine ? "border-ink/40 bg-paper-2 text-ink" : "border-line-2 bg-card text-ink-2 hover:border-ink-3 hover:text-ink"
         }`}
       >
         {kind === "crowd" ? <Users className="size-3.5 shrink-0" /> : <FloorIcon />}
-        <span className="max-w-[9rem] truncate">{label ?? (kind === "crowd" ? "Crowd?" : "Floor?")}</span>
+        <span className="whitespace-nowrap">{label ?? (kind === "crowd" ? "Crowd?" : "Floor?")}</span>
         <ChevronDown className="size-3 shrink-0 opacity-60" />
       </button>
       <Popover open={open} onClose={() => setOpen(false)} anchorRef={ref} label={meta.label} className="w-64">

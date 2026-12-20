@@ -464,6 +464,9 @@ export function createApp({
       return res.status(400).json({ error: error.message, fields: { lat: error.message } });
     }
     const status = (error as { status?: number; type?: string }).status;
+    if (status === 404) {
+      return res.status(404).json({ error: "Not found" });
+    }
     if (status && status >= 400 && status < 500) {
       return res.status(status).json({ error: "Malformed request" });
     }

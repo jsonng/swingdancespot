@@ -36,8 +36,8 @@ export function SearchBox({
         value={value}
         data-testid="search"
         onChange={(event) => onChange(event.target.value)}
-        placeholder="Search venue, city, band, style…"
-        className="h-10 w-full rounded-full border border-line-2 bg-card pl-9 pr-9 text-sm outline-none transition placeholder:text-ink-3/80 focus:border-ink focus:shadow-[0_0_0_3px_rgb(30_26_22/0.08)] [&::-webkit-search-cancel-button]:hidden"
+        placeholder="Search venue, city, band…"
+        className={`h-10 w-full rounded-full border border-line-2 bg-card pl-9 ${value ? "pr-9" : "pr-2"} text-sm outline-none transition placeholder:text-ink-3/80 focus:border-ink focus:shadow-[0_0_0_3px_rgb(30_26_22/0.08)] [&::-webkit-search-cancel-button]:hidden`}
       />
       {value && (
         <button
@@ -65,7 +65,7 @@ interface HeaderProps {
 export function Header({ query, onQuery, dateControls, filterBar, onSubmitDance, onContact }: HeaderProps) {
   return (
     <header className="relative z-30 shrink-0 border-b border-line bg-paper">
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-2 px-4 pb-2.5 pt-3 lg:gap-x-5 lg:px-6">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-2 px-4 pb-2.5 pt-3 lg:gap-x-3 lg:px-4">
         <div className="order-1">
           <Logo />
         </div>
