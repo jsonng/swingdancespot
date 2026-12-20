@@ -18,6 +18,7 @@ import type { Band, MusicType, RegionsResponse, SubmitDanceInput, Venue } from "
 import { api } from "../lib/api";
 import { DEFAULT_FILTERS, type FilterState } from "../lib/filters";
 import { regionsFromVenues } from "../lib/regions";
+import { initialStatsFilters, saveStatsFilters } from "../lib/filter-storage";
 import { MusicDot } from "./Badges";
 import { CitySelect } from "./CitySelect";
 import { Popover } from "./Popover";
@@ -701,7 +702,17 @@ export function StatsPage() {
   const toast = useToast();
   const [data, setData] = useState<{ venues: Venue[]; bands: Band[] } | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [filters, setFilters] = useState<StatsFilters>(EMPTY_STATS_FILTERS);
+  // Saved /stats filters (localStorage) restore on reload; URL filter params win.
+  const [filters, setFilters] = useState<StatsFilters>(() => {
+    try {
+      return initialStatsFilters(window.location.search);
+    } catch {
+      return EMPTY_STATS_FILTERS;
+    }
+  });
+  useEffect(() => {
+    saveStatsFilters(filters);
+  }, [filters]);
   const [sheetOpen, setSheetOpen] = useState(false);
   const [tab, setTab] = useState<Tab>("metros");
   const [sort, setSort] = useState<MetroSort>("overall");

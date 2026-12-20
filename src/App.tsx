@@ -20,6 +20,7 @@ import { BandList, ViewToggle } from "./components/BandList";
 import { Music, X } from "lucide-react";
 import { ApiError } from "./lib/api";
 import { activeFilterCount, computeResults, DEFAULT_FILTERS, windowLabel, type BoundsBox, type FilterState } from "./lib/filters";
+import { initialMainFilters, saveMainFilters } from "./lib/filter-storage";
 import { boundsOf, regionsFromVenues, venueState } from "./lib/regions";
 import { useCentralNow } from "./lib/useCentralNow";
 import { displayClock } from "../shared/schedule";
@@ -52,7 +53,14 @@ export function App() {
   const centralClock = useCentralNow();
   const toast = useToast();
   const data = useVenueData();
-  const [filters, setFilters] = useState<FilterState>(filtersFromUrl);
+  // Saved filters (localStorage) restore on reload; URL filter params (e.g. /stats "Browse venues") win.
+  const [filters, setFilters] = useState<FilterState>(() => {
+    try {
+      return initialMainFilters(window.location.search);
+    } catch {
+      return filtersFromUrl();
+    }
+  });
   // Page-level clock: the selected state's time zone, or the viewer's own zone for All USA.
   // Venue matching still uses each venue's own state zone (see nowForVenue).
   const display = useMemo(() => displayClock(centralClock, filters.state), [centralClock, filters.state]);
@@ -85,6 +93,11 @@ export function App() {
   const requestView = useCallback((request: Omit<ViewRequest, "id">) => {
     setViewRequest({ ...request, id: performance.now() });
   }, []);
+
+  // Remember durable filters across reloads/browser restarts (transient search/date/bounds/band are not saved).
+  useEffect(() => {
+    saveMainFilters(filters);
+  }, [filters]);
 
   const patchFilters = useCallback((patch: Partial<FilterState>) => setFilters((f) => ({ ...f, ...patch })), []);
 
