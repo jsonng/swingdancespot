@@ -1,0 +1,2751 @@
+{
+  "generatedAt": "2026-12-20",
+  "wave": "California Regional & Smaller Cities",
+  "metros": [
+    "San Luis Obispo",
+    "San Diego",
+    "Santa Barbara–Ventura",
+    "Sacramento",
+    "Fresno",
+    "Chico",
+    "Nevada City",
+    "Santa Cruz",
+    "North Bay",
+    "Humboldt"
+  ],
+  "venues": [
+    {
+      "metro": "San Luis Obispo",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "slo-rugcutters-madonna-inn-monday",
+      "name": "SLO Rugcutters Monday Night Swing at the Madonna Inn",
+      "organizer": "SLO Rugcutters (San Luis Obispo swing dance club, since 2000)",
+      "city": "San Luis Obispo",
+      "address": "Madonna Inn, 100 Madonna Rd, San Luis Obispo, CA 93405",
+      "lat": 35.265886,
+      "lng": -120.673724,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Charleston",
+        "Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing dancing hosted by the SLO Rugcutters (Madonna Inn lists it as 'SLO Rugcutters (Swing dancing with a DJ)')",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "6:45 PM – 7:45 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Monday · Drop-in lesson 6:45 PM at Academy of Dance (3422 Miguelito Ct) · Free social dancing 8:00–10:00 PM at the Madonna Inn. On winter break in December (no dancing Dec 7–29, 2026; Nov 30 was the last night of 2026). Holiday exceptions are on the club calendar."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly drop-in lessons Mondays at Academy of Dance: doors 6:30 PM, lesson 6:45 PM, about 1 hour. $10 per person cash ($5 with student ID), or a 5-lesson punch card for $40. No partner needed.",
+      "coverCharge": "Free (social dancing)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://sloswing.com/",
+      "calendarUrl": "https://sloswing.com/calendar/",
+      "sourcePlatform": "official_website",
+      "description": "SLO's longest-running weekly swing dance, hosted by the SLO Rugcutters since 2000. Free DJ'd social dancing every Monday night at the Madonna Inn, with drop-in lessons beforehand at the Academy of Dance. Cal Poly Swing Club members also come every Monday."
+    },
+    {
+      "metro": "San Luis Obispo",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "beach-break-swing-grover-beach",
+      "name": "Beach Break Swing (Central Coast Balboa)",
+      "organizer": "Central Coast Balboa (Bridget & Robbie Hughes), via Grover Beach Parks & Recreation",
+      "city": "Grover Beach",
+      "address": "Grover Beach Community Center, 1230 Trouville Ave, Grover Beach, CA 93433",
+      "lat": 35.116103,
+      "lng": -120.61653,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Balboa",
+        "Lindy Hop"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Two hours of DJ'd swing music; Central Coast Balboa also hosts occasional live-band nights and workshops",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Once a month on a Friday · Balboa lesson 6:30–7:30 PM · DJ'd swing social 7:30–9:30 PM. Upcoming dates: Fri Jan 8, 2027 (moved from Jan 1), Feb 5, Mar 12, Apr 9 and May 14, 2027. There was a holiday dance on Sat Dec 19, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and intermediate Balboa lessons taught by Robbie and Bridget; no experience or partner necessary. Advance registration through Grover Beach Parks & Rec is recommended.",
+      "coverCharge": "$15 lesson (includes the social); $10 social dance only",
+      "ageLimit": "16+",
+      "parkingNotes": "Plenty of free parking in the lot or on the street",
+      "website": "https://www.centralcoastbalboa.com/",
+      "calendarUrl": "https://www.centralcoastbalboa.com/upcoming-events",
+      "sourcePlatform": "official_website",
+      "description": "Monthly Friday Balboa and swing lesson plus DJ'd social dance at the Grover Beach Community Center, run by Central Coast Balboa (founded 2023)."
+    },
+    {
+      "metro": "San Luis Obispo",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "slo-motion-wcs-grange-hall",
+      "name": "SLO Motion West Coast Swing Tuesdays",
+      "organizer": "SLO Motion WCS (Kara (Frenzel) Saunders)",
+      "city": "San Luis Obispo",
+      "address": "San Luis Obispo Grange Hall, 2880 Broad St, San Luis Obispo, CA 93401",
+      "lat": 35.263508,
+      "lng": -120.651547,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "7:45 PM – close",
+        "scheduleSummary": "Weekly on Tuesdays at the SLO Grange Hall: doors 6:50 PM; 7:00 PM intermediate (Level 3) or Level 2 class; 7:45 PM Level 1 intro class or open social dancing until close. Confirmed active in late 2026: 'Dance Giving' Tue Nov 24, 2026 and the SLO Motion Holiday Dance Tue Dec 15, 2026, 7:00–10:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free Level 1/intro class at 7:45 PM for new Level 1 attendees; Level 2 and Level 3 classes at 7:00 PM.",
+      "coverCharge": "$15 ($10 college students), cash or Venmo preferred; free for Level 1 class attendees (per the organizer's website)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://karadancer.wixsite.com/karafrenzel/slo-motion",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "description": "Weekly Tuesday West Coast Swing classes and dance parties at the SLO Grange Hall, taught by champion WCS dancer Kara Saunders. The organizer's website still shows 2024 blackout dates, but public event listings confirm Tuesday dances in Nov–Dec 2026."
+    },
+    {
+      "metro": "San Luis Obispo",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "nexus-slo-trinity-hall-swing",
+      "name": "Nexus SLO West Coast Swing & Country Swing Classes + Socials",
+      "organizer": "Nexus SLO (Nexus Ballroom Dance Community)",
+      "city": "San Luis Obispo",
+      "address": "Trinity Hall, 6565 Edna Rd, San Luis Obispo, CA 93401",
+      "lat": 35.201236,
+      "lng": -120.61,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1,
+          3
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": "8:30 PM",
+        "scheduleSummary": "Mondays: West Coast Swing class 7:30 PM. Wednesdays: Country Two-Step 6:30 PM, Country Swing 7:30 PM. Social dancing after classes every night, from 8:30 PM. December 2026 ran for the first 3 weeks, with no classes Christmas or New Year's weeks."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly progressive classes; no partner needed. Socials are 'practice parties': a one-hour group lesson followed by 1–2 hours of open dancing.",
+      "coverCharge": "$20 single drop-in group class (per Nexus pricing page)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.nexusslo.com",
+      "calendarUrl": "https://www.nexusslo.com/group-dance-classes-san-luis-obispo",
+      "sourcePlatform": "official_website",
+      "description": "Adult social dance studio offering weekly West Coast Swing (Mondays) and Country Swing (Wednesdays) classes followed by social dancing. Since November 2026 Nexus has held classes at Trinity Hall, 6565 Edna Rd, a temporary location after leaving its S. Higuera St studio, so check the location before going."
+    },
+    {
+      "metro": "San Luis Obispo",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "hub-slo-blues-swing-night",
+      "name": "A Night of Blues Music & Swing Dancing at The HUB SLO",
+      "organizer": "The HUB SLO / Central Coast Brewing (organizer not named on the listing)",
+      "city": "San Luis Obispo",
+      "address": "The HUB SLO (Central Coast Brewing & Distilling), 1701 Monterey St, San Luis Obispo, CA 93401",
+      "lat": 35.287567,
+      "lng": -120.652671,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Blues",
+        "Lindy Hop"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live blues/roots acts most months plus occasional guest DJ nights. Listed acts: Miss Leo & Friends (Jan 15, 2027), Nathan James (Feb 5, 2027), Guest DJ Night (Mar 19, 2027), Joy Bonner & Gary Wooten (Apr 16, 2027).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 9:30 PM",
+        "scheduleSummary": "Monthly, usually the 3rd Friday, 7:00–9:30 PM. Upcoming: Fri Jan 15, Fri Feb 5 (1st Friday), Fri Mar 19 and Fri Apr 16, 2027. Past 2026 dates: Apr 17, Nov 20 and Dec 18."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "No cover charge (please support the venue by buying food or a drink)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": null,
+      "calendarUrl": "https://happeningnext.com/event/a-night-of-blues-music-andamp-swing-dancing-eid3a0ecf24wp",
+      "sourcePlatform": "official_website",
+      "description": "Monthly blues and swing dance night at The HUB SLO, open to all types of swing and blues dancing. Live music, a full dinner menu, beer and craft cocktails."
+    },
+    {
+      "metro": "San Luis Obispo",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "basin-street-regulars-pismo-vets-hall",
+      "name": "Basin Street Regulars Sunday Dance Concerts",
+      "organizer": "Basin Street Regulars (Central Coast Hot Jazz Society)",
+      "city": "Pismo Beach",
+      "address": "Pismo Beach Veterans Memorial Hall, 780 Bello St, Pismo Beach, CA 93449",
+      "lat": 35.143008,
+      "lng": -120.63936,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live traditional jazz and big band. Upcoming: Johns Jazz & SLO High School Jazz Band (Jan 31, 2027); The True Stories plus The Bald Spots (Feb 28, 2027); Mar 21, 2027 TBD.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "1:00 PM – 4:00 PM",
+        "scheduleSummary": "Monthly Sunday afternoon dance concert, 1:00–4:00 PM, with a jam session from 11:00 AM. Upcoming: Sun Jan 31, Sun Feb 28 and Sun Mar 21, 2027. The December 2026 holiday party was Sun Dec 13."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$10 members / $15 non-members (jammers $5)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.pismojazz.com/",
+      "calendarUrl": "https://www.pismojazz.com/event-calendar/",
+      "sourcePlatform": "official_website",
+      "description": "Monthly 'Hot Swingin' Jazz' dance concerts from the Basin Street Regulars hot jazz club, now in its 50th year, on the big wooden dance floor of the Pismo Beach Vets Hall. The club promotes its concerts to Lindy Hop, Balboa and East Coast Swing dancers."
+    },
+    {
+      "metro": "San Luis Obispo",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "riptide-big-band-elwin-mussell-santa-maria",
+      "name": "Riptide Big Band Dance Parties at Elwin Mussell Senior Center",
+      "organizer": "Santa Maria Valley Senior Citizen Club / Riptide Big Band",
+      "city": "Santa Maria",
+      "address": "Elwin Mussell Senior Center, 510 E Park Ave, Santa Maria, CA 93454",
+      "lat": 34.944496,
+      "lng": -120.428354,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Riptide Big Band, a 17-piece big band playing music from the big band era through light rock of the 60s–80s",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "1:30 PM – 4:00 PM",
+        "scheduleSummary": "Roughly monthly themed big band dance parties, usually on a Sunday afternoon 1:30–4:00 PM (2026 dates included Feb 8, Mar 8, Apr 12, May 3, Jun 14, Aug 9, Sep 13, Oct 11 and Nov 8). Next listed: 'Noon Year's Eve' dance party, Thu Dec 31, 2026, 11:00 AM–1:00 PM. No 2027 dates were posted yet."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free admission",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "http://www.riptidebb.com/",
+      "calendarUrl": "http://www.riptidebb.com/?page_id=17",
+      "sourcePlatform": "official_website",
+      "description": "Free themed big band dance parties in Santa Maria with the 17-piece Riptide Big Band, which calls itself the Central Coast's premier dance band. Aimed at a general and senior ballroom-dance crowd."
+    },
+    {
+      "metro": "San Luis Obispo",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "cal-poly-swing-club-sunday-lessons",
+      "name": "Cal Poly Swing Club Weekly Lessons",
+      "organizer": "Cal Poly Swing Club (founded 1998)",
+      "city": "San Luis Obispo",
+      "address": "Architecture Building (Bldg. 05), Room 225, Cal Poly, 1 Grand Ave, San Luis Obispo, CA 93407",
+      "lat": 35.298657,
+      "lng": -120.655669,
+      "venueType": "other",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "1:00 PM – 3:00 PM",
+        "socialTime": null,
+        "scheduleSummary": "Most Sundays, 1:00–3:00 PM, during the school term only (Fall 2026). On winter break through early January; the club's social dancing is Monday nights at the Madonna Inn with the SLO Rugcutters, 8–10 PM. The club also holds student-only office hours on Wednesdays."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner and intermediate lessons, open to students and community members; no partner or experience needed.",
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": "Free weekend parking on campus on most weekends",
+      "website": "https://calpolyswingdance.com/",
+      "calendarUrl": "https://calpolyswingdance.com/weekly-lessons",
+      "sourcePlatform": "official_website",
+      "description": "Cal Poly's swing dance club offers free weekly Sunday lessons during the school year and hosts the annual SLOx swing exchange (next: Apr 16, 2027). This is a lesson series, not a social dance. Location is geocoded to the campus address.",
+      "isCollegeClub": true,
+      "locationApproximate": true
+    },
+    {
+      "metro": "San Diego",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "firehouse-swing-dance-champion-ballroom-sd",
+      "name": "Firehouse Swing Dance (Champion Ballroom)",
+      "organizer": "Firehouse Swing Dance (Derrick & Erin Roos)",
+      "city": "San Diego",
+      "address": "Champion Ballroom, 4255 Ruffin Rd #200, San Diego, CA 92123",
+      "lat": 32.818886,
+      "lng": -117.124917,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Wood floor",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Charleston",
+        "Shag"
+      ],
+      "musicType": "both",
+      "musicNotes": "Usually guest DJs; live bands typically once a month (e.g., Mad Hat Hucksters Oct 29 & Dec 10, 2026; Johnny J & the Jiggle-Oh's Jan 7, 2027; Nathan & Jessie Jan 21, 2027). Jonathan Stout & His Campus Five played the Nov 19, 2026 Black & White Ball.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "Every Thursday (closed Thanksgiving, and Dec 24 & 31, 2026) · 7:00–7:30 PM free Intro to Lindy Hop / Begintermediate · 7:30–8:30 PM Beginner & Intermediate Lindy Hop · 8:30–11:00 PM social dance. Earlier start since Nov 5, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free 30-minute Intro to Lindy Hop at 7:00 PM (intro alone does not include the social); Beginner and Intermediate Lindy Hop 7:30–8:30 PM; no partner required",
+      "coverCharge": "DJ nights: $15 for the 7:30 class (includes dance), $9 dance only ($12/$7 youth 24 & under and military). Live band nights cost more (Dec 10, 2026: $20 classes + band, $16 band only).",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free parking in the large lot surrounding the building; front desk at the north end of Champion Ballroom",
+      "website": "https://www.firehouseswingdance.com/",
+      "calendarUrl": "https://www.firehouseswingdance.com/",
+      "sourcePlatform": "official_website",
+      "description": "San Diego's largest weekly swing dance and its longest-running (founded 1998 by Meeshi Anjali; run by Derrick and Erin Roos since 2018), with Lindy Hop, Charleston, Balboa, Solo Jazz and Shag classes. At Mary Murphy's Champion Ballroom in Kearny Mesa since August 2024. Older listings naming Queen Bee's or the San Diego Woman's Club are out of date."
+    },
+    {
+      "metro": "San Diego",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "first-saturday-swing-infinity-sd",
+      "name": "First Saturday Swing (Infinity Dance Sport Center)",
+      "organizer": "First Saturday Swing (founded 2013 by Kim Tran & Sal Perez)",
+      "city": "San Diego",
+      "address": "Infinity Dance Sport Center, 7243 Engineer Rd, Suite B, San Diego, CA 92111",
+      "lat": 32.827074,
+      "lng": -117.160615,
+      "venueType": "studio",
+      "sizeTier": "large",
+      "crowdSizeLabel": "100+ dancers (per Meetup listing)",
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Blues",
+        "Shag",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "Usually guest and local swing/jazz DJs playing 1920s–1950s big band; occasional live bands (Dave Stuckey & the Hot House Gang played the Dec 5, 2026 holiday party). Separate room for blues and fusion.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "First Saturday of each month · Doors 7:30 PM · Classes 8:00–9:00 PM (included) · Swing social 9:00 PM–midnight. Skipped some months (Sep 5, 2026 cancelled for Camp Hollywood; Aug 1, 2026 replaced by SDBLX)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Two complimentary lessons with admission starting at 8 PM, including Beginner Lindy Hop and East Coast Swing/Jitterbug; no experience or partner needed",
+      "coverCharge": "Usually $15 (per Nov 2026 listing); live-band holiday party Dec 5, 2026 was $25. Free during your birthday month; volunteers admitted free.",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free parking in the business lots around the building",
+      "website": "https://firstsaturdayswing.wordpress.com/",
+      "calendarUrl": "https://www.facebook.com/FirstSaturdaySwing",
+      "sourcePlatform": "official_website",
+      "description": "San Diego's largest monthly swing dance, described by San Diego Lindy Circle as the largest monthly swing dance in San Diego. Lindy Hop, Balboa and related swing styles, with a separate blues/fusion room and complimentary snacks."
+    },
+    {
+      "metro": "San Diego",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "queen-bees-tuesday-swing-sd",
+      "name": "Beginning Swing with Mercedes Moore (Queen Bee's)",
+      "organizer": "Queen Bee's Art & Cultural Center / Mercedes Moore",
+      "city": "San Diego",
+      "address": "Queen Bee's Art and Cultural Center, 3925 Ohio St, San Diego, CA 92104",
+      "lat": 32.748963,
+      "lng": -117.128579,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Social dancing with a DJ or sometimes a live band (the event has run 'Swing is Back' live-music editions)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – late",
+        "scheduleSummary": "Every Tuesday · Beginning Swing class with Mercedes Moore 6:30–7:30 PM · Social dancing 7:30 PM until late"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginning swing class 6:30–7:30 PM, all levels welcome, no partner required",
+      "coverCharge": "$15 for class and social / $10 social only (Venmo, cash or card)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.queenbeessd.com/swign-dance",
+      "calendarUrl": "https://www.queenbeessd.com/classes",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Tuesday beginner swing class and social in North Park, taught by Mercedes Moore; listed as 'Swing is Back at Queen Bee's' on the Sept 2026 San Diego swing venues list, and DanceUs lists the Tuesday class for Dec 22, 2026. Note: in November 2026 the Union-Tribune reported Queen Bee's plans to move from Ohio St to a site on El Cajon Blvd near SDSU next year (2027), so check the address before going later in 2027."
+    },
+    {
+      "metro": "San Diego",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "swing-dance-under-the-dome-sd",
+      "name": "Swing Dance Under the Dome (San Diego Central Library)",
+      "organizer": "Swing Dancing San Diego & San Diego Public Library",
+      "city": "San Diego",
+      "address": "San Diego Central Library, 330 Park Blvd, San Diego, CA 92101",
+      "lat": 32.708906,
+      "lng": -117.154141,
+      "venueType": "other",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Concrete tiles (outdoor rooftop); carpeted indoor hall if it rains",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd or live band (e.g., Zzymzzy Dec 7, 2026; The Garners Jan 25, 2027; Uptown Rhythm Makers Feb 22, 2027; Mad Hat Hucksters Nov 9, 2026)",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          1
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "6:00 PM – 6:30 PM",
+        "socialTime": "6:30 PM – 7:45 PM",
+        "scheduleSummary": "Selected Mondays about twice a month, usually the 2nd & 4th Mondays (Dec 7, 2026; Jan 11 & 25, Feb 8 & 22, 2027 listed) · Free beginner-friendly swing lesson 6:00–6:30 PM · Free social dance 6:30–7:45 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner-friendly swing lesson 6:00–6:30 PM; all levels welcome, no partner needed",
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": "Underground garage entrance at 11th Ave & K St; 2 hours free with validation at the first-floor information desk",
+      "website": "https://mysdpl.org/swingdance",
+      "calendarUrl": "https://sdswingcats.com/calendar/",
+      "sourcePlatform": "community_calendar",
+      "description": "Free outdoor swing lesson and dance on the 9th-floor rooftop under the dome of the downtown Central Library. Verified through the San Diego Swing Cats calendar, Meetup listings (Dec 7, 2026 with Zzymzzy) and the Sept 2026 San Diego swing venues list; the library's own page sits behind a bot check."
+    },
+    {
+      "metro": "San Diego",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "westie-groove-sd-westie-sd",
+      "name": "Westie Groove (SD Westie)",
+      "organizer": "SD Westie (Brandi Guild, Demetre Souliotes & team)",
+      "city": "San Diego",
+      "address": "Dance Headquarters, 5035 Shawline St, San Diego, CA 92111",
+      "lat": 32.833377,
+      "lng": -117.16373,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Featured DJs each week; 'Total Request Live' requests 9:30–10:30 PM",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Wednesday · 7:00–8:00 PM classes (free Intro, Core, Elevate) · 8:00–11:00 PM social dance with featured DJs"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free Intro to West Coast Swing 7–8 PM, no partner or experience needed; anyone taking the free beginner class can stay for the dance for $10",
+      "coverCharge": "$20 class + dance, $15 dance only, $10 free beginner class + dance; students $10",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://sdwestie.com/",
+      "calendarUrl": "https://sdwestie.com/westie-groove/",
+      "sourcePlatform": "official_website",
+      "description": "San Diego's weekly Wednesday West Coast Swing dance. SD Westie moved from Infinity Dance Sport Center to Dance Headquarters in September 2026; some third-party listings still show Infinity and older start times."
+    },
+    {
+      "metro": "San Diego",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "san-diego-swing-dance-club-sunday-wcs",
+      "name": "San Diego Swing Dance Club Sunday Dance",
+      "organizer": "San Diego Swing Dance Club (nonprofit, founded 1970)",
+      "city": "San Diego",
+      "address": "San Diego Dance Headquarters, 5035 Shawline St, San Diego, CA 92111",
+      "lat": 32.833377,
+      "lng": -117.16373,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": "Typical attendance about 100 dancers (per club website)",
+      "floorType": "Dance floor, 3,000 sq ft",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJs play about 70% West Coast Swing and 30% Country Two-Step, Nightclub Two-Step, Waltz, Cha Cha, Hustle, etc.; live band on 5th Sundays",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "1:30 PM – 2:30 PM",
+        "socialTime": "2:30 PM – 5:00 PM",
+        "scheduleSummary": "Every Sunday · Doors 1:00 PM · Intro & Intermediate WCS classes 1:30–2:30 PM (4th Sunday: extra-cost advanced workshop) · Dancing 2:30–5:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Introductory and Intermediate WCS classes 1:30–2:30 PM, free with paid admission, no experience required; none on the 4th Sunday workshop day",
+      "coverCharge": "$10 members / $15 non-members; first visit free for San Diego County residents (cash and checks only). Dec 20, 2026 holiday party $5 for everyone.",
+      "ageLimit": "13+",
+      "parkingNotes": "Large parking area; do not park in the Arby's lot",
+      "website": "https://www.sandiegoswingdance.com/",
+      "calendarUrl": "https://www.sandiegoswingdance.com/",
+      "sourcePlatform": "official_website",
+      "description": "Nonprofit West Coast Swing club formed in 1970, calling itself the longest-running WCS club. Sunday afternoon dance with classes, listed with a Dec 20 and Dec 27, 2026 lineup."
+    },
+    {
+      "metro": "San Diego",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "panama-66-balboa-park-sd",
+      "name": "Panama 66 (Balboa Park) Live Swing Nights",
+      "organizer": "Panama 66 at the San Diego Museum of Art",
+      "city": "San Diego",
+      "address": "Panama 66, Sculpture Court, San Diego Museum of Art, 1450 El Prado, Balboa Park, San Diego, CA 92101",
+      "lat": 32.73217,
+      "lng": -117.15045,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Smooth concrete (outdoor)",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live music Wednesday–Sunday; swing bands often on Thursdays and some weekends, e.g., Mad Hat Hucksters (Dec 3, 12, 17, 2026), Uptown Rhythm Makers (Dec 6, 10, 26, 2026), Zzymzzy Quartet (Dec 12, 2026; Jan 1, 2027)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4,
+          5,
+          6,
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "Evenings, typically 6:00 PM – 8:00 PM (5:00–7:00 PM on Sundays)",
+        "scheduleSummary": "Live music Wednesday–Sunday; swing bands most Thursdays and selected Fridays, Saturdays and Sundays (check the music calendar). No classes."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free (shows free unless noted); buying food or drink and tipping the band is encouraged",
+      "ageLimit": "All ages unless noted",
+      "parkingNotes": "Balboa Park parking; free after 8 PM",
+      "website": "https://www.panama66.com/",
+      "calendarUrl": "https://www.panama66.com/livemusic",
+      "sourcePlatform": "official_website",
+      "description": "Outdoor restaurant and bar in the San Diego Museum of Art sculpture court in Balboa Park, a favorite spot for swing dancers to dance to live swing bands on the concrete near the band. Outdoor shows can be cancelled for rain."
+    },
+    {
+      "metro": "San Diego",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "coastline-country-tuesdays-sd",
+      "name": "Coastline Tuesdays (Coastline Country)",
+      "organizer": "Coastline Country",
+      "city": "San Diego",
+      "address": "1919 San Diego Ave, San Diego, CA 92110",
+      "lat": 32.744983,
+      "lng": -117.186211,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ country music",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Tuesday · Beginner and Intermediate/Advanced Country Swing lessons 6:00–7:00 PM · Social dancing 7:00–9:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and Intermediate/Advanced Country Swing lessons 6:00–7:00 PM",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.coastline-country.com/",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "description": "Weekly Tuesday Country Swing lessons and social in Mission Hills, held at FEMX Quarters (per Traveling Dancers). The official site lists it as every Tuesday; lesson and social split times come from the Traveling Dancers listing."
+    },
+    {
+      "metro": "San Diego",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "swing-night-out-oceanside",
+      "name": "Swing Night Out (Oceanside)",
+      "organizer": "Swing Night Out",
+      "city": "Oceanside",
+      "address": "1906 Oceanside Blvd, Suite T, Oceanside, CA 92054",
+      "lat": 33.193826,
+      "lng": -117.356325,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:00 PM – 12:00 AM",
+        "scheduleSummary": "Usually the 1st Saturday of the month (Sep 5, Oct 3, Nov 7, 2026), but the December 2026 dance was listed for Sat Dec 19 at 7:15 PM · Intermediate lesson 7:30–8:30 PM · Dancing until midnight. Check the organizer before going."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Intermediate lesson 7:30–8:30 PM (per West Coast Swing San Diego listing)",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://westcoastswingsandiego.com/social-dancing/",
+      "calendarUrl": "https://allevents.in/org/swing-night-out/16835407",
+      "sourcePlatform": "community_calendar",
+      "description": "North County monthly West Coast Swing social. Moved from 3700 Oceanic Way (McCann Dance) to 1906 Oceanside Blvd Suite T starting with the Nov 7, 2026 dance; recent events featured guest instructors such as Demetre Souliotes, Diego & Taylor, Chris and Jess, and Sam Vaden."
+    },
+    {
+      "metro": "Santa Barbara–Ventura",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "friday-night-swing-carrillo-ballroom-sb",
+      "name": "Friday Night Swing at the Carrillo Ballroom",
+      "organizer": "City of Santa Barbara Parks & Recreation with Sylvia Sykes and the Santa Barbara Swing Dance Committee",
+      "city": "Santa Barbara",
+      "address": "Carrillo Ballroom, Carrillo Recreation Center, 100 E. Carrillo St, Santa Barbara, CA 93101",
+      "lat": 34.422549,
+      "lng": -119.700632,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "A different live swing band each month (jazz, jive, blues, rockabilly). 2026 bands included The Soda Crackers, Barrelhouse Wailers, Death and Taxes Swing Band, Dave Stuckey and the Hot House Gang, Alpha Rhythm Kings, Jazzboree, San Lyon, Aileen Quinn and The Leapin' Lizards, Dani and the Delinquents, and Jonathan Stout and His Campus Five.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": "8:30 PM – 11:30 PM",
+        "scheduleSummary": "One Friday a month (usually the 3rd Friday; dates vary), beginner & intermediate lessons 7:30 PM, live-band dance 8:30–11:30 PM. Upcoming listed: Feb 19 and Mar 19 (2027); Dec 11, 2026 was the last 2026 dance. No January dance listed."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and intermediate swing lessons at 7:30 PM (entry cutoff 7:40 PM), included with admission; no partner needed",
+      "coverCharge": "$20 cash only; children 13 & under $10 (with an adult)",
+      "ageLimit": "All ages (children 13 & under $10 with an adult)",
+      "parkingNotes": null,
+      "website": "https://sbswingdance.com/",
+      "calendarUrl": "https://sbswingdance.com/dances/",
+      "sourcePlatform": "official_website",
+      "description": "Santa Barbara's long-running (30+ years) monthly live-band swing dance in the historic Carrillo Ballroom, whose cantilevered spring floor flexes underfoot. Running since the 1990s; the organizer site lists the next dances as Feb 19 (The Soda Crackers) and Mar 19 (Nick Rossi and His Swing Six). City page: https://sbparksandrec.santabarbaraca.gov/activities/community-events/friday-night-swing"
+    },
+    {
+      "metro": "Santa Barbara–Ventura",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "serenity-swing-westie-wednesdays-sb",
+      "name": "SB Westie Wednesdays (Serenity Swing)",
+      "organizer": "Serenity Swing (Bryan Gin & Kristen Rhodes)",
+      "city": "Santa Barbara",
+      "address": "Momentum Dance Company, 12 E. Figueroa St, Santa Barbara, CA 93101",
+      "lat": 34.42253,
+      "lng": -119.702958,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "West Coast Swing social dancing; occasional guest DJs",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": null,
+        "scheduleSummary": "Weekly Wednesday West Coast Swing lessons and social dancing, typically 7:30–11:30 PM; closed for holiday breaks (e.g., no dance Dec 24 & 31, 2025). Afterparty afterward at Night Lizard Brewing Co., 607 State St."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly West Coast Swing lessons plus Level 2 classes; no partner required",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://linktr.ee/westiesinsb",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "description": "Santa Barbara's weekly West Coast Swing night, started January 2025 by Serenity Swing and held at Momentum Dance Company downtown. Linktree still advertises 'weekly West Coast Swing lessons and social dances in Santa Barbara' and links a 2026 Friendsgiving sign-up; Serenity Swing hosted the free June 2026 'Westie Wednesdays On State' series (Wednesdays 6–8 PM, 607 State St). Current week-by-week times and prices are posted on Instagram/Facebook (@westiesinsb)."
+    },
+    {
+      "metro": "Santa Barbara–Ventura",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "sunday-swing-live-oak-goleta",
+      "name": "Sunday Swing at Live Oak (Goleta)",
+      "organizer": "Sunday Swing (hosted at Live Oak Unitarian Universalist Congregation)",
+      "city": "Goleta",
+      "address": "Live Oak Unitarian Universalist Congregation, 820 N. Fairview Ave, Goleta, CA 93117",
+      "lat": 34.451983,
+      "lng": -119.830446,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          4
+        ],
+        "lessonTime": "6:30 PM",
+        "socialTime": "7:00 PM – 8:30 PM",
+        "scheduleSummary": "Every 4th Sunday: free dance lesson 6:30 PM, open dancing 7:00–8:30 PM (e.g., Sun Jan 25, 2026). The Live Oak page also notes 'Friday after July 4 to Labor Day', which may indicate a summer schedule change."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free dance lesson at 6:30 PM",
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://liveoakgoleta.org/",
+      "calendarUrl": "https://www.meetup.com/humanist-society-of-santa-barbara/events/312977540/",
+      "sourcePlatform": "official_website",
+      "description": "Free community swing dance on the fourth Sunday of each month at Live Oak UU in Goleta, just above Cathedral Oaks. Listed on the congregation's current homepage (December 2026)."
+    },
+    {
+      "metro": "Santa Barbara–Ventura",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "fusion-dance-santa-barbara",
+      "name": "Fusion Dance Santa Barbara",
+      "organizer": "Fusion Dance SB (Ahni)",
+      "city": "Santa Barbara",
+      "address": "Carrillo Ballroom, 100 E. Carrillo St, Santa Barbara, CA 93101",
+      "lat": 34.422549,
+      "lng": -119.700632,
+      "venueType": "ballroom",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Two DJs play one-hour sets each night",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "3rd Thursday monthly, 7–10 PM: intro partner-dance lesson 7–8 PM, social dance 8–10 PM. Confirmed 2026 dates include Apr 16 and Aug 20, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Hour-long intro to partner dance taught by rotating guest teachers",
+      "coverCharge": "$15 (Venmo or cash)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://fusiondancesb.com/",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "description": "Monthly blues-fusion (improv partner dance born from Blues Fusion) social at the Carrillo Ballroom. Updates posted on Instagram (FusionDanceSB)."
+    },
+    {
+      "metro": "Santa Barbara–Ventura",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "david-and-kims-juke-joint-ventura",
+      "name": "David & Kim's Juke Joint — Last Tuesday Social Swing Dance",
+      "organizer": "David & Kim's Juke Joint (David Frutos & Kim Clever)",
+      "city": "Ventura",
+      "address": "Knights of Columbus Council 2498, 36 Figueroa St, Ventura, CA 93001",
+      "lat": 34.28033,
+      "lng": -119.297638,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ David Frutos spins swing dance tunes; food truck out back",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "Last Tuesday of every month, 7–10 PM: free taster lesson 7–7:30 PM, social dancing 7:30–10 PM (December 2026 holiday social held Dec 15; closed Dec 22 & 29). Weekly Tuesday Lindy Hop classes on the other Tuesdays."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free 'taster' lesson 7–7:30 PM included with admission; no partner needed",
+      "coverCharge": "$10",
+      "ageLimit": "18+ (15–17 admitted with paid entry if accompanied by an adult)",
+      "parkingNotes": null,
+      "website": "https://www.davidandkimsjukejoint.com/",
+      "calendarUrl": "https://www.davidandkimsjukejoint.com/social-dancing",
+      "sourcePlatform": "official_website",
+      "description": "Monthly social Lindy Hop dance run by championship instructors David Frutos & Kim Clever (California Swing Dance Hall of Fame inductees), drawing dancers from SLO, Santa Barbara, Thousand Oaks and LA. Entrance under the blue awning."
+    },
+    {
+      "metro": "Santa Barbara–Ventura",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "poinsettia-swing-dance-club-ventura",
+      "name": "Poinsettia Swing Dance Club — Thursday West Coast Swing",
+      "organizer": "Poinsettia Swing Dance Club (Louise & Woody Bretz)",
+      "city": "Ventura",
+      "address": "House of Dance, 3007 Bunsen Ave, Ste E, Ventura, CA 93003",
+      "lat": 34.245379,
+      "lng": -119.209541,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ Woody; mostly West Coast Swing plus some country two-step, night club two-step or tango",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "6:30 PM",
+        "socialTime": "8:15 PM",
+        "scheduleSummary": "Thursday evenings: 6:30 PM beginners (4-week session starting the first Thursday of each month; next Jan 7, 2027), 7:30 PM intermediate, 8:15 PM social dancing to DJ Woody."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner 4-week sessions start the first Thursday of each month at 6:30 PM; partners not required, all dancers rotate",
+      "coverCharge": "$18 per person per night at the door for classes ($60/month in advance); $5 drop-in to dance after 8:15 PM",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.psdance.org/",
+      "calendarUrl": "https://www.meetup.com/west-coast-swing-dance-club-ventura/",
+      "sourcePlatform": "official_website",
+      "description": "Ventura West Coast Swing club with weekly Thursday group classes followed by social dancing. Contact Louise (805) 223-0635."
+    },
+    {
+      "metro": "Santa Barbara–Ventura",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "channel-cities-dance-jazz-club-ventura",
+      "name": "Channel Cities Dance & Jazz Club — Sunday Afternoon Big Band Dance",
+      "organizer": "Channel Cities Dance & Jazz Club (CCJC)",
+      "city": "Ventura",
+      "address": "Vaquero Y Mar Mexican Restaurant, 435 E. Thompson Blvd, Ventura, CA 93001",
+      "lat": 34.278323,
+      "lng": -119.294086,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live big band / swing bands such as The Phoenyx Big Band, The Swing Shift (Orchestra) Big Band, The Groovin Easy Big Band, Flat Top Tom and the Jump Cats, and The Lenny LaCroix Ensemble",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "5:00 PM – 8:00 PM",
+        "scheduleSummary": "Sunday afternoon live big-band dances, roughly monthly. 2026 dates found: Sun Oct 25 and Sun Nov 29 (Swing Shift Orchestra), Sun Dec 20 (Phoenyx Big Band Christmas Extravaganza); Swing Shift Orchestra 'in Ventura' also listed Sun Dec 27, 2026."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free admission, donations welcome (Swing Shift events listed a $10 suggested donation)",
+      "ageLimit": null,
+      "parkingNotes": "Parking behind the building (per CCJC event poster)",
+      "website": "https://ccdjc.com/",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "description": "Long-running Ventura County dance & jazz club presenting live swing-era big band music for dancers. Historically a 3rd-Sunday afternoon dance; in 2026 events are held at Vaquero Y Mar in Ventura. Club events are posted as flyers/Google Drive links on ccdjc.com."
+    },
+    {
+      "metro": "Santa Barbara–Ventura",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "805-dance-wcs-wednesdays-thousand-oaks",
+      "name": "805 Dance — West Coast Swing Wednesdays",
+      "organizer": "805 Dance – West Coast Swing (host Jeff Boe)",
+      "city": "Thousand Oaks",
+      "address": "Sunland Vintage Winery, 1321 E. Thousand Oaks Blvd #108-A, Thousand Oaks, CA 91362",
+      "lat": 34.178264,
+      "lng": -118.856251,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ Jay Byam spins West Coast Swing, blues, soul and more",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "6:00 PM",
+        "socialTime": "7:30 PM – 9:00 PM",
+        "scheduleSummary": "Every Wednesday 6–9 PM: beginner lesson 6–7 PM (Adam Mara), intermediate lesson 7–7:30 PM (Jay Byam), social dancing 7:30–9 PM. Listed through Wed Dec 16, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner West Coast Swing lesson 6–7 PM and intermediate lesson 7–7:30 PM; beginners welcome, no partner needed",
+      "coverCharge": "$18 per person / $30 per couple (lesson + social); social only $10–$15",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://805dance.net/",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "description": "Weekly Wednesday West Coast Swing lesson and social at Sunland Vintage Winery in downtown Thousand Oaks. 805 Dance also teaches country two-step, line dancing and country swing. Contact 1.818.633.4998."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "Mostly DJ nights; live swing bands on some Fridays (e.g., Steve Lucky & the Rhumba Bums Jan 8 2027, Parker and the Weis Guys Jan 22 2027, West End Stompers Feb 12 2027). NYE Dec 31 2026 features Leaping Blennies and Peter and the Groove Mechanics, with 916 Swing hosting West Coast Swing in the side room.",
+      "lessonNotes": "Beginner swing class every Friday at 8 PM, included with admission; no experience or partner needed. Optional Lindy Hop series classes at 7 PM (class + dance $25).",
+      "coverCharge": "$12 DJ night; $15 band night in advance / $18 after 5 PM on dance day",
+      "ageLimit": null,
+      "parkingNotes": "Entrance is on Boatman Avenue (no entrance on Industrial Blvd); main lot off Boatman Ave across from Chando's Tacos, plus a larger lot past the next wing.",
+      "calendarUrl": "https://midtownstomp.com/dance-events/",
+      "sourcePlatform": "official_website",
+      "id": "midtown-stomp-west-sacramento",
+      "name": "Midtown Stomp (Spotlight Ballroom)",
+      "organizer": "Midtown Stomp / Spotlight Ballroom (Ron Thompson)",
+      "city": "West Sacramento",
+      "metro": "Sacramento",
+      "address": "2534 Industrial Blvd, Suite 150, West Sacramento, CA 95691",
+      "lat": 38.56579,
+      "lng": -121.54389,
+      "venueType": "studio",
+      "sizeTier": "large",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Every Friday: beginner swing class 8 PM (included), social dancing from 9 PM. Holiday exceptions: special Saturday dance Dec 26 2026 and New Year's Eve dance Thu Dec 31 2026."
+      },
+      "beginnerLesson": true,
+      "website": "https://spotlightballroom.com/midtown-stomp",
+      "description": "Sacramento's long-running Friday-night swing dance at Spotlight Ballroom in West Sacramento, with a beginner class included in admission, Lindy Hop series classes, and regular live-band nights. Celebrating its 22nd anniversary on Jan 8, 2027.",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood (2,500 sq ft, 50' x 50')",
+      "musicNotes": "DJ social (Johnny & Ray) most weeks; live music at least once a month (e.g., Dyana and the Cherry Kings Dec 16 2026; The Tropicali Flames Jan 6 2027; Chace 'n the Beat Jan 20 2027).",
+      "lessonNotes": "Beginning swing lesson 7:15–8:00 PM included with cover. Optional Wednesday progressive monthly series class 6:30–7:15 PM ($35 for 5 weeks or $10 drop-in).",
+      "coverCharge": "$10 ($15 on live-music nights)",
+      "ageLimit": "All ages welcome",
+      "parkingNotes": "Free, plentiful parking at Elks Lodge #6.",
+      "calendarUrl": "https://sactownswings.com/calendar-main",
+      "sourcePlatform": "official_website",
+      "id": "sactown-swings-wednesday-elks-lodge-6",
+      "name": "Sactown Swings @ Elks Lodge #6 (Wednesday)",
+      "organizer": "Sactown Swings (Swing Dance Sacramento)",
+      "city": "Sacramento",
+      "metro": "Sacramento",
+      "address": "6446 Riverside Blvd, Sacramento, CA 95831",
+      "lat": 38.50967,
+      "lng": -121.54363,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:15 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Wednesday: beginning swing lesson 7:15–8:00 PM, swing social 8:00–10:00 PM (to 10:30 PM on live-music nights). Optional progressive series class 6:30–7:15 PM."
+      },
+      "beginnerLesson": true,
+      "website": "https://sactownswings.com/socialdances",
+      "description": "Billed as Northern California's longest-running swing night; weekly Wednesday swing party at Elks Lodge #6 in Sacramento's Pocket neighborhood, with live music at least once a month.",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": "Two lesson options at 6 PM (e.g., December: Beginning Charleston, or a $5-extra specialty lesson).",
+      "coverCharge": "$5",
+      "ageLimit": "All ages welcome",
+      "parkingNotes": "Plenty of free parking.",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "id": "sactown-swings-first-sunday-swingout",
+      "name": "Sactown Swings First Sunday Swingout (The Ballroom of Sacramento)",
+      "organizer": "Sactown Swings (Swing Dance Sacramento)",
+      "city": "Sacramento",
+      "metro": "Sacramento",
+      "address": "9500 Micron Ave, Sacramento, CA 95827",
+      "lat": 38.56008,
+      "lng": -121.34799,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 9:00 PM",
+        "scheduleSummary": "First Sunday of every month: two lesson choices at 6 PM, swing social 7–9 PM. Next: January 3, 2027."
+      },
+      "beginnerLesson": true,
+      "website": "https://sactownswings.com/socialdances",
+      "description": "Monthly first-Sunday swing social hosted by Sactown Swings at The Ballroom of Sacramento.",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "West Coast Swing social with DJ; full dinner menu and drink specials.",
+      "lessonNotes": "Intro to WCS class 7:45–8:30 PM (alongside Adv. Technique 1); Intermediate and Adv. Technique 2 at 7:00–7:45 PM.",
+      "coverCharge": "$15 social dancing only; $25 class & social dancing",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "id": "916-swing-press-club-tuesday",
+      "name": "916 Swing Tuesday West Coast Swing (Press Club)",
+      "organizer": "916 Swing",
+      "city": "Sacramento",
+      "metro": "Sacramento",
+      "address": "Press Club, 1119 21st St, Sacramento, CA 95811",
+      "lat": 38.5746,
+      "lng": -121.47923,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 11:30 PM",
+        "scheduleSummary": "Every Tuesday: classes 7:00–7:45 PM and 7:45–8:30 PM, West Coast Swing DJ dancing 8:30–11:30 PM."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.916swing.com/",
+      "description": "'Sacramento's Home For West Coast Swing' — weekly Tuesday WCS classes and social at the Press Club in Midtown Sacramento. Also hosts the WCS side room at Midtown Stomp's New Year's Eve party.",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": "Free Introduction to West Coast Swing offered every month; lesson + dance pricing also available.",
+      "coverCharge": "$10 dance members/sister clubs, $15 guests; lesson + dance $15 members / $25 guests",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "id": "capital-swing-dancers-monthly-sunday",
+      "name": "Capital Swing Dancers Monthly Dance (Spotlight Ballroom)",
+      "organizer": "Capital Swing Dancers (non-profit West Coast Swing club)",
+      "city": "West Sacramento",
+      "metro": "Sacramento",
+      "address": "Spotlight Ballroom, 2534 Industrial Blvd, Suite 150, West Sacramento, CA 95691",
+      "lat": 38.56579,
+      "lng": -121.54389,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "6:00 PM – Close",
+        "scheduleSummary": "Monthly Sunday dance, usually the 3rd Sunday, at Spotlight Ballroom; social dancing from 6:00 PM. Next: Jan 21, 2027. Feb 18, 2027 dance moves to DoubleTree Sacramento (convention month)."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.capitalswingdancers.org/",
+      "description": "Sacramento's non-profit West Coast Swing club, hosting a monthly Sunday dance (with contests such as Jack & Jill) and the annual Capital Swing Convention in February.",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "Authentic swing and jazz recordings.",
+      "lessonNotes": "Complimentary drop-in lesson at 8 PM; mini private lessons for intermediate/advanced dancers $15. Series classes offered periodically.",
+      "coverCharge": "Donation-based (sliding scale $0–$15)",
+      "ageLimit": null,
+      "parkingNotes": "Street parking or the school parking lot; do NOT park in the alley.",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "id": "sanctuary-swing-monday-sacramento",
+      "name": "Sanctuary Swing (Monday)",
+      "organizer": "River City Rhythm",
+      "city": "Sacramento",
+      "metro": "Sacramento",
+      "address": "Sanctuary, 215 24th St, Sacramento, CA 95816",
+      "lat": 38.58351,
+      "lng": -121.47091,
+      "venueType": "other",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Shag"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "8:00 PM – 8:40 PM",
+        "socialTime": "8:40 PM – 11:00 PM",
+        "scheduleSummary": "Every Monday: complimentary drop-in lesson 8:00–8:40 PM, social dancing 8:40–11:00 PM."
+      },
+      "beginnerLesson": true,
+      "website": "https://rcrsac.com/sanctswing",
+      "description": "Weekly Monday swing social in Midtown run by River City Rhythm, focused on the Black American roots of Lindy Hop and jazz; Lindy Hop, Balboa, Collegiate Shag and Solo Jazz are common on the floor.",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "Blues and jazz music for blues social dancing.",
+      "lessonNotes": "Beginning blues lesson 7–8 PM ($5).",
+      "coverCharge": "$5 lesson; $15–$20 social (sliding scale)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "id": "firehouse-5-blues-night-sacramento",
+      "name": "Firehouse 5 Blues Night",
+      "organizer": "The Firehouse 5",
+      "city": "Sacramento",
+      "metro": "Sacramento",
+      "address": "2014 9th St, Sacramento, CA 95818",
+      "lat": 38.56917,
+      "lng": -121.49985,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "1st & 3rd Thursday of every month: beginning blues lesson 7–8 PM, social dancing 8–11 PM."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.thefirehouse5.com/",
+      "description": "Blues lesson and social in downtown Sacramento's historic Firehouse Station No. 5 dance studio, twice a month.",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "Usually DJ; occasional live bands (Leaping Blennies Sep 10 2026; live band listed for Jan 14 2027).",
+      "lessonNotes": "Beginner 6-count swing lesson at 7:30 PM included in cover; no partner or experience needed.",
+      "coverCharge": "$12 (lesson included)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "id": "rocklin-swings-chalet-event-center",
+      "name": "Rocklin Swings (Chalet Event Center)",
+      "organizer": "Midtown Stomp / Spotlight Ballroom",
+      "city": "Rocklin",
+      "metro": "Sacramento",
+      "address": "The Chalet Event Center, 5450 China Garden Rd, Rocklin, CA 95677",
+      "lat": 38.78535,
+      "lng": -121.22575,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:30 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "2nd Thursday of the month: beginner 6-count swing lesson 7:30 PM, social dancing 8–10 PM. Cancelled Oct 8 and Dec 10 2026; next listed Jan 14, 2027 (live band)."
+      },
+      "beginnerLesson": true,
+      "website": "https://midtownstomp.com/dance-events/",
+      "description": "Monthly Thursday swing night in Rocklin presented by Midtown Stomp. Verified via Midtown Stomp event listings (Nov 12 2026 edition) and the Sacramento-area swing community calendar, which lists the Jan 14, 2027 live-band edition.",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": "Free beginner swing lesson 8–9 PM; often one or two advanced lessons run concurrently.",
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://aggielife.ucdavis.edu/davisswingdancers/events/",
+      "sourcePlatform": "official_website",
+      "id": "davis-swing-dancers-monday-uc-davis",
+      "name": "Davis Swing Dancers Monday Night Swing (UC Davis)",
+      "organizer": "Davis Swing Dancers (UC Davis student club)",
+      "city": "Davis",
+      "metro": "Sacramento",
+      "address": "Giedt Hall, Room 1001, UC Davis, Davis, CA 95616",
+      "lat": 38.53772,
+      "lng": -121.75546,
+      "venueType": "other",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 10:30 PM",
+        "scheduleSummary": "Every Monday night (during school session): free beginner lesson 8–9 PM, free social dancing 9–10:30 PM (club home page says until 11 PM)."
+      },
+      "beginnerLesson": true,
+      "website": "https://aggielife.ucdavis.edu/davisswingdancers/",
+      "description": "UC Davis student swing club bringing free swing lessons and social dancing to the Davis community on Monday nights in Giedt 1001. Led in 2026–27 by Logan Kim and Ashbi Stepanczak.",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": "Beginner lesson 6–7 PM, $5.",
+      "coverCharge": "$5 beginner lesson; $10 social dance",
+      "ageLimit": "Ages 18+",
+      "parkingNotes": null,
+      "calendarUrl": "https://thedirt.online/winter-workshops-at-the-davis-arts-center/",
+      "sourcePlatform": "official_website",
+      "id": "davis-arts-center-monthly-swing-dance",
+      "name": "Davis Arts Center Monthly Swing Dance",
+      "organizer": "Davis Arts Center",
+      "city": "Davis",
+      "metro": "Sacramento",
+      "address": "Davis Arts Center, 1919 F St, Davis, CA 95616",
+      "lat": 38.55767,
+      "lng": -121.74371,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 9:00 PM",
+        "scheduleSummary": "Monthly swing dance on a Saturday: beginner lesson 6–7 PM, social dance 7–9 PM. Listed for Saturday, December 19, 2026; which Saturday each month was not confirmed."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.davisartscenter.org/",
+      "description": "Monthly Saturday swing dance at the Davis Arts Center with a beginner lesson followed by a social dance.",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": "Drop-in beginning 6-count swing lesson 7:30–8:30 PM; Lindy Hop progressive series runs alongside (start at beginning of month). Arrive 15 minutes early.",
+      "coverCharge": "$15 lesson + social; $10 social only; punch card $40 for 4 weeks",
+      "ageLimit": null,
+      "parkingNotes": "Park in the lot behind Cal Arts; don't park in the fire lane or by the dumpster (towing).",
+      "calendarUrl": "https://fresnoswingdance.com/lessons-events.html",
+      "sourcePlatform": "official_website",
+      "id": "fresno-swing-dance-tuesday-night-swing",
+      "name": "Fresno Swing Dance – Tuesday Night Swing",
+      "organizer": "Fresno Swing Dance (non-profit)",
+      "city": "Fresno",
+      "metro": "Fresno",
+      "address": "California Arts Academy, 4750 N Blackstone Ave, Fresno, CA 93726",
+      "lat": 36.80389,
+      "lng": -119.79039,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Balboa",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 9:30 PM",
+        "scheduleSummary": "Every Tuesday: check-in 7:15 PM, drop-in beginning 6-count swing lesson (or Lindy Hop progressive series) 7:30–8:30 PM, social dance 8:30–9:30 PM."
+      },
+      "beginnerLesson": true,
+      "website": "https://fresnoswingdance.com/",
+      "description": "Fresno's non-profit swing community, founded in 2009, hosting weekly Tuesday swing lessons and social dancing with a fondness for Lindy Hop plus Balboa and Charleston.",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": "Beginning and intermediate group classes; drop-in, no partner needed.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.chicowomensclub.org/community-calendar",
+      "sourcePlatform": "official_website",
+      "id": "chico-monday-west-coast-swing-womens-club",
+      "name": "Monday Night West Coast Swing (Chico Women's Club)",
+      "organizer": "West Coast Swing Fix (Megan Grandfield)",
+      "city": "Chico",
+      "metro": "Chico",
+      "address": "Chico Women's Club, 592 E 3rd St, Chico, CA 95928",
+      "lat": 39.73276,
+      "lng": -121.83502,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Monday: West Coast Swing class with Megan 7–9 PM, West Coast social dance 9–10 PM."
+      },
+      "beginnerLesson": true,
+      "website": "https://westcoastswingfix.square.site/",
+      "description": "Weekly Monday West Coast Swing classes and social dance in Chico led by Megan Grandfield, who has led the Chico WCS community for more than 15 years.",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "Some months feature live bands (e.g., Grease, Grit & Grime 'Dirty Blues Band' Feb 16 2027).",
+      "lessonNotes": "Beginner lesson 6–7 PM; intro to swing basics included at every dance.",
+      "coverCharge": "$10 ($5 students); band nights $15 ($10 students); cash/Venmo",
+      "ageLimit": "All ages welcome",
+      "parkingNotes": null,
+      "calendarUrl": "https://www.nevadacountyswings.org/events",
+      "sourcePlatform": "official_website",
+      "id": "nevada-county-swings-spring-street-swingout",
+      "name": "Nevada County Swings – Spring Street Swingout",
+      "organizer": "Nevada County Swings",
+      "city": "Nevada City",
+      "metro": "Nevada City",
+      "address": "Nevada City Odd Fellows Hall, 212 Spring St, Nevada City, CA 95959",
+      "lat": 39.26188,
+      "lng": -121.0181,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 9:00 PM",
+        "scheduleSummary": "3rd Tuesday of every month: beginner lesson 6–7 PM, social dance 7–9 PM (7–9:30 PM on band nights)."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.nevadacountyswings.org/",
+      "description": "Lindy hop and swing community for all ages in Nevada City (NorCal foothills), hosting the monthly Spring Street Swingout.",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "santa-cruz-swing-418-project",
+      "name": "Santa Cruz Swing – Thursday Classes & Social (The 418 Project)",
+      "organizer": "Santa Cruz Swing",
+      "city": "Santa Cruz",
+      "metro": "Santa Cruz",
+      "address": "The 418 Project, 155 River St S, Santa Cruz, CA 95060",
+      "lat": 36.975604,
+      "lng": -122.024002,
+      "venueType": "other",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "Social dances are usually DJ'd ($5 for the general public); live-band nights cost $10",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:15 PM",
+        "socialTime": "8:15 PM – 9:30 PM",
+        "scheduleSummary": "Thursdays during Santa Cruz Swing's multi-week series · Classes 7:00–8:15 PM · Social dance 8:15–9:30 PM. Last series ran Nov 5–Dec 10, 2026; The 418 Project lists the next series starting Thu Jan 21, 2027 (three Thursdays, social 8:15–9:15 PM)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Level 1 (beginner, 8-count basics) and Level 2 (Lindy Hop/Charleston) series classes; classes focus on Blues, East Coast Swing or Lindy Hop, not West Coast Swing",
+      "coverCharge": "Social: $5 DJ'd night / $10 live-band night for the general public; series students free. Series tuition $95 (fall 2026); Jan 2027 series $65",
+      "ageLimit": "18+",
+      "parkingNotes": null,
+      "website": "https://www.santacruzswing.com/",
+      "calendarUrl": "https://www.santacruzswing.com/register",
+      "sourcePlatform": "official_website",
+      "description": "Santa Cruz Swing's weekly Thursday swing classes followed by a social dance at The 418 Project in downtown Santa Cruz. Runs in multi-week series with breaks between them, so check the site for current series dates."
+    },
+    {
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "swingout-santa-cruz-wharf",
+      "name": "Swingout Santa Cruz – Swing Dancing by the Sea (Santa Cruz Wharf)",
+      "organizer": "Swingout Santa Cruz (Michael Lombardi)",
+      "city": "Santa Cruz",
+      "metro": "Santa Cruz",
+      "address": "Santa Cruz Wharf Commons / Wharf Stage, 55 Municipal Wharf, Santa Cruz, CA 95060",
+      "lat": 36.962586,
+      "lng": -122.02355,
+      "venueType": "other",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Shag",
+        "Blues",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "About 2.5 hours of Swing, Soul, Jump Blues, Oldies, etc.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": null,
+        "scheduleSummary": "Second Saturday of each month on the Santa Cruz Municipal Wharf stage (weather permitting) · Free beginners lesson followed by ~2.5 hours of dancing. Times vary by season (City of Santa Cruz lists afternoon/early-evening windows such as 12:30–4:30 PM or 2–6 PM)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginners lesson before the social dance",
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.swingoutsantacruz.com/",
+      "calendarUrl": "https://www.santacruzca.gov/Government/City-Departments/Parks-Recreation/Swing-Dancing-by-the-Sea",
+      "sourcePlatform": "official_website",
+      "description": "Free monthly outdoor swing dance on the Santa Cruz Wharf, welcoming East Coast, West Coast, Lindy Hop, Charleston, Balboa, Collegiate Shag and Blues dancers. City of Santa Cruz listings show 2026 dates Sept 12, Oct 10, Nov 14 and Dec 5 (the December date was the first Saturday)."
+    },
+    {
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "santa-cruz-wcs-club-monthly-dance",
+      "name": "Santa Cruz West Coast Swing Club – Monthly Dance (Mid-County Social Center)",
+      "organizer": "Santa Cruz West Coast Swing Dance Club",
+      "city": "Capitola",
+      "metro": "Santa Cruz",
+      "address": "Mid-County Social Center, 829 Bay Avenue, Capitola, CA 95010",
+      "lat": 36.982187,
+      "lng": -121.956658,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Open dancing with a DJ (e.g., DJ Nicole Huega on Dec 18, 2026)",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "6:30 PM – 7:00 PM beginner lesson; 7:00 PM – 8:00 PM all-levels lesson",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Monthly, usually the third Saturday · 6:30–7:00 PM beginner lesson · 7:00–8:00 PM all-levels lesson · 8:00–11:00 PM open dancing. Upcoming listed: Jan 9, 2027 (a second Saturday) at Palomar Ballroom, Santa Cruz; Feb 20, 2027; Mar 20; Apr 17."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "30-minute newcomer lesson at 6:30 PM, no extra charge, no experience needed; all-levels lesson 7–8 PM",
+      "coverCharge": "$15 general admission (rising to $18 in January 2027)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.santacruzwcsdc.net/",
+      "calendarUrl": "https://www.mcsc-capitola.org/activities/dances/",
+      "sourcePlatform": "official_website",
+      "description": "Monthly West Coast Swing dance with lessons, usually held at the Mid-County Social Center in Capitola (the Mid-County Social Center's own dance page also lists it on 3rd Saturdays, 6:30–11 PM). The Jan 9, 2027 dance is listed at Palomar Ballroom, 1344 Pacific Ave, Santa Cruz."
+    },
+    {
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "plateau-jazz-band-third-sunday-pono",
+      "name": "Plateau Jazz Band – Third Sunday Swing Dance (Pono Hawaiian Grill)",
+      "organizer": "Plateau Jazz Band",
+      "city": "Santa Cruz",
+      "metro": "Santa Cruz",
+      "address": "Pono Hawaiian Grill (Downtown Santa Cruz), 120 Union St, Santa Cruz, CA 95060",
+      "lat": 36.975826,
+      "lng": -122.028356,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live 1920s–40s swing/traditional jazz by the Plateau Jazz Band",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "5:00 PM – 5:30 PM",
+        "socialTime": "5:30 PM – 7:30 PM",
+        "scheduleSummary": "Every 3rd Sunday of the month (per Santa Cruz Swing's current site listing) · Lesson 5:00–5:30 PM · Dance 5:30–7:30 PM · or at Abbott Square. Occasionally cancelled or moved (e.g., July 19, 2026 cancelled)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Introductory swing lesson 5:00–5:30 PM (per Santa Cruz Swing listing)",
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "http://plateaujazzband.blogspot.com/",
+      "calendarUrl": "https://www.santacruzswing.com/",
+      "sourcePlatform": "official_website",
+      "description": "Free monthly live-band swing dance with the Plateau Jazz Band, a six-piece traditional jazz band from Santa Cruz. Pono has a small dance floor; dancers are invited to dance or just listen. Restaurant asks patrons to support the venue."
+    },
+    {
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "mcsc-friday-live-band-dances",
+      "name": "Mid-County Social Center – Friday Night Live Band Dances",
+      "organizer": "Mid-County Social Center (activity leader Gertie Johnson)",
+      "city": "Capitola",
+      "metro": "Santa Cruz",
+      "address": "Mid-County Social Center, 829 Bay Avenue, Capitola, CA 95010",
+      "lat": 36.982187,
+      "lng": -121.956658,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood (described as the largest wooden dance floor in the county)",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Rotating live bands; swing/jazz-oriented dates include Plateau Jazz Band (Fri Jan 29, 2027, swing dance class 6:30 PM) and Ten O'Clock Lunch Band (Dec 18, 2026 and Jan 22, 2027, East Coast Swing lesson with Bob Folker); other Fridays feature blues, country and classic rock bands",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "About 6:15 PM – 6:45 PM on swing-lesson nights (varies)",
+        "socialTime": "7:00 PM – 9:00 PM",
+        "scheduleSummary": "Friday night live-band dances, 7:00–9:00 PM, with an optional lesson beforehand on some nights. Check the MCSC calendar for each Friday's band."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free dance lesson before some band nights (e.g., swing class 6:30 PM with Plateau Jazz Band; East Coast Swing lesson 6:15–6:45 PM with Bob Folker)",
+      "coverCharge": "$10/person",
+      "ageLimit": "All ages (Santa Cruz Swing describes the Friday dances as all ages welcome)",
+      "parkingNotes": "From Hwy 1 take exit 437, turn onto Bay Ave toward Capitola Village; after ~200 ft turn right into the driveway behind the Woodworm Party Store",
+      "website": "https://www.mcsc-capitola.org/activities/dances/",
+      "calendarUrl": "https://www.mcsc-capitola.org/calendar/",
+      "sourcePlatform": "official_website",
+      "description": "Live-band Friday dances at the Mid-County Social Center (formerly Mid-County Senior Center) in Capitola, open to all ages. Bands rotate across swing, blues, country and rock, so swing dancers should check which band is booked. The center also runs Tuesday Balboa lessons (6:00–8:30 PM, $10)."
+    },
+    {
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "downtown-swing-santa-rosa",
+      "name": "Downtown Swing – Thursday West Coast Swing Social (Chops Club 509)",
+      "organizer": "Downtown Swing",
+      "city": "Santa Rosa",
+      "metro": "North Bay",
+      "address": "Chops Club 509, 509 Adams St, Santa Rosa, CA 95401",
+      "lat": 38.438461,
+      "lng": -122.722992,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Thursday · Social dance 8:00–10:00 PM · No pre-registration needed"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "No scheduled lesson listed for the social, but staff will gladly teach a newcomer a basic; private lessons can be arranged",
+      "coverCharge": "$10 social dance (cash, check, credit cards, Venmo); WSDC All-Star & Champion level dancers free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "http://downtownswingsr.com/",
+      "calendarUrl": "http://downtownswingsr.com/",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Thursday West Coast Swing social dance in downtown Santa Rosa, running since July 2022, drawing dancers from around the SF Bay Area."
+    },
+    {
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "north-bay-swing-dance-club-santa-rosa",
+      "name": "North Bay Swing Dance Club – Monthly West Coast Swing Dance (Santa Rosa Veteran's Hall)",
+      "organizer": "North Bay Swing Dance Club (formerly Redwood Empire Swing Dance Club)",
+      "city": "Santa Rosa",
+      "metro": "North Bay",
+      "address": "Santa Rosa Veteran's Memorial Hall, 1351 Maple Avenue, Santa Rosa, CA 95404",
+      "lat": 38.434135,
+      "lng": -122.701087,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd (e.g., DJ Jason Wayne on Nov 28, 2026; DJ Hannah Guttman listed for the January dance)",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          4
+        ],
+        "lessonTime": "7:10 PM – 8:00 PM (beginner & intermediate lessons)",
+        "socialTime": "7:00 PM – 10:00 PM (event window)",
+        "scheduleSummary": "Monthly Saturday dance, typically the 4th Saturday · Doors/lessons from 7:00 PM · Event 7:00–10:00 PM. No dance in December 2026; next listed dance January 23 (site says '2026', evidently 2027), Santa Rosa Veteran's Hall."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and intermediate West Coast Swing lessons 7:10–8:00 PM",
+      "coverCharge": "Members $10, non-members $20; juniors $5/$10; first-time beginners free",
+      "ageLimit": null,
+      "parkingNotes": "Free parking (large well-lighted lot; parking notes vary by hall)",
+      "website": "https://www.northbayswing.org/",
+      "calendarUrl": "https://www.northbayswing.org/",
+      "sourcePlatform": "official_website",
+      "description": "Monthly West Coast Swing dance presented by North Bay Swing Dance Club, one of the longest continuously dancing social dance clubs in California (formerly Redwood Empire Swing Dance Club). Occasional Saturday afternoon workshop intensives precede some dances."
+    },
+    {
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "sunday-swing-night-hall-of-the-above",
+      "name": "Sunday Swing Night (Hall of the Above)",
+      "organizer": "Hall of the Above (swing class by Jasmine Worrell)",
+      "city": "Petaluma",
+      "metro": "North Bay",
+      "address": "Hall of the Above, 199 Petaluma Blvd N, Petaluma, CA 94952",
+      "lat": 38.235532,
+      "lng": -122.641319,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing band each month: Death & Taxes (Jan 10, 2027), Le Jazz Hot (Feb 7, 2027), Lavay Smith & Her Red Hot Skillet Lickers (Mar 7, 2027); past: The doRiaN Mode (Nov 1, 2026), Steve Lucky & The Rhumba Bums (Sep 13, 2026)",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "4:15 PM – 5:00 PM",
+        "socialTime": "4:00 PM – 7:00 PM",
+        "scheduleSummary": "Monthly Sunday afternoon ('first Sunday of every month' per the venue) · 4:00–7:00 PM · Swing class with Jasmine Worrell 4:15–5:00 PM · Live music and open dance floor until 7:00 PM. Listed: Jan 10, Feb 7, Mar 7, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Swing class 4:15–5:00 PM included in admission; all skill levels, no partner required",
+      "coverCharge": "$25 (includes class); kids 12 and under free",
+      "ageLimit": "All ages (kids 12 and under free)",
+      "parkingNotes": null,
+      "website": "https://www.halloftheabove.com/",
+      "calendarUrl": "https://www.halloftheabove.com/",
+      "sourcePlatform": "official_website",
+      "description": "Monthly Sunday afternoon live-band swing dance in the historic 1925 Sonoma County National Bank building in downtown Petaluma, with a swing class by Jasmine Worrell. Note: the Jan 10, 2027 date falls on the second Sunday."
+    },
+    {
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "monday-night-swing-redwood-raks",
+      "name": "Monday Night Swing (Redwood Raks)",
+      "organizer": "Monday Night Swing (directed by Cailan Halliday)",
+      "city": "Arcata",
+      "metro": "Humboldt",
+      "address": "Redwood Raks World Dance Studio, 824 L Street, Arcata, CA 95521",
+      "lat": 40.869305,
+      "lng": -124.091071,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Social dance to DJ'd swing tunes",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM onward (Mondays 7:00–10:30 PM block)",
+        "scheduleSummary": "Every Monday · Beginning-level class 7:00–8:00 PM · Social dance from 8:00 PM (Redwood Raks weekly schedule lists Mondays 7:00–10:30 PM, Jade Studio)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Friendly beginning-level class 7–8 PM; no partner or experience necessary; different swing topics each month",
+      "coverCharge": "Sliding scale $5–$15 drop-in, or $30 punch card for 4 nights",
+      "ageLimit": null,
+      "parkingNotes": "Courtyard off the parking lot of the Old Creamery Building; east-facing entrance",
+      "website": "https://www.redwoodraks.com/programs",
+      "calendarUrl": "https://www.redwoodraks.com/schedule",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Monday swing lesson and social dance at Redwood Raks in Arcata's Creamery District, described as an Arcata tradition."
+    }
+  ],
+  "bands": [
+    {
+      "id": "riptide-big-band",
+      "name": "Riptide Big Band",
+      "city": "Santa Maria",
+      "metro": "San Luis Obispo",
+      "state": "CA",
+      "styles": [
+        "East Coast Swing"
+      ],
+      "subgenre": "Big Band / Swing Era Dance Music",
+      "bio": "17-piece big band dance band based in Santa Maria, formed in early 2014 with musicians from Lompoc to San Luis Obispo. It specializes in the standards of the 1930s and 40s and plays through light rock of the 60s and 70s, and calls itself the Central Coast's premier dance band.",
+      "members": [
+        "Judy Lindquist (band manager & musical director, saxophone)",
+        "Mitch Latting (trumpet)",
+        "Dennis Parke (trumpet)",
+        "Steve Barnett (trumpet)",
+        "Brian Hascall (trumpet)",
+        "Matthew Borin (trombone)",
+        "Greg Villegas (trombone)",
+        "Matt Wells (trombone)",
+        "Bob Swayze (trombone)",
+        "Leroy Irwin (saxophone)",
+        "Luanne Fose (saxophone)",
+        "Dan Applebay (saxophone)",
+        "Tom Spears (saxophone)",
+        "Sean Landers (piano)",
+        "Terry Handy (bass)",
+        "Sean Causby (drums)",
+        "Keegan Heitman (guitar)",
+        "Bob Nations (vocals)",
+        "Donna Phillips (vocals)"
+      ],
+      "website": "http://www.riptidebb.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "riptide-big-band-elwin-mussell-santa-maria",
+          "venueName": "Elwin Mussell Senior Center",
+          "city": "Santa Maria",
+          "frequency": "monthly (roughly)",
+          "dayOfWeek": "Sunday",
+          "startTime": "13:30",
+          "endTime": "16:00",
+          "scheduleText": "Roughly monthly Sunday afternoon big band dance parties, 1:30–4:00 PM; 'Noon Year's Eve' dance party Thu Dec 31, 2026, 11:00 AM–1:00 PM",
+          "cover": "Free",
+          "notes": "Presented with the Santa Maria Valley Senior Citizen Club."
+        }
+      ],
+      "sourceUrl": "http://www.riptidebb.com/?page_id=17",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "johns-jazz",
+      "name": "Johns Jazz",
+      "city": "Arroyo Grande",
+      "metro": "San Luis Obispo",
+      "state": "CA",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "subgenre": "Jazz Standards / Swing",
+      "bio": "Central Coast jazz group that starts as a quartet (trumpet/flugelhorn, piano, bass, drums) and often adds a guest vocalist or instrumentalist. It plays popular jazz standards and is described by the Basin Street Regulars as playing 'Hot Swingin' Jazz'. Two members are on the faculty of Cal Poly and Cuesta College.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Madonna Inn (dance floor by the Gold Rush Steak House)",
+          "city": "San Luis Obispo",
+          "frequency": "monthly (1st & 3rd Wednesday)",
+          "dayOfWeek": "Wednesday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "1st & 3rd Wednesday of each month at the Madonna Inn, per the Madonna Inn music schedule",
+          "cover": null,
+          "notes": "Dinner-and-dance setting on the Madonna Inn dance floor."
+        },
+        {
+          "venueId": "basin-street-regulars-pismo-vets-hall",
+          "venueName": "Basin Street Regulars at Pismo Beach Veterans Hall",
+          "city": "Pismo Beach",
+          "frequency": "one-off",
+          "dayOfWeek": "Sunday",
+          "startTime": "13:00",
+          "endTime": "16:00",
+          "scheduleText": "Sun Jan 31, 2027: Johns (All Star) Jazz Band with the SLO High School Jazz Band, 1:00–4:00 PM",
+          "cover": "$10 members / $15 non-members",
+          "notes": "Jam session from 11:00 AM."
+        }
+      ],
+      "sourceUrl": "https://www.madonnainn.com/musicschedule",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "starlight-dreamband",
+      "name": "Starlight Dreamband",
+      "city": "San Luis Obispo",
+      "metro": "San Luis Obispo",
+      "state": "CA",
+      "styles": [
+        "East Coast Swing"
+      ],
+      "subgenre": "Big Band / Great American Standards Dance Music",
+      "bio": "Central Coast dance band led by Robert Alberts and Mitch Latting, playing dance music with a strong nod to the great American standards, 'for your listening and dancing pleasure'. It has also played the Pismo Jazz Festival.",
+      "members": [
+        "Robert Alberts",
+        "Mitch Latting"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Madonna Inn (Gold Rush Steak House Ballroom)",
+          "city": "San Luis Obispo",
+          "frequency": "monthly (1st, 4th & 5th Saturdays)",
+          "dayOfWeek": "Saturday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "1st, 4th & 5th Saturdays at the Madonna Inn, per the Madonna Inn music schedule",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.madonnainn.com/musicschedule",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "friendly-neighborhood-big-band",
+      "name": "Friendly Neighborhood Big Band",
+      "city": "San Luis Obispo",
+      "metro": "San Luis Obispo",
+      "state": "CA",
+      "styles": [
+        "East Coast Swing"
+      ],
+      "subgenre": "Big Band / Swing",
+      "bio": "16-member jazz big band formed in March 2019 by Mitch Latting, David Johns and Danny Beher, and directed by Mitch Latting. Its members live in San Luis Obispo and Santa Barbara counties, and it plays great jazz standards and original jazz tunes.",
+      "members": [
+        "Mitch Latting (director)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "basin-street-regulars-pismo-vets-hall",
+          "venueName": "Basin Street Regulars Holiday Party at Pismo Beach Veterans Hall",
+          "city": "Pismo Beach",
+          "frequency": "one-off",
+          "dayOfWeek": "Sunday",
+          "startTime": "14:00",
+          "endTime": "16:00",
+          "scheduleText": "Sun Dec 13, 2026: Basin Street Regulars 50th Anniversary Holiday Party, 2:00–4:00 PM (opened by the Decomposing Brass Quintet)",
+          "cover": "$10 members / $15 non-members; $25 with meal",
+          "notes": "No upcoming 2027 dates were verified."
+        }
+      ],
+      "sourceUrl": "https://www.pismojazz.com/wp-content/uploads/2026/11/2026_December_OffBeat.pdf",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "metro": "San Diego",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "id": "mad-hat-hucksters-sd",
+      "name": "The Mad Hat Hucksters",
+      "city": "San Diego",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Small-combo 1930s Swing / Traditional Jazz",
+      "bio": "San Diego swing sextet founded in 2015 by swing dancer Morgan Day, playing 1920s–1940s music in the style of small combo swing-era dance bands, from traditional jazz to swing and early rhythm and blues. Albums include \"Swing and Jazz Music for Dancing\" (2017) and \"Live at the Firehouse\" (2019).",
+      "members": [
+        "Morgan Day (drums, vocals, founder)",
+        "Lindy Edwards (saxophone, vocals)",
+        "Nightshade Navarro (clarinet, saxophone)",
+        "Michael Till (guitar)",
+        "Anthony Marca (guitar)",
+        "Jeremy Eikam (bass)"
+      ],
+      "website": "https://madhathucksters.com/",
+      "instagram": "https://www.instagram.com/madhathucksters/",
+      "gigs": [
+        {
+          "venueId": "firehouse-swing-dance-champion-ballroom-sd",
+          "venueName": "Firehouse Swing Dance (Champion Ballroom)",
+          "city": "San Diego",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "20:30",
+          "endTime": "23:00",
+          "scheduleText": "Live band nights at Firehouse: Halloween, Thu Oct 29, 2026, and Jingle Jammie Jam, Thu Dec 10, 2026, dance 8:30–11 PM",
+          "cover": "$16 band only / $20 classes + band (Dec 10, 2026)",
+          "notes": null
+        },
+        {
+          "venueId": "panama-66-balboa-park-sd",
+          "venueName": "Panama 66 (Balboa Park)",
+          "city": "San Diego",
+          "frequency": "monthly (usually 1st & 3rd Thursdays)",
+          "dayOfWeek": "Thursday",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "scheduleText": "Usually 1st and 3rd Thursdays, 6–8 PM; December 2026 shows Thu Dec 3, Sat Dec 12 (3–5 PM) and Thu Dec 17; Nov 19 cancelled for rain",
+          "cover": "Free",
+          "notes": "Outdoor; rain cancellations possible"
+        },
+        {
+          "venueId": "swing-dance-under-the-dome-sd",
+          "venueName": "Swing Dance Under the Dome (San Diego Central Library)",
+          "city": "San Diego",
+          "frequency": "select_dates",
+          "dayOfWeek": "Monday",
+          "startTime": "18:30",
+          "endTime": "19:45",
+          "scheduleText": "Live music for Swing Dance Under the Dome, Mon Nov 9, 2026, 6:30–7:45 PM",
+          "cover": "Free",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.panama66.com/livemusic"
+    },
+    {
+      "metro": "San Diego",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "id": "uptown-rhythm-makers-sd",
+      "name": "The Uptown Rhythm Makers",
+      "city": "San Diego",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "New Orleans Traditional Jazz / Dixieland Swing",
+      "bio": "Seven-piece San Diego traditional jazz band formed in 2003, playing in the New Orleans Dixieland style inspired by 1920s New Orleans dance bands. They had an 11-year residency of monthly swing dances at Claire de Lune in North Park and are a regular at Panama 66, a spot popular with San Diego swing dancers.",
+      "members": [
+        "Jim Fiedler (clarinet)",
+        "Bob Andersen (trombone)",
+        "Bruce Vermazen (cornet, trumpet, vocals)",
+        "Armand Frigon (banjo, guitar)",
+        "Diana Brownson (piano)",
+        "Dennis Mckinley (cornet)",
+        "Jeremy Eikam (bass)",
+        "Ric Lee (drums)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "panama-66-balboa-park-sd",
+          "venueName": "Panama 66 (Balboa Park)",
+          "city": "San Diego",
+          "frequency": "monthly (often, holiday weeks shift days)",
+          "dayOfWeek": null,
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "scheduleText": "Regular Panama 66 shows: Fri Nov 27, Sun Dec 6 (5–7 PM), Thu Dec 10, Sat Dec 26, 2026 (6–8 PM)",
+          "cover": "Free",
+          "notes": null
+        },
+        {
+          "venueId": "swing-dance-under-the-dome-sd",
+          "venueName": "Swing Dance Under the Dome (San Diego Central Library)",
+          "city": "San Diego",
+          "frequency": "select_dates",
+          "dayOfWeek": "Monday",
+          "startTime": "18:30",
+          "endTime": "19:45",
+          "scheduleText": "Live music for Swing Dance Under the Dome, Mon Oct 12, 2026 and Mon Feb 22, 2027, 6:30–7:45 PM",
+          "cover": "Free",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://sdswingcats.com/calendar/"
+    },
+    {
+      "metro": "San Diego",
+      "state": "CA",
+      "lastVerified": "2026-12-20",
+      "id": "zzymzzy-quartet-sd",
+      "name": "Zzymzzy Quartet",
+      "city": "San Diego",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Gypsy Jazz / Swing Era Standards",
+      "bio": "San Diego acoustic quartet together since 2004, 'the last word in gypsy swing': Django Reinhardt-influenced guitar work plus Swing Era standards and originals, played unamplified. Known locally as a dance band; released \"Petite Fleur\" (2017).",
+      "members": [
+        "Pete Miesner (guitar, lead vocals)",
+        "Beston Barnett (guitar, vocals)",
+        "Matt Gill (clarinet)",
+        "Paul Hormick (upright bass)"
+      ],
+      "website": "https://zzymzzy.wordpress.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "panama-66-balboa-park-sd",
+          "venueName": "Panama 66 (Balboa Park)",
+          "city": "San Diego",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "scheduleText": "Panama 66: Fri Oct 2, Thu Oct 29, Sat Dec 12, 2026 and Fri Jan 1, 2027, 6–8 PM",
+          "cover": "Free",
+          "notes": null
+        },
+        {
+          "venueId": "swing-dance-under-the-dome-sd",
+          "venueName": "Swing Dance Under the Dome (San Diego Central Library)",
+          "city": "San Diego",
+          "frequency": "select_dates",
+          "dayOfWeek": "Monday",
+          "startTime": "18:30",
+          "endTime": "19:45",
+          "scheduleText": "Live music for Swing Dance Under the Dome, Tue Oct 27 (special date) and Mon Dec 7, 2026",
+          "cover": "Free",
+          "notes": null
+        },
+        {
+          "venueId": null,
+          "venueName": "Golden Island Dim Sum",
+          "city": "San Diego",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "18:30",
+          "endTime": null,
+          "scheduleText": "Golden Island Dim Sum (10660 Camino Ruiz), Fri Oct 23, 2026, 6:30 PM",
+          "cover": null,
+          "notes": "Swing band dinner gig"
+        }
+      ],
+      "sourceUrl": "https://sdswingcats.com/calendar/"
+    },
+    {
+      "id": "barrelhouse-wailers",
+      "name": "Barrelhouse Wailers",
+      "city": "Ventura",
+      "metro": "Santa Barbara–Ventura",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Hot Jazz / Vintage Blues",
+      "bio": "The Barrelhouse Wailers are an 8-piece hot jazz band from Ventura, California, blending traditional hot jazz and vintage blues with original compositions; active since 2013, with albums 'Day In, Day Out' (2019) and 'Never Look Back' (2023). Their Grape Ventura shows are billed 'Swing Dancing!'.",
+      "members": [
+        "Karen Parkhouse (vocals/percussion)",
+        "Todd Temanson (banjo)",
+        "David Leoncavallo (bass)",
+        "Jim Wade (tuba)",
+        "John C. Webb (saxophone/flute/vocals)",
+        "Stan Middleton (trombone/vocals)",
+        "Bob Peyton (drums)",
+        "Trumpet: Max O'Leary (Dec 5, 2026 lineup) / Everett Kelly (Jan 16, 2027 listing)"
+      ],
+      "website": "http://www.thebarrelhousewailers.com/",
+      "instagram": "https://www.instagram.com/barrelhousewailers/",
+      "gigs": [
+        {
+          "venueId": "friday-night-swing-carrillo-ballroom-sb",
+          "venueName": "Friday Night Swing, Carrillo Ballroom",
+          "city": "Santa Barbara",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "20:30",
+          "endTime": "23:30",
+          "scheduleText": "Played the Santa Barbara Friday Night Swing dance on Fri Mar 20, 2026",
+          "cover": "$20 cash",
+          "notes": null
+        },
+        {
+          "venueId": null,
+          "venueName": "The Grape",
+          "city": "Ventura",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "20:00",
+          "endTime": null,
+          "scheduleText": "The Grape, Ventura: Sat Dec 5, 2026, 8 PM ($20 advance / $25 door) and Sat Jan 16, 2027, 8 PM — billed 'Swing Dancing!'",
+          "cover": "$20 general seating",
+          "notes": "2733 E Main St; concert-style show with swing dancing"
+        }
+      ],
+      "sourceUrl": "https://the-grape.turntabletickets.com/shows/2351/2026-12-05",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "phoenyx-big-band",
+      "name": "The Phoenyx Big Band",
+      "city": "Ventura",
+      "metro": "Santa Barbara–Ventura",
+      "state": "CA",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Ventura County big band led by guitarist Burt 'Santino' Gutierrez, playing swinging big-band-era standards (Sinatra, Dean Martin) alongside pop arrangements; a featured band of the Channel Cities Dance & Jazz Club and a regular at The Grape in Ventura.",
+      "members": [
+        "Burt 'Santino' Gutierrez (guitar, band leader)",
+        "Sophie Holt (vocals)",
+        "Eliya Frantz (vocals)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "channel-cities-dance-jazz-club-ventura",
+          "venueName": "Channel Cities Dance & Jazz Club at Vaquero Y Mar",
+          "city": "Ventura",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "17:00",
+          "endTime": null,
+          "scheduleText": "Phoenyx Big Band Christmas Extravaganza for Channel Cities Dance & Jazz Club, Sun Dec 20, 2026, 5 PM, Vaquero Y Mar, Ventura (donations accepted)",
+          "cover": "Donations",
+          "notes": "435 E Thompson Blvd"
+        },
+        {
+          "venueId": null,
+          "venueName": "The Grape",
+          "city": "Ventura",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "20:00",
+          "endTime": "23:00",
+          "scheduleText": "Holiday Show at The Grape, Fri Dec 18, 2026, 8–11 PM ($20 advance / $25 door); also played The Grape Feb 6, May 30 and Sep 19, 2026",
+          "cover": "$20 in advance",
+          "notes": "Concert-style show"
+        }
+      ],
+      "sourceUrl": "https://venturacountyjazz.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "swing-shift-orchestra-ventura",
+      "name": "Swing Shift Orchestra",
+      "city": "Ventura",
+      "metro": "Santa Barbara–Ventura",
+      "state": "CA",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Ventura County big band ('The Swing Shift Big Band') playing the music of the big-band swing era, led by saxophonist Bob Hackett (Agoura High School jazz band director), with vocalist Jan Nelson; a featured band of the Channel Cities Dance & Jazz Club.",
+      "members": [
+        "Bob Hackett (saxes, band leader)",
+        "Jan Nelson (vocals)"
+      ],
+      "website": null,
+      "instagram": "https://www.instagram.com/swingshiftorchestra/",
+      "gigs": [
+        {
+          "venueId": "channel-cities-dance-jazz-club-ventura",
+          "venueName": "Vaquero y Mar (Channel Cities Dance & Jazz Club)",
+          "city": "Ventura",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "17:00",
+          "endTime": "20:00",
+          "scheduleText": "'Swing Shift Orchestra in Ventura' at Vaquero y Mar: Sun Oct 25, 2026 and Sun Nov 29, 2026, 5–8 PM ($10 suggested donation); another Ventura date listed Sun Dec 27, 2026, 5 PM",
+          "cover": "$10 suggested donation",
+          "notes": "Classic big band swing featuring Jan Nelson on vocals"
+        }
+      ],
+      "sourceUrl": "https://happeningnext.com/event/swing-shift-orchestra-in-ventura-eid3a0e79bojd",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "crescent-katz",
+      "name": "Crescent Katz",
+      "city": "Sacramento",
+      "metro": "Sacramento",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa"
+      ],
+      "subgenre": "Traditional / New Orleans-style jazz & 1920s–30s party jazz",
+      "bio": "The Crescent Katz play off-the-cuff, no-rules, no-arrangements jazz that hearkens back to the days when jazz was party music; high-energy musicians in their 20s and 30s breathing new life into the music of the 1920s and '30s. Instrumentation includes banjo, trombone, trumpet, tuba, washboard and clarinet.",
+      "members": [
+        "Greg Sabin (banjo)",
+        "Brandon Au (trombone)",
+        "Justin Au (trumpet)",
+        "Priscilla Ornelas (tuba)",
+        "Patrick Skiffington (washboard)",
+        "Parker Weis (clarinet)"
+      ],
+      "website": "https://www.crescentkatz.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "midtown-stomp-west-sacramento",
+          "venueName": "Midtown Stomp (Spotlight Ballroom)",
+          "city": "West Sacramento",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "21:00",
+          "endTime": null,
+          "scheduleText": "Live Music and Swing Dancing w/ Crescent Katz at Midtown Stomp, Fri Dec 11, 2026: 8 PM beginner lesson, 9 PM live music and social dancing",
+          "cover": "$15 advance / $18 after 5 PM on dance day",
+          "notes": "Band night at Midtown Stomp."
+        },
+        {
+          "venueId": null,
+          "venueName": "The Pearl",
+          "city": "Locke",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "15:00",
+          "endTime": null,
+          "scheduleText": "Holiday Jam w/ the Crescent Katz, Sun Dec 27, 2026, 3:00 PM, The Pearl, Locke, CA",
+          "cover": null,
+          "notes": "Listed on the band's official site."
+        }
+      ],
+      "sourceUrl": "https://www.crescentkatz.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "leaping-blennies",
+      "name": "Leaping Blennies",
+      "city": "Sacramento",
+      "metro": "Sacramento",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Rockabilly, jump blues & swing",
+      "bio": "Sacramento swing-dance band playing rockabilly, jump blues and swing. Sactown Swings describes the Leaping Blennies as 'the new Cherry Kings' (Dyana & The Cherry Kings), Sacramento's rockabilly band inspired by '50s rock'n'roll and jump blues.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "midtown-stomp-west-sacramento",
+          "venueName": "Midtown Stomp (Spotlight Ballroom)",
+          "city": "West Sacramento",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "21:00",
+          "endTime": null,
+          "scheduleText": "New Year's Eve Swing Dancing, Thu Dec 31, 2026: Leaping Blennies open (1950s rockabilly and rock and roll), followed by Peter and the Groove Mechanics",
+          "cover": "$40 presale / $50 at the door",
+          "notes": "Two live bands in the main room."
+        },
+        {
+          "venueId": "sactown-swings-wednesday-elks-lodge-6",
+          "venueName": "Sactown Swings @ Elks Lodge #6 (as Dyana and the Cherry Kings)",
+          "city": "Sacramento",
+          "frequency": "select_dates",
+          "dayOfWeek": "Wednesday",
+          "startTime": "20:00",
+          "endTime": "22:30",
+          "scheduleText": "Holiday Party w/ Dyana and the Cherry Kings, Wed Dec 16, 2026, 8:00–10:30 PM",
+          "cover": "$15",
+          "notes": "Sactown Swings notes Dyana plays classic Cherry Kings tunes for the holiday party."
+        },
+        {
+          "venueId": "rocklin-swings-chalet-event-center",
+          "venueName": "Rocklin Swings (Chalet Event Center)",
+          "city": "Rocklin",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "20:00",
+          "endTime": null,
+          "scheduleText": "Rocklin Swings with The Leaping Blennies, Thu Sep 10, 2026",
+          "cover": null,
+          "notes": "Past gig."
+        }
+      ],
+      "sourceUrl": "https://spotlightballroom.com/events/new-years-eve-2026/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "west-end-stompers",
+      "name": "West End Stompers",
+      "city": "Sacramento",
+      "metro": "Sacramento",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Hot swing / trad jazz",
+      "bio": "Described by Midtown Stomp as one of Sacramento's true musical treasures, led by Justin and Brandon Au, featuring area musicians recreating the sounds dancers love.",
+      "members": [
+        "Justin Au (leader)",
+        "Brandon Au (leader)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "midtown-stomp-west-sacramento",
+          "venueName": "Midtown Stomp (Spotlight Ballroom)",
+          "city": "West Sacramento",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "21:00",
+          "endTime": null,
+          "scheduleText": "West End Stompers live at Midtown Stomp, Fri Feb 12, 2027: 8 PM beginner swing, 9 PM live music & swing dancing",
+          "cover": "$15 advance / $18 after 5 PM on dance day",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://spotlightballroom.com/live-bands",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "parker-and-the-weis-guys",
+      "name": "Parker and the Weis Guys",
+      "city": "Sacramento",
+      "metro": "Sacramento",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "subgenre": "Traditional jazz / swing",
+      "bio": "Sacramento-area swing band led by clarinetist Parker Weis (also a member of the Crescent Katz), booked for Midtown Stomp dance nights.",
+      "members": [
+        "Parker Weis (clarinet, leader)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "midtown-stomp-west-sacramento",
+          "venueName": "Midtown Stomp (Spotlight Ballroom)",
+          "city": "West Sacramento",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "21:00",
+          "endTime": null,
+          "scheduleText": "Parker and the Weis Guys at Midtown Stomp, Fri Jan 22, 2027: 8 PM beginner swing, 9 PM live music & swing dancing",
+          "cover": "$15 advance / $18 after 5 PM on dance day",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://spotlightballroom.com/live-bands",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "plateau-jazz-band",
+      "name": "Plateau Jazz Band",
+      "city": "Santa Cruz",
+      "metro": "Santa Cruz",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Traditional / New Orleans-style Jazz & Swing",
+      "bio": "Six-piece traditional jazz band from Santa Cruz playing New Orleans-influenced, Preservation Hall-inspired prohibition-era swinging dance jazz, from hot jazz tunes like 'Dr. Jazz' to swing standards like 'Blue Skies' and 'Dinah'.",
+      "members": [],
+      "website": "http://plateaujazzband.blogspot.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "plateau-jazz-band-third-sunday-pono",
+          "venueName": "Pono Hawaiian Grill (Downtown Santa Cruz)",
+          "city": "Santa Cruz",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "17:30",
+          "endTime": "19:30",
+          "scheduleText": "Regular 3rd Sunday show, with swing lesson 5:00–5:30 PM and dancing 5:30–7:30 PM (per Santa Cruz Swing listing)",
+          "cover": "Free",
+          "notes": "Sometimes held at Abbott Square; occasionally cancelled."
+        },
+        {
+          "venueId": "mcsc-friday-live-band-dances",
+          "venueName": "Mid-County Social Center Friday Night Dances",
+          "city": "Capitola",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "19:00",
+          "endTime": "21:00",
+          "scheduleText": "Plays the Friday live-band dance on select dates, e.g., Fri Jan 29, 2027, 7–9 PM, swing class 6:30 PM",
+          "cover": "$10",
+          "notes": "All ages."
+        }
+      ],
+      "sourceUrl": "https://www.mcsc-capitola.org/activities/dances/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "dorian-mode",
+      "name": "The doRiaN Mode",
+      "city": "Petaluma",
+      "metro": "North Bay",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Vintage Jazz, Swing & Early R&B",
+      "bio": "Petaluma-based acoustic swing/jazz group founded in 2013 by vocalist and upright bassist Dorian Bartley, playing vintage jazz, swing and early R&B, from 1920s speakeasy sounds and 1930s big-band swing to 1940s jump blues.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "sunday-swing-night-hall-of-the-above",
+          "venueName": "Sunday Swing Night, Hall of the Above",
+          "city": "Petaluma",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "17:00",
+          "endTime": "19:00",
+          "scheduleText": "Played Sunday Swing Night on Nov 1, 2026 (dance 4–7 PM, band from about 5 PM)",
+          "cover": "$25",
+          "notes": "Past gig; the band's listing site shows an upcoming gig at The Big Easy, Petaluma on Jan 22, 2027, 7:30 PM."
+        },
+        {
+          "venueId": null,
+          "venueName": "The Big Easy",
+          "city": "Petaluma",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "19:30",
+          "endTime": null,
+          "scheduleText": "Jan 22, 2027, 7:30 PM",
+          "cover": null,
+          "notes": "Concert listing, not confirmed as a dance."
+        }
+      ],
+      "sourceUrl": "https://northbaylivemusic.com/bands/dorian-mode/",
+      "lastVerified": "2026-12-20"
+    }
+  ]
+}

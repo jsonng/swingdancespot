@@ -1,0 +1,355 @@
+{
+  "generatedAt": "2026-12-20",
+  "wave": "Texas Regional & Smaller Cities Expansion",
+  "metros": [
+    "Tyler",
+    "Nacogdoches",
+    "Beaumont",
+    "College Station",
+    "Amarillo"
+  ],
+  "venues": [
+    {
+      "id": "tyler-swing-thing-good-vibes-tyler",
+      "name": "Tyler Swing Thing — 1st & 3rd Friday Swing Social (Good Vibes Nutrition)",
+      "organizer": "Tyler Swing Thing",
+      "city": "Tyler",
+      "metro": "Tyler",
+      "state": "TX",
+      "address": "112 S Broadway Ave, Tyler, TX 75702",
+      "lat": 32.350535,
+      "lng": -95.30077,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa",
+        "Jitterbug",
+        "Collegiate Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Recorded swing music",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:00 PM",
+        "scheduleSummary": "1st & 3rd Friday of each month · Beginner lesson 7:30 PM · Social dance 8:30–10:00 PM (lesson start has occasionally been 6:30 PM; check social media)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Newcomer/beginner lesson at the start of every dance, designed so first-timers can social dance after one class",
+      "coverCharge": "$8 per person",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.tylerswingthing.com/",
+      "calendarUrl": "https://www.tylerswingthing.com/contact",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "East Texas swing community hosting beginner-friendly social dances on the 1st and 3rd Friday of each month at Good Vibes Nutrition in downtown Tyler, with a newcomer lesson before the social."
+    },
+    {
+      "id": "nac-swing-dance-cl-simon-nacogdoches",
+      "name": "Nac Swing Dance — Beginner Swing Lesson & Social (C.L. Simon Recreation Center)",
+      "organizer": "Nac Swing Dance (founded by Catie Munguia)",
+      "city": "Nacogdoches",
+      "metro": "Nacogdoches",
+      "state": "TX",
+      "address": "1112 North St, Nacogdoches, TX 75961",
+      "lat": 31.612713,
+      "lng": -94.653011,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Solo Jazz"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Recorded swing music; the group also holds live-band events such as Swing in the Streets downtown",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "7:30 PM – 8:45 PM",
+        "socialTime": null,
+        "scheduleSummary": "2nd & 4th Thursdays of each month · Beginner-friendly swing class 7:30–8:45 PM (listed through Dec 10, 2026)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner lesson focused on Lindy Hop, Charleston and solo jazz; partner rotation; no partner or experience required",
+      "coverCharge": "$5 per person",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.facebook.com/nacswing",
+      "calendarUrl": "https://business.nacogdoches.org/events/details/swing-dance-class-beginner-friendly-07-09-2026-91174",
+      "sourcePlatform": "chamber_calendar",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Nacogdoches swing dance community offering beginner-friendly swing classes (Lindy Hop, Charleston, solo jazz) on the 2nd and 4th Thursdays at the C.L. Simon Recreation Center, plus community events like Swing in the Streets and East Texas Swingout."
+    },
+    {
+      "id": "swing-out-civic-club-beaumont",
+      "name": "Swing Out Civic Club — Tuesday Lessons & Friday Swingout Night",
+      "organizer": "Swing Out Civic Club (nonprofit, est. 1993)",
+      "city": "Beaumont",
+      "metro": "Beaumont",
+      "state": "TX",
+      "address": "3859 Stagg Dr, Beaumont, TX 77701",
+      "lat": 30.069611,
+      "lng": -94.132919,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Swing Out (Lindy Hop-derived)",
+        "Lindy Hop"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Swing out music, R&B, zydeco and line dance music (per club listing)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2,
+          5
+        ],
+        "lessonTime": "7:30 PM – 9:30 PM (Tuesday)",
+        "socialTime": "Tuesday until midnight; Friday 9:00 PM – 2:00 AM",
+        "scheduleSummary": "Tuesdays · Lessons 7:30–9:30 PM, then dancing until midnight · Fridays · Club's 'big exhibition night', 9:00 PM–2:00 AM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Tuesday lessons teach swingout basics (five-count pattern) starting from a walking rhythm; beginners paired with experienced dancers",
+      "coverCharge": "Tuesday $7 (includes lesson and dancing); Friday $10",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.facebook.com/swingoutcivic.club",
+      "calendarUrl": null,
+      "sourcePlatform": "news_article",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Beaumont nonprofit swingout club active for 30+ years, preserving the African American swingout tradition (evolved from Lindy Hop) with Tuesday lessons and dancing and Friday exhibition nights; BYOB."
+    },
+    {
+      "id": "aggie-country-dance-club-vfw-bryan",
+      "name": "Aggie Country Dance Club — Monday Country & West Coast Swing Night (VFW Post 4692)",
+      "organizer": "Aggie Country Dance Club (Texas A&M student organization, founded 2025)",
+      "city": "Bryan",
+      "metro": "College Station",
+      "state": "TX",
+      "address": "794 N Harvey Mitchell Pkwy, Bryan, TX 77807",
+      "lat": 30.64034,
+      "lng": -96.383553,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing",
+        "West Coast Swing",
+        "Two-Step",
+        "Line Dancing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Recorded country dance music",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": "9:00 PM",
+        "scheduleSummary": "Every Monday · Lessons from about 7:30 PM (line dance first; start time posted as 7 or 8 PM on some posts) · Social dance from 9:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free lessons covering line dancing, two-step and West Coast swing; no sign-up required",
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.instagram.com/aggie_countrydanceclub/",
+      "calendarUrl": "https://getinvolved.tamu.edu/org/3279",
+      "sourcePlatform": "news_article",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Student-run Texas A&M club offering free Monday-night country dance lessons and a social dance at VFW Post 4692 in Bryan, teaching line dancing, two-step and West Coast swing.",
+      "isCollegeClub": true
+    },
+    {
+      "id": "western-cowpunchers-association-amarillo",
+      "name": "Western Cowpunchers Association — Saturday Live-Band Western Swing Dances",
+      "organizer": "Western Cowpunchers Association",
+      "city": "Amarillo",
+      "metro": "Amarillo",
+      "state": "TX",
+      "address": "10401 N US 287, Amarillo, TX 79108",
+      "lat": 35.316423,
+      "lng": -101.832327,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Western Swing",
+        "Country Swing",
+        "Two-Step"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live bands at Saturday dances, e.g., Buster Bledsoe Band (Nov 21, 2026), Joel Brownlee Band (Jan 23, 2027), Nelson McKinney (Feb 20, 2027)",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 10:30 PM",
+        "scheduleSummary": "Saturday-night dances with live bands on select dates (about monthly) · 7:00–10:30 PM · See venue calendar"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$15 adults, $10 WCA members (per Dec 2025 & Jan 2026 event listings); kids free",
+      "ageLimit": "Family friendly",
+      "parkingNotes": null,
+      "website": "https://www.westerncowpunchers.com/",
+      "calendarUrl": "https://www.westerncowpunchers.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Historic western dance hall north of Amarillo founded by Texas cowboys, hosting Saturday-night dances with live bands playing traditional western swing and modern country."
+    },
+    {
+      "id": "footloose-amarillo-social-dance-arts-in-the-sunset",
+      "name": "Footloose Amarillo — Social Dances with Live Bands (Arts in the Sunset)",
+      "organizer": "Footloose Amarillo",
+      "city": "Amarillo",
+      "metro": "Amarillo",
+      "state": "TX",
+      "address": "3701 Plains Blvd, Amarillo, TX 79102",
+      "lat": 35.199025,
+      "lng": -101.880621,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Country Swing",
+        "Two-Step"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live bands on many dates (e.g., Insufficient Funds for the Sept 12, 2026 'September Swing' social; The Solano Project, 7ven Come 11ven Band)",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "Pop-up social dances on select Saturday nights (2026 dates included Jan 31, Mar 21, May 2, Sep 12, Dec 5) · Doors 6:30 PM · Free lesson 7–8 PM · Dance party 8–10:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free dance lesson 7–8 PM (the Sept 2026 'September Swing' lesson was Lindy Hop)",
+      "coverCharge": "$20 ages 18+, $5 ages 13–17, free 12 & under (cash only; Sept 2026 event)",
+      "ageLimit": null,
+      "parkingNotes": "Park in the lot north of the building; enter through Door #1 or #2",
+      "website": "https://allevents.in/org/footloose-amarillo/21737426",
+      "calendarUrl": "https://allevents.in/org/footloose-amarillo/21737426",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Amarillo pop-up social dance group holding themed Saturday-night socials at Arts in the Sunset, with a free beginner lesson and dancing to swing, country, Latin and ballroom music, often with live bands."
+    }
+  ],
+  "bands": [
+    {
+      "id": "paso-del-norte-big-band",
+      "name": "Paso Del Norte Big Band",
+      "city": "El Paso",
+      "metro": "El Paso",
+      "state": "TX",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "subgenre": "Big Band Swing (1930s–40s style)",
+      "bio": "El Paso jazz orchestra playing in the style of the great big bands of the 1930s and 1940s, hosting swing dance socials.",
+      "members": [
+        "Misael Nava (baritone & alto sax)",
+        "Daniel Holmes (lead trumpet)",
+        "Hector Gallegos (trumpet & vocals)",
+        "Robert Campos (trumpet)",
+        "Victor Hugo Quintanilla (trumpet & vocals)",
+        "Alberto Falcon (lead trombone)",
+        "Hernan Garcia (trombone)",
+        "Joe Reyes (trombone)",
+        "Yadira Del Campo (vocals)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "shundo-ballroom-sunday-swingin-social-el-paso",
+          "venueName": "Shundo Ballroom Dance Studio",
+          "city": "El Paso",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "14:00",
+          "endTime": "17:00",
+          "scheduleText": "Sunday Swingin' Socials on select Sunday afternoons, 2:00–5:00 PM MST (e.g., Feb 15 and May 17, 2026)",
+          "cover": "$20 in advance / $25 at the door (Feb 15, 2026 listing)",
+          "notes": "BYOB; outside food and beverages permitted"
+        }
+      ],
+      "sourceUrl": "https://visitelpaso.com/creativelpaso/music-directory/paso-del-norte-big-band",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "insufficient-funds-amarillo",
+      "name": "Insufficient Funds",
+      "city": "Amarillo",
+      "metro": "Amarillo",
+      "state": "TX",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Variety / Swing & Dance Band",
+      "bio": "Amarillo variety band (fronted by vocalist Mary Lyn Halley in earlier lineups) that played the live music for Footloose Amarillo's 'September Swing' social dance on Sept 12, 2026.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "footloose-amarillo-social-dance-arts-in-the-sunset",
+          "venueName": "Arts in the Sunset (Footloose Amarillo social dance)",
+          "city": "Amarillo",
+          "frequency": "occasional",
+          "dayOfWeek": "Saturday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Featured live band at Footloose Amarillo's 'September Swing' Social Dance, Saturday, Sept 12, 2026",
+          "cover": "$20 ages 18+ (event admission)",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://allevents.in/amarillo/september-swing-social-dance-featuring-insufficient-funds/200030238483639",
+      "lastVerified": "2026-12-20"
+    }
+  ]
+}

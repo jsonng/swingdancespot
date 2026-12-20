@@ -219,7 +219,7 @@ describe("Country Swing style", () => {
     expect(lindyOrEcs.map((v) => v.id)).not.toContain("texas-tech-country-swing-lubbock");
     const country = list.filter((v) => v.styles.includes("Country Swing")).map((v) => v.id);
     expect(country).toContain("texas-tech-country-swing-lubbock");
-    expect(country).toHaveLength(13); // Texas Tech + 12 dance halls
+    expect(country).toHaveLength(20); // Texas Tech + 19 dance halls
     db.close();
   });
 

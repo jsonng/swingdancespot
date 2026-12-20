@@ -1,0 +1,596 @@
+{
+  "generatedAt": "2026-12-20",
+  "wave": "US Wave 3 - Denver / Front Range",
+  "metros": [
+    "Denver"
+  ],
+  "venues": [
+    {
+      "id": "swing-nights-tuesday-lindy-jam-denver",
+      "name": "Swing Nights' Tuesday Lindy Jam (Cervantes' Masterpiece Ballroom)",
+      "organizer": "Swing Nights (Mercury Cafe On Tour)",
+      "city": "Denver",
+      "address": "Cervantes' Masterpiece Ballroom, 2637 Welton St, Denver, CO 80205",
+      "lat": 39.75425,
+      "lng": -104.978849,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJs play hot vintage swing tracks; some Tuesday listings place the jam in Cervantes' Other Side room (same building, 2637 Welton St)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM (Beginning Lindy Hop); 7:00 PM – 8:00 PM (Intermediate Lindy Hop)",
+        "socialTime": "8:00 PM",
+        "scheduleSummary": "Every Tuesday · Beginning Lindy Hop 6:00 PM · Intermediate Lindy Hop 7:00 PM · DJ swing & Lindy dance from 8:00 PM (listed through 11:59 PM). Dec 22, 2026 is the Holiday Party; free sticker night on the 3rd Tuesday."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Monthly progressive Beginning Lindy Hop series at 6 PM and Intermediate at 7 PM; drop-in $15 per class (classes sold separately from the dance)",
+      "coverCharge": "$15 dance; classes sold separately ($15 drop-in)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://swingnights.com/",
+      "calendarUrl": "https://swingnights.com/swingnightsevents",
+      "sourcePlatform": "official_website",
+      "description": "Swing Nights' weekly Tuesday DJ Lindy Hop social, a 'Denver Classic', now held at Cervantes' Masterpiece Ballroom in Five Points while the Mercury Cafe is closed ('Mercury Cafe On Tour').",
+      "metro": "Denver",
+      "state": "CO",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "sunday-night-jitterbug-lakewood-elks",
+      "name": "Sunday Night Jitterbug (Mercury Cafe On Tour)",
+      "organizer": "Swing Nights (Mercury Cafe On Tour; instructors Ceth & Bethany)",
+      "city": "Lakewood",
+      "address": "Lakewood Elks Lodge #1777, 1455 Newland St, Lakewood, CO 80214",
+      "lat": 39.739463,
+      "lng": -105.069688,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live band every Sunday at 8 PM, e.g., Hot Tomatoes Dance Orchestra (Dec 20, 2026), Queen City Jazz Band (Dec 13, 2026; Jan 24, Feb 28, Mar 21, Apr 18, 2027), William and the Romantics, Sweet B and the Twerks, Jeremy Mohney Band (Dec 27, 2026)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM (Beginning 6-count Lindy)",
+        "socialTime": "8:00 PM – 11:00 PM (live band)",
+        "scheduleSummary": "Every Sunday · Beginning 6-count Lindy lesson 6:30–7:30 PM · Live band from 8:00 PM (event listed 6:30–11:30 PM). LOCATION ROTATES while the Mercury Cafe is closed: mostly Lakewood Elks Lodge #1777, but Sun Dec 27, 2026 is at The Crescent Grange, 7901 W 120th Ave, Broomfield. Check the Swing Nights calendar."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginning 6-count Lindy lesson 6:30–7:30 PM; drop-ins, singles, couples and families welcome",
+      "coverCharge": "$22 dance only; $25 classes + dance",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://swingnights.com/",
+      "calendarUrl": "https://swingnights.com/swingnightsevents",
+      "sourcePlatform": "official_website",
+      "description": "The former Mercury Cafe Sunday night live-band swing dance, now touring host venues since the Merc closed. Lakewood Elks Lodge has hosted most recent Sundays; Queen City Jazz Band's schedule lists swing dances there on Jan 24, Feb 28, Mar 21 and Apr 18, 2027.",
+      "metro": "Denver",
+      "state": "CO",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "third-saturday-stanley-marketplace-dance-aurora",
+      "name": "Third Saturdays Stanley Marketplace Dance (Mercury Cafe On Tour)",
+      "organizer": "Swing Nights (Mercury Cafe On Tour)",
+      "city": "Aurora",
+      "address": "Stanley Marketplace (common area), 2501 Dallas St, Aurora, CO 80010",
+      "lat": 39.752277,
+      "lng": -104.876465,
+      "venueType": "other",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Smooth cement",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Usually live music (e.g., Hot Tomatoes Dance Orchestra Oct 17, 2026; Sonya Walker Quartet Dec 19, 2026), sometimes a DJ (DJ Que, Nov 21, 2026); jazz standards like Count Basie, Duke Ellington, Ella Fitzgerald",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "3:00 PM – 6:00 PM",
+        "scheduleSummary": "3rd Saturday of the month, 3:00–6:00 PM (Dec 19, 2026; Stanley Marketplace lists Jan 16 and Feb 20, 2027 as 'Mercury Cafe on Tour')"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "No classes at this event (per Dec 19, 2026 listing)",
+      "coverCharge": "Free (donations welcome)",
+      "ageLimit": "Singles, couples and families welcome",
+      "parkingNotes": null,
+      "website": "https://swingnights.com/",
+      "calendarUrl": "https://swingnights.com/swingnightsevents",
+      "sourcePlatform": "official_website",
+      "description": "Free monthly afternoon swing dance in the common area of Stanley Marketplace, part of 'Mercury Cafe On Tour'.",
+      "metro": "Denver",
+      "state": "CO",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "modern-swing-mondays-stampede-aurora",
+      "name": "Modern Swing Mondays (The Stampede)",
+      "organizer": "Denver Westies",
+      "city": "Aurora",
+      "address": "The Stampede, 2430 S Havana St, Aurora, CO 80014",
+      "lat": 39.67301,
+      "lng": -104.86594,
+      "venueType": "bar",
+      "sizeTier": "large",
+      "crowdSizeLabel": "Nearly 200 dancers every week",
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "6:15 PM – 8:15 PM (Intermediate 6:15–7:15, Beginner 7:15–8:15)",
+        "socialTime": "8:30 PM – 11:30 PM",
+        "scheduleSummary": "Every Monday · Intermediate lesson 6:15–7:15 PM · Beginner lesson 7:15–8:15 PM · Dance 8:30–11:30 PM. Starting January 2027: Beginner 6:15–7:15, Intermediate 7:15–8:15, Dance 8:15–11:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and intermediate West Coast Swing lessons included with cover; partner not required",
+      "coverCharge": "$10 (includes lesson and dance)",
+      "ageLimit": "21+",
+      "parkingNotes": "Plenty of free parking",
+      "website": "https://www.denverwesties.com/",
+      "calendarUrl": "https://www.denverwesties.com/calendar",
+      "sourcePlatform": "official_website",
+      "description": "Denver's largest weekly West Coast Swing night, at the Stampede country-western nightclub (7 bars and a restaurant). Denver Westies' Wednesday 'Westie Wednesday' at the Mercury Cafe is cancelled until further notice (possible restart January 2027).",
+      "metro": "Denver",
+      "state": "CO",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "rmsdc-sunday-wcs-clements-lakewood",
+      "name": "RMSDC Sunday West Coast Swing Dance (Clements Community Center)",
+      "organizer": "Rocky Mountain Swing Dance Club (RMSDC / Swing Dance of Colorado)",
+      "city": "Lakewood",
+      "address": "Clements Community Center, 1580 Yarrow St, Lakewood, CO 80214",
+      "lat": 39.74198,
+      "lng": -105.083649,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Wood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd (e.g., DJ La Wanna Larson on Dec 20, 2026)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM (Basic, Bridge to Intermediate, Intermediate)",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Every Sunday until further notice · Doors 6:15 PM · Classes 6:30–7:30 PM · WCS dance 7:30–9:30 PM · Mini-privates 7:45 & 8:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Basic class plus Bridge to Intermediate and Intermediate classes, $5 each with paid admission; no partner or membership required",
+      "coverCharge": "$10 dance (cash appreciated); lessons $5 extra",
+      "ageLimit": null,
+      "parkingNotes": "Abundant free parking",
+      "website": "https://www.rmswingdance.com/",
+      "calendarUrl": "https://www.rmswingdance.com/",
+      "sourcePlatform": "official_website",
+      "description": "RMSDC's weekly Sunday West Coast Swing dance, temporarily at Clements Community Center in Lakewood because the Denver Turnverein (1570 N Clarkson St) is closed for fire restoration. No alcohol permitted at this venue.",
+      "metro": "Denver",
+      "state": "CO",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "flatiron-stomp-boulder-swing-dance",
+      "name": "Flatiron Stomp Dance Party (Avalon Ballroom, Boulder)",
+      "organizer": "Boulder Swing Dance",
+      "city": "Boulder",
+      "address": "Avalon Ballroom (Sodal Hall), 6185 Arapahoe Rd, Boulder, CO 80303",
+      "lat": 40.014786,
+      "lng": -105.209099,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "Shag"
+      ],
+      "musicType": "both",
+      "musicNotes": "Mostly DJ'd; live bands on some dates (Dizzy With a Dame Jan 23, 2027; Sweet B and the Twerks Feb 27, 2027; Zizania Mar 6, 2027)",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1,
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (Beginner Lindy Hop)",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "1st & 4th Saturdays (e.g., Jan 2, Jan 23, Feb 6, Feb 27, Mar 6, Mar 27, 2027) · Beginner Lindy Hop lesson 7–8 PM · Social dance 8–11 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in beginner Lindy Hop lesson 7–8 PM, $5",
+      "coverCharge": "$10 dance ($5 students); lesson $5",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.boulderswingdance.com/",
+      "calendarUrl": "https://www.boulderswingdance.com/events",
+      "sourcePlatform": "official_website",
+      "description": "Boulder Swing Dance's Saturday night Lindy Hop social at the Avalon Ballroom, usually twice a month. Boulder Swing Dance also runs Monday night progressive Lindy Hop/Charleston classes at the Avalon.",
+      "metro": "Denver",
+      "state": "CO",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "west-coast-swing-thursdays-avalon-boulder",
+      "name": "West Coast Swing Thursdays (Avalon Thursdays, Boulder)",
+      "organizer": "Snowhawk Productions (Joseph Snowhawk) / Dance Laugh Love",
+      "city": "Boulder",
+      "address": "Avalon Ballroom, 6185 Arapahoe Rd, Boulder, CO 80303",
+      "lat": 40.014786,
+      "lng": -105.209099,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Rotating DJs (e.g., DJ Marsha)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM Whip/Bridge class (1st & 3rd Thursdays); 7:30 PM Beginner & Intermediate WCS",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "Every Thursday · 7:00 PM Whip/Bridge class (1st & 3rd Thursdays) · 7:30 PM beginner & intermediate WCS classes · Social dancing 8:30–11:00 PM (WCS room within the multi-style Avalon Thursdays: Salsa, Bachata, Rueda & WCS)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner & intermediate WCS classes with rotating Colorado pros; no partner needed",
+      "coverCharge": "$15 class + dance; $10 dancing only ($2 student discount)",
+      "ageLimit": null,
+      "parkingNotes": "Free parking and free EV charging; extra parking next door at Naropa University",
+      "website": "https://www.dancelaughlove.com/west-coast-swing-thursdays.html",
+      "calendarUrl": "https://www.dancelaughlove.com/boulder-salsa-bachata-rueda-and-west-coast-swing---lessons--dancing.html",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Thursday West Coast Swing classes and social in its own room at the Avalon Ballroom in Boulder. Black rubber-soled shoes are not allowed.",
+      "metro": "Denver",
+      "state": "CO",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "mojo-mondays-blues-11th-avenue-hostel",
+      "name": "Mojo Mondays Blues Dance (11th Avenue Hostel)",
+      "organizer": "The Triplestep",
+      "city": "Denver",
+      "address": "11th Avenue Hostel, 1112 N Broadway, Denver, CO 80203",
+      "lat": 39.73407,
+      "lng": -104.987337,
+      "venueType": "other",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd music",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "6:45 PM – 7:25 PM (Intermediate Blues); 7:30 PM – 8:00 PM (Beginner Blues)",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Monday · Doors 6:30 PM · Intermediate blues lesson 6:45–7:25 PM · Beginner blues lesson 7:30–8:00 PM · DJ social 8:00–10:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and intermediate blues lessons included with cover",
+      "coverCharge": "$15 (lesson included); buy in advance or pay at the door",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.eventbrite.com/e/mojo-mondays-blues-dance-social-tickets-1984783350430",
+      "calendarUrl": "https://www.eventbrite.com/e/mojo-mondays-blues-dance-social-tickets-1984783350430",
+      "sourcePlatform": "eventbrite",
+      "description": "Denver's weekly Monday night blues dance. BYO treats and drinks allowed; Colfax and Cream in the lobby sells treats.",
+      "metro": "Denver",
+      "state": "CO",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "front-range-country-swing-friday-wheat-ridge",
+      "name": "Front Range Country Swing Friday Lesson & Social (JC Dance & Company)",
+      "organizer": "Front Range Country Swing",
+      "city": "Wheat Ridge",
+      "address": "JC Dance & Company, 6708 W 44th Ave, Wheat Ridge, CO 80033",
+      "lat": 39.77657,
+      "lng": -105.07114,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Friday · Lesson 7:00–8:00 PM (1st & 3rd Fridays open-level swing lesson; 2nd & 4th Fridays line dance lesson) · Open floor social 8:00–11:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Open-level swing lesson on 1st & 3rd Fridays; line dance lesson on 2nd & 4th Fridays",
+      "coverCharge": "$10 at the door (members free)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.frontrangecs.com/",
+      "calendarUrl": "https://www.frontrangecs.com/schedule",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Friday country swing lesson and social in Wheat Ridge. Front Range Country Swing also runs Monday intermediate swing classes at JC Dance and a free Thursday couples fundamental lesson at Broken Bow (2201 Lawrence St, Denver) followed by live music and open dancing.",
+      "metro": "Denver",
+      "state": "CO",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    }
+  ],
+  "bands": [
+    {
+      "id": "hot-tomatoes-dance-orchestra",
+      "name": "The Hot Tomatoes Dance Orchestra",
+      "city": "Denver",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Swing-Era Big Band",
+      "bio": "Formed in 1982 by founder Ron Cope (originally as the 9th Street Flappers, playing 1920s 'flapper' music), the Hot Tomatoes became a Swing-Era dance band performing Benny Goodman, Count Basie, Glenn Miller and Duke Ellington repertoire, and a regional favorite for dancers across the Western U.S. and Canada.",
+      "members": [
+        "Rich Chiaraluce (alto saxophone, clarinet, flute)",
+        "Joe Lopez (bass)",
+        "Rich Maul (alto saxophone, clarinet)",
+        "Dave Wiske (trombone, vocals)",
+        "Doug Roche (piano)",
+        "Kevin Bollinger (trumpet, vocals)",
+        "Charlie Smith (trumpet, vocals)",
+        "Ward Durrett (drums, percussion)",
+        "Jeremy Wendelin (tenor saxophone, clarinet, flute)"
+      ],
+      "website": "https://hottomatoes.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "sunday-night-jitterbug-lakewood-elks",
+          "venueName": "Sunday Night Jitterbug (Mercury Cafe On Tour) – Lakewood Elks Lodge #1777",
+          "city": "Lakewood",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "20:00",
+          "endTime": null,
+          "scheduleText": "Featured live band at Sunday Night Jitterbug, Sun Nov 29 and Sun Dec 20, 2026, from 8 PM",
+          "cover": "$22 dance only; $25 classes + dance",
+          "notes": "Rotating lineup of bands; location sometimes moves"
+        },
+        {
+          "venueId": null,
+          "venueName": "Denver Jazz Club – Westminster Elks Club",
+          "city": "Westminster",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "14:00",
+          "endTime": "17:00",
+          "scheduleText": "Denver Jazz Club Holiday Potluck concert, Sun Dec 20, 2026, 2–5 PM",
+          "cover": "$12 non-members; $10 jazz club members; free age 12 and under",
+          "notes": "3850 N Elk Dr, Westminster, CO 80030; concert with dancing (potluck)"
+        },
+        {
+          "venueId": "third-saturday-stanley-marketplace-dance-aurora",
+          "venueName": "Third Saturdays Stanley Marketplace Dance",
+          "city": "Aurora",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "15:00",
+          "endTime": "18:00",
+          "scheduleText": "Played the free Stanley Marketplace swing dance on Sat Oct 17, 2026",
+          "cover": "Free",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://swingnights.com/swingnightsevents",
+      "lastVerified": "2026-12-20",
+      "metro": "Denver",
+      "state": "CO"
+    },
+    {
+      "id": "jeremy-mohney-band",
+      "name": "Jeremy Mohney Band (Jeremy Mohney and His Band / Orchestra)",
+      "city": "Denver",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Classic Swing / Jump Swing",
+      "bio": "For over a decade, saxophonist and vocalist Jeremy Mohney has led one of Colorado's most popular swing bands, playing spirited jazz classics and original swing compositions. The core trio (sax/vocals, guitar, bass) expands to a quartet or quintet ('Jeremy Mohney and His Band') or a 9-piece big band ('Jeremy Mohney and His Orchestra').",
+      "members": [
+        "Jeremy Mohney (saxophone, vocals, leader)"
+      ],
+      "website": "https://www.jeremymohney.com/",
+      "instagram": "https://www.instagram.com/jeremymohneymusic/",
+      "gigs": [
+        {
+          "venueId": "sunday-night-jitterbug-lakewood-elks",
+          "venueName": "Sunday Night Jitterbug (Mercury Cafe On Tour) – The Crescent Grange",
+          "city": "Broomfield",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "20:00",
+          "endTime": null,
+          "scheduleText": "JM4 at Denver Swing Nights' Sunday Night Jitterbug, Sun Dec 27, 2026, 8 PM (also played Oct 25, 2026)",
+          "cover": "$22 dance only; $25 classes + dance",
+          "notes": "7901 W 120th Ave, Broomfield, CO 80020"
+        },
+        {
+          "venueId": null,
+          "venueName": "The Agave Room (NoCo Swing NYE)",
+          "city": "Fort Collins",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "21:00",
+          "endTime": null,
+          "scheduleText": "JM4 NYE at The Agave Room with NoCo Swing, Thu Dec 31, 2026, 9 PM",
+          "cover": null,
+          "notes": null
+        },
+        {
+          "venueId": null,
+          "venueName": "Avalon Ballroom",
+          "city": "Boulder",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "20:00",
+          "endTime": null,
+          "scheduleText": "JMO (Orchestra) at Avalon Ballroom, Sat Jan 16, 2027, 8 PM",
+          "cover": null,
+          "notes": "Not listed on the Boulder Swing Dance Flatiron Stomp calendar"
+        }
+      ],
+      "sourceUrl": "https://www.jeremymohney.com/",
+      "lastVerified": "2026-12-20",
+      "metro": "Denver",
+      "state": "CO"
+    },
+    {
+      "id": "queen-city-jazz-band",
+      "name": "Queen City Jazz Band",
+      "city": "Denver",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Traditional / Dixieland Jazz",
+      "bio": "Denver traditional jazz band active for over 60 years (70th anniversary in 2028), playing Dixieland, New Orleans, ragtime, swing and early blues. In recent years it has played for packed floors of younger jitterbug and swing dancers, including long-running Mercury Cafe Sunday dances.",
+      "members": [
+        "Bill Clark (tuba, band leader)",
+        "Kevin Bollinger (trumpet)",
+        "John Bredenberg (clarinet/saxophone)",
+        "Eric Staffeldt (trombone)",
+        "Hank Troy (piano)",
+        "Wende Harston (vocals)",
+        "Rory Thomas (banjo)",
+        "Tony Pantelis (drums)"
+      ],
+      "website": "https://queencityjazzband.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "sunday-night-jitterbug-lakewood-elks",
+          "venueName": "Swing Dance at the Lakewood Elks (Sunday Night Jitterbug / Mercury Cafe On Tour)",
+          "city": "Lakewood",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "20:00",
+          "endTime": "23:00",
+          "scheduleText": "Swing dances at Lakewood Elks Club: Sun Dec 13, 2026 (with Board Game Night), Sun Jan 24, Sun Feb 28, Sun Mar 21 and Sun Apr 18, 2027, 8–11 PM, lesson at 6:30 PM",
+          "cover": "$22 dance only; $25 classes + dance",
+          "notes": "Lessons by Ceth and Bethany"
+        },
+        {
+          "venueId": null,
+          "venueName": "Denver Jazz Club – Westminster Elks Club",
+          "city": "Westminster",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "14:00",
+          "endTime": "17:00",
+          "scheduleText": "Denver Jazz Club Mardi Gras concert, Sun Feb 21, 2027, 2–5 PM",
+          "cover": "$12 non-members; $10 jazz club members",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://queencityjazzband.com/schedule",
+      "lastVerified": "2026-12-20",
+      "metro": "Denver",
+      "state": "CO"
+    },
+    {
+      "id": "odessa-rose",
+      "name": "Odessa Rose",
+      "city": "Denver",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Western Swing / Gypsy Jazz",
+      "bio": "Denver-based swing band led by guitarist JimmyHank Williams, influenced by Django Reinhardt, Joe Venuti, Hot Club of Cowtown, Duke Ellington and Hank Williams. Founded in Boston in 2008 and reformed in Denver in 2012 with fiddler Sam Cole, blending swing, folk and original Americana.",
+      "members": [
+        "JimmyHank 'JH' Williams (guitar, vocals, band leader)"
+      ],
+      "website": "http://www.odessarosewest.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Lot 46 Music Bar",
+          "city": "Edgewater",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "scheduleText": "Free Sunday dances with Odessa Rose: Nov 22 and Dec 20, 2026 (6–8 PM) and Jan 17, 2027 (5–7 PM)",
+          "cover": "Free",
+          "notes": "5302 W 25th Ave, Edgewater; 'One Western Swing Band, for all dancers'; listed with @rockymtnaardvarks on Instagram"
+        }
+      ],
+      "sourceUrl": "https://www.swingindenver.com/calendar",
+      "lastVerified": "2026-12-20",
+      "metro": "Denver",
+      "state": "CO"
+    }
+  ]
+}
