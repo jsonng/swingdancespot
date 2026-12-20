@@ -1,0 +1,3359 @@
+{
+  "wave": "us-wave7-statewide",
+  "researchedAt": "2026-12-20",
+  "states": [
+    "PA",
+    "MI",
+    "OH",
+    "MO"
+  ],
+  "coverage": "statewide",
+  "venues": [
+    {
+      "id": "jazz-attack-philadelphia-thursday",
+      "name": "Jazz Attack Thursday Night Swing",
+      "organizer": "Jazz Attack (501(c)(3) nonprofit)",
+      "city": "Philadelphia",
+      "metro": "Philadelphia",
+      "state": "PA",
+      "address": "1336 Spring Garden St, Philadelphia, PA 19123",
+      "lat": 39.961909,
+      "lng": -75.159684,
+      "venueType": "dance_hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "Solo Jazz",
+        "Blues"
+      ],
+      "musicType": "both",
+      "musicNotes": "Top local swing DJs most Thursdays, plus live swing bands monthly (usually the second Thursday of the month).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Thursday · Lessons 8:00–9:00 PM (no admittance to Lindy 101 after 8:15 PM) · Social dancing 9:00–11:00 PM · Live band usually 2nd Thursday."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in Lindy 101 beginner lesson 8:00–9:00 PM included with admission (plus monthly progressive series). No partner or experience required.",
+      "coverCharge": "$10 DJ nights ($7 students) · $15 live band nights ($10 students) · Save $2 buying a day ahead",
+      "ageLimit": null,
+      "parkingNotes": "Free after-hours parking in the adjacent school lot (park at your own risk).",
+      "website": "https://www.jazzattackswings.com/",
+      "calendarUrl": "https://www.jazzattackswings.com/classes",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Philadelphia's flagship weekly Lindy Hop and swing dance nonprofit, winner of Philadelphia Magazine's Best of Philly Award. Hardwood dance floor, multi-level lessons, weekly DJ'd socials, and monthly live swing bands."
+    },
+    {
+      "id": "rittenhop-philadelphia-sunday",
+      "name": "Rittenhop Sunday Swing in Rittenhouse Square",
+      "organizer": "Rittenhop (501(c)(3) nonprofit)",
+      "city": "Philadelphia",
+      "metro": "Philadelphia",
+      "state": "PA",
+      "address": "Rittenhouse Square, 1800 Walnut St, Philadelphia, PA 19103",
+      "lat": 39.950084,
+      "lng": -75.170753,
+      "venueType": "outdoor_park",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Concrete / Bar Floor",
+      "styles": [
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd swing jazz every Sunday, with seasonal outdoor live jam sessions and special live-band appearances (including Park Bench Band).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "1:00 PM – 3:30 PM",
+        "scheduleSummary": "Every Sunday, rain or shine · 1:00–3:30 PM in the southwest corner of Rittenhouse Square (semi-circle bench near the goat statue)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Open social dancing — no partner or experience required. Beginners are directed to Thursday night lessons at Jazz Attack.",
+      "coverCharge": "Free (donations welcome)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Street parking and Center City garages nearby; accessible via SEPTA.",
+      "website": "https://rittenhop.org/",
+      "calendarUrl": "https://rittenhop.org/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Philadelphia's free outdoor Sunday Lindy Hop social dance, running for over a decade in Rittenhouse Square. Open to all ages and skill levels, with occasional live swing bands and seasonal jam sessions."
+    },
+    {
+      "id": "university-city-swing-philadelphia-wednesday",
+      "name": "University City Swing (UCSwing) Wednesday WCS",
+      "organizer": "University City Swing",
+      "city": "Philadelphia",
+      "metro": "Philadelphia",
+      "state": "PA",
+      "address": "St. Mary's at UPenn, 3916 Locust Walk, Philadelphia, PA 19104",
+      "lat": 39.952554,
+      "lng": -75.199845,
+      "venueType": "community_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Volunteer DJs spinning an eclectic West Coast Swing mix of pop, hip hop, R&B, funk, and soul.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Wednesday · Check-in 7:45 PM · Beginner & intermediate lessons 8:00–9:00 PM · Social dancing 9:00–11:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and intermediate West Coast Swing lessons 8:00–9:00 PM included with admission. No partner or experience required.",
+      "coverCharge": "$13 regular · $10 students · First time free",
+      "ageLimit": null,
+      "parkingNotes": "University City street parking and SEPTA trolley/subway access nearby; use rear entrance at St. Mary's Church.",
+      "website": "https://www.ucswing.com/",
+      "calendarUrl": "https://www.ucswing.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Philadelphia's volunteer-run weekly West Coast Swing dance in University City. Welcoming community atmosphere with beginner and intermediate classes followed by two hours of DJ'd social dancing."
+    },
+    {
+      "id": "powerhouse-blues-philadelphia-monday",
+      "name": "Powerhouse Blues Monday Weekly Dance",
+      "organizer": "Powerhouse Blues",
+      "city": "Philadelphia",
+      "metro": "Philadelphia",
+      "state": "PA",
+      "address": "The Ethical Society, 1906 Rittenhouse Sq, Philadelphia, PA 19103",
+      "lat": 39.94872,
+      "lng": -75.17294,
+      "venueType": "community_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd blues music celebrating the living history and expressive variety of blues partner dancing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Monday · Beginner-friendly lesson at 7:30 PM · Social dance starts at 8:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Weekly blues dance lesson at 7:30 PM welcoming all experience levels; no partner required.",
+      "coverCharge": "Pay what you wish ($10–$20 suggested) · Free for volunteers",
+      "ageLimit": null,
+      "parkingNotes": "Center City street parking, garages, and SEPTA access around Rittenhouse Square.",
+      "website": "https://www.powerhousebluesphilly.com/",
+      "calendarUrl": "https://www.powerhousebluesphilly.com/weeklydance",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Philadelphia's inclusive weekly Monday night blues partner dance at the Ethical Society on Rittenhouse Square, featuring a pre-dance lesson and sliding-scale admission."
+    },
+    {
+      "id": "309-westies-colmar-first-friday",
+      "name": "309 Westies First Friday West Coast Swing",
+      "organizer": "309 Westies LLC",
+      "city": "Colmar",
+      "metro": "Philadelphia",
+      "state": "PA",
+      "address": "North Penn Elks Lodge #1979, 2737 Trewigtown Rd, Colmar, PA 18915",
+      "lat": 40.274732,
+      "lng": -75.26316,
+      "venueType": "lodge_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social drawing dancers from Bucks, Montgomery, Philadelphia, Delaware, Chester, Berks, and Lehigh counties.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:15 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "1st Friday of every month · Doors 7:00 PM · Beginner lesson 7:15–8:00 PM · Social dance 8:00–11:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner West Coast Swing lesson 7:15–8:00 PM included with admission. No partner or prior experience needed.",
+      "coverCharge": "$20 cash/Zelle ($21 card) for 21+ · $10 cash/Zelle ($10.50 card) under 21",
+      "ageLimit": "All ages (cash bar for 21+)",
+      "parkingNotes": "Free parking in the lot behind the North Penn Elks Lodge building.",
+      "website": "https://www.309westies.com/",
+      "calendarUrl": "https://www.309westies.com/dances",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Suburban Philadelphia's popular First Friday West Coast Swing social in Montgomery County, featuring light snacks, a cash bar for 21+, and a welcoming beginner lesson."
+    },
+    {
+      "id": "keystone-country-swing-phoenixville",
+      "name": "Keystone Country Swing at Rec Room",
+      "organizer": "Keystone Country Swing",
+      "city": "Phoenixville",
+      "metro": "Philadelphia",
+      "state": "PA",
+      "address": "Rec Room by Conshohocken Brewing Co., 230 Bridge St, Phoenixville, PA 19460",
+      "lat": 40.133759,
+      "lng": -75.517345,
+      "venueType": "brewery_bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd country music playlist focused primarily on partner Country Swing with occasional line dances mixed in.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "6:30 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Select Thursdays (approx. twice monthly) · Learn the Basics 6:30–7:00 PM · Swing Workshop 7:00–8:00 PM · Social dancing 8:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Two-part progressive workshop (6:30 PM basics + 7:00 PM beginner/intermediate combos) with partner rotation. No experience or partner required.",
+      "coverCharge": "Ticketed in advance (check Danceplace for current event pricing)",
+      "ageLimit": "21+ after 9:00 PM in game room",
+      "parkingNotes": "Downtown Phoenixville street parking and municipal lots near Bridge Street.",
+      "website": "https://www.danceplace.com/index/no/18186/Country+Swing+Workshop+_+Social+Holiday+Party+_+Rec+Room-12_17_2026-Phoenixville_+PA-United+States-Country+Swing+Dance+event",
+      "calendarUrl": "https://www.conshohockenbrewing.com/recroom",
+      "sourcePlatform": "danceplace",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Recurring Country Swing workshops and social dance nights hosted by Keystone Country Swing at Rec Room by Conshohocken Brewing Co. in downtown Phoenixville."
+    },
+    {
+      "id": "pittsburgh-swing-dance-community-wednesday",
+      "name": "Pittsburgh Swing Dance Community (PSDC) Wednesday Night Swing",
+      "organizer": "Pittsburgh Swing Dance Community",
+      "city": "Pittsburgh",
+      "metro": "Pittsburgh",
+      "state": "PA",
+      "address": "Wilkins School Community Center, 7604 Charleston Ave, Pittsburgh, PA 15218",
+      "lat": 40.430243,
+      "lng": -79.893361,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Solo Jazz",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "musicNotes": "Weekly DJ'd swing dancing with occasional live band nights and co-hosted live swing dances with local Pittsburgh jazz ensembles.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Wednesday · Progressive lessons 7:00–8:00 PM (new beginner series starts 1st Wednesday of each month) · Social dance 8:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Progressive lesson series 7:00–8:00 PM (new beginner Lindy Hop series starts 1st Wednesday of the month). No partner or experience required.",
+      "coverCharge": "$10 social dance (lessons & workshops vary)",
+      "ageLimit": null,
+      "parkingNotes": "Ground-floor check-in at Wilkins School Community Center in Regent Square; wheelchair-accessible entrance at back of building.",
+      "website": "https://www.pittsburghswingdance.com/",
+      "calendarUrl": "https://www.pittsburghswingdance.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Pittsburgh's home for Lindy Hop, hosting weekly Wednesday lessons and social dancing at Wilkins School Community Center in Regent Square plus Sunday practice sessions and special workshops."
+    },
+    {
+      "id": "pghwcs-tuesday-emsworth",
+      "name": "PGHWCS Weekly West Coast Swing",
+      "organizer": "PGHWCS (Pittsburgh West Coast Swing)",
+      "city": "Emsworth",
+      "metro": "Pittsburgh",
+      "state": "PA",
+      "address": "The Eighty-Two Collective, 82 Center Ave, Emsworth, PA 15202",
+      "lat": 40.511556,
+      "lng": -80.090354,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social every Tuesday, plus monthly Saturday night WCS dances hosted by PGHWCS.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Tuesday · Beginner & intermediate lessons 7:00–8:00 PM · Social dancing 8:00–9:30 PM (plus monthly Saturday dances)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and intermediate West Coast Swing lessons 7:00–8:00 PM included with admission. No partner required.",
+      "coverCharge": "$12 (includes lesson and social dance) · First time free",
+      "ageLimit": null,
+      "parkingNotes": "On-site and neighborhood parking at The Eighty-Two Collective in Emsworth (northwest Pittsburgh metro).",
+      "website": "https://www.meetup.com/west-coast-swing-lessons-meetup/",
+      "calendarUrl": "https://www.facebook.com/groups/pghwcs/",
+      "sourcePlatform": "eventbrite",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Pittsburgh's active West Coast Swing community hosting weekly Tuesday lessons and social dancing at The Eighty-Two Collective in Emsworth, plus monthly Saturday night WCS socials."
+    },
+    {
+      "id": "blues-and-fusion-forge-pittsburgh-monday",
+      "name": "Blues & Fusion Forge (BFF) Monthly Blues Dance",
+      "organizer": "Blues & Fusion Forge (BFF)",
+      "city": "Pittsburgh",
+      "metro": "Pittsburgh",
+      "state": "PA",
+      "address": "Mettā: A Healing Arts Community, 5118 Penn Ave, Pittsburgh, PA 15224",
+      "lat": 40.464825,
+      "lng": -79.942206,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd blues dancing on 2nd Mondays (BFF also hosts a separate fusion dance on 4th Mondays).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          1
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "8:30 PM – 9:30 PM",
+        "socialTime": "9:30 PM – 11:00 PM",
+        "scheduleSummary": "2nd Monday of every month · Free beginner blues lesson 8:30–9:30 PM · Social dancing until 11:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly blues lesson before social dancing; no partner needed. Operated under a Safer Spaces Policy.",
+      "coverCharge": "$5–$20 sliding scale (lesson free)",
+      "ageLimit": null,
+      "parkingNotes": "Street parking along Penn Avenue in Garfield/Bloomfield.",
+      "website": "https://www.pghdances.com/",
+      "calendarUrl": "https://happeningnext.com/event/bff-blues-lesson-andamp-dance-eid3a0eadkrb6",
+      "sourcePlatform": "community_calendar",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Pittsburgh's community-run monthly blues partner dance (formed in 2024), meeting on the 2nd Monday of each month at Mettā on Penn Avenue with a free beginner lesson and sliding-scale social dancing."
+    },
+    {
+      "id": "golden-age-beer-swing-homestead",
+      "name": "Golden Age Beer Thursday Live Jazz & Swing",
+      "organizer": "Golden Age Beer Company & Boilermaker Jazz Band",
+      "city": "Homestead",
+      "metro": "Pittsburgh",
+      "state": "PA",
+      "address": "Golden Age Beer Company, 337 E 8th Ave, Homestead, PA 15120",
+      "lat": 40.408251,
+      "lng": -79.908637,
+      "venueType": "brewery_bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Concrete / Bar Floor",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Regular Thursday evening live swing and traditional jazz with Paul Cosentino's Boilermaker Jazz Band, plus special Friday Swing Nights co-hosted with Pittsburgh Swing Dance Community.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "6:00 PM – 9:00 PM",
+        "scheduleSummary": "Thursdays (select weeks — check Boilermaker Jazz Band calendar) · Live swing jazz 6:00–9:00 PM."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Live music brewery taproom & beer garden; check Boilermaker Jazz Band and PSDC calendars for special Friday Swing Night dates.",
+      "coverCharge": "Free / no cover",
+      "ageLimit": null,
+      "parkingNotes": "Street parking along E 8th Avenue in Homestead.",
+      "website": "https://www.goldenagebeer.com/visit-us",
+      "calendarUrl": "https://www.boilermakerjazzband.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Homestead craft brewery and beer garden regularly hosting Paul Cosentino's Boilermaker Jazz Band on Thursday evenings and special Friday swing nights in partnership with Pittsburgh Swing Dance Community."
+    },
+    {
+      "id": "rhythm-lounge-harrisburg-wednesday",
+      "name": "The Rhythm Lounge Wednesday WCS & Latin Social",
+      "organizer": "The Rhythm Lounge",
+      "city": "Harrisburg",
+      "metro": "Harrisburg-Lancaster",
+      "state": "PA",
+      "address": "The Abbey Bar at Appalachian Brewing Company, 50 N Cameron St, Harrisburg, PA 17101",
+      "lat": 40.265648,
+      "lng": -76.87506,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Two dedicated dance floors after classes: one full West Coast Swing room and one Latin (Salsa/Bachata) room.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "6:30 PM – 8:15 PM",
+        "socialTime": "8:15 PM – 9:15 PM",
+        "scheduleSummary": "Every Wednesday (excluding winter holiday break) · Classes 6:30–8:15 PM · Two-room social dance party (WCS floor & Latin floor) 8:15–9:15 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Multi-level West Coast Swing classes at 6:30 PM and 7:30 PM (drop-ins $20 for 1 class / $25 for 2 classes, social included). Also runs Monday Beginner Lindy/Swing series at the same venue.",
+      "coverCharge": "$5 dance-only (starting 8:15 PM) · $20–$25 with drop-in classes",
+      "ageLimit": null,
+      "parkingNotes": "Large free parking lot behind the building plus small side lot; use the left entrance off Cameron St to the 2nd floor Abbey Bar.",
+      "website": "https://therhythmlounge.dance/",
+      "calendarUrl": "https://therhythmlounge.dance/classes-events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Central Pennsylvania's hub for West Coast Swing and partner dancing, operating the 2nd-floor Abbey Bar as a dedicated dance hall every Wednesday with a dedicated WCS room, plus Monday Lindy Hop series."
+    },
+    {
+      "id": "lancaster-swing-dance-iris-club",
+      "name": "Lancaster Swing Dance at The Iris Club",
+      "organizer": "Lancaster Swing Dance",
+      "city": "Lancaster",
+      "metro": "Harrisburg-Lancaster",
+      "state": "PA",
+      "address": "The Iris Club, 323 N Duke St, Lancaster, PA 17602",
+      "lat": 40.043293,
+      "lng": -76.304571,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "Mix of DJ'd swing dances and live swing band nights (including anniversary and holiday dances featuring bands like the Tim Christopher Quintet).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "2nd and 4th Saturdays of every month · Beginner lesson 7:00–8:00 PM · Social dance 8:00–11:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner swing lesson 7:00–8:00 PM is always included with admission. No partner or prior experience required.",
+      "coverCharge": "$12 general admission (special live-band nights may vary)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Downtown Lancaster street parking and public garages near North Duke Street.",
+      "website": "https://www.lancasterswingdance.org/",
+      "calendarUrl": "https://www.lancasterswingdance.org/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Lancaster's long-running twice-monthly swing dance (celebrating 18 years in 2026) in the historic Iris Club ballroom, welcoming beginners and experienced Lindy Hoppers every 2nd and 4th Saturday."
+    },
+    {
+      "id": "penn-state-swing-monday-state-college",
+      "name": "Penn State Swing Dance Club — Monday Lindy Hop",
+      "organizer": "Penn State Swing Dance Club",
+      "city": "State College",
+      "metro": "State College",
+      "state": "PA",
+      "address": "State College Municipal Building, Room 201, 243 S Allen St, State College, PA 16801",
+      "lat": 40.793062,
+      "lng": -77.85971,
+      "venueType": "community_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd vintage swing music during weekly club socials, plus occasional live music events and workshops during the academic year.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Monday (during Penn State semesters) · Beginner & intermediate Lindy Hop lesson 7:00–8:00 PM followed by social dancing."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and intermediate Lindy Hop lessons 7:00–8:00 PM; open to students, alumni, and local dancers. No partner or prior experience needed.",
+      "coverCharge": "Free / club dues (check club website for current semester details)",
+      "ageLimit": null,
+      "parkingNotes": "Downtown State College garages and street parking near South Allen Street.",
+      "website": "https://sites.psu.edu/pennstateswingdanceclub/",
+      "calendarUrl": "https://linktr.ee/swingdanceclubpsu",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Active university and community swing dance club in State College celebrating Lindy Hop, Charleston, and Balboa with weekly Monday lessons and social dances at the Municipal Building.",
+      "isCollegeClub": true
+    },
+    {
+      "id": "penn-state-swing-wednesday-the-press",
+      "name": "Penn State Swing Dance Club — Wednesday WCS at The Press",
+      "organizer": "Penn State Swing Dance Club",
+      "city": "State College",
+      "metro": "State College",
+      "state": "PA",
+      "address": "The Press Cider & Craft Beverage Tap House, 113 Hiester St, State College, PA 16801",
+      "lat": 40.797377,
+      "lng": -77.857513,
+      "venueType": "brewery_bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social hosted weekly at downtown State College's craft cidery and tap house.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Every Wednesday · Intermediate West Coast Swing lesson 7:00–7:30 PM followed by social dancing."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Intermediate West Coast Swing lesson 7:00–7:30 PM followed by open social dancing; no partner required.",
+      "coverCharge": "Free / no cover",
+      "ageLimit": null,
+      "parkingNotes": "Downtown State College street parking and Pugh Street Garage nearby.",
+      "website": "https://sites.psu.edu/pennstateswingdanceclub/",
+      "calendarUrl": "https://www.thepress-sc.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Wednesday West Coast Swing night in downtown State College hosted by Penn State Swing Dance Club at The Press Cider & Craft Beverage Tap House.",
+      "isCollegeClub": true
+    },
+    {
+      "id": "allentown-area-swing-dance-society-tuesday",
+      "name": "Allentown Area Swing Dance Society (AASDS) Tuesday Night Dance",
+      "organizer": "Allentown Area Swing Dance Society",
+      "city": "Allentown",
+      "metro": "Lehigh Valley",
+      "state": "PA",
+      "address": "Fearless Starlight Ballroom, 1221 S Front St, Allentown, PA 18103",
+      "lat": 40.589803,
+      "lng": -75.45301,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Rotating Lehigh Valley swing DJs playing West Coast Swing, East Coast Swing, Night Club Two Step, and ballroom dance mixes.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "Every Tuesday (excluding holiday breaks) · Beginner lesson 7:00–7:30 PM · Adv Beg/Int lesson 7:30–8:00 PM · Social dance 8:00–10:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Two lessons every Tuesday (7:00 PM Beginner, 7:30 PM Adv Beg/Int) rotating monthly between West Coast Swing, East Coast Swing, Night Club Two Step, and Waltz/Foxtrot.",
+      "coverCharge": "$15 general · $7 students under 21 (with ID)",
+      "ageLimit": "18+ (insurance requirement)",
+      "parkingNotes": "Free on-site parking at Fearless Starlight Ballroom / Fearless Fire Hall.",
+      "website": "https://www.allentownswingdance.org/",
+      "calendarUrl": "https://www.allentownswingdance.org/lesson-schedule",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "The Lehigh Valley's long-running weekly Tuesday swing and partner dance society at Fearless Starlight Ballroom in Allentown, featuring two levels of lessons and 2.5 hours of social dancing."
+    },
+    {
+      "id": "lehigh-valley-lindy-catasauqua-sunday",
+      "name": "Lehigh Valley Lindy Monthly Swing & Blues Dance",
+      "organizer": "Lehigh Valley Lindy",
+      "city": "Catasauqua",
+      "metro": "Lehigh Valley",
+      "state": "PA",
+      "address": "The Gas House Dance Hall, 311 Front St, Catasauqua, PA 18032",
+      "lat": 40.651819,
+      "lng": -75.472287,
+      "venueType": "dance_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd afternoon social spinning music tailored for Lindy Hop, Balboa, and Blues dancing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "2:30 PM – 3:00 PM",
+        "socialTime": "3:00 PM – 5:30 PM",
+        "scheduleSummary": "Monthly on Sundays (check Meetup for exact Sunday) · Doors 2:15 PM · Beginner drop-in lesson 2:30–3:00 PM · Social dance 3:00–5:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "30-minute beginner drop-in swing lesson 2:30–3:00 PM; Lehigh Valley Lindy also hosts 5-week progressive Intro to Lindy Hop series at The Gas House Dance Hall. No partner needed.",
+      "coverCharge": "Free (donations welcome to cover hall rental)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Street and municipal lot parking near Front Street in Catasauqua (Allentown/Bethlehem area).",
+      "website": "https://www.lvlindy.com/",
+      "calendarUrl": "https://www.meetup.com/lehigh-valley-lindy-swing-dancing-lessons-and-socials/",
+      "sourcePlatform": "meetup",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Community-driven Lehigh Valley Lindy Hop, Balboa, and Blues social dance held monthly on Sunday afternoons at the historic Gas House Dance Hall in Catasauqua."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Free parking after 6 PM on campus (see SAA parking map).",
+      "id": "swing-ann-arbor-wednesday-night-swing",
+      "name": "Swing Ann Arbor Wednesday Night Swing",
+      "organizer": "Swing Ann Arbor (University of Michigan student & community swing organization)",
+      "city": "Ann Arbor",
+      "metro": "Ann Arbor",
+      "address": "Vandenberg Room, Michigan League, 911 N University Ave, Ann Arbor, MI 48109",
+      "lat": 42.278687,
+      "lng": -83.73696,
+      "venueType": "university_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "Blues",
+        "Collegiate Shag"
+      ],
+      "musicType": "both",
+      "musicNotes": "Experienced DJs most Wednesdays; a live band plays every last Wednesday of the month (Live Music Wednesdays, 7:30–9:15 PM, with a mini blues set 9:15–9:30 PM).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Every Wednesday during the semester · Free beginner drop-in lesson 6:30–7:30 PM · Social dance 7:30–9:30 PM · Live band on the last Wednesday of the month. Winter 2027 Wednesdays run Jan 20 – Apr 28 in the Vandenberg Room, Michigan League (some weeks move to the Michigan Union; check the calendar). Semester breaks and special dances (e.g., the Dec 5 holiday dance at Concourse Hall) are listed on the SAA calendar."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner drop-in lesson before the dance; taking the lesson gets you free admission to the social dance. No partner or experience needed; open to non-students.",
+      "coverCharge": "$5 general admission (free if you take the beginner drop-in lesson); Live Music Wednesdays pay-what-you-can $10–30",
+      "website": "https://swingannarbor.com/",
+      "calendarUrl": "https://swingannarbor.com/home-2/calendar/",
+      "sourcePlatform": "official_website",
+      "description": "Swing Ann Arbor's flagship weekly dance, drawing dancers from across Ann Arbor and Southeast Michigan every Wednesday for Lindy Hop, Charleston, Balboa and Blues, with a free beginner lesson beforehand and a live band once a month."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "id": "riverside-swings-ypsilanti-friday",
+      "name": "Riverside Swings Friday Night Swing",
+      "organizer": "Riverside Swings (RAC Swings) at Riverside Arts Center",
+      "city": "Ypsilanti",
+      "metro": "Ann Arbor",
+      "address": "Riverside Arts Center, 76 N Huron St, Ypsilanti, MI 48197",
+      "lat": 42.241943,
+      "lng": -83.613019,
+      "venueType": "arts_center",
+      "sizeTier": "small",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "Blues",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing social, followed by late-night Blues & Fusion from 11 PM.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "8:00 PM",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Friday · Beginner East Coast Swing lesson 8 PM (Charleston or Balboa lesson once a month at 7 PM) · Social dance 9–11 PM · Late Night Blues & Fusion 11 PM – late. Listed weekly on Dance Seekers through March 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Always a beginner East Coast lesson at 8 PM; a Charleston or Balboa lesson once a month at 7 PM. All ages and skill levels; come alone or with a partner.",
+      "coverCharge": "$5 general ($4 students); free on the first Friday of each month",
+      "website": "https://www.riversidearts.org/riverside-swings/",
+      "calendarUrl": "https://danceseekers.com/city/ypsilanti",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Friday swing night in the Riverside Arts Center dance studio in downtown Ypsilanti, with a beginner lesson, social dancing and a late-night blues & fusion session."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": "<40",
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Free evening/weekend parking in the UM lot across the street from the studio.",
+      "id": "cobalt-blues-dance-ann-arbor",
+      "name": "Cobalt Blues Dance – 2nd Saturday Blues Class & Social",
+      "organizer": "Cobalt Blues Dance (community-run; safer spaces team by Rhizome Roots Studio)",
+      "city": "Ann Arbor",
+      "metro": "Ann Arbor",
+      "address": "Hoover Street Studio, 323 E Hoover Ave, Ann Arbor, MI 48104",
+      "lat": 42.269599,
+      "lng": -83.746303,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJs during breaks; live music often starts around 10 PM, with different teachers, DJs and live-music artists rotating.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "8:30 PM",
+        "socialTime": "8:30 PM – 11:30 PM",
+        "scheduleSummary": "2nd Saturday of the month · Blues lesson/dancing begins 8:30 PM · Live music around 10 PM · Close 11:30 PM. Confirm dates on the Cobalt Blues Facebook page."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Brief beginner-friendly blues lesson at 8:30 PM; instructors stay and dance afterward.",
+      "coverCharge": "$10 (cash preferred), $5 students",
+      "website": "https://hooverstreetstudio.com/",
+      "calendarUrl": null,
+      "sourcePlatform": "venue_website",
+      "description": "Michigan's community-run blues dance, held on second Saturdays at Hoover Street Studio with a short lesson, social blues dancing and occasional live music."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "id": "motor-city-swing-second-saturday-detroit",
+      "name": "Motor City Swing – Second Saturday Swing",
+      "organizer": "Motor City Swing",
+      "city": "Detroit",
+      "metro": "Detroit",
+      "address": "Matrix Theatre Company, 2730 Bagley St, Detroit, MI 48216",
+      "lat": 42.324928,
+      "lng": -83.079868,
+      "venueType": "theater",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd Lindy Hop social dance.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "2nd Saturday of the month · Optional workshop 4:30–6:30 PM (topics vary, usually not beginner-level) · Beginner drop-in lesson 7–8 PM · Open social dance 8–11 PM. Held at Matrix Theatre since September 2026; Dec 12, 2026 was the final dance of 2026. Check the MCS calendar/Facebook for cancellations."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner drop-in lesson 7–8 PM designed for people who have never danced before. Included with dance admission.",
+      "coverCharge": "Pay what you can, $5–20 (dance, includes beginner lesson); workshop $20–40 pay-what-you-can",
+      "website": "https://motorcityswing.com/second-saturday-swing/",
+      "calendarUrl": "https://motorcityswing.com/calendar/",
+      "sourcePlatform": "official_website",
+      "description": "Motor City Swing's monthly Lindy Hop dance in Detroit's Corktown, with a beginner drop-in lesson before every dance, in an inclusive, LGBT-friendly community. MCS still posts a COVID-19 vaccination requirement for its events."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Free onsite parking.",
+      "id": "detroit-lindy-hop-2nd-tuesday-matrix",
+      "name": "Detroit Lindy Hop – 2nd Tuesday Dances",
+      "organizer": "Detroit Lindy Hop and Swing Dancing (Meetup group; hosts Matt B. and Erika)",
+      "city": "Detroit",
+      "metro": "Detroit",
+      "address": "Matrix Theatre Company, 2730 Bagley Ave, Detroit, MI 48216",
+      "lat": 42.324928,
+      "lng": -83.079868,
+      "venueType": "theater",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "Blues",
+        "Balboa",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ Matt Barron.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "2nd Tuesday of the month · 7:00–10:00 PM open dance / practice ('Tues open office') · Verified Nov 10 and Dec 8, 2026 on the group's Meetup page."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "No formal lesson listed; described as an all-levels open dance/practice with space for beginner, intermediate and expert mini-groups.",
+      "coverCharge": "Suggested donation $5",
+      "website": "https://www.meetup.com/detroit-lindy-hop-and-swing-dancing/",
+      "calendarUrl": "https://www.meetup.com/detroit-lindy-hop-and-swing-dancing/events/",
+      "sourcePlatform": "meetup",
+      "description": "Monthly second-Tuesday open dance and practice hosted by the Detroit Lindy Hop and Swing Dancing community at the Matrix Theatre."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "id": "dance-fanatics-west-coast-wednesday-center-line",
+      "name": "West Coast Wednesday (Dance Fanatics)",
+      "organizer": "Dance Fanatics (Tim Johnson & Becky Larson)",
+      "city": "Center Line",
+      "metro": "Detroit",
+      "address": "The Dance Scene, 25333 Van Dyke Ave, Center Line, MI 48015",
+      "lat": 42.48058,
+      "lng": -83.027436,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "8:30 PM",
+        "scheduleSummary": "2nd & 4th Wednesday of the month · Beginning West Coast Swing 7:00 PM · Intermediate West Coast Swing 7:45 PM · Social dance 8:30 PM. December 2026 dates: Dec 9 & 23."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginning WCS lesson at 7:00 PM and intermediate WCS at 7:45 PM. Singles, couples and all levels welcome.",
+      "coverCharge": "$15 lesson & dance; $20 both lessons & dance; $10 dance only",
+      "website": "https://www.dancefanatics.com/WannaDance/News",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "description": "Described by MiWCS as the longest-running West Coast Swing dance in Michigan (27 years), hosted by Tim Johnson & Becky Larson twice a month at The Dance Scene in Center Line."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Plenty of parking around the studio.",
+      "id": "miwcs-second-saturday-swing-bloomfield-hills",
+      "name": "Second Saturday Swing & Hustle (MiWCS)",
+      "organizer": "MiWCS – Chris & Melissa Moy (with Dance Fanatics)",
+      "city": "Bloomfield Hills",
+      "metro": "Detroit",
+      "address": "Fred Astaire Dance Studio, 2172 Franklin Rd, Bloomfield Hills, MI 48302",
+      "lat": 42.606852,
+      "lng": -83.287678,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing",
+        "Hustle",
+        "Country Two-Step"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJs Melissa & Chris and the Second Saturday DJ team play mostly West Coast Swing, Hustle and Country 2-Step.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "2nd Saturday of the month · Doors 7:00 PM · Lessons 7:30 PM (beginner WCS in the front ballroom plus an intermediate/special lesson in the main ballroom) · Social dance 8:30–11:00 PM. Verified Nov 14 and Dec 12, 2026 (holiday party)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly West Coast Swing lesson at 7:30 PM; no partner or experience required.",
+      "coverCharge": "$15 online (register by Friday 11:50 PM at miwcs.com/tickets) or $20 at the door",
+      "website": "https://www.miwcs.com/",
+      "calendarUrl": "https://miwcs.com/secondsaturday",
+      "sourcePlatform": "official_website",
+      "description": "Monthly second-Saturday West Coast Swing social in Bloomfield Hills run by MiWCS instructors Chris and Melissa Moy, with beginner and intermediate lessons before the dance."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "id": "come-dance-with-us-first-saturday-bloomfield-hills",
+      "name": "Come Dance with Us – First Saturday Social Dance",
+      "organizer": "Robin & Steve Plawinski",
+      "city": "Bloomfield Hills",
+      "metro": "Detroit",
+      "address": "Fred Astaire Ballroom Studio, 2172 Franklin Rd, Bloomfield Hills, MI 48302",
+      "lat": 42.606852,
+      "lng": -83.287678,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ Steve; lesson topic rotates (e.g., Waltz in Nov 2026, West Coast Swing with Melissa & Chris on Dec 5, 2026).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "1st Saturday of the month · Doors 7:00 PM · Lesson 7:30 PM · Dance party 8:30–11:00 PM. Listed on the GLSDC November & December 2026 calendars and on MiWCS."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Lesson at 7:30 PM before the dance party; topic varies by month.",
+      "coverCharge": "$15 lesson & dance (listed Dec 2026)",
+      "website": "https://www.miwcs.com/",
+      "calendarUrl": "http://www.glsdc.org/newsletter.html",
+      "sourcePlatform": "regional_calendar",
+      "description": "First-Saturday social dance hosted by Robin and Steve Plawinski at the Fred Astaire studio in Bloomfield Hills, mixing West Coast Swing with ballroom styles."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": "200+",
+      "floorType": null,
+      "ageLimit": "All ages",
+      "parkingNotes": "Museum covered ramp off Front Ave ($2 per half hour).",
+      "id": "grand-rapids-original-swing-society-tuesday",
+      "name": "Grand Rapids Original Swing Society Tuesday Night Dance",
+      "organizer": "Grand Rapids Original Swing Society (Grand Rapids Swing Dance Inc., 501(c)(3))",
+      "city": "Grand Rapids",
+      "metro": "Grand Rapids",
+      "address": "Grand Rapids Public Museum, 272 Pearl St NW, Grand Rapids, MI 49504",
+      "lat": 42.9665,
+      "lng": -85.676288,
+      "venueType": "museum",
+      "sizeTier": "large",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd classic swing and current pop with a few line dances; special events feature live music (e.g., Brena at the Dec 29, 2026 New Year Glamour Formal at DeVos Place).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Every Tuesday · Beginner lesson 7 PM · Social dancing until 9:30 PM. Winter dances are usually at the Grand Rapids Public Museum (some weeks at Uccello's Downtown Atrium or SILVA on Ottawa Ave; check the calendar). Summer dances are outdoors at Rosa Parks Circle. Weekly dates listed through March 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner lesson at 7 PM focused on East Coast Swing with a little West Coast Swing, Lindy Hop and line dancing. No partner needed.",
+      "coverCharge": "Winter series $12 at the door; summer outdoor dances free with suggested donation",
+      "website": "https://www.grandrapidsoriginalswingsociety.com/",
+      "calendarUrl": "https://www.grandrapidsoriginalswingsociety.com/",
+      "sourcePlatform": "official_website",
+      "description": "Grand Rapids' biggest weekly swing dance since 2004, drawing 200–400 dancers of all ages every Tuesday with a beginner lesson and social dancing downtown."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "id": "rapid-rhythms-monday-night-swing-wyoming",
+      "name": "Rapid Rhythms Monday Night Swing",
+      "organizer": "Rapid Rhythms Swing Dance Community",
+      "city": "Wyoming",
+      "metro": "Grand Rapids",
+      "address": "Moveir Dance Studio, 2485 Burlingame Ave SW, Wyoming, MI 49509",
+      "lat": 42.919564,
+      "lng": -85.705592,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "Solo Jazz",
+        "St. Louis Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJs play swung tunes for Lindy Hop, solo jazz, Charleston, shag and Balboa.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Monday · Level 2 class 6–7 PM · Level 1 / beginner's class 7–8 PM · Social dance 8:00–9:30 PM. Beginner's Swing Dance Night on Monday, Jan 4, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Level 1 classes (6-count & 8-count Lindy Hop, Charleston or Solo Jazz basics) Mondays 7–8 PM, $10; class + social $15.",
+      "coverCharge": "$10 social dance; $15 class + social",
+      "website": "https://www.rapidrhythms.com/",
+      "calendarUrl": "https://www.rapidrhythms.com/event-calendar",
+      "sourcePlatform": "official_website",
+      "description": "Vintage swing dance community in the Grand Rapids area offering weekly Monday classes in Lindy Hop, Charleston, Balboa, Shag and Solo Jazz followed by a social dance at Moveir Dance Studio."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "id": "thursday-swing-thing-walker",
+      "name": "The Thursday Swing Thing",
+      "organizer": "Western Michigan Westies",
+      "city": "Walker",
+      "metro": "Grand Rapids",
+      "address": "Let's Dance GR, 2200 Alpine Ave NW, Suite B, Walker, MI 49544",
+      "lat": 43.0033,
+      "lng": -85.688438,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ David Clark.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Thursday · 7–10 PM · Beginner Lindy Hop lesson 7:30 PM and beginner West Coast Swing lesson 8:00 PM · Social dancing. Listed weekly Dec 24, 2026 through Feb 25, 2027 (organizer-verified on Dance Seekers)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner lessons in Lindy Hop (7:30 PM) and West Coast Swing (8:00 PM) with Lamarr Williford. No partner needed.",
+      "coverCharge": "$10",
+      "website": "https://westernmiwesties.com/",
+      "calendarUrl": "https://westernmiwesties.com/events/",
+      "sourcePlatform": "event_listing",
+      "description": "Weekly Thursday swing social in Walker (Grand Rapids area) hosted by Western Michigan Westies, with beginner Lindy Hop and West Coast Swing lessons."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "ageLimit": null,
+      "parkingNotes": "Free lot on site.",
+      "id": "western-michigan-westies-2nd-sunday-swing-social",
+      "name": "Western Michigan Westies 2nd Sunday Swing Social",
+      "organizer": "Western Michigan Westies",
+      "city": "Grand Rapids",
+      "metro": "Grand Rapids",
+      "address": "Social Dance Studio, 925 4 Mile Rd NW, Grand Rapids, MI 49544",
+      "lat": 43.029179,
+      "lng": -85.692349,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "1:00 PM – 5:00 PM",
+        "scheduleSummary": "2nd Sunday of the month · Daytime social 1:00–5:00 PM · Free intro/basics class for newcomers plus workshops for experienced WCS dancers."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free intro / basics class for newcomers to West Coast Swing, plus two 1-hour workshops for experienced dancers.",
+      "coverCharge": null,
+      "website": "https://westernmiwesties.com/",
+      "calendarUrl": "https://westernmiwesties.com/events/",
+      "sourcePlatform": "official_website",
+      "description": "Monthly daytime West Coast Swing social hosted by Western Michigan Westies at Social Dance Studio, with a free intro class for beginners."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "id": "great-lakes-swing-dance-club-wednesday-grand-blanc",
+      "name": "Great Lakes Swing Dance Club Wednesday Dance",
+      "organizer": "Great Lakes Swing Dance Club (GLSDC)",
+      "city": "Grand Blanc",
+      "metro": "Flint",
+      "address": "RollHaven Skating Center, 5315 S Saginaw Rd, Grand Blanc (Flint), MI 48507",
+      "lat": 42.953654,
+      "lng": -83.660191,
+      "venueType": "skating_rink",
+      "sizeTier": "medium",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Hustle",
+        "Nightclub Two-Step"
+      ],
+      "musicType": "dj",
+      "musicNotes": "One of four club DJs each week (Dave, Angela, Laurel); music is primarily East & West Coast Swing and Hustle, with some Cha-Cha, Nightclub Two Step and feature dances.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "6:00 PM",
+        "socialTime": "7:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Wednesday · Group lesson 6:00 PM · Open dancing 7:00–9:30 PM. December 2026 lesson: East Coast Swing. No dance Dec 30, 2026 (NYE dinner dance Dec 31 at St. John's, Fenton)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Group lesson at 6 PM taught by club instructors; monthly topics rotate (East Coast Swing, West Coast Swing, Hustle, Night Club 2 Step, etc.).",
+      "coverCharge": "Members: lesson & dance $10, dance only $7 · Non-members: lesson & dance $16, dance only $10 (college students get member rates)",
+      "website": "https://www.glsdc.org/",
+      "calendarUrl": "http://www.glsdc.org/newsletter.html",
+      "sourcePlatform": "official_website",
+      "description": "Long-running swing dance club meeting weekly on the large wooden floor at RollHaven in Grand Blanc Township, with a group lesson before open dancing."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "id": "michigan-tech-swing-club-houghton",
+      "name": "Michigan Tech Swing Club",
+      "organizer": "Michigan Tech Swing Club (student organization)",
+      "city": "Houghton",
+      "metro": "Houghton",
+      "address": "Douglass Houghton Hall (DHH) Ballroom (basement), Michigan Technological University, 1700 Townsend Dr, Houghton, MI 49931",
+      "lat": 47.118577,
+      "lng": -88.543918,
+      "venueType": "university_hall",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Blues",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0,
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:00 PM",
+        "scheduleSummary": "Wednesdays and Sundays during the academic term · Lesson 7–8 PM · Open dance 8–9 PM. Fall 2026 meetings ran on the club calendar through mid-December; SnoBall Crash Course Feb 4, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Lessons each meeting covering swing styles such as Lindy Hop, Charleston and Blues; open to anyone.",
+      "coverCharge": null,
+      "website": "https://events.mtu.edu/group/swing_club",
+      "calendarUrl": "https://events.mtu.edu/group/swing_club",
+      "sourcePlatform": "university_calendar",
+      "isCollegeClub": true,
+      "description": "Michigan Tech student swing club meeting twice a week in the DHH Ballroom in Houghton for lessons and open swing dancing."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "id": "marquette-swing-dance-first-saturday",
+      "name": "Marquette Swing Dance – First Saturday Swing Class & Social",
+      "organizer": "Marquette Swing Dance (Brian & Janell Larson)",
+      "city": "Marquette",
+      "metro": "Marquette",
+      "address": "Dance Zone, 1113 Lincoln Ave, Marquette, MI 49855",
+      "lat": 46.553843,
+      "lng": -87.412284,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": null,
+        "socialTime": null,
+        "scheduleSummary": "First Saturday of each month (Dance Zone lists swing classes on a rotating basis on the first Saturday, with practice time after the lesson). Occasional special lesson + social events at other venues, e.g., a Sunday afternoon at Ore Dock Brewing Co. in November 2026. Check the Marquette Swing Dance Facebook page for dates."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free community swing lesson (often West Coast Swing) followed by social dancing; no partner or experience needed.",
+      "coverCharge": "Free (per Jan 2025 local news coverage)",
+      "website": "https://www.dancezonemqt.org/swing-and-salsa-classes/",
+      "calendarUrl": null,
+      "sourcePlatform": "venue_website",
+      "description": "Upper Peninsula swing group led by Brian and Janell Larson, teaching free monthly West Coast and East Coast swing lessons with social dancing afterward in Marquette."
+    },
+    {
+      "state": "MI",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "id": "baila-up-wednesday-swing-marquette",
+      "name": "Baila UP Wednesday Night Swing Social",
+      "organizer": "Baila UP",
+      "city": "Marquette",
+      "metro": "Marquette",
+      "address": "Dance Zone, 1113 Lincoln Ave, Marquette, MI 49855",
+      "lat": 46.553843,
+      "lng": -87.412284,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Social dancing styles rotate by week of the month.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "6:30 PM",
+        "socialTime": null,
+        "scheduleSummary": "Wednesdays 6:30 PM at Dance Zone (summer: outdoors at Ellwood A. Mattson Lower Harbor Park) · 1st week: East Coast Swing/Lindy Hop lesson + social · 3rd week: West Coast Swing social · Other weeks are salsa, ballroom or mixed. Free, donations welcome."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free lesson before social dancing; partners rotate, no partner required.",
+      "coverCharge": "Free, donations welcome",
+      "website": "https://www.bailaup.org/",
+      "calendarUrl": "https://www.bailaup.org/calendar.html",
+      "sourcePlatform": "official_website",
+      "description": "Community social dance group in Marquette whose free Wednesday lesson-and-social nights feature East Coast Swing/Lindy Hop on first weeks and West Coast Swing on third weeks."
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "lessonNotes": "Beginner class at 7:00 PM, open to brand-new dancers; no partner needed.",
+      "musicNotes": "DJ'd swing; occasional live-band specials (e.g., Holiday Lindy Hop Social with the John Vermeulen Octet, Fri Dec 4, 2026)",
+      "coverCharge": "$10 (cash, PayPal or Venmo)",
+      "description": "SwingColumbus's monthly lindy hop and swing social at Vibe Venue in north Columbus, run by a volunteer nonprofit swing community founded in 2001.",
+      "id": "swingcolumbus-3rd-tuesday-vibe-venue",
+      "name": "SwingColumbus 3rd Tuesday Lindy Hop Social",
+      "organizer": "SwingColumbus (volunteer-run nonprofit, since 2001)",
+      "city": "Columbus",
+      "metro": "Columbus",
+      "address": "Vibe Venue, 10 Dillmont Dr, Columbus, OH 43235",
+      "lat": 40.133943,
+      "lng": -83.016521,
+      "venueType": "event_venue",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "Every 3rd Tuesday · Doors 6:50 PM · Beginner class 7:00 PM · Social dancing 7:30–10:00 PM. Next dances fall on the 3rd Tuesday of each month (e.g., Tue Jan 19, 2027)."
+      },
+      "beginnerLesson": true,
+      "website": "https://swingcolumbus.org/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "lessonNotes": "Weekly lesson; beginners welcome and no partner needed.",
+      "musicNotes": "DJ'd social dance with a lesson each week (lessons taught by Michael Thompson; DJ JD Filkins on the 4th Tuesday)",
+      "coverCharge": null,
+      "description": "Weekly Tuesday social dance club that began as a swing club and now mixes West Coast and East Coast Swing with hustle, ballroom, Latin and line dancing. Open to all levels.",
+      "id": "buckeye-bop-club-tuesday-crystal-ballroom-worthington",
+      "name": "Buckeye BOP Club Tuesday Night Dance",
+      "organizer": "Buckeye BOP Club (Columbus's original swing dance club, 25+ years)",
+      "city": "Worthington",
+      "metro": "Columbus",
+      "address": "Crystal Ballroom Dance Center, 402 E Wilson Bridge Rd, Worthington, OH 43085",
+      "lat": 40.109309,
+      "lng": -83.003068,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing",
+        "East Coast Swing",
+        "Hustle",
+        "Country Two Step"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Tuesday, 7:00–9:30 PM, with a dance lesson during the evening. Active through December 2026 (holiday party Tue Dec 15, 2026)."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.buckeyebopclub.net/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "lessonNotes": "Beginner-friendly blues lesson at 8:00 PM.",
+      "musicNotes": "DJ'd blues and fusion music",
+      "coverCharge": "$10 (cash, Venmo, PayPal)",
+      "description": "Blues and fusion social dance in Columbus's Clintonville neighborhood with a beginner-friendly lesson followed by DJ'd dancing.",
+      "id": "ember-blues-dance-clinton-heights-columbus",
+      "name": "Ember Blues and Fusion Dance",
+      "organizer": "Ember Blues (Columbus blues dance community)",
+      "city": "Columbus",
+      "metro": "Columbus",
+      "address": "Clinton Heights Lutheran Church, 15 Clinton Heights Ave, Columbus, OH 43202",
+      "lat": 40.030352,
+      "lng": -83.015086,
+      "venueType": "community_hall",
+      "sizeTier": "small",
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "8:00 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "Friday blues dances listed for Fri Dec 25, 2026, Fri Jan 8, 2027 and Fri Jan 22, 2027 (2nd and 4th Fridays) · Beginner-friendly blues lesson 8:00 PM · DJ'd social dancing 8:30–11:00 PM. The listing calls it a monthly dance, so check dates before going."
+      },
+      "beginnerLesson": true,
+      "website": "https://stepoutcolumbus.com/event/sister-org-event-ember-blues-dance-non-masked/",
+      "sourcePlatform": "community_calendar"
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Free parking",
+      "calendarUrl": null,
+      "lessonNotes": "30-minute beginner lesson at 7:00 PM; no partner or experience necessary.",
+      "musicNotes": "Live swing bands most months, e.g., Bent String (Oct 9, 2026 at The Treelawn), Burning River Swing, Perfect Choice Swingtet, Blue Lunch",
+      "coverCharge": "$22 at the door (cash, Venmo, PayPal or Zelle), per the Oct 2026 listing",
+      "description": "Monthly live-band swing dance hosted by The Land Lindy Hop, usually at the historic Brownhoist ballroom, with a beginner lesson before the band plays.",
+      "id": "land-lindy-hop-second-friday-swing-dance-cleveland",
+      "name": "The Land Lindy Hop Second Friday Swing Dance",
+      "organizer": "The Land Lindy Hop: Cleveland Swing Dance",
+      "city": "Cleveland",
+      "metro": "Cleveland",
+      "address": "The Brownhoist, 4403 St Clair Ave, Cleveland, OH 44103",
+      "lat": 41.517821,
+      "lng": -81.661479,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "7:30 PM – 10:30 PM",
+        "scheduleSummary": "Usually the 2nd Friday of the month · Doors 6:45 PM · 30-minute beginner lesson 7:00 PM · Live band 7:30–10:30 PM. Most recent: Second Friday Holiday Swing Dance, Fri Dec 11, 2026 at The Brownhoist. Venue sometimes moves (e.g., The Treelawn, Oct 2026); check the organizer's listings."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.facebook.com/p/The-Land-Lindy-Hop-Cleveland-Swing-Dance-61556156428991/",
+      "sourcePlatform": "event_listing"
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://community.clevescene.com/event/blues-dancing-with-burning-rivers-blues-at-the-brownhoist-44824816",
+      "lessonNotes": "Beginner-friendly blues class at 7:00 PM taught by the group's blues dance instructor.",
+      "musicNotes": "DJ plays blues music for the social dance",
+      "coverCharge": "$10",
+      "description": "Monthly blues dance party at the historic Brownhoist Ballroom run by Burning River Blues, Cleveland's blues dance community, which also hosts the annual Lake Effect Blues Weekend.",
+      "id": "burning-river-blues-3rd-saturday-brownhoist-cleveland",
+      "name": "Burning River Blues 3rd Saturday Blues Dance",
+      "organizer": "Burning River Blues Dancers",
+      "city": "Cleveland",
+      "metro": "Cleveland",
+      "address": "The Brownhoist, 4403 St Clair Ave, Cleveland, OH 44103",
+      "lat": 41.517821,
+      "lng": -81.661479,
+      "venueType": "ballroom",
+      "sizeTier": "small",
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "3rd Saturday of every month · Beginner-friendly blues class 7:00 PM · DJ'd blues social dance 8:00–11:00 PM. Listing runs through Dec 2029."
+      },
+      "beginnerLesson": true,
+      "website": "https://burningriverblues.wixsite.com/dance",
+      "sourcePlatform": "community_calendar"
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "lessonNotes": null,
+      "musicNotes": "DJs play vintage tunes suited to Lindy Hop, Charleston, Balboa and more",
+      "coverCharge": "Free (support the brewery by ordering food and drinks)",
+      "description": "Free monthly classic-swing social dance and practice night at Forest City Brewery in Cleveland's Ohio City, focused on 1940s-style swing.",
+      "id": "swing-island-1st-wednesday-forest-city-brewery-cleveland",
+      "name": "Swing Island 1st Wednesdays Mid-Week Swing Fix",
+      "organizer": "Swing Island",
+      "city": "Cleveland",
+      "metro": "Cleveland",
+      "address": "Forest City Brewery, 2135 Columbus Rd, Cleveland, OH 44113",
+      "lat": 41.483171,
+      "lng": -81.700385,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Collegiate Shag",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "1st Wednesday of every month, 7:00–10:00 PM. Listed dates include Wed Dec 2, 2026 and Wed Jan 6, 2027."
+      },
+      "beginnerLesson": false,
+      "website": "https://allevents.in/org/swing-island/12909945",
+      "sourcePlatform": "event_listing"
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "lessonNotes": "Lesson included with admission; beginner and intermediate WCS lessons offered (e.g., Jan 9, 2027).",
+      "musicNotes": "DJ'd social dancing (guest instructors/DJs monthly)",
+      "coverCharge": "$5 members, $15 non-members; first-timers free",
+      "description": "Monthly West Coast Swing and Hustle dance run by the nonprofit CASH Club, which also hosts the annual CASH Bash convention (25th anniversary, Thanksgiving weekend 2026).",
+      "id": "cash-club-2nd-saturday-wcs-independence",
+      "name": "CASH Club 2nd Saturday West Coast Swing Dance",
+      "organizer": "Cleveland Akron Swing and Hustle (CASH) Club",
+      "city": "Independence",
+      "metro": "Cleveland",
+      "address": "Cleveland Dance Project, 5505 Valley Belt Rd, Suite B, Independence, OH 44131",
+      "lat": 41.417316,
+      "lng": -81.651582,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing",
+        "Hustle"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 7:45 PM",
+        "socialTime": "7:45 PM – 10:30 PM",
+        "scheduleSummary": "2nd Saturday of each month · Doors 6:45 PM · Lesson 7:00–7:45 PM · Social dancing 7:45–10:30 PM. No December dance; next dance Sat Jan 9, 2027, then Feb 13, Mar 13 and Apr 10, 2027."
+      },
+      "beginnerLesson": true,
+      "website": "https://cashdanceclub.org/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "All ages, family-friendly",
+      "parkingNotes": null,
+      "calendarUrl": "https://www.willcraigdance.com/calendar",
+      "lessonNotes": "One-hour swing dance lesson before the band; no partner required.",
+      "musicNotes": "A different live band each month, e.g., Blue Lunch (Dec 5, 2026), Burning River Swing (Nov 7, 2026), Rachel and the Beatnik Playboys (Jan 2, 2027)",
+      "coverCharge": "$20 adults (13+), $10 children 12 & under, $50 family; cash, check or Venmo (no credit cards)",
+      "description": "Family-friendly monthly live-band swing dance in the Cleveland suburbs produced by Will Craig for over 25 years.",
+      "id": "bainbridge-swing-dance-1st-saturday-chagrin-falls",
+      "name": "Bainbridge Swing Dance",
+      "organizer": "Will Craig Dance / Will Craig Productions",
+      "city": "Chagrin Falls",
+      "metro": "Cleveland",
+      "address": "Family Life Center, 16349 Chillicothe Rd (Route 306), Chagrin Falls, OH 44023",
+      "lat": 41.423999,
+      "lng": -81.338134,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "1st Saturday of every month · Doors 6:30 PM · Swing lesson 7:00–8:00 PM · Live band 8:00–10:30 PM · After Hours 10:30–11:00 PM. Next: Sat Jan 2, 2027 with Rachel and the Beatnik Playboys."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.willcraigdance.com/swing-dance",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "lessonNotes": "One-hour basic swing lesson 7–8 PM for $5; no partner needed.",
+      "musicNotes": "Usually DJ/recorded swing for the open dance; occasional live-band nights such as 'A Swinging Christmas' with the Matthew Alec Band (Wed Dec 23, 2026)",
+      "coverCharge": "$5 open dance, $5 lesson (live-band nights cost more, e.g., $10 presale / $15 door)",
+      "description": "Twice-monthly swing dance with a beginner lesson at The Rialto Theatre in Akron's Kenmore neighborhood.",
+      "id": "rialto-theatre-swing-dancing-akron",
+      "name": "Swing Dancing @ The Rialto",
+      "organizer": "The Rialto Theatre (lessons historically led by Rachel Itsell & Mike Arteno)",
+      "city": "Akron",
+      "metro": "Akron",
+      "address": "The Rialto Theatre, 1000 Kenmore Blvd, Akron, OH 44314",
+      "lat": 41.043077,
+      "lng": -81.559571,
+      "venueType": "event_venue",
+      "sizeTier": "small",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "2nd and 4th Wednesday of the month · Doors 6:30 PM · Basic swing lesson 7:00–8:00 PM · Open dance from 8:00 PM. Listed for Wed Jan 13, 2027 and Wed Feb 10, 2027. Long-time instructors gave a farewell on Dec 9, 2026, so instructors may change."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.therialtotheatre.com/calendar",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "All ages welcome",
+      "parkingNotes": "Street meters not monitored after 6 PM; lot behind the building",
+      "calendarUrl": "http://www.swingallery.org/wp/calendar/",
+      "lessonNotes": "Introductory East Coast Swing lesson at 8:30 PM included with cover; no partner required.",
+      "musicNotes": "DJ'd weekly; live band nights with groups such as The Jazz Coasters (Aug 2026; next listed Jan 2027) and Matt Tolentino",
+      "coverCharge": "$5 ($15 on band nights)",
+      "description": "Cincinnati's longest-running Lindy Hop venue (since January 2001), with a weekly Thursday beginner lesson and swing social in Northside.",
+      "id": "swingallery-thursday-liberty-exhibition-hall-cincinnati",
+      "name": "SwinGallery Thursday Night Swing",
+      "organizer": "SwinGallery (est. 2001)",
+      "city": "Cincinnati",
+      "metro": "Cincinnati",
+      "address": "Liberty Exhibition Hall, 3938 Spring Grove Ave, Cincinnati, OH 45223",
+      "lat": 39.157929,
+      "lng": -84.539723,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "8:30 PM",
+        "socialTime": "9:00 PM – 11:30 PM",
+        "scheduleSummary": "Every Thursday · Intermediate/advanced lessons (Lindy, Balboa, Blues, Charleston) 7:30 PM · Beginner lesson 8:30 PM · Social dancing 9:00–11:30 PM. Calendar lists weekly dances through early 2027."
+      },
+      "beginnerLesson": true,
+      "website": "http://www.swingallery.org/wp/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "lessonNotes": "8-week progressive beginner WCS series ($100 per session); no partner needed.",
+      "musicNotes": null,
+      "coverCharge": "$20 per person (intermediate lesson + social practice), cash or Venmo",
+      "description": "Weekly West Coast Swing lessons and social practice dance at Hoffner Lodge in Cincinnati's Northside, run by D&E Dance WCS.",
+      "id": "westie-wednesday-hoffner-lodge-cincinnati",
+      "name": "Westie Wednesday (D&E Dance WCS)",
+      "organizer": "D&E Dance WCS",
+      "city": "Cincinnati",
+      "metro": "Cincinnati",
+      "address": "Hoffner Lodge, 4120 Hamilton Ave, Cincinnati, OH 45223",
+      "lat": 39.160683,
+      "lng": -84.539295,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "8:30 PM",
+        "socialTime": "9:15 PM – 10:30 PM",
+        "scheduleSummary": "Every Wednesday · Beginner series lesson 7:30–8:15 PM (8-week sessions) · Intermediate lesson and social practice dance 8:30–10:30 PM. Active through fall 2026 (Nov 18, 2026 listing); a new beginner series was advertised starting Jan 6, 2027."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.instagram.com/dandedancewcs/",
+      "sourcePlatform": "event_listing"
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "18+ after 10 PM",
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "lessonNotes": "Beginner country swing dance lessons every Thursday.",
+      "musicNotes": "Country swing lesson followed by dancing, often with a live country band afterward (e.g., David Adam Byrnes)",
+      "coverCharge": "$10 at the door (per venue post)",
+      "description": "Weekly Thursday country swing lesson and dance night at Lori's Roadhouse, a large country music venue in West Chester north of Cincinnati.",
+      "id": "loris-roadhouse-thursday-country-swing-west-chester",
+      "name": "Thursday Country Swing at Lori's Roadhouse",
+      "organizer": "Cincy Country Swing / Lori's Roadhouse",
+      "city": "West Chester",
+      "metro": "Cincinnati",
+      "address": "Lori's Roadhouse, 4924 Union Centre Pavilion Dr, Suite B, West Chester, OH 45069",
+      "lat": 39.340923,
+      "lng": -84.458338,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – close",
+        "scheduleSummary": "Every Thursday · Beginner country swing lesson 7:00–8:00 PM, then dancing (often with live country music). Listed for Thu Oct 15 and Thu Dec 10, 2026."
+      },
+      "beginnerLesson": true,
+      "website": "https://lrhlive.com/",
+      "sourcePlatform": "event_listing"
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "lessonNotes": "Hour-long beginner-friendly lesson before every social dance; partners rotate.",
+      "musicNotes": "Rotating DJs weekly; occasional band nights (e.g., Matt Tolentino Band, Dec 2025)",
+      "coverCharge": "$10 lesson + open dance, $5 open dance only (per June 2026 Meetup listing)",
+      "description": "Dayton's weekly swing dance, hosted by Gem City Swing to promote Lindy Hop and other swing dances in the Miami Valley.",
+      "id": "gem-city-swing-tuesday-czech-slovak-club-dayton",
+      "name": "Gem City Swing Tuesday Night Dance",
+      "organizer": "Gem City Swing (founded 2015)",
+      "city": "Dayton",
+      "metro": "Dayton",
+      "address": "American Czech-Slovak Club, 922 Valley St, Dayton, OH 45404",
+      "lat": 39.778739,
+      "lng": -84.164337,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:00 PM",
+        "scheduleSummary": "Every Tuesday · Beginner and advanced lessons 7:00–8:00 PM · Open dancing from 8:00 PM. Confirmed on Tuesdays in January and June 2026 listings; the group's site (© 2026) confirms the Czech-Slovak Club location."
+      },
+      "beginnerLesson": true,
+      "website": "https://www.gemcityswing.com/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "id": "stl-swing-wednesday-link-auditorium",
+      "name": "STL Swing — Wednesday Night Swing at The Link Auditorium",
+      "organizer": "STL Swing",
+      "city": "St. Louis",
+      "metro": "St. Louis",
+      "state": "MO",
+      "address": "The Link Auditorium, 4504 Westminster Pl, St. Louis, MO 63108",
+      "lat": 38.647245,
+      "lng": -90.255744,
+      "venueType": "auditorium",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing dancing hosted by STL Swing every Wednesday night.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Wednesday · Starting Swing & Continuing Swing 7:30–8:30 PM (Advancing Swing 6:30–7:30 PM) · DJ'd social dance 8:30–10:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Starting Swing (7:30–8:30 PM) is designed for brand-new dancers; no partner required. Social dance is included free with any STL Swing class purchase.",
+      "coverCharge": "$10 social dance (free with class purchase)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://signup.software/store/1/events",
+      "calendarUrl": "https://swingdancestlcal.com/calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "St. Louis's anchor weekly Wednesday Lindy Hop and swing night at The Link Auditorium in the Central West End, featuring leveled classes followed by a welcoming DJ'd social dance."
+    },
+    {
+      "id": "lindy-in-the-lou-handlebar-st-louis",
+      "name": "Lindy in the Lou: The Grove Edition at HandleBar",
+      "organizer": "Lindy in the Lou",
+      "city": "St. Louis",
+      "metro": "St. Louis",
+      "state": "MO",
+      "address": "HandleBar, 4127 Manchester Ave, St. Louis, MO 63110",
+      "lat": 38.627773,
+      "lng": -90.251416,
+      "venueType": "bar_lounge",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live local hot jazz and swing bands every night, including The Showboat Jazz Collective and The Holiday Hamfats.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          1
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "2nd & 4th Mondays · Beginner swing lesson 7:00–7:30 PM · Live jazz social dancing 7:30–10:00 PM at HandleBar in The Grove."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner swing lesson at 7:00 PM before the live band starts.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://allevents.in/org/lindy-in-the-lou/27339777",
+      "calendarUrl": "https://swingdancestlcal.com/calendar/",
+      "sourcePlatform": "community_calendar",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Twice-monthly live-music Lindy Hop social in St. Louis's Grove neighborhood at HandleBar, pairing a 7 PM beginner lesson with rotating local vintage jazz ensembles."
+    },
+    {
+      "id": "stl-wcs-tuesday-just-dancing-manchester",
+      "name": "STL West Coast Swing — Tuesday Night Social",
+      "organizer": "STL West Coast Swing",
+      "city": "Manchester",
+      "metro": "St. Louis",
+      "state": "MO",
+      "address": "Just Dancing Studio, 236 Old Meramec Station Rd, Manchester, MO 63021",
+      "lat": 38.590421,
+      "lng": -90.511735,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing immediately following Tuesday lessons.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:45 PM – 8:45 PM",
+        "socialTime": "8:45 PM – 10:30 PM",
+        "scheduleSummary": "Every Tuesday · Intro Swing, Level 1 & Level 2 classes at 7:45 PM · Social dancing immediately after."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Taught by three nationally ranked All-Star dancers. Intro Swing resets every week for first-time dancers; no partner or pre-registration required.",
+      "coverCharge": "$10 per person (includes lesson and social dance)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.meetup.com/stl-west-coast-swing/",
+      "calendarUrl": "https://www.meetup.com/stl-west-coast-swing/",
+      "sourcePlatform": "meetup",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Tuesday West Coast Swing classes and social dance at Just Dancing Studio in Manchester, welcoming complete beginners through competitive dancers."
+    },
+    {
+      "id": "stl-rebels-wcs-just-dancing-manchester",
+      "name": "St. Louis Rebels West Coast Swing Dance Club",
+      "organizer": "St. Louis Rebels West Coast Swing Dance Club",
+      "city": "Manchester",
+      "metro": "St. Louis",
+      "state": "MO",
+      "address": "Just Dancing Studio, 236 Old Meramec Station Rd, Manchester, MO 63021",
+      "lat": 38.590421,
+      "lng": -90.511735,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Club West Coast Swing DJs, plus select guest pro workshop weekends throughout the year.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – late",
+        "scheduleSummary": "2nd & 4th Fridays · Beginner (WCS 101) & mid-level/advanced lessons 7:00–8:00 PM · Social dancing starts at 8:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Level 1 West Coast Swing 101 (7:00–8:00 PM) is free with paid dance admission; no partner required. Free junior program for ages 8–17.",
+      "coverCharge": "Paid admission at door (discounts for club & sister-club members; Level 1 lesson included)",
+      "ageLimit": "All ages (free junior program ages 8–17)",
+      "parkingNotes": null,
+      "website": "https://www.stlrebels.com/",
+      "calendarUrl": "https://www.stlrebels.com/lessons",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Long-running St. Louis West Coast Swing club (15+ years) hosting 2nd and 4th Friday lessons and social dances at Just Dancing Studio in Manchester."
+    },
+    {
+      "id": "bring-it-and-swing-it-brentwood",
+      "name": "Bring It & Swing It — First Friday West Coast Swing",
+      "organizer": "St. Louis Destination Swing & Convergence Body & Dance",
+      "city": "Brentwood",
+      "metro": "St. Louis",
+      "state": "MO",
+      "address": "Convergence Body & Dance, 8044 Manchester Rd, Brentwood, MO 63144",
+      "lat": 38.611877,
+      "lng": -90.335158,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Rotating main DJs Ruth Gilbert and Greg Wolf alternate months.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "1st Fridays · West Coast Swing social dance 8:00–11:00 PM at Convergence Body & Dance in Brentwood."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Pure social dance night; Destination Swing also hosts select Saturday WCS workshop/dance nights at Just Dancing Studio in Manchester.",
+      "coverCharge": "$10 per person (cash or Venmo at the door)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.stldestinationswing.com/",
+      "calendarUrl": "https://www.stldestinationswing.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly First Friday West Coast Swing social co-hosted by St. Louis Destination Swing and Convergence Body & Dance in Brentwood (BYOB in closed containers)."
+    },
+    {
+      "id": "moolah-swing-dance-club-maryland-heights",
+      "name": "Moolah Swing Dance Club — Friday Night Swing",
+      "organizer": "Moolah Swing Dance Club (MSSDC)",
+      "city": "Maryland Heights",
+      "metro": "St. Louis",
+      "state": "MO",
+      "address": "Moolah Shrine Center (Oasis Room, lower level), 12545 Fee Fee Rd, Maryland Heights, MO 63146",
+      "lat": 38.693951,
+      "lng": -90.458435,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Alternating live bands ($10 admission) and DJ nights ($8 admission); check events page for each Friday's lineup.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 10:30 PM",
+        "scheduleSummary": "Fridays (select dates; check club calendar) · Doors 6:30 PM · Music and dancing 7:00–10:30 PM on a 2,500 sq. ft. floor."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$10 live band nights / $8 DJ nights",
+      "ageLimit": "All ages, open to the public",
+      "parkingNotes": null,
+      "website": "https://mssdc.club/",
+      "calendarUrl": "https://mssdc.club/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Non-profit St. Louis swing dance club supporting Shriners Charities, featuring a 2,500 sq. ft. dance floor, full cash bar (bring your own snacks, no outside drinks), and regular Friday live-band and DJ swing nights."
+    },
+    {
+      "id": "jcsdc-arnold-vfw-thursday",
+      "name": "Jefferson County Swing Dance Club (JCSDC) at Arnold VFW",
+      "organizer": "Jefferson County Swing Dance Club",
+      "city": "Arnold",
+      "metro": "St. Louis",
+      "state": "MO",
+      "address": "Arnold VFW Hall, 2301 Church Rd, Arnold, MO 63010",
+      "lat": 38.434139,
+      "lng": -90.380715,
+      "venueType": "vfw_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Mix of East Coast Swing, West Coast Swing, country two-step, and line dancing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "Monthly Thursdays (3rd Thursday in Nov/Dec; check club site for monthly date) · Free swing & line dance lessons 6:00–7:00 PM · Dance 7:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner & advanced swing and line dance lessons 6:00–7:00 PM taught by instructors from West County Swing Dance Club and Midwest Club Line Dancers.",
+      "coverCharge": "Club dance admission (free lessons, soda & water included)",
+      "ageLimit": "Open to everyone",
+      "parkingNotes": null,
+      "website": "https://jcsdcswingdances.wordpress.com/",
+      "calendarUrl": "https://jcsdcswingdances.wordpress.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Long-standing South St. Louis County / Jefferson County social swing dance club hosting monthly Thursday lessons and dances at the Arnold VFW Hall."
+    },
+    {
+      "id": "st-charles-swing-dance-club-ofallon",
+      "name": "St. Charles Swing Dance Club at O'Fallon Elks Lodge",
+      "organizer": "St. Charles Swing Dance Club (Midwest Swing Dance Federation)",
+      "city": "O'Fallon",
+      "metro": "St. Louis",
+      "state": "MO",
+      "address": "O'Fallon Elks Lodge 2587, 1163 Tom Ginnever Ave, O'Fallon, MO 63366",
+      "lat": 38.821478,
+      "lng": -90.670503,
+      "venueType": "lodge",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Rotating local swing DJs playing St. Louis Imperial Swing, East Coast Swing, West Coast Swing, and line dances.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "6:15 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "Monthly (typically 3rd Saturdays; select Sundays in Oct–Dec) · Free Beginner East Coast Swing & line dance lessons 6:15–7:00 PM · Social dancing 7:00 PM onward."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner East Coast Swing and line dance lessons 6:15–7:00 PM with paid admission; no partner or membership required.",
+      "coverCharge": "Paid admission at door (lessons included)",
+      "ageLimit": "All ages (teenagers welcome)",
+      "parkingNotes": null,
+      "website": "https://stcharlesswingdanceclub.wordpress.com/",
+      "calendarUrl": "https://stcharlesswingdanceclub.wordpress.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "St. Charles County Imperial & East Coast Swing club celebrating over 40 years of monthly dances at the O'Fallon Elks Lodge with a new dance floor, cash bar, and welcoming community."
+    },
+    {
+      "id": "kc-swingout-wednesdays-red-light",
+      "name": "Kansas City Swingout — Wednesday Night Swing at Red Light Studios",
+      "organizer": "Kansas City Swingout (627 Stomp)",
+      "city": "Kansas City",
+      "metro": "Kansas City",
+      "state": "MO",
+      "address": "Red Light Studios, 5516 Troost Ave, Kansas City, MO 64110",
+      "lat": 39.026852,
+      "lng": -94.573886,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Weekly DJ'd swing dance parties plus quarterly live-music events hosted by 627 Stomp.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Every Wednesday · Drop-in beginner Lindy Hop lesson 7:00–7:30 PM · Social dance 7:30–9:30 PM at Red Light Studios."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Weekly drop-in beginner class at 7:00 PM; no partner or experience required. Free for students with student ID.",
+      "coverCharge": "Free for students with ID (general admission at door)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.kcswingout.com/",
+      "calendarUrl": "https://www.kcswingout.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Kansas City's nonprofit Lindy Hop community (627 Stomp / KC Swingout) hosting inclusive weekly Wednesday drop-in beginner classes and swing dance parties at Red Light Studios on Troost."
+    },
+    {
+      "id": "kindred-wcs-wednesdays-kc",
+      "name": "West Coast Swing Wednesdays at Kindred Dance & Events",
+      "organizer": "Kayla Sloan / Kindred Dance & Events",
+      "city": "Kansas City",
+      "metro": "Kansas City",
+      "state": "MO",
+      "address": "Kindred Dance & Events, 4300 Bell St, Kansas City, MO 64111",
+      "lat": 39.050159,
+      "lng": -94.606506,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social following the weekly beginner-friendly class.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Wednesday · Doors 6:45 PM · Beginner-friendly WCS class 7:00–8:00 PM · Social dance 8:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly West Coast Swing class at 7:00 PM; no partner or experience needed.",
+      "coverCharge": "$15 class / $10 social / $20 both ($13–$23 online)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://allevents.in/kansas-city/west-coast-wednesdays/200031110256634",
+      "calendarUrl": "https://allevents.in/kansas-city/west-coast-swing-wednesdays/100002005548693129",
+      "sourcePlatform": "allevents",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Wednesday West Coast Swing class and social dance in Kansas City's West 39th / Volker area at Kindred Dance & Events."
+    },
+    {
+      "id": "kc-swingsters-kc-oasis",
+      "name": "Swing Night with KC Swingsters at KC Oasis",
+      "organizer": "The KC Swingsters",
+      "city": "Kansas City",
+      "metro": "Kansas City",
+      "state": "MO",
+      "address": "KC Oasis, 1717 W 41st St, Kansas City, MO 64111",
+      "lat": 39.054238,
+      "lng": -94.605365,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "West Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Variety mix of Lindy Hop, East Coast Swing, West Coast Swing, Charleston, plus occasional Latin sets.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:30 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Monthly Swing Nights (check KC Swingsters Facebook for dates; plus Tuesday Lindy/ECS lesson series) · Beginner lesson 7:30 PM · Open dancing 8:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:30 PM beginner lesson included; no partner needed and all skill levels welcome.",
+      "coverCharge": "$10 per dancer",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://happeningnext.com/event/swing-night-with-kc-swingsters-eid3a0e9uknt2",
+      "calendarUrl": null,
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Friendly multi-style swing dance social at KC Oasis in Kansas City, MO featuring Lindy Hop, East Coast Swing, West Coast Swing, and Charleston."
+    },
+    {
+      "id": "honky-tonk-tuesday-the-ship-kc",
+      "name": "Honky Tonk Tuesday at The Ship",
+      "organizer": "The Ship",
+      "city": "Kansas City",
+      "metro": "Kansas City",
+      "state": "MO",
+      "address": "The Ship, 1221 Union Ave, Kansas City, MO 64101",
+      "lat": 39.102374,
+      "lng": -94.59858,
+      "venueType": "bar_lounge",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Country Swing",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live honky tonk and western swing bands every Tuesday (e.g., Western Cuts, Mose Wilson & Lorna Kay); The Ship also hosts Grand Marquis for weekend swing/hot jazz nights.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 10:30 PM",
+        "scheduleSummary": "Every Tuesday · Doors/seating 6:00 PM · Live honky tonk & western swing music 7:00–10:30 PM in the West Bottoms."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Usually free ($10 for special holiday editions)",
+      "ageLimit": "All ages welcome",
+      "parkingNotes": null,
+      "website": "https://www.theshipkc.com/",
+      "calendarUrl": "https://www.theshipkc.com/",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Iconic West Bottoms lounge and live-music dance hall hosting weekly Honky Tonk Tuesdays with live western swing bands alongside regular Kansas City swing and hot jazz nights."
+    },
+    {
+      "id": "all-westie-no-restie-savoy-springfield",
+      "name": "All Westie No Restie (Dance With Me) at The Savoy Ballroom",
+      "organizer": "Dance With Me (Anne & Andy Walls)",
+      "city": "Springfield",
+      "metro": "Springfield",
+      "state": "MO",
+      "address": "The Savoy Ballroom, 224 E Commercial St, Springfield, MO 65803",
+      "lat": 37.229528,
+      "lng": -93.291678,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "All West Coast Swing all night on the historic Savoy Ballroom floor; cash bar available.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 9:30 PM",
+        "scheduleSummary": "Monthly (select Friday or Saturday nights, e.g., Nov 20, 2026 & Jan 23, 2027) · All-WCS social 7:00–9:30 PM, often preceded by an afternoon WCS workshop."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Often paired with an afternoon guest-pro West Coast Swing workshop; Dance With Me also hosts monthly All Styles socials at the Savoy Ballroom.",
+      "coverCharge": "$12 per person",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.dancewithme.us/swing-party/",
+      "calendarUrl": "https://allevents.in/org/dance-with-me/12889887",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Southwest Missouri's dedicated monthly West Coast Swing social dance hosted by Dance With Me under the chandeliers at Springfield's historic Savoy Ballroom on Commercial Street."
+    },
+    {
+      "id": "hasa-second-story-swing-hannibal",
+      "name": "Second Story Swing — Hannibal Area Swing Association",
+      "organizer": "Hannibal Area Swing Association (HASA)",
+      "city": "Hannibal",
+      "metro": "Hannibal",
+      "state": "MO",
+      "address": "Main Street Social House (upstairs), 422 N Main St, Hannibal, MO 63401",
+      "lat": 39.712301,
+      "lng": -91.357512,
+      "venueType": "ballroom",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd social swing dancing upstairs at Main Street Social House in downtown Hannibal, plus seasonal formal balls.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Most Fridays (check HASA calendar) · Returners' lesson 6:30 PM · Beginners' lesson 7:00 PM · Social dance 7:30–9:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Returners' lesson at 6:30 PM and Beginners' lesson at 7:00 PM; newcomers welcome, no partner or experience required.",
+      "coverCharge": "No cover ($5–$15 suggested donation)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://hannibaldance.com/",
+      "calendarUrl": "https://hannibaldance.com/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Northeast Missouri's active community swing dance in downtown Hannibal, held most Fridays upstairs at Main Street Social House with two pre-dance lessons and a welcoming social floor."
+    }
+  ],
+  "bands": [
+    {
+      "id": "boilermaker-jazz-band-pittsburgh",
+      "name": "Paul Cosentino's Boilermaker Jazz Band",
+      "city": "Pittsburgh",
+      "metro": "Pittsburgh",
+      "state": "PA",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Traditional New Orleans Jazz & 1920s–40s Swing",
+      "bio": "Led by clarinetist Paul Cosentino since 1988, Pittsburgh's renowned Boilermaker Jazz Band is a fixture on the national Lindy Hop festival circuit (including PittStop Lindy Hop) and performs regularly around Pittsburgh with guest vocalists like Grace Elliott.",
+      "members": [
+        "Paul Cosentino (clarinet/bandleader)"
+      ],
+      "website": "https://www.boilermakerjazzband.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "golden-age-beer-swing-homestead",
+          "venueName": "Golden Age Beer Company",
+          "city": "Homestead",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "6:00 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "Select Thursdays 6:00–9:00 PM (e.g. Jan 7 & Jan 14, 2027) plus special Friday Swing Nights with PSDC",
+          "cover": "Free / no cover",
+          "notes": "Regular Pittsburgh-area residency; also headlines PittStop Lindy Hop and plays Con Alma in downtown Pittsburgh."
+        }
+      ],
+      "sourceUrl": "https://www.boilermakerjazzband.com/events",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "chelsea-reed-and-the-fair-weather-five-philadelphia",
+      "name": "Chelsea Reed and the Fair Weather Five",
+      "city": "Philadelphia",
+      "metro": "Philadelphia",
+      "state": "PA",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Charleston",
+        "Blues"
+      ],
+      "subgenre": "Vintage Swing & Blues-Inflected Jazz",
+      "bio": "Philadelphia's beloved swing dance ensemble led by vocalist Chelsea Reed (performing as the Fair Weather Five, Fair Weather Band, and expanded Fair Weather Nine), a staple at Philly jazz clubs like Chris' Jazz Café and major Lindy Hop weekends including PittStop Lindy Hop.",
+      "members": [
+        "Chelsea Reed (vocals/bandleader)"
+      ],
+      "website": "https://www.chrisjazzcafe.com/shows/391931",
+      "instagram": "https://www.instagram.com/chelseareedmusic/",
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Chris' Jazz Café",
+          "city": "Philadelphia",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "7:30 PM",
+          "endTime": "12:00 AM",
+          "scheduleText": "Select Philly dates including NYE Dec 31, 2026 at Chris' Jazz Café and regional swing weekends",
+          "cover": "Ticketed",
+          "notes": "Also performed at Temple Performing Arts Center (Dec 5, 2026) and PittStop Lindy Hop in Pittsburgh (Nov 2026)."
+        }
+      ],
+      "sourceUrl": "https://www.chrisjazzcafe.com/shows/391931",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "drew-nugent-and-the-midnight-society-philadelphia",
+      "name": "Drew Nugent & the Midnight Society",
+      "city": "Philadelphia",
+      "metro": "Philadelphia",
+      "state": "PA",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa"
+      ],
+      "subgenre": "1920s Hot Jazz & Pre-War Swing",
+      "bio": "Philadelphia hot jazz ensemble led by cornetist/pianist/vocalist Drew Nugent, delivering high-energy Roaring '20s and pre-war swing across Philly speakeasies, dance halls, and live jazz clubs.",
+      "members": [
+        "Drew Nugent (bandleader/vocals/cornet/piano)"
+      ],
+      "website": "https://www.facebook.com/NugentsBand/",
+      "instagram": "https://www.instagram.com/midnightsocietyjazz/",
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Black Squirrel Club",
+          "city": "Philadelphia",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "7:30 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "Regular Philadelphia speakeasy & club dates (e.g. Nov 20 & Dec 18, 2026 at Black Squirrel Club; Dec 23 Christmas Hot Jazz)",
+          "cover": "$18.50 advance / $20 door",
+          "notes": "Active year-round across Philadelphia venues including Black Squirrel Club and World Cafe Live."
+        }
+      ],
+      "sourceUrl": "https://do215.com/events/2026/11/20/drew-nugent-the-midnight-society-tickets",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "park-bench-band-philadelphia",
+      "name": "Park Bench Band",
+      "city": "Philadelphia",
+      "metro": "Philadelphia",
+      "state": "PA",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa"
+      ],
+      "subgenre": "Philly Hot Jazz & Swing Dance Band",
+      "bio": "Philadelphia swing dance band closely tied to the local Lindy Hop community, regularly featuring vocalist Jillian Ashcraft and performing for Rittenhop outdoor dances and West Philly Swingers events.",
+      "members": [
+        "Jillian Ashcraft (featured vocals)"
+      ],
+      "website": "https://rittenhop.org/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "rittenhop-philadelphia-sunday",
+          "venueName": "Rittenhop (Rittenhouse Square / LOVE Park)",
+          "city": "Philadelphia",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "12:00 PM",
+          "endTime": "2:00 PM",
+          "scheduleText": "Select live-band Sunday Rittenhop socials and Philadelphia swing community events",
+          "cover": "Free",
+          "notes": "Featured live band for Rittenhop holiday/seasonal events and West Philly Swingers Fish Fry."
+        }
+      ],
+      "sourceUrl": "https://rittenhop.org/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "hot-club-of-reading",
+      "name": "Hot Club of Reading",
+      "city": "Reading",
+      "metro": "Reading",
+      "state": "PA",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "East Coast Swing"
+      ],
+      "subgenre": "Gypsy Jazz & Vintage Acoustic Swing",
+      "bio": "Eastern Pennsylvania acoustic swing and gypsy jazz quartet based in Reading, performing Django Reinhardt-inspired hot swing across Berks County, the Lehigh Valley (including Miller Symphony Hall in Bethlehem), and Philadelphia-area venues.",
+      "members": [],
+      "website": "https://hotclubreading.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Berks County & Lehigh Valley Venues",
+          "city": "Reading",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "5:30 PM",
+          "endTime": "8:30 PM",
+          "scheduleText": "Active regional gig calendar across Reading, Bethlehem, and Berks County (Dec 2026 & Feb 2027 dates posted)",
+          "cover": "Varies by venue",
+          "notes": "Recent/upcoming verified gigs include Stampede Barbecue (Dec 5, 2026), Yocum's Jazz on the Avenue (Dec 20, 2026), and Cellar Dog (Feb 5, 2027)."
+        }
+      ],
+      "sourceUrl": "https://hotclubreading.com/events",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "planet-d-nonet-mi",
+      "name": "Planet D Nonet (PD9)",
+      "city": "Detroit",
+      "metro": "Detroit",
+      "state": "MI",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Blues"
+      ],
+      "subgenre": "Harlem swing / jump blues nonet",
+      "bio": "Detroit swing band co-founded in 2007 by RJ Spangler and James O'Donnell, performing Fats Waller, Duke Ellington, Count Basie, Fletcher Henderson and Louis Jordan repertoire. KISSME in Ann Arbor describes it as bringing swing music to SE Michigan swing dancers for years.",
+      "members": [
+        "RJ Spangler (drums, co-leader)",
+        "James O'Donnell (trumpet, vocals, co-leader)",
+        "John \"Tbone\" Paxton (trombone, vocals)"
+      ],
+      "website": "https://rjspangler.com/pd9.php",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "KISSME in Ann Arbor 2026 – Friday Evening Dance (Concourse Hall)",
+          "city": "Ann Arbor",
+          "frequency": "annual",
+          "dayOfWeek": "Friday",
+          "startTime": "8:00 PM",
+          "endTime": "12:00 AM",
+          "scheduleText": "Friday, July 17, 2026, 8 PM–midnight at Concourse Hall, Ann Arbor (KISSME swing & blues dance exchange)",
+          "cover": "$30 Friday evening dance & late night",
+          "notes": "Annual dance exchange; 2027 edition not yet announced."
+        },
+        {
+          "venueId": null,
+          "venueName": "Detroit Yacht Club swing dance (Belle Isle)",
+          "city": "Detroit",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "3:15 PM",
+          "endTime": null,
+          "scheduleText": "Sunday, October 18, 2026 – swing dance at the Detroit Yacht Club on Belle Isle, 3:15 PM",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.kissmeinannarbor.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "djangophonique-mi",
+      "name": "Djangophonique",
+      "city": "Ann Arbor",
+      "metro": "Ann Arbor",
+      "state": "MI",
+      "styles": [
+        "Lindy Hop",
+        "Balboa"
+      ],
+      "subgenre": "Gypsy jazz / jazz manouche",
+      "bio": "Michigan gypsy-jazz group led by guitarist Andrew Brown, with vocalist Katie Lynne, David Bendena (rhythm guitar) and Jorian Olk-Szost (upright bass); hosts an annual Django Reinhardt Festival at The Ark in Ann Arbor.",
+      "members": [
+        "Andrew Brown (guitar)",
+        "Katie Lynne (vocals)",
+        "David Bendena (rhythm guitar)",
+        "Jorian Olk-Szost (upright bass)"
+      ],
+      "website": "https://djangophonique.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Swing Ann Arbor / Friday Night Swing Halloween Dance (Concourse Hall)",
+          "city": "Ann Arbor",
+          "frequency": "annual",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Saturday, October 31, 2026, 8–11 PM live music at the Halloween Dance, Concourse Hall, Ann Arbor",
+          "cover": "$20–40 sliding scale",
+          "notes": "Hosted by Friday Night Swings, Swing Ann Arbor and AACTMAD."
+        },
+        {
+          "venueId": "swing-ann-arbor-wednesday-night-swing",
+          "venueName": "Swing Ann Arbor Wednesday Night Swing",
+          "city": "Ann Arbor",
+          "frequency": "select_dates",
+          "dayOfWeek": "Wednesday",
+          "startTime": "7:30 PM",
+          "endTime": "9:15 PM",
+          "scheduleText": "Live Music Wednesday, September 24, 2025 (Vandenberg Room, Michigan League)",
+          "cover": null,
+          "notes": "Earlier appearance listed on SAA's blog."
+        }
+      ],
+      "sourceUrl": "https://swingannarbor.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "brennen-ernst-rhythm-smiths-mi",
+      "name": "Brennen Ernst and his Rhythm Smiths",
+      "city": "Ann Arbor",
+      "metro": "Ann Arbor",
+      "state": "MI",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Collegiate Shag"
+      ],
+      "subgenre": "Late-1930s small-group swing",
+      "bio": "Small swing group led by pianist/guitarist Brennen Ernst, playing the punchy late-1930s small-group jazz of the Teddy Wilson Orchestra, Fats Waller and his Rhythm, and the Benny Goodman Sextet.",
+      "members": [
+        "Brennen Ernst (piano, guitar, bandleader)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "KISSME in Ann Arbor 2026 – Saturday Evening Dance (Concourse Hall)",
+          "city": "Ann Arbor",
+          "frequency": "annual",
+          "dayOfWeek": "Saturday",
+          "startTime": "7:00 PM",
+          "endTime": "12:00 AM",
+          "scheduleText": "Saturday, July 18, 2026, 7 PM–midnight at Concourse Hall, Ann Arbor (KISSME swing & blues dance exchange)",
+          "cover": "$30 Saturday evening dance & late night",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.kissmeinannarbor.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "river-skippers-ann-arbor-mi",
+      "name": "The River Skippers",
+      "city": "Ann Arbor",
+      "metro": "Ann Arbor",
+      "state": "MI",
+      "styles": [
+        "Lindy Hop",
+        "Balboa"
+      ],
+      "subgenre": "Swing-era jazz ensemble",
+      "bio": "Hand-picked ensemble of Ann Arbor area jazz musicians led by Brian Delaney, featured at the KISSME in Ann Arbor Sunday afternoon dance.",
+      "members": [
+        "Brian Delaney (leader)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "KISSME in Ann Arbor 2026 – Sunday Afternoon Dance (Island Park Pavilion)",
+          "city": "Ann Arbor",
+          "frequency": "annual",
+          "dayOfWeek": "Sunday",
+          "startTime": "1:00 PM",
+          "endTime": "4:00 PM",
+          "scheduleText": "Sunday, July 19, 2026, 1–4 PM at Island Park Pavilion, Ann Arbor (KISSME)",
+          "cover": "$25 Sunday afternoon dance",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.kissmeinannarbor.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "kaits-crew-ann-arbor-mi",
+      "name": "Kait's Crew (Kait Bimer and Friends)",
+      "city": "Ann Arbor",
+      "metro": "Ann Arbor",
+      "state": "MI",
+      "styles": [
+        "Lindy Hop",
+        "Blues"
+      ],
+      "subgenre": "Swing / vintage jazz combo",
+      "bio": "Ann Arbor swing combo led by singer Kait Bimer that plays Swing Ann Arbor live-music dances.",
+      "members": [
+        "Kait Bimer"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Swing Ann Arbor / Friday Night Swing Winter Holiday Dance (Concourse Hall)",
+          "city": "Ann Arbor",
+          "frequency": "annual",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Saturday, December 5, 2026 – live music from Kait's Crew, 8–11 PM, Concourse Hall, Ann Arbor",
+          "cover": "$20–40 pay-what-you-can",
+          "notes": null
+        },
+        {
+          "venueId": "swing-ann-arbor-wednesday-night-swing",
+          "venueName": "Swing Ann Arbor Wednesday Night Swing",
+          "city": "Ann Arbor",
+          "frequency": "select_dates",
+          "dayOfWeek": "Wednesday",
+          "startTime": "7:30 PM",
+          "endTime": "9:15 PM",
+          "scheduleText": "Live Music Wednesday, July 29, 2026 – Kait Bimer and Friends, two sets 7:30–9:15 PM",
+          "cover": "$10–30 suggested",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://swingannarbor.com/home-2/calendar/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "whirlybirds-columbus",
+      "name": "Whirlybirds",
+      "city": "Columbus",
+      "metro": "Columbus",
+      "state": "OH",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Modern Swing, Dixieland & Big Band Standards",
+      "bio": "Modern swing group from Columbus whose musicians come from jazz, funk, R&B and punk backgrounds, putting a modern pop and jazz spin on original swing, Dixieland and Big Band era standards.",
+      "members": [],
+      "website": "https://www.whirlybirdsband.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Natalie's Grandview (Charlie's Stage)",
+          "city": "Columbus",
+          "frequency": "weekly",
+          "dayOfWeek": "Saturday",
+          "startTime": "5:00 PM",
+          "endTime": "7:00 PM",
+          "scheduleText": "Every Saturday 5–7 PM, 'Swingin' and Shakin'' at Natalie's Grandview (listed Dec 19 and Dec 26, 2026).",
+          "cover": "Free (tips appreciated)",
+          "notes": "Early-evening show; also plays Ginger Rabbit Jazz Lounge."
+        }
+      ],
+      "sourceUrl": "https://stepoutcolumbus.com/event/swingin-n-shakin-with-whirlybirds/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "blue-lunch-cleveland",
+      "name": "Blue Lunch",
+      "city": "Cleveland",
+      "metro": "Cleveland",
+      "state": "OH",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues"
+      ],
+      "subgenre": "Swing, Blues, Soul & New Orleans R&B",
+      "bio": "Cleveland nine-piece band with a three-piece horn section and multiple harmony vocalists, playing swing, blues, soul, jazz and New Orleans-style R&B; celebrating 40 years in 2026.",
+      "members": [],
+      "website": "https://www.bluelunch.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "bainbridge-swing-dance-1st-saturday-chagrin-falls",
+          "venueName": "Bainbridge Swing Dance (Family Life Center)",
+          "city": "Chagrin Falls",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "Played the Bainbridge Swing Dance on Sat Aug 1 and Sat Dec 5, 2026.",
+          "cover": "$20 adults",
+          "notes": null
+        },
+        {
+          "venueId": null,
+          "venueName": "The Brownhoist (The Land Lindy Hop Valentine's Swing Dance)",
+          "city": "Cleveland",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": "7:30 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "Played The Land Lindy Hop's Valentine's Swing Dance at The Brownhoist, Feb 13, 2026.",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.willcraigdance.com/calendar",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "burning-river-swing-cleveland",
+      "name": "Burning River Swing",
+      "city": "Cleveland",
+      "metro": "Cleveland",
+      "state": "OH",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Blues"
+      ],
+      "subgenre": "Swing, Hot Jazz, Blues & Parisian Jazz",
+      "bio": "Cleveland band playing swing, blues and 1930s-style Parisian hot jazz, fronted by vocalist and swing dancer Kara Scott with violin, guitar, bass and percussion.",
+      "members": [
+        "Kara Scott (vocals)",
+        "Greg Smith (violin)",
+        "Steve Wright (guitar)",
+        "Ian Kinnaman (bass)",
+        "Owen Davis (percussion)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "bainbridge-swing-dance-1st-saturday-chagrin-falls",
+          "venueName": "Bainbridge Swing Dance (Family Life Center)",
+          "city": "Chagrin Falls",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "Played the Bainbridge Swing Dance on Sat Nov 7, 2026.",
+          "cover": "$20 adults",
+          "notes": null
+        },
+        {
+          "venueId": "land-lindy-hop-second-friday-swing-dance-cleveland",
+          "venueName": "Second Friday Swing Dance (The Brownhoist)",
+          "city": "Cleveland",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "7:30 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "Featured at The Land Lindy Hop's Second Friday Swing Dance at The Brownhoist, Mar 13, 2026.",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://coolcleveland.com/2026/11/burning-river-swing-provides-live-music-for-bainbridge-swing-dance/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "the-jazz-coasters-cincinnati",
+      "name": "The Jazz Coasters",
+      "city": "Cincinnati",
+      "metro": "Cincinnati",
+      "state": "OH",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Charleston",
+        "West Coast Swing"
+      ],
+      "subgenre": "Vintage Swing, Hot Jazz & New Orleans Jazz",
+      "bio": "Cincinnati swing band billed as 'Cincinnati's Premiere Swing Band,' playing vintage jazz from 1920s jazz and hot jazz to swing, Dixieland and blues for dance nights, festivals and events; past clients include SwinGallery, CincyHop and Gem City Swing.",
+      "members": [],
+      "website": "https://www.thejazzcoasters.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "swingallery-thursday-liberty-exhibition-hall-cincinnati",
+          "venueName": "SwinGallery (Liberty Exhibition Hall)",
+          "city": "Cincinnati",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "9:00 PM",
+          "endTime": "11:30 PM",
+          "scheduleText": "Live band nights at SwinGallery, including Aug 21, 2025 and Aug 20, 2026; another listed for January 2027. Band nights $15.",
+          "cover": "$15",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://allevents.in/org/swingallery/485706",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "hepcat-revival-toledo",
+      "name": "Hepcat Revival",
+      "city": "Toledo",
+      "metro": "Toledo",
+      "state": "OH",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Jump Blues, Swing & Jazz",
+      "bio": "Seven-piece Northwest Ohio band (25th anniversary in 2023) known for energetic jump blues, jazz and swing, also playing soul, R&B and funk; long associated with swing dances in Cleveland, Cincinnati and Pittsburgh.",
+      "members": [
+        "Greg Tye (vocals)",
+        "Vince Krolak (trumpet/flugelhorn)",
+        "Stan George (alto/tenor sax)",
+        "Ken Zuercher (guitar)",
+        "Pete Ford (keys)",
+        "Tom Ritter (bass)",
+        "Travis Knepper (drums)"
+      ],
+      "website": "https://hepcatrevivalband.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "The Village Idiot",
+          "city": "Maumee",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": "6:00 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "Upcoming shows at The Village Idiot in Maumee: Fri Jan 8, Sat Mar 13 and Sat May 8, 2027.",
+          "cover": null,
+          "notes": "Concert/restaurant shows; the band also hosted swing dances such as its Great Gatsby themed swing dance in Toledo (Dec 2025)."
+        }
+      ],
+      "sourceUrl": "https://hepcatrevivalband.com/shows",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "miss-jubilee-and-the-yas-yas-boys",
+      "name": "Miss Jubilee & the Yas Yas Boys",
+      "city": "St. Louis",
+      "metro": "St. Louis",
+      "state": "MO",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Blues",
+        "Charleston"
+      ],
+      "subgenre": "1920s–30s Hot Jazz, Swing & Early Blues",
+      "bio": "Led by St. Louis vocalist Valerie Kirchhoff alongside barrelhouse pianist Ethan Leinwand and multi-instrumentalist T.J. Müller, Miss Jubilee & the Yas Yas Boys bring infectious 1920s–30s hot jazz, swing, ragtime, and hokum blues to St. Louis dancers and jazz rooms.",
+      "members": [
+        "Valerie Kirchhoff (vocals)",
+        "Ethan Leinwand (piano)",
+        "T.J. Müller (trumpet / multi-instrumentalist)"
+      ],
+      "website": "https://www.miss-jubilee.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Evangeline's Bistro & Music House",
+          "city": "St. Louis",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "11:30 AM",
+          "endTime": "2:30 PM",
+          "scheduleText": "Select Sundays · Hot Swing Jazz Brunch 11:30 AM – 2:30 PM (verified Dec 27, 2026)",
+          "cover": null,
+          "notes": "Recurring Hot Swing Jazz Brunch in St. Louis's Central West End; reservations via 314-367-3644."
+        },
+        {
+          "venueId": null,
+          "venueName": "The Focal Point",
+          "city": "Maplewood",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Select dates presented by Focal Point Friends of Traditional Jazz, Blues & Ragtime (verified Dec 11, 2026)",
+          "cover": null,
+          "notes": "2720 Sutton Blvd, Maplewood, MO 63143."
+        }
+      ],
+      "sourceUrl": "https://www.evangelinesstl.com/live-music-events",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "showboat-jazz-collective-stl",
+      "name": "The Showboat Jazz Collective",
+      "city": "St. Louis",
+      "metro": "St. Louis",
+      "state": "MO",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Vintage Swing & Traditional Jazz",
+      "bio": "St. Louis-based vintage jazz ensemble specializing in swing-era classics and danceable traditional jazz standards tailored to swing dancers across tempos.",
+      "members": [],
+      "website": "https://showboatjazzcollective.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "lindy-in-the-lou-handlebar-st-louis",
+          "venueName": "HandleBar (Lindy in the Lou)",
+          "city": "St. Louis",
+          "frequency": "select_dates",
+          "dayOfWeek": "Monday",
+          "startTime": "7:30 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Select 2nd & 4th Mondays · 7:30–10:00 PM at Lindy in the Lou (verified Dec 14, 2026)",
+          "cover": null,
+          "notes": "Plays rotating live-music Mondays at HandleBar in The Grove as well as local St. Louis swing events."
+        }
+      ],
+      "sourceUrl": "https://swingdancestlcal.com/calendar/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "arcadia-dance-orchestra-stl",
+      "name": "Arcadia Dance Orchestra",
+      "city": "St. Louis",
+      "metro": "St. Louis",
+      "state": "MO",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa"
+      ],
+      "subgenre": "1920s–30s Hot Dance Orchestra",
+      "bio": "St. Louis vintage hot dance orchestra performing authentic 1920s and early-1930s hot jazz and dance band arrangements for listening and social dancing.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "The Focal Point",
+          "city": "Maplewood",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "7:00 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "Select Sundays · 7:00–9:00 PM at The Focal Point (verified Dec 20, 2026)",
+          "cover": "$15 suggested donation",
+          "notes": "Includes a short Peabody dance lesson during intermission; 2720 Sutton Blvd, Maplewood, MO 63143."
+        }
+      ],
+      "sourceUrl": "https://swingdancestlcal.com/calendar/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "grand-marquis-kc",
+      "name": "Grand Marquis",
+      "city": "Kansas City",
+      "metro": "Kansas City",
+      "state": "MO",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues"
+      ],
+      "subgenre": "Kansas City Swing, Jump Blues & New Orleans Jazz",
+      "bio": "Long-running Kansas City horn-driven swing, soul, jump blues, and New Orleans jazz band that regularly packs dance floors across KC and the Midwest.",
+      "members": [],
+      "website": "https://www.grandmarquis.net/tour-shows",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "honky-tonk-tuesday-the-ship-kc",
+          "venueName": "The Ship",
+          "city": "Kansas City",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "7:00 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "Select Fridays & Saturdays · 7:00–9:00 PM at The Ship (verified Nov 27, 2026; Jan 8 & Feb 6, 2027)",
+          "cover": null,
+          "notes": "Regular Kansas City West Bottoms showcase at The Ship (1221 Union Ave)."
+        }
+      ],
+      "sourceUrl": "https://www.grandmarquis.net/tour-shows",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "bram-wijnands-kc",
+      "name": "Bram Wijnands",
+      "city": "Kansas City",
+      "metro": "Kansas City",
+      "state": "MO",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "East Coast Swing"
+      ],
+      "subgenre": "Kansas City Swing & Stride Jazz Piano",
+      "bio": "Dutch-born veteran Kansas City swinging jazz pianist (30+ years in the KC scene) known for exuberant stride, swing, and classic Kansas City jazz sets.",
+      "members": [
+        "Bram Wijnands (piano)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "KC Bier Co. (Waldo Bierhalle)",
+          "city": "Kansas City",
+          "frequency": "weekly",
+          "dayOfWeek": "Sunday",
+          "startTime": "3:00 PM",
+          "endTime": "5:00 PM",
+          "scheduleText": "Every Sunday · 3:00–5:00 PM at KC Bier Co. Waldo (verified Jan 2027 dates)",
+          "cover": "Free admission",
+          "notes": "310 W 79th St, Kansas City, MO 64114; outdoors in Biergarten or indoors in Bierhalle rain or shine."
+        }
+      ],
+      "sourceUrl": "https://kcbier.com/events/event/livepolkasunday/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "kansas-city-jazz-orchestra",
+      "name": "The Kansas City Jazz Orchestra (KCJO)",
+      "city": "Kansas City",
+      "metro": "Kansas City",
+      "state": "MO",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "East Coast Swing"
+      ],
+      "subgenre": "Kansas City Big Band Swing & Jazz",
+      "bio": "Kansas City's premier big band jazz orchestra performing swing-era repertoire, Kansas City big band classics, seasonal concerts at Helzberg Hall, and weekly Tuesday big band sessions.",
+      "members": [],
+      "website": "https://www.kcjo.org/tickets",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "GreenHorn Bar & Grill (New Jazz Order)",
+          "city": "Kansas City",
+          "frequency": "weekly",
+          "dayOfWeek": "Tuesday",
+          "startTime": "6:30 PM",
+          "endTime": null,
+          "scheduleText": "Every Tuesday · 6:30 PM · New Jazz Order big band session",
+          "cover": null,
+          "notes": "Weekly open big band reading and improvisation session hosted by KCJO."
+        }
+      ],
+      "sourceUrl": "https://www.kcjo.org/tickets",
+      "lastVerified": "2026-12-20"
+    }
+  ]
+}

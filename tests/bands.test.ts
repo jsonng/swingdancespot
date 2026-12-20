@@ -21,15 +21,15 @@ afterAll(() => {
 });
 
 describe("swing bands API", () => {
-  it("GET /api/bands returns the 110 verified bands, starting with Golden Hour Quartet", async () => {
+  it("GET /api/bands returns the 131 verified bands, starting with Golden Hour Quartet", async () => {
     const res = await request(app).get("/api/bands");
     expect(res.status).toBe(200);
     const bands = res.body.bands as Band[];
-    expect(bands).toHaveLength(110);
+    expect(bands).toHaveLength(131);
     expect(bands[0].id).toBe("golden-hour-quartet");
     expect(bands[0].gigs[0].venueId).toBe("radio-coffee-beer-south-austin");
     expect(new Set(bands.map((b) => b.metro))).toEqual(
-      new Set(["Austin", "DFW", "Houston", "San Antonio", "New York City", "Los Angeles", "Chicago", "New Orleans", "SF Bay Area", "Seattle", "North Bay", "Sacramento", "San Diego", "San Luis Obispo", "Santa Barbara–Ventura", "Santa Cruz", "Amarillo", "El Paso", "Denver", "Boston", "Washington, DC", "Atlanta", "Portland", "Orange County", "Asheville", "Chattanooga", "Knoxville", "Nashville", "Orlando", "Raleigh-Durham", "Sarasota", "South Florida", "Tallahassee", "Tampa Bay", "Twin Cities", "Wilmington", "Phoenix", "Salt Lake City", "Las Vegas", "Reno", "Carson City", "Albuquerque", "Tucson", "Los Alamos", "Las Cruces"]),
+      new Set(["Austin", "DFW", "Houston", "San Antonio", "New York City", "Los Angeles", "Chicago", "New Orleans", "SF Bay Area", "Seattle", "North Bay", "Sacramento", "San Diego", "San Luis Obispo", "Santa Barbara–Ventura", "Santa Cruz", "Amarillo", "El Paso", "Denver", "Boston", "Washington, DC", "Atlanta", "Portland", "Orange County", "Asheville", "Chattanooga", "Knoxville", "Nashville", "Orlando", "Raleigh-Durham", "Sarasota", "South Florida", "Tallahassee", "Tampa Bay", "Twin Cities", "Wilmington", "Phoenix", "Salt Lake City", "Las Vegas", "Reno", "Carson City", "Albuquerque", "Tucson", "Los Alamos", "Las Cruces", "Pittsburgh", "Philadelphia", "Reading", "Detroit", "Ann Arbor", "Columbus", "Cleveland", "Cincinnati", "Toledo", "St. Louis", "Kansas City"]),
     );
   });
 
@@ -56,7 +56,7 @@ describe("swing bands API", () => {
     const res = await request(app).get("/api/venues");
     expect(res.status).toBe(200);
     const venues = res.body.venues as Venue[];
-    expect(venues).toHaveLength(315);
+    expect(venues).toHaveLength(374);
     const radio = venues.find((v) => v.id === "radio-coffee-beer-south-austin");
     expect(radio?.bands?.map((b) => b.id)).toEqual(["golden-hour-quartet"]);
     expect(radio?.bands?.[0].scheduleText).toBe("Every Sunday, 8:00–10:00 PM");
@@ -74,9 +74,9 @@ describe("swing bands API", () => {
     db = openDatabase(dbFile);
     app = createApp({ store: createStore(db) });
     const bands = (await request(app).get("/api/bands")).body.bands as Band[];
-    expect(bands).toHaveLength(110);
-    expect(bands.reduce((n, b) => n + b.gigs.length, 0)).toBe(168);
-    expect((await request(app).get("/api/health")).body.venues).toBe(315);
+    expect(bands).toHaveLength(131);
+    expect(bands.reduce((n, b) => n + b.gigs.length, 0)).toBe(195);
+    expect((await request(app).get("/api/health")).body.venues).toBe(374);
   });
 });
 

@@ -13,7 +13,7 @@ const now = centralNow(new Date("2026-12-20T18:00:00Z"));
 const mapVisible = (results: ReturnType<typeof computeResults>) => results.all.filter((r) => r.passes && r.inRegion);
 
 describe("region filters", () => {
-  it("College Scenes restricts both the list and the map to the ten college clubs", () => {
+  it("College Scenes restricts both the list and the map to the fifteen college clubs", () => {
     const results = computeResults(venues, { ...DEFAULT_FILTERS, region: "college" }, now);
     const college = [
       "aggie-country-dance-club-vfw-bryan",
@@ -22,8 +22,13 @@ describe("region filters", () => {
       "arizona-swing-cats-monday-tucson",
       "cal-poly-swing-club-sunday-lessons",
       "davis-swing-dancers-monday-uc-davis",
+      "michigan-tech-swing-club-houghton",
+      "penn-state-swing-monday-state-college",
+      "penn-state-swing-wednesday-the-press",
+      "swing-ann-arbor-wednesday-night-swing",
       "swing-dance-at-uci-tuesday-lessons",
       "texas-tech-country-swing-lubbock",
+      "university-city-swing-philadelphia-wednesday",
       "utd-stop-pretending-you-cant-dance",
       "utsa-swing-dance-society-thursday",
     ];
@@ -41,6 +46,6 @@ describe("region filters", () => {
     const country = computeResults(venues, { ...DEFAULT_FILTERS, styles: ["Country Swing"] }, now);
     const countryIds = country.listed.map((r) => r.venue.id);
     expect(countryIds).toContain("texas-tech-country-swing-lubbock");
-    expect(countryIds).toHaveLength(53); // Texas Tech + 19 dance halls + GA Country Swing (Wave 4) + 8 Wave 5 + 24 Wave 6
+    expect(countryIds).toHaveLength(57); // Texas Tech + 19 dance halls + GA Country Swing (Wave 4) + 8 Wave 5 + 24 Wave 6 + 4 Wave 7
   });
 });
