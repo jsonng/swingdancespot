@@ -798,7 +798,8 @@ export function StatsPage() {
             className="inline-flex h-9 shrink-0 items-center gap-1 rounded-full border border-line-2 bg-card px-2.5 text-sm font-semibold text-ink-2 transition hover:border-ink hover:text-ink"
           >
             <ArrowLeft className="size-4" />
-            <span className="hidden min-[360px]:inline">Back to Map</span>
+            <span className="sm:hidden">Back</span>
+            <span className="hidden sm:inline">Back to Map</span>
           </a>
           <a href="/" className="flex min-w-0 items-center gap-1.5" aria-label="SwingDanceSpot home">
             <BrandLogo className="h-7 w-auto" />
@@ -835,8 +836,8 @@ export function StatsPage() {
             className="inline-flex h-9 shrink-0 items-center gap-1 rounded-full bg-ember px-3 text-sm font-semibold text-white shadow-sm transition hover:bg-ember-dark lg:ml-auto"
           >
             <Plus className="size-4" strokeWidth={2.5} />
-            <span className="hidden min-[360px]:inline">Submit a Dance</span>
-            <span className="min-[360px]:hidden">Add</span>
+            <span className="hidden sm:inline">Submit a Dance</span>
+            <span className="sm:hidden">Add</span>
           </button>
         </div>
       </header>
