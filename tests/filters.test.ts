@@ -1,0 +1,40 @@
+import { describe, expect, it } from "vitest";
+import { SEED_VENUES } from "../server/db";
+import type { Venue } from "../shared/types";
+import { computeResults, DEFAULT_FILTERS } from "../src/lib/filters";
+import { centralNow } from "../shared/schedule";
+
+const venues = SEED_VENUES.map(
+  (v) => ({ ...v, origin: "seed", submittedAt: null, community: {} }) as unknown as Venue,
+);
+const now = centralNow(new Date("2026-12-20T18:00:00Z"));
+
+/** Mirrors the map's visible-marker rule in MapView. */
+const mapVisible = (results: ReturnType<typeof computeResults>) => results.all.filter((r) => r.passes && r.inRegion);
+
+describe("region filters", () => {
+  it("College Scenes restricts both the list and the map to the four college clubs", () => {
+    const results = computeResults(venues, { ...DEFAULT_FILTERS, region: "college" }, now);
+    const college = [
+      "aggiewesties-college-station",
+      "texas-tech-country-swing-lubbock",
+      "utd-stop-pretending-you-cant-dance",
+      "utsa-swing-dance-society-thursday",
+    ];
+    expect(results.listed.map((r) => r.venue.id).sort()).toEqual(college);
+    expect(mapVisible(results).map((r) => r.venue.id).sort()).toEqual(college);
+  });
+
+  it("Lindy Hop + East Coast Swing excludes Texas Tech Country Swing", () => {
+    const results = computeResults(
+      venues,
+      { ...DEFAULT_FILTERS, styles: ["Lindy Hop", "East Coast Swing"] },
+      now,
+    );
+    expect(results.listed.map((r) => r.venue.id)).not.toContain("texas-tech-country-swing-lubbock");
+    const country = computeResults(venues, { ...DEFAULT_FILTERS, styles: ["Country Swing"] }, now);
+    const countryIds = country.listed.map((r) => r.venue.id);
+    expect(countryIds).toContain("texas-tech-country-swing-lubbock");
+    expect(countryIds).toHaveLength(13); // Texas Tech + 12 dance halls
+  });
+});

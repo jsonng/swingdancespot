@@ -1,0 +1,198 @@
+import { BadgeCheck, Check, ChevronDown, GraduationCap, RotateCcw } from "lucide-react";
+import { useRef, useState, type ReactNode } from "react";
+import { DANCE_STYLES, MUSIC_TYPES, SIZE_TIERS } from "../../shared/constants";
+import type { MusicType, SizeTier } from "../../shared/types";
+import { activeFilterCount, type FilterState } from "../lib/filters";
+import { REGIONS, type RegionKey } from "../lib/regions";
+import { MusicDot } from "./Badges";
+import { Popover } from "./Popover";
+
+interface FilterBarProps {
+  filters: FilterState;
+  onChange: (patch: Partial<FilterState>) => void;
+  onRegion: (region: RegionKey) => void;
+  onClear: () => void;
+}
+
+function chipClass(active: boolean): string {
+  return `inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-[13px] font-semibold transition ${
+    active
+      ? "border-ink bg-ink text-white"
+      : "border-line-2 bg-card text-ink-2 hover:border-ink-3 hover:text-ink"
+  }`;
+}
+
+interface Option<T extends string> {
+  value: T;
+  label: string;
+  hint?: string;
+  icon?: ReactNode;
+}
+
+function MultiSelectChip<T extends string>({
+  label,
+  options,
+  selected,
+  onChange,
+  testId,
+  note,
+}: {
+  label: string;
+  options: Option<T>[];
+  selected: T[];
+  onChange: (next: T[]) => void;
+  testId: string;
+  note?: string;
+}) {
+  const ref = useRef<HTMLButtonElement>(null);
+  const [open, setOpen] = useState(false);
+  const toggle = (value: T) =>
+    onChange(selected.includes(value) ? selected.filter((v) => v !== value) : [...selected, value]);
+  const summary =
+    selected.length === 0
+      ? label
+      : selected.length === 1
+        ? options.find((o) => o.value === selected[0])?.label ?? label
+        : `${label} · ${selected.length}`;
+
+  return (
+    <>
+      <button
+        ref={ref}
+        type="button"
+        className={chipClass(selected.length > 0)}
+        onClick={() => setOpen((v) => !v)}
+        aria-haspopup="dialog"
+        aria-expanded={open}
+        data-testid={testId}
+      >
+        {summary}
+        <ChevronDown className={`size-3.5 transition ${open ? "rotate-180" : ""}`} />
+      </button>
+      <Popover open={open} onClose={() => setOpen(false)} anchorRef={ref} label={label} className="w-64">
+        <div className="p-2" data-testid={`${testId}-options`}>
+          <div className="eyebrow px-2 pb-1 pt-1">{label}</div>
+          {options.map((option) => {
+            const on = selected.includes(option.value);
+            return (
+              <button
+                key={option.value}
+                type="button"
+                role="checkbox"
+                aria-checked={on}
+                onClick={() => toggle(option.value)}
+                className={`flex w-full items-center gap-2.5 rounded-xl px-2 py-2 text-left text-sm transition ${
+                  on ? "bg-paper-2 font-semibold text-ink" : "text-ink-2 hover:bg-paper"
+                }`}
+              >
+                <span
+                  className={`grid size-4.5 shrink-0 place-items-center rounded-md border ${
+                    on ? "border-ink bg-ink text-white" : "border-line-2 bg-card"
+                  }`}
+                >
+                  {on && <Check className="size-3" strokeWidth={3} />}
+                </span>
+                {option.icon}
+                <span className="flex-1">{option.label}</span>
+                {option.hint && <span className="text-xs font-normal text-ink-3">{option.hint}</span>}
+              </button>
+            );
+          })}
+          {note && <p className="px-2 pb-1 pt-2 text-xs text-ink-3">{note}</p>}
+          <div className="mt-1 flex justify-between border-t border-line px-1 pt-2">
+            <button
+              type="button"
+              className="rounded-full px-2 py-1 text-xs font-semibold text-ink-3 hover:text-ink disabled:opacity-40"
+              disabled={selected.length === 0}
+              onClick={() => onChange([])}
+            >
+              Clear
+            </button>
+            <button
+              type="button"
+              className="rounded-full bg-ink px-3 py-1 text-xs font-semibold text-white"
+              onClick={() => setOpen(false)}
+            >
+              Done
+            </button>
+          </div>
+        </div>
+      </Popover>
+    </>
+  );
+}
+
+export function FilterBar({ filters, onChange, onRegion, onClear }: FilterBarProps) {
+  const count = activeFilterCount(filters);
+  return (
+    <div className="scrollbar-none flex items-center gap-2 overflow-x-auto px-4 py-2.5 lg:px-6" data-testid="filter-bar">
+      <div className="flex shrink-0 items-center gap-1.5" role="group" aria-label="Jump to a metro">
+        {REGIONS.map((region) => {
+          const active = filters.region === region.key && !filters.bounds;
+          return (
+            <button
+              key={region.key}
+              type="button"
+              data-testid={`region-${region.key}`}
+              aria-pressed={active}
+              onClick={() => onRegion(region.key)}
+              className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-[13px] font-semibold transition ${
+                active ? "bg-ember text-white shadow-sm" : "text-ink-2 hover:bg-paper-2 hover:text-ink"
+              }`}
+            >
+              {region.key === "college" && <GraduationCap className="-mt-0.5 mr-1 inline size-3.5" />}
+              {region.label}
+            </button>
+          );
+        })}
+      </div>
+      <span className="mx-1 h-6 w-px shrink-0 bg-line-2" aria-hidden />
+      <MultiSelectChip
+        label="Dance style"
+        testId="filter-style"
+        options={DANCE_STYLES.map((s) => ({ value: s, label: s }))}
+        selected={filters.styles}
+        onChange={(styles) => onChange({ styles })}
+      />
+      <MultiSelectChip<MusicType>
+        label="Music"
+        testId="filter-music"
+        options={MUSIC_TYPES.map((m) => ({
+          value: m.value,
+          label: m.label,
+          icon: <MusicDot type={m.value} className="size-3" />,
+        }))}
+        selected={filters.music}
+        onChange={(music) => onChange({ music })}
+        note="Live Band and DJ also include nights that feature both."
+      />
+      <MultiSelectChip<SizeTier>
+        label="Venue size"
+        testId="filter-size"
+        options={SIZE_TIERS.map((s) => ({ value: s.value, label: s.label, hint: s.hint }))}
+        selected={filters.sizes}
+        onChange={(sizes) => onChange({ sizes })}
+      />
+      <button
+        type="button"
+        className={chipClass(filters.beginner)}
+        aria-pressed={filters.beginner}
+        data-testid="filter-beginner"
+        onClick={() => onChange({ beginner: !filters.beginner })}
+      >
+        <BadgeCheck className="size-3.5" />
+        Beginner lesson
+      </button>
+      {count > 0 && (
+        <button
+          type="button"
+          onClick={onClear}
+          className="inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] font-semibold text-ember hover:bg-ember-soft"
+        >
+          <RotateCcw className="size-3.5" />
+          Clear {count}
+        </button>
+      )}
+    </div>
+  );
+}

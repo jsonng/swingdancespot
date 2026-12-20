@@ -1,0 +1,212 @@
+import { CalendarSearch, MapPinned, Plus, RotateCcw, X } from "lucide-react";
+import { formatLongDate, formatRange, type CentralNow } from "../../shared/schedule";
+import { activeFilterCount, type FilterState, type Results } from "../lib/filters";
+import { regionByKey } from "../lib/regions";
+import type { CommunityActions } from "./Community";
+import { VenueCard } from "./VenueCard";
+
+interface VenueListProps {
+  results: Results;
+  filters: FilterState;
+  now: CentralNow;
+  windowLabel: string;
+  status: "loading" | "ready" | "error";
+  error: string | null;
+  selectedId: string | null;
+  onSelect: (id: string) => void;
+  onHover: (id: string | null) => void;
+  actions: CommunityActions;
+  onClearArea: () => void;
+  onClearRegion: () => void;
+  onClearFilters: () => void;
+  onAnyDay: () => void;
+  onRetry: () => void;
+  onSubmitDance: () => void;
+}
+
+function Skeleton() {
+  return (
+    <div className="space-y-3 p-4" aria-busy="true" aria-label="Loading dances">
+      {[0, 1, 2, 3].map((i) => (
+        <div key={i} className="animate-pulse rounded-2xl border border-line bg-card p-4">
+          <div className="h-5 w-32 rounded-full bg-paper-2" />
+          <div className="mt-3 h-5 w-3/4 rounded bg-paper-2" />
+          <div className="mt-2 h-3.5 w-1/2 rounded bg-paper-2" />
+          <div className="mt-4 flex gap-2">
+            <div className="h-5 w-20 rounded-full bg-paper-2" />
+            <div className="h-5 w-16 rounded-full bg-paper-2" />
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+export function VenueList(props: VenueListProps) {
+  const { results, filters, now, windowLabel, status } = props;
+  const dateActive = filters.dateMode !== "any";
+  const region = regionByKey(filters.region);
+  const confirmed = results.listed.filter((r) => r.status === "confirmed");
+  const possible = results.listed.filter((r) => r.status === "possible");
+  const where = filters.bounds ? "in this map area" : filters.region === "all" ? "across Texas" : `in ${region.label}`;
+  const filterCount = activeFilterCount(filters);
+
+  const eyebrow = results.window
+    ? results.window.from === results.window.to
+      ? formatLongDate(results.window.from)
+      : formatRange(results.window)
+    : `Today is ${formatLongDate(now.date)}`;
+
+  const renderCard = (r: (typeof results.listed)[number]) => (
+    <VenueCard
+      key={r.venue.id}
+      result={r}
+      now={now}
+      selected={props.selectedId === r.venue.id}
+      dateActive={dateActive}
+      onSelect={props.onSelect}
+      onHover={props.onHover}
+      actions={props.actions}
+    />
+  );
+
+  return (
+    <div className="flex h-full flex-col" data-testid="venue-list">
+      <div className="shrink-0 border-b border-line bg-paper px-4 pb-3 pt-4 lg:px-5">
+        <p className="eyebrow">{eyebrow} · Central Time</p>
+        <h2 className="mt-1 font-display text-[26px] font-semibold leading-tight tracking-tight" data-testid="result-heading">
+          {dateActive ? (
+            <>
+              <span data-testid="result-count">{confirmed.length}</span> dance{confirmed.length === 1 ? "" : "s"}{" "}
+              {windowLabel}
+            </>
+          ) : (
+            <>
+              <span data-testid="result-count">{results.listed.length}</span> swing night
+              {results.listed.length === 1 ? "" : "s"}
+            </>
+          )}
+          <span className="font-normal italic text-ink-3"> {where}</span>
+        </h2>
+        {dateActive && possible.length > 0 && (
+          <p className="mt-1 text-sm text-ink-2" data-testid="possible-count">
+            + {possible.length} more that run on select dates — check their calendars
+          </p>
+        )}
+        {(filters.bounds || filters.region !== "all" || filterCount > 0 || filters.query) && (
+          <div className="mt-2.5 flex flex-wrap gap-1.5">
+            {filters.bounds && (
+              <button
+                type="button"
+                onClick={props.onClearArea}
+                data-testid="clear-area"
+                className="inline-flex items-center gap-1 rounded-full bg-ink px-2.5 py-1 text-xs font-semibold text-white"
+              >
+                <MapPinned className="size-3.5" />
+                Map area
+                <X className="size-3.5 opacity-70" />
+              </button>
+            )}
+            {filters.region !== "all" && !filters.bounds && (
+              <button
+                type="button"
+                onClick={props.onClearRegion}
+                className="inline-flex items-center gap-1 rounded-full bg-ember-soft px-2.5 py-1 text-xs font-semibold text-ember"
+              >
+                {region.label}
+                <X className="size-3.5 opacity-70" />
+              </button>
+            )}
+            {filterCount > 0 && (
+              <button
+                type="button"
+                onClick={props.onClearFilters}
+                className="inline-flex items-center gap-1 rounded-full bg-paper-2 px-2.5 py-1 text-xs font-semibold text-ink-2"
+              >
+                {filterCount} filter{filterCount === 1 ? "" : "s"}
+                <X className="size-3.5 opacity-70" />
+              </button>
+            )}
+            {filters.query && (
+              <span className="inline-flex items-center rounded-full bg-paper-2 px-2.5 py-1 text-xs font-semibold text-ink-2">
+                “{filters.query}”
+              </span>
+            )}
+          </div>
+        )}
+      </div>
+
+      <div className="scroll-thin min-h-0 flex-1 overflow-y-auto pb-24 md:pb-6">
+        {status === "loading" ? (
+          <Skeleton />
+        ) : status === "error" ? (
+          <div className="m-4 rounded-2xl border border-alert/30 bg-alert-soft p-5 text-sm text-alert">
+            <p className="font-semibold">Couldn't load dances.</p>
+            <p className="mt-1">{props.error}</p>
+            <button type="button" onClick={props.onRetry} className="mt-3 rounded-full bg-alert px-4 py-1.5 font-semibold text-white">
+              Try again
+            </button>
+          </div>
+        ) : results.listed.length === 0 ? (
+          <div className="mx-4 mt-6 rounded-3xl border border-dashed border-line-2 bg-card/60 px-6 py-10 text-center" data-testid="empty-state">
+            <CalendarSearch className="mx-auto size-8 text-ink-3" />
+            <h3 className="mt-3 font-display text-xl font-semibold">No dances match — yet</h3>
+            <p className="mx-auto mt-1 max-w-xs text-sm text-ink-2">
+              Try widening your dates or filters. Know a night we're missing? Add it for everyone.
+            </p>
+            <div className="mt-5 flex flex-wrap justify-center gap-2">
+              {dateActive && (
+                <button type="button" onClick={props.onAnyDay} className="rounded-full bg-ink px-4 py-2 text-sm font-semibold text-white">
+                  Show any day
+                </button>
+              )}
+              {(filterCount > 0 || filters.bounds || filters.region !== "all") && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    props.onClearFilters();
+                    props.onClearArea();
+                  }}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-line-2 px-4 py-2 text-sm font-semibold"
+                >
+                  <RotateCcw className="size-3.5" /> Reset filters
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={props.onSubmitDance}
+                className="inline-flex items-center gap-1.5 rounded-full border border-ember/40 px-4 py-2 text-sm font-semibold text-ember"
+              >
+                <Plus className="size-3.5" /> Submit a Dance
+              </button>
+            </div>
+          </div>
+        ) : (
+          <div className="space-y-3 p-4 lg:px-5">
+            {confirmed.map(renderCard)}
+            {possible.length > 0 && (
+              <>
+                <div className="pb-1 pt-4">
+                  <h3 className="font-display text-lg font-semibold">
+                    {dateActive ? "Possibly dancing" : "Select-date dances"}
+                  </h3>
+                  <p className="text-xs text-ink-3">
+                    These run monthly or on select dates the organizer announces — confirm on their calendar.
+                  </p>
+                </div>
+                {possible.map(renderCard)}
+              </>
+            )}
+            <div className="rounded-2xl border border-dashed border-line-2 px-4 py-5 text-center text-sm text-ink-2">
+              Missing a night?{" "}
+              <button type="button" onClick={props.onSubmitDance} className="font-semibold text-ember underline-offset-4 hover:underline">
+                Submit a Dance
+              </button>{" "}
+              and it will appear on the map once it's approved.
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,197 @@
+export type SizeTier = "large" | "medium" | "small";
+export type MusicType = "live_band" | "dj" | "both";
+export type Frequency = "weekly" | "monthly" | "select_dates";
+
+export interface Schedule {
+  frequency: Frequency | string;
+  /** 0 = Sunday … 6 = Saturday */
+  daysOfWeek: number[];
+  /** Nth occurrence of the weekday within the month (1–5). */
+  weekOfMonth?: number[];
+  lessonTime: string | null;
+  socialTime: string | null;
+  scheduleSummary: string;
+}
+
+export interface YouTubeVideo {
+  videoId: string;
+  title: string;
+  url: string;
+}
+
+/** Venue record exactly as it appears in the seed dataset. */
+export interface VenueRecord {
+  id: string;
+  name: string;
+  organizer: string;
+  city: string;
+  metro: string;
+  state: string;
+  address: string;
+  lat: number;
+  lng: number;
+  venueType: string;
+  sizeTier: SizeTier;
+  crowdSizeLabel: string | null;
+  floorType: string | null;
+  styles: string[];
+  musicType: MusicType;
+  musicNotes: string | null;
+  schedule: Schedule;
+  beginnerLesson: boolean;
+  lessonNotes: string | null;
+  coverCharge: string | null;
+  ageLimit: string | null;
+  parkingNotes: string | null;
+  website: string | null;
+  calendarUrl: string | null;
+  sourcePlatform: string;
+  lastVerified: string;
+  youtubeVideos: YouTubeVideo[];
+  description: string | null;
+  /** Only present on community submissions. */
+  isCollegeClub?: boolean;
+  locationApproximate?: boolean;
+  submittedBy?: string | null;
+}
+
+export type CrowdOption = "<40" | "40–100" | "100–200" | "200+";
+export type FloorOption = "Sprung Wood" | "Hardwood" | "Concrete / Bar Floor";
+export type TagKind = "crowd" | "floor";
+
+export type ReportKind =
+  | "night_change"
+  | "time_change"
+  | "moved"
+  | "cancelled"
+  | "paused"
+  | "missing_info"
+  | "other";
+
+export interface CommunityReport {
+  id: number;
+  kind: ReportKind;
+  details: string;
+  field: string | null;
+  effectiveDate: string | null;
+  reporterName: string | null;
+  createdAt: string;
+}
+
+export interface CommunityInfo {
+  confirmCount: number;
+  lastConfirmedAt: string | null;
+  crowdVotes: Record<string, number>;
+  floorVotes: Record<string, number>;
+  reports: CommunityReport[];
+  mine: {
+    confirmedAt: string | null;
+    crowdVote: string | null;
+    floorVote: string | null;
+  };
+}
+
+export interface Venue extends VenueRecord {
+  origin: "seed" | "community";
+  submittedAt: string | null;
+  community: CommunityInfo;
+  /** Swing bands with a verified gig at this venue (added by the API). */
+  bands?: VenueBandSummary[];
+}
+
+/** One appearance of a swing band at a venue or event. */
+export interface BandGig {
+  /** SwingDanceSpot venue id, or null when the gig is at a place not on SwingDanceSpot. */
+  venueId: string | null;
+  venueName: string;
+  city: string;
+  frequency: string;
+  dayOfWeek: string | null;
+  startTime: string | null;
+  endTime: string | null;
+  scheduleText: string;
+  cover: string | null;
+  notes: string | null;
+}
+
+/** A verified Texas swing band and where it plays. */
+export interface Band {
+  id: string;
+  name: string;
+  city: string;
+  metro: string;
+  styles: string[];
+  subgenre: string;
+  bio: string | null;
+  members: string[];
+  website: string | null;
+  instagram: string | null;
+  gigs: BandGig[];
+  sourceUrl: string | null;
+  lastVerified: string | null;
+}
+
+/** Compact band reference attached to a venue. */
+export interface VenueBandSummary {
+  id: string;
+  name: string;
+  scheduleText: string;
+  subgenre: string;
+}
+
+export interface SubmitDanceInput {
+  name: string;
+  organizer: string;
+  city: string;
+  address: string;
+  lat?: number | null;
+  lng?: number | null;
+  venueType: string;
+  sizeTier: SizeTier;
+  frequency: Frequency;
+  daysOfWeek: number[];
+  weekOfMonth?: number[];
+  lessonStart?: string | null;
+  lessonEnd?: string | null;
+  socialStart: string;
+  socialEnd?: string | null;
+  styles: string[];
+  musicType: MusicType;
+  musicNotes?: string | null;
+  beginnerLesson: boolean;
+  lessonNotes?: string | null;
+  coverCharge?: string | null;
+  website?: string | null;
+  youtubeUrl?: string | null;
+  description?: string | null;
+  isCollegeClub?: boolean;
+  submittedBy?: string | null;
+}
+
+export interface ReportInput {
+  kind: ReportKind;
+  details: string;
+  field?: string | null;
+  effectiveDate?: string | null;
+  reporterName?: string | null;
+}
+
+export type ModerationStatus = "approved" | "pending" | "rejected";
+export type SubmissionFilter = ModerationStatus | "all";
+
+/** A community submission as seen in the admin moderation queue. */
+export interface AdminSubmission extends Venue {
+  submittedAt: string;
+  submittedBy: string | null;
+  moderationStatus: ModerationStatus;
+  reviewedAt: string | null;
+  reviewNote: string | null;
+}
+
+/** A community report as seen in the admin moderation queue. */
+export interface AdminReport extends CommunityReport {
+  venueId: string;
+  venueName: string;
+  venueCity: string;
+  venueVisible: boolean;
+}

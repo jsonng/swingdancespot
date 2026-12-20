@@ -1,0 +1,362 @@
+import { List, Map as MapIcon } from "lucide-react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import type { ReportInput, SubmitDanceInput, TagKind, Venue } from "../shared/types";
+import type { CommunityActions } from "./components/Community";
+import { ContactModal } from "./components/ContactModal";
+import { DateControls } from "./components/DateControls";
+import { FilterBar } from "./components/FilterBar";
+import { Header } from "./components/Header";
+import { MapView, type ViewRequest } from "./components/MapView";
+import { ReportModal } from "./components/ReportModal";
+import { SubmitDanceModal } from "./components/SubmitDanceModal";
+import { useToast } from "./components/Toasts";
+import { VenueDetail, type MissingField } from "./components/VenueDetail";
+import { VenueList } from "./components/VenueList";
+import { BandList, ViewToggle } from "./components/BandList";
+import { Music, X } from "lucide-react";
+import { ApiError } from "./lib/api";
+import { computeResults, DEFAULT_FILTERS, windowLabel, type BoundsBox, type FilterState } from "./lib/filters";
+import { boundsOf, regionByKey, type RegionKey } from "./lib/regions";
+import { useCentralNow } from "./lib/useCentralNow";
+import { useVenueData } from "./lib/useVenueData";
+
+function shortName(venue: Venue): string {
+  return venue.name.split(/\s[—(]/)[0];
+}
+
+export function App() {
+  const now = useCentralNow();
+  const toast = useToast();
+  const data = useVenueData();
+  const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS);
+  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [hoverId, setHoverId] = useState<string | null>(null);
+  const [mobileTab, setMobileTab] = useState<"list" | "map">("list");
+  const [inactiveMode, setInactiveMode] = useState<"dim" | "hide">("dim");
+  const [viewRequest, setViewRequest] = useState<ViewRequest | null>(null);
+  const [submitOpen, setSubmitOpen] = useState(false);
+  const [contactOpen, setContactOpen] = useState(false);
+  const [reportTarget, setReportTarget] = useState<{ venueId: string; field?: MissingField } | null>(null);
+  const [view, setView] = useState<"venues" | "bands">("venues");
+  /** True while a history entry we pushed for the open venue sheet is on the stack. */
+  const detailHistoryRef = useRef(false);
+
+  const activeBand = filters.bandId ? (data.bands.find((b) => b.id === filters.bandId) ?? null) : null;
+
+  const results = useMemo(() => computeResults(data.venues, filters, now), [data.venues, filters, now]);
+  const dateActive = filters.dateMode !== "any";
+  const label = windowLabel(filters, now);
+  const selected = selectedId ? (results.all.find((r) => r.venue.id === selectedId) ?? null) : null;
+  const reportVenue = reportTarget ? (data.venues.find((v) => v.id === reportTarget.venueId) ?? null) : null;
+
+  const requestView = useCallback((request: Omit<ViewRequest, "id">) => {
+    setViewRequest({ ...request, id: performance.now() });
+  }, []);
+
+  const patchFilters = useCallback((patch: Partial<FilterState>) => setFilters((f) => ({ ...f, ...patch })), []);
+
+  const goToRegion = useCallback(
+    (key: RegionKey) => {
+      // Clicking the active "College Scenes" pill toggles it back to all of Texas.
+      if (key === "college" && filters.region === "college") key = "all";
+      setFilters((f) => ({ ...f, region: key, bounds: null }));
+      const venues = key === "all" ? data.venues : data.venues.filter(regionByKey(key).match);
+      const bounds = boundsOf(venues);
+      if (bounds) requestView({ bounds, maxZoom: key === "all" ? 7 : 12 });
+    },
+    [data.venues, requestView, filters.region],
+  );
+
+  const selectVenue = useCallback(
+    (id: string, fly: boolean) => {
+      // Push a history entry so the phone's Back button/gesture closes the venue sheet
+      // instead of leaving SwingDanceSpot.
+      setSelectedId((prev) => {
+        if (prev === null && !detailHistoryRef.current) {
+          try {
+            window.history.pushState({ ...(window.history.state ?? {}), swingdancespotVenue: id }, "");
+            detailHistoryRef.current = true;
+          } catch {
+            /* history unavailable */
+          }
+        } else if (detailHistoryRef.current) {
+          try {
+            window.history.replaceState({ ...(window.history.state ?? {}), swingdancespotVenue: id }, "");
+          } catch {
+            /* ignore */
+          }
+        }
+        return id;
+      });
+      const venue = data.venues.find((v) => v.id === id);
+      if (fly && venue) requestView({ center: [venue.lat, venue.lng], zoom: 14 });
+    },
+    [data.venues, requestView],
+  );
+
+  const onSelectFromList = useCallback((id: string) => selectVenue(id, true), [selectVenue]);
+  const onSelectFromMap = useCallback((id: string) => selectVenue(id, false), [selectVenue]);
+  const closeDetail = useCallback(() => {
+    if (detailHistoryRef.current) {
+      // Pop our entry; the popstate handler clears the selection.
+      window.history.back();
+      return;
+    }
+    setSelectedId(null);
+  }, []);
+
+  useEffect(() => {
+    const onPop = (event: PopStateEvent) => {
+      const state = event.state as { swingdancespotVenue?: string } | null;
+      if (state && typeof state.swingdancespotVenue === "string") {
+        detailHistoryRef.current = true;
+        setSelectedId(state.swingdancespotVenue);
+        return;
+      }
+      detailHistoryRef.current = false;
+      setSelectedId(null);
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
+
+  const openVenueFromBand = useCallback(
+    (id: string) => {
+      setView("venues");
+      setMobileTab("list");
+      // Make sure the venue isn't hidden by an active filter.
+      setFilters((f) => ({ ...f, query: "", bounds: null, bandId: null, dateMode: "any" }));
+      selectVenue(id, true);
+    },
+    [selectVenue],
+  );
+
+  const filterByBand = useCallback(
+    (bandId: string) => {
+      setView("venues");
+      setMobileTab("list");
+      setFilters((f) => ({ ...f, bandId, bounds: null, query: "" }));
+      const ids = new Set(
+        (data.bands.find((b) => b.id === bandId)?.gigs ?? []).map((g) => g.venueId).filter(Boolean) as string[],
+      );
+      const bounds = boundsOf(data.venues.filter((v) => ids.has(v.id)));
+      if (bounds) requestView({ bounds, maxZoom: 12 });
+    },
+    [data.bands, data.venues, requestView],
+  );
+
+  const clearBand = useCallback(() => setFilters((f) => ({ ...f, bandId: null })), []);
+
+  const actions: CommunityActions = useMemo(
+    () => ({
+      confirm: async (venue: Venue) => {
+        try {
+          const result = await data.confirm(venue.id);
+          toast.show(
+            result.alreadyConfirmed
+              ? "You've already confirmed this one today — thanks!"
+              : `Thanks! ${shortName(venue)} confirmed as still active.`,
+          );
+        } catch (error) {
+          toast.show(error instanceof ApiError ? error.message : "Couldn't save that", "error");
+        }
+      },
+      vote: async (venue: Venue, kind: TagKind, value: string) => {
+        const previous = kind === "crowd" ? venue.community.mine.crowdVote : venue.community.mine.floorVote;
+        try {
+          await data.vote(venue.id, kind, value);
+          const what = kind === "crowd" ? "Crowd size" : "Floor type";
+          toast.show(previous === value ? `${what} vote removed.` : `${what} tagged “${value}” for ${shortName(venue)}.`);
+        } catch (error) {
+          toast.show(error instanceof ApiError ? error.message : "Couldn't save that", "error");
+        }
+      },
+    }),
+    [data.confirm, data.vote, toast],
+  );
+
+  const submitReport = useCallback(
+    async (venue: Venue, input: ReportInput) => {
+      await data.report(venue.id, input);
+      toast.show("Update posted — thanks for keeping the map fresh.");
+    },
+    [data.report, toast],
+  );
+
+  const submitDance = useCallback(
+    async (input: SubmitDanceInput) => {
+      // Submissions wait in the moderation queue, so don't select or fly to them.
+      const venue = await data.submit(input);
+      toast.show("Submitted for review! Once approved, it will appear on SwingDanceSpot.");
+      return venue;
+    },
+    [data.submit, toast],
+  );
+
+  const onSearchArea = useCallback((bounds: BoundsBox) => {
+    setFilters((f) => ({ ...f, bounds, region: "all" }));
+  }, []);
+  const clearArea = useCallback(() => setFilters((f) => ({ ...f, bounds: null })), []);
+  const clearAttributeFilters = useCallback(
+    () => setFilters((f) => ({ ...f, styles: [], music: [], sizes: [], beginner: false, college: false })),
+    [],
+  );
+
+  return (
+    <div className="flex h-dvh flex-col overflow-hidden">
+      <Header
+        query={filters.query}
+        onQuery={(query) => patchFilters({ query })}
+        onSubmitDance={() => setSubmitOpen(true)}
+        onContact={() => setContactOpen(true)}
+        dateControls={<DateControls filters={filters} now={now} onChange={patchFilters} />}
+        filterBar={
+          <FilterBar filters={filters} onChange={patchFilters} onRegion={goToRegion} onClear={clearAttributeFilters} />
+        }
+      />
+
+      <main className="relative min-h-0 flex-1 md:grid md:grid-cols-[minmax(340px,400px)_1fr] md:grid-rows-[minmax(0,1fr)] lg:grid-cols-[440px_1fr] xl:grid-cols-[470px_1fr]">
+        <section
+          className={`absolute inset-0 z-10 flex flex-col bg-paper md:relative md:z-20 md:min-h-0 md:border-r md:border-line ${
+            mobileTab === "list" ? "" : "invisible md:visible"
+          } ${selectedId ? "max-md:fixed max-md:z-[1300]" : ""}`}
+          aria-label="Dance list"
+        >
+          <ViewToggle
+            view={view}
+            venueCount={results.listed.length}
+            bandCount={data.bands.length}
+            onChange={(next) => {
+              setView(next);
+              setMobileTab("list");
+            }}
+          />
+          {view === "bands" ? (
+            <BandList
+              bands={data.bands}
+              venues={data.venues}
+              filters={filters}
+              status={data.status}
+              activeBandId={filters.bandId}
+              onOpenVenue={openVenueFromBand}
+              onFilterByBand={filterByBand}
+              onClearFilters={() => {
+                clearAttributeFilters();
+                patchFilters({ query: "", region: "all" });
+              }}
+            />
+          ) : (
+          <>
+          {activeBand && (
+            <div className="flex shrink-0 items-center gap-2 border-b border-line bg-plum-soft/50 px-4 py-2 lg:px-5" data-testid="active-band-filter">
+              <span className="text-xs font-medium text-ink-2">Venues where this band plays:</span>
+              <button
+                type="button"
+                onClick={clearBand}
+                data-testid="clear-band"
+                className="inline-flex items-center gap-1 rounded-full bg-plum px-2.5 py-1 text-xs font-semibold text-white"
+                aria-label={"Remove band filter " + activeBand.name}
+              >
+                <Music className="size-3.5" />
+                {activeBand.name}
+                <X className="size-3.5 opacity-80" />
+              </button>
+            </div>
+          )}
+          <div className="min-h-0 flex-1">
+          <VenueList
+            results={results}
+            filters={filters}
+            now={now}
+            windowLabel={label}
+            status={data.status}
+            error={data.error}
+            selectedId={selectedId}
+            onSelect={onSelectFromList}
+            onHover={setHoverId}
+            actions={actions}
+            onClearArea={clearArea}
+            onClearRegion={() => goToRegion("all")}
+            onClearFilters={clearAttributeFilters}
+            onAnyDay={() => patchFilters({ dateMode: "any" })}
+            onRetry={data.reload}
+            onSubmitDance={() => setSubmitOpen(true)}
+          />
+          </div>
+          </>
+          )}
+          {selected && (
+            <div className="visible">
+              <VenueDetail
+                result={selected}
+                now={now}
+                dateActive={dateActive}
+                onClose={closeDetail}
+                actions={actions}
+                onReport={(venue, field) => setReportTarget({ venueId: venue.id, field })}
+              />
+            </div>
+          )}
+        </section>
+
+        <section className="absolute inset-0 md:relative md:min-h-0" aria-label="Map">
+          <MapView
+            results={results.all}
+            now={now}
+            dateActive={dateActive}
+            windowLabel={label}
+            inactiveMode={inactiveMode}
+            onInactiveModeChange={setInactiveMode}
+            selectedId={selectedId}
+            hoverId={hoverId}
+            onSelect={onSelectFromMap}
+            viewRequest={viewRequest}
+            onSearchArea={onSearchArea}
+            areaActive={Boolean(filters.bounds)}
+            onClearArea={clearArea}
+          />
+        </section>
+
+        <div className="pointer-events-none fixed inset-x-0 bottom-4 z-[1100] flex justify-center pb-[env(safe-area-inset-bottom)] md:hidden">
+          <div className="pointer-events-auto inline-flex rounded-full bg-ink p-1 shadow-[var(--shadow-pop)]" role="tablist">
+            {(
+              [
+                ["list", "List", List],
+                ["map", "Map", MapIcon],
+              ] as const
+            ).map(([key, text, Icon]) => (
+              <button
+                key={key}
+                type="button"
+                role="tab"
+                aria-selected={mobileTab === key}
+                data-testid={`tab-${key}`}
+                onClick={() => setMobileTab(key)}
+                className={`inline-flex items-center gap-1.5 rounded-full px-5 py-2 text-sm font-semibold transition ${
+                  mobileTab === key ? "bg-card text-ink" : "text-white/80"
+                }`}
+              >
+                <Icon className="size-4" />
+                {text}
+                {key === "list" && (
+                  <span className={`rounded-full px-1.5 text-xs ${mobileTab === key ? "bg-paper-2" : "bg-white/15"}`}>
+                    {results.listed.length}
+                  </span>
+                )}
+              </button>
+            ))}
+          </div>
+        </div>
+      </main>
+
+      <ContactModal open={contactOpen} onClose={() => setContactOpen(false)} />
+      <SubmitDanceModal open={submitOpen} onClose={() => setSubmitOpen(false)} onSubmit={submitDance} />
+      <ReportModal
+        venue={reportVenue}
+        field={reportTarget?.field}
+        onClose={() => setReportTarget(null)}
+        onSubmit={submitReport}
+      />
+    </div>
+  );
+}

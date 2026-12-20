@@ -1,0 +1,11 @@
+import { chromium } from "playwright";
+const browser = await chromium.launch({ headless: true, executablePath: "/usr/bin/google-chrome" });
+const d = await browser.newPage({ viewport: { width: 1366, height: 850 } });
+await d.goto("https://easier-tee-ping-gap.trycloudflare.com", { waitUntil: "networkidle" });
+await d.click('[data-testid="open-contact"]');
+await d.waitForSelector('[data-testid="contact-modal"]');
+await d.waitForTimeout(1500);
+await d.locator('[data-testid="contact-modal"]').evaluate((el) => Promise.all(el.getAnimations({ subtree: true }).map((a) => a.finished)));
+console.log(await d.locator('[role="dialog"]').evaluate((e) => getComputedStyle(e).opacity + " " + getComputedStyle(e.parentElement).opacity));
+await d.screenshot({ path: "/workspace/swingdancespot-contact-modal.png" });
+await browser.close();

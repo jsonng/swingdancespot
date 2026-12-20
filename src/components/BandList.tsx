@@ -1,0 +1,261 @@
+import { CalendarDays, ExternalLink, MapPin, Music, Ticket, Users, X } from "lucide-react";
+import { useMemo } from "react";
+import type { Band, BandGig, Venue } from "../../shared/types";
+import type { FilterState } from "../lib/filters";
+import { regionByKey, type RegionKey } from "../lib/regions";
+
+export function normalizeText(value: string): string {
+  return value
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[’']/g, "");
+}
+
+function bandMetroKey(band: Band): RegionKey | null {
+  const m = normalizeText(band.metro);
+  if (m === "austin") return "austin";
+  if (m === "dfw" || m.includes("dallas") || m.includes("fort worth")) return "dfw";
+  if (m === "houston") return "houston";
+  if (m === "san antonio") return "san-antonio";
+  return null;
+}
+
+/** Bands tab filtering: shared search box, metro pills and dance-style filter. */
+export function filterBands(bands: Band[], filters: FilterState): Band[] {
+  const terms = normalizeText(filters.query).split(/\s+/).filter(Boolean);
+  return bands.filter((band) => {
+    if (filters.region !== "all" && filters.region !== "college" && bandMetroKey(band) !== filters.region) return false;
+    if (filters.styles.length && !filters.styles.some((s) => band.styles.includes(s))) return false;
+    if (terms.length) {
+      const text = normalizeText(
+        [
+          band.name,
+          band.city,
+          band.metro,
+          band.subgenre,
+          band.bio ?? "",
+          band.styles.join(" "),
+          band.members.join(" "),
+          band.gigs.map((g) => `${g.venueName} ${g.city}`).join(" "),
+        ].join(" | "),
+      );
+      if (!terms.every((t) => text.includes(t))) return false;
+    }
+    return true;
+  });
+}
+
+export function ViewToggle({
+  view,
+  venueCount,
+  bandCount,
+  onChange,
+}: {
+  view: "venues" | "bands";
+  venueCount: number;
+  bandCount: number;
+  onChange: (view: "venues" | "bands") => void;
+}) {
+  return (
+    <div className="flex shrink-0 items-center gap-2 border-b border-line bg-paper px-4 py-2 lg:px-5" role="tablist" aria-label="Browse venues or bands">
+      {(
+        [
+          ["venues", "Venues", venueCount],
+          ["bands", "Bands", bandCount],
+        ] as const
+      ).map(([key, label, count]) => (
+        <button
+          key={key}
+          type="button"
+          role="tab"
+          aria-selected={view === key}
+          data-testid={`view-${key}`}
+          onClick={() => onChange(key)}
+          className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-[13px] font-semibold transition ${
+            view === key ? "border-ink bg-ink text-white" : "border-line-2 bg-card text-ink-2 hover:border-ink-3 hover:text-ink"
+          }`}
+        >
+          {key === "bands" && <Music className="size-3.5" />}
+          {label}
+          <span className={`rounded-full px-1.5 text-[11px] ${view === key ? "bg-white/20" : "bg-paper-2"}`}>{count}</span>
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function GigRow({ gig, venues, onOpenVenue }: { gig: BandGig; venues: Venue[]; onOpenVenue: (id: string) => void }) {
+  const linked = gig.venueId ? venues.find((v) => v.id === gig.venueId) : undefined;
+  return (
+    <li className="rounded-xl border border-line bg-paper/60 px-3 py-2" data-testid="band-gig">
+      <div className="flex items-start gap-1.5 text-sm">
+        <MapPin className="mt-0.5 size-3.5 shrink-0 text-ember" />
+        {linked ? (
+          <button
+            type="button"
+            onClick={() => onOpenVenue(linked.id)}
+            data-testid="gig-venue-link"
+            className="text-left font-semibold text-ocean underline-offset-2 hover:underline"
+          >
+            {gig.venueName}
+          </button>
+        ) : (
+          <span className="font-semibold text-ink">
+            {gig.venueName} <span className="font-normal text-ink-3">· {gig.city}</span>
+            <span className="ml-1 rounded-full bg-paper-2 px-1.5 py-0.5 text-[10px] font-medium text-ink-3">not on map yet</span>
+          </span>
+        )}
+      </div>
+      <p className="mt-1 flex items-start gap-1.5 text-[13px] text-ink-2">
+        <CalendarDays className="mt-0.5 size-3.5 shrink-0 text-ink-3" />
+        <span>{gig.scheduleText}</span>
+      </p>
+      {gig.cover && (
+        <p className="mt-0.5 flex items-start gap-1.5 text-xs text-ink-2">
+          <Ticket className="mt-0.5 size-3.5 shrink-0 text-ink-3" />
+          <span>{gig.cover}</span>
+        </p>
+      )}
+      {gig.notes && <p className="mt-1 text-xs leading-relaxed text-ink-3">{gig.notes}</p>}
+    </li>
+  );
+}
+
+export function BandCard({
+  band,
+  venues,
+  active,
+  onOpenVenue,
+  onFilterByBand,
+}: {
+  band: Band;
+  venues: Venue[];
+  active: boolean;
+  onOpenVenue: (id: string) => void;
+  onFilterByBand: (bandId: string) => void;
+}) {
+  const linkedCount = new Set(band.gigs.filter((g) => g.venueId && venues.some((v) => v.id === g.venueId)).map((g) => g.venueId)).size;
+  return (
+    <article className="rounded-2xl border border-line bg-card p-4 shadow-[var(--shadow-card)]" data-testid="band-card" data-band-id={band.id}>
+      <div className="flex flex-wrap items-center gap-1.5">
+        <span className="inline-flex items-center gap-1 rounded-full bg-plum-soft px-2 py-0.5 text-[11px] font-semibold text-plum">
+          <Music className="size-3" />
+          {band.subgenre}
+        </span>
+        <span className="inline-flex items-center gap-1 rounded-full bg-paper-2 px-2 py-0.5 text-[11px] font-semibold text-ink-2">
+          <MapPin className="size-3" />
+          {band.city}
+          {band.metro !== band.city ? ` · ${band.metro}` : ""}
+        </span>
+      </div>
+      <h3 className="mt-2 font-display text-[20px] font-semibold leading-snug tracking-tight text-ink">{band.name}</h3>
+      {band.bio && <p className="mt-1.5 text-[13px] leading-relaxed text-ink-2">{band.bio}</p>}
+      {band.styles.length > 0 && (
+        <div className="mt-2 flex flex-wrap gap-1">
+          {band.styles.map((s) => (
+            <span key={s} className="rounded-full border border-line-2 px-2 py-0.5 text-[11px] font-medium text-ink-2">
+              {s}
+            </span>
+          ))}
+        </div>
+      )}
+      {band.members.length > 0 && (
+        <p className="mt-2 flex items-start gap-1.5 text-xs text-ink-2">
+          <Users className="mt-0.5 size-3.5 shrink-0 text-ink-3" />
+          <span>{band.members.join(" · ")}</span>
+        </p>
+      )}
+      {(band.website || band.instagram) && (
+        <p className="mt-2 flex flex-wrap gap-3 text-xs font-semibold">
+          {band.website && (
+            <a href={band.website} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-ocean hover:underline">
+              Website <ExternalLink className="size-3" />
+            </a>
+          )}
+          {band.instagram && (
+            <a href={band.instagram} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-ocean hover:underline">
+              Instagram <ExternalLink className="size-3" />
+            </a>
+          )}
+        </p>
+      )}
+      <p className="eyebrow mt-3 mb-1.5">Where they play</p>
+      <ul className="space-y-1.5">
+        {band.gigs.map((gig, i) => (
+          <GigRow key={i} gig={gig} venues={venues} onOpenVenue={onOpenVenue} />
+        ))}
+      </ul>
+      {linkedCount > 0 && (
+        <button
+          type="button"
+          onClick={() => onFilterByBand(band.id)}
+          data-testid="filter-by-band"
+          className={`mt-3 inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
+            active ? "border-ember bg-ember text-white" : "border-line-2 text-ink-2 hover:border-ink hover:text-ink"
+          }`}
+        >
+          <MapPin className="size-3.5" />
+          {active ? "Showing on map" : "Filter map by band"}
+          <span className="opacity-75">· {linkedCount} venue{linkedCount === 1 ? "" : "s"}</span>
+        </button>
+      )}
+    </article>
+  );
+}
+
+interface BandListProps {
+  bands: Band[];
+  venues: Venue[];
+  filters: FilterState;
+  status: "loading" | "ready" | "error";
+  activeBandId: string | null;
+  onOpenVenue: (id: string) => void;
+  onFilterByBand: (bandId: string) => void;
+  onClearFilters: () => void;
+}
+
+export function BandList({ bands, venues, filters, status, activeBandId, onOpenVenue, onFilterByBand, onClearFilters }: BandListProps) {
+  const shown = useMemo(() => filterBands(bands, filters), [bands, filters]);
+  const region = regionByKey(filters.region);
+  const where = filters.region === "all" || filters.region === "college" ? "across Texas" : `in ${region.label}`;
+  return (
+    <div className="flex min-h-0 flex-1 flex-col" data-testid="band-list">
+      <div className="shrink-0 border-b border-line bg-paper px-4 pb-3 pt-3 lg:px-5">
+        <p className="eyebrow">Texas swing bands · verified Dec 2026</p>
+        <h2 className="mt-1 font-display text-[26px] font-semibold leading-tight tracking-tight" data-testid="band-heading">
+          <span data-testid="band-count">{shown.length}</span> swing band{shown.length === 1 ? "" : "s"}
+          <span className="font-normal italic text-ink-3"> {where}</span>
+        </h2>
+        {filters.query && (
+          <span className="mt-2 inline-flex items-center rounded-full bg-paper-2 px-2.5 py-1 text-xs font-semibold text-ink-2">
+            “{filters.query}”
+          </span>
+        )}
+      </div>
+      <div className="scroll-thin min-h-0 flex-1 overflow-y-auto pb-24 md:pb-6">
+        {status === "loading" && bands.length === 0 ? (
+          <p className="p-5 text-sm text-ink-3">Loading bands…</p>
+        ) : shown.length === 0 ? (
+          <div className="p-6 text-center text-sm text-ink-2">
+            <p>No swing bands match.</p>
+            <button type="button" onClick={onClearFilters} className="mt-2 inline-flex items-center gap-1 font-semibold text-ember hover:underline">
+              <X className="size-3.5" /> Clear search & filters
+            </button>
+          </div>
+        ) : (
+          <div className="space-y-3 p-3 lg:p-4">{shown.map((band) => (
+            <BandCard
+              key={band.id}
+              band={band}
+              venues={venues}
+              active={activeBandId === band.id}
+              onOpenVenue={onOpenVenue}
+              onFilterByBand={onFilterByBand}
+            />
+          ))}</div>
+        )}
+      </div>
+    </div>
+  );
+}

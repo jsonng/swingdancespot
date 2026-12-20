@@ -1,0 +1,181 @@
+import { CalendarClock, CirclePlay, Music, GraduationCap, MapPin, Ticket } from "lucide-react";
+import { memo } from "react";
+import { WEEKDAY_SHORT } from "../../shared/constants";
+import {
+  holidayName,
+  isSemesterBased,
+  lessonStartLabel,
+  occurrenceLabel,
+  type CentralNow,
+} from "../../shared/schedule";
+import { isCollegeClub } from "../../shared/venue-utils";
+import type { VenueResult } from "../lib/filters";
+import { BeginnerBadge, CommunityBadge, MusicBadge, SizeBadge, StyleTags } from "./Badges";
+import { ConfirmButton, TagChip, type CommunityActions } from "./Community";
+import { headlineReport, ReportBanner } from "./Reports";
+
+interface VenueCardProps {
+  result: VenueResult;
+  now: CentralNow;
+  selected: boolean;
+  dateActive: boolean;
+  onSelect: (id: string) => void;
+  onHover: (id: string | null) => void;
+  actions: CommunityActions;
+}
+
+export function DateChip({ result, now, dateActive }: { result: VenueResult; now: CentralNow; dateActive: boolean }) {
+  const { venue, occurrence, status } = result;
+  if (!occurrence) {
+    return (
+      <span className="inline-flex items-center gap-1.5 rounded-full bg-paper-2 px-2.5 py-1 text-xs font-semibold text-ink-2">
+        <CalendarClock className="size-3.5" />
+        {venue.schedule.scheduleSummary.split("·")[0].trim()}
+      </span>
+    );
+  }
+  const label = occurrenceLabel(venue, occurrence.date, now);
+  const isToday = occurrence.date === now.date;
+  if (status === "possible") {
+    const days = venue.schedule.daysOfWeek.map((d) => WEEKDAY_SHORT[d]).join("/");
+    const cadence = venue.schedule.frequency === "monthly" ? `Monthly ${days}` : `Select ${days}`;
+    return (
+      <span
+        className="inline-flex items-center gap-1.5 rounded-full border border-dashed border-mustard bg-mustard-soft/60 px-2.5 py-1 text-xs font-semibold text-[#7a5410]"
+        data-testid="date-chip"
+        title="This dance runs on select dates — check the organizer's calendar"
+      >
+        <CalendarClock className="size-3.5" />
+        {dateActive
+          ? `Maybe ${label.replace(/^(Tonight|Today|Tomorrow)/, (m) => m.toLowerCase())} · check calendar`
+          : `${cadence} · check calendar`}
+      </span>
+    );
+  }
+  return (
+    <span
+      data-testid="date-chip"
+      className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-bold tracking-tight ${
+        isToday ? "bg-mustard text-ink" : "bg-ink text-white"
+      }`}
+    >
+      <CalendarClock className="size-3.5" />
+      {label}
+    </span>
+  );
+}
+
+function VenueCardInner({ result, now, selected, dateActive, onSelect, onHover, actions }: VenueCardProps) {
+  const { venue, occurrence } = result;
+  const report = headlineReport(venue);
+  const holiday = occurrence ? holidayName(occurrence.date) : null;
+  const lesson = venue.beginnerLesson ? lessonStartLabel(venue) : null;
+  const clips = venue.youtubeVideos.length;
+
+  return (
+    <article
+      data-testid="venue-card"
+      data-venue-id={venue.id}
+      aria-current={selected ? "true" : undefined}
+      onMouseEnter={() => onHover(venue.id)}
+      onMouseLeave={() => onHover(null)}
+      onClick={() => onSelect(venue.id)}
+      className={`group cursor-pointer rounded-2xl border bg-card p-4 shadow-[var(--shadow-card)] transition hover:border-ink-3/60 hover:shadow-md ${
+        selected ? "border-ink ring-2 ring-mustard/60" : "border-line"
+      }`}
+    >
+      <div className="flex flex-wrap items-center gap-1.5">
+        <DateChip result={result} now={now} dateActive={dateActive} />
+        {venue.origin === "community" && <CommunityBadge />}
+        {isCollegeClub(venue) && (
+          <span className="inline-flex items-center gap-1 rounded-full bg-ocean-soft px-2 py-0.5 text-[11px] font-semibold text-ocean">
+            <GraduationCap className="size-3" />
+            College
+          </span>
+        )}
+      </div>
+
+      <h3 className="mt-2.5 font-display text-[19px] font-semibold leading-snug tracking-tight text-ink">
+        <button
+          type="button"
+          className="text-left outline-none group-hover:underline group-hover:decoration-line-2 group-hover:underline-offset-4 focus-visible:underline"
+          onClick={(event) => {
+            event.stopPropagation();
+            onSelect(venue.id);
+          }}
+        >
+          {venue.name}
+        </button>
+      </h3>
+      <p className="mt-0.5 flex items-center gap-1 text-[13px] text-ink-3">
+        <MapPin className="size-3.5 shrink-0" />
+        <span className="truncate">
+          {venue.organizer} · {venue.city}
+        </span>
+      </p>
+
+      <div className="mt-3 flex flex-wrap items-center gap-1.5">
+        <MusicBadge type={venue.musicType} />
+        <SizeBadge tier={venue.sizeTier} />
+        {venue.beginnerLesson && <BeginnerBadge time={lesson} />}
+        {clips > 0 && (
+          <span className="inline-flex items-center gap-1 rounded-full bg-paper-2 px-2 py-0.5 text-xs font-medium text-ink-2">
+            <CirclePlay className="size-3.5 text-ember" />
+            {clips} clip{clips === 1 ? "" : "s"}
+          </span>
+        )}
+      </div>
+
+      <div className="mt-2.5">
+        <StyleTags styles={venue.styles} />
+      </div>
+
+      {venue.bands && venue.bands.length > 0 && (
+        <div className="mt-2 flex flex-wrap gap-1.5" data-testid="card-bands">
+          {venue.bands.map((band) => (
+            <span
+              key={band.id}
+              title={band.name + " — " + band.scheduleText}
+              className="inline-flex max-w-full items-center gap-1 rounded-full bg-plum-soft px-2 py-0.5 text-[11px] font-semibold text-plum"
+            >
+              <Music className="size-3 shrink-0" />
+              <span className="truncate">{band.name}</span>
+            </span>
+          ))}
+        </div>
+      )}
+
+      {(venue.coverCharge || holiday || isSemesterBased(venue)) && (
+        <div className="mt-2.5 space-y-1 text-xs text-ink-2">
+          {venue.coverCharge && (
+            <p className="flex items-start gap-1.5">
+              <Ticket className="mt-[1px] size-3.5 shrink-0 text-ink-3" />
+              <span className="line-clamp-1">{venue.coverCharge}</span>
+            </p>
+          )}
+          {holiday && (
+            <p className="font-medium text-ember">{holiday} — confirm with the organizer before heading out.</p>
+          )}
+          {isSemesterBased(venue) && <p className="text-ink-3">Runs during academic semesters.</p>}
+        </div>
+      )}
+
+      {report && (
+        <div className="mt-3">
+          <ReportBanner report={report} compact />
+        </div>
+      )}
+
+      <div
+        className="mt-3.5 flex items-center gap-1.5 border-t border-dashed border-line pt-3"
+        onClick={(event) => event.stopPropagation()}
+      >
+        <ConfirmButton venue={venue} onConfirm={actions.confirm} />
+        <TagChip venue={venue} kind="crowd" onVote={actions.vote} />
+        <TagChip venue={venue} kind="floor" onVote={actions.vote} />
+      </div>
+    </article>
+  );
+}
+
+export const VenueCard = memo(VenueCardInner);

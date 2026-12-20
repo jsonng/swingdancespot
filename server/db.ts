@@ -1,0 +1,116 @@
+import fs from "node:fs";
+import path from "node:path";
+import { DatabaseSync } from "node:sqlite";
+import seedFile from "./data/texas-swing-venues.json";
+import type { VenueRecord } from "../shared/types";
+import { migrateBands, seedBands } from "./bands";
+
+export const SEED_VENUES = (seedFile as unknown as { venues: VenueRecord[] }).venues;
+
+const SCHEMA = `
+  PRAGMA journal_mode = WAL;
+  PRAGMA foreign_keys = ON;
+
+  CREATE TABLE IF NOT EXISTS venues (
+    id TEXT PRIMARY KEY,
+    origin TEXT NOT NULL CHECK (origin IN ('seed', 'community')),
+    data TEXT NOT NULL,
+    created_at TEXT NOT NULL
+  );
+
+  CREATE TABLE IF NOT EXISTS confirmations (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    venue_id TEXT NOT NULL REFERENCES venues(id) ON DELETE CASCADE,
+    client_id TEXT NOT NULL,
+    created_at TEXT NOT NULL
+  );
+  CREATE INDEX IF NOT EXISTS confirmations_venue ON confirmations(venue_id, created_at);
+
+  CREATE TABLE IF NOT EXISTS tag_votes (
+    venue_id TEXT NOT NULL REFERENCES venues(id) ON DELETE CASCADE,
+    kind TEXT NOT NULL CHECK (kind IN ('crowd', 'floor')),
+    value TEXT NOT NULL,
+    client_id TEXT NOT NULL,
+    created_at TEXT NOT NULL,
+    PRIMARY KEY (venue_id, kind, client_id)
+  );
+
+  CREATE TABLE IF NOT EXISTS reports (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    venue_id TEXT NOT NULL REFERENCES venues(id) ON DELETE CASCADE,
+    kind TEXT NOT NULL,
+    details TEXT NOT NULL,
+    field TEXT,
+    effective_date TEXT,
+    reporter_name TEXT,
+    client_id TEXT NOT NULL,
+    created_at TEXT NOT NULL
+  );
+  CREATE INDEX IF NOT EXISTS reports_venue ON reports(venue_id, created_at);
+
+  CREATE TABLE IF NOT EXISTS contact_messages (
+    id TEXT PRIMARY KEY,
+    name TEXT NOT NULL,
+    email TEXT NOT NULL,
+    topic TEXT NOT NULL DEFAULT 'general',
+    message TEXT NOT NULL,
+    status TEXT NOT NULL DEFAULT 'unread' CHECK (status IN ('unread', 'read', 'resolved')),
+    created_at TEXT NOT NULL,
+    read_at TEXT
+  );
+  CREATE INDEX IF NOT EXISTS contact_messages_status ON contact_messages(status, created_at);
+`;
+
+export function openDatabase(file: string): DatabaseSync {
+  if (file !== ":memory:") fs.mkdirSync(path.dirname(file), { recursive: true });
+  const db = new DatabaseSync(file);
+  db.exec(SCHEMA);
+  migrateModeration(db);
+  seedVenues(db);
+  migrateBands(db);
+  seedBands(db);
+  return db;
+}
+
+/**
+ * Adds moderation columns to databases created before the review queue existed.
+ * Existing rows (all previously public) default to 'approved', so no data is lost.
+ */
+export function migrateModeration(db: DatabaseSync): void {
+  const columns = new Set(
+    (db.prepare("PRAGMA table_info(venues)").all() as { name: string }[]).map((c) => c.name),
+  );
+  if (!columns.has("moderation_status")) {
+    db.exec(
+      "ALTER TABLE venues ADD COLUMN moderation_status TEXT NOT NULL DEFAULT 'approved' " +
+        "CHECK (moderation_status IN ('approved', 'pending', 'rejected'))",
+    );
+  }
+  if (!columns.has("reviewed_at")) db.exec("ALTER TABLE venues ADD COLUMN reviewed_at TEXT");
+  if (!columns.has("review_note")) db.exec("ALTER TABLE venues ADD COLUMN review_note TEXT");
+  db.exec("CREATE INDEX IF NOT EXISTS venues_moderation ON venues(moderation_status)");
+}
+
+/**
+ * Seed venues are stored as the exact JSON objects from the dataset. Re-running
+ * refreshes rows whose source record changed and never touches community rows.
+ */
+export function seedVenues(db: DatabaseSync, venues: VenueRecord[] = SEED_VENUES): void {
+  const now = new Date().toISOString();
+  const select = db.prepare("SELECT origin, data FROM venues WHERE id = ?");
+  const insert = db.prepare("INSERT INTO venues (id, origin, data, created_at) VALUES (?, 'seed', ?, ?)");
+  const update = db.prepare("UPDATE venues SET data = ? WHERE id = ? AND origin = 'seed'");
+  db.exec("BEGIN");
+  try {
+    for (const venue of venues) {
+      const data = JSON.stringify(venue);
+      const row = select.get(venue.id) as { origin: string; data: string } | undefined;
+      if (!row) insert.run(venue.id, data, now);
+      else if (row.origin === "seed" && row.data !== data) update.run(data, venue.id);
+    }
+    db.exec("COMMIT");
+  } catch (error) {
+    db.exec("ROLLBACK");
+    throw error;
+  }
+}

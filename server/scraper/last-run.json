@@ -1,0 +1,80 @@
+{
+  "ranAt": "2026-12-20T19:27:59.595Z",
+  "durationMs": 2797,
+  "options": {
+    "limit": 4,
+    "maxAiCalls": 5,
+    "allowAiFallback": true,
+    "source": "admin"
+  },
+  "summary": {
+    "total": 4,
+    "htmlParsed": 4,
+    "aiParsed": 0,
+    "botCheck": 0,
+    "fetchError": 0,
+    "botCheckOrFetchError": 0,
+    "usedAiFallback": 0,
+    "skippedNoAiKey": 0,
+    "incomplete": 0
+  },
+  "results": [
+    {
+      "venueId": "austin-swing-syndicate-thursday",
+      "venueName": "Austin Swing Syndicate Thursday Dance (Cherrywood Center)",
+      "url": "https://www.austinswingsyndicate.org/weekly-dancing",
+      "outcome": "html_parsed",
+      "method": "HTML",
+      "parseQuality": "complete",
+      "eventCount": 0,
+      "scheduleCount": 13,
+      "extracted": "13 recurring times: Thu 7:00 PM; Thu 7:15 PM–8:10 PM; Thu 7:30 PM–8:30 PM · Cover: $5 members / $8 non-members (regular nights)",
+      "note": null,
+      "aiStatus": "not_needed"
+    },
+    {
+      "venueId": "austin-westie-academy-thursday",
+      "venueName": "Austin Westie Academy Thursday Social (Austin Uptown Dance)",
+      "url": "https://www.austinwestieacademy.com/",
+      "outcome": "html_parsed",
+      "method": "HTML",
+      "parseQuality": "complete",
+      "eventCount": 6,
+      "scheduleCount": 9,
+      "extracted": "6 events (e.g. Year-end party!, 2026-12-17) · 9 recurring times: Tue 9:00 PM; Tue 9:00 PM–2:00 PM; Thu 8:45 PM · Cover: Free on Thursdays per the venue's FAQ (cover is Fri/Sat and special shows). Band from 9pm.",
+      "note": null,
+      "aiStatus": "not_needed"
+    },
+    {
+      "venueId": "rhythm-house-atx-wcs-social",
+      "venueName": "Rhythm House ATX — 2nd Friday West Coast Swing Social",
+      "url": "https://www.rhythmhouseatx.com/",
+      "outcome": "html_parsed",
+      "method": "HTML",
+      "parseQuality": "complete",
+      "eventCount": 1,
+      "scheduleCount": 7,
+      "extracted": "1 event (e.g. West Coast Swing Social, 2027-01-08) · 7 recurring times: Fri 8:30 PM–12:00 AM; Fri 8:30 PM; Fri 8:30 PM–9:15 PM · Cover: One person: $169",
+      "note": null,
+      "aiStatus": "not_needed"
+    },
+    {
+      "venueId": "donns-depot-live-swing",
+      "venueName": "Donn's Depot — Live Swing & Two-Step Nights",
+      "url": "https://austindancesocials.com/event/donns-depot-thursday",
+      "outcome": "html_parsed",
+      "method": "HTML",
+      "parseQuality": "complete",
+      "eventCount": 1,
+      "scheduleCount": 15,
+      "extracted": "1 event (e.g. Thursday Night at Donn's Depot, 2026-12-24) · 15 recurring times: Thu 9:00 PM–12:00 AM; Thu/Fri/Sat 9:00 PM–2:00 PM; Thu/Fri/Sat 9:00 PM · Cover: Free!",
+      "note": null,
+      "aiStatus": "not_needed"
+    }
+  ],
+  "aiBudget": {
+    "maxAiCalls": 5,
+    "used": 0
+  },
+  "venuesWithUrls": 44
+}
