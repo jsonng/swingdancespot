@@ -1,4 +1,4 @@
-import { Check, ChevronDown, LocateFixed, Loader2, RotateCcw } from "lucide-react";
+import { Check, ChevronDown, GraduationCap, LocateFixed, Loader2, RotateCcw } from "lucide-react";
 import { useRef, useState, type ReactNode } from "react";
 import { DANCE_STYLES, MUSIC_TYPES, SIZE_TIERS } from "../../shared/constants";
 import type { MusicType, SizeTier } from "../../shared/types";
@@ -234,6 +234,17 @@ export function FilterBar({ filters, onChange, regions, onState, onMetro, onCity
         selected={filters.sizes}
         onChange={(sizes) => onChange({ sizes })}
       />
+      <button
+        type="button"
+        data-testid="filter-college"
+        aria-pressed={filters.college}
+        onClick={() => onChange({ college: !filters.college })}
+        className={chipClass(filters.college)}
+        title="Show only college / university swing clubs"
+      >
+        <GraduationCap className="size-3.5" />
+        College clubs
+      </button>
       {count > 0 && (
         <button
           type="button"

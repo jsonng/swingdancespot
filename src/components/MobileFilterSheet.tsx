@@ -1,4 +1,4 @@
-import { CalendarDays, Check, ChevronDown, Loader2, LocateFixed, Music, X } from "lucide-react";
+import { CalendarDays, Check, ChevronDown, GraduationCap, Loader2, LocateFixed, Music, X } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { DayPicker } from "react-day-picker";
@@ -303,6 +303,22 @@ export function MobileFilterSheet(props: MobileFilterSheetProps) {
                   </button>
                 );
               })}
+            </div>
+          </Section>
+
+          <Section title="College">
+            <div className="flex flex-wrap gap-2">
+              <button
+                type="button"
+                role="switch"
+                aria-checked={filters.college}
+                data-testid="sheet-college"
+                onClick={() => onChange({ college: !filters.college })}
+                className={pill(filters.college)}
+              >
+                {filters.college ? <Check className="size-3.5" strokeWidth={3} /> : <GraduationCap className="size-4" />}
+                College clubs
+              </button>
             </div>
           </Section>
         </div>
