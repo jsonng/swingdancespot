@@ -3,7 +3,8 @@
  * Pure functions over approved venues + verified bands (shared by the API and the /stats page).
  */
 import { stateName } from "./states";
-import type { Band, VenueRecord } from "./types";
+import type { Band, MusicType, VenueRecord } from "./types";
+import { isCollegeClub } from "./venue-utils";
 
 /** States with completed statewide research (everything else is "major metro only"). Extend as research finishes. */
 export const STATEWIDE_STATES = new Set(["CA", "TX", "FL", "NC", "MN", "TN"]);
@@ -55,6 +56,14 @@ export interface SceneStats {
   daysCovered: number;
   liveShare: number;
   weeklyShare: number;
+  /** Integer count of venues with schedule.frequency === "weekly". */
+  weeklyVenueCount: number;
+  /** Sun–Sat counts of venues dancing on each night of the week in this scene. */
+  nightsOfWeek: NightCount[];
+  /** Venues by music type in this scene. */
+  musicSplit: MusicSplit;
+  /** Top dance styles (by venue count) in this scene. */
+  topStyles: StyleCount[];
   beginnerShare: number;
   coreStyles: string[];
   weightedVenues: number;
@@ -65,6 +74,21 @@ export interface SceneStats {
   rank: number;
 }
 
+export interface NightCount {
+  day: number;
+  label: string;
+  count: number;
+}
+export interface MusicSplit {
+  live_band: number;
+  both: number;
+  dj: number;
+}
+export interface StyleCount {
+  style: string;
+  venues: number;
+}
+
 export interface NationwideSummary {
   venues: number;
   bands: number;
@@ -73,8 +97,8 @@ export interface NationwideSummary {
   monthlyNights: number;
   nightsOfWeek: { day: number; label: string; venues: number }[];
   busiestNight: { day: number; label: string; venues: number } | null;
-  styles: { style: string; venues: number }[];
-  musicSplit: { live_band: number; both: number; dj: number };
+  styles: StyleCount[];
+  musicSplit: MusicSplit;
   beginnerVenues: number;
 }
 
@@ -143,6 +167,43 @@ function coreStylesOf(venues: VenueLike[]): string[] {
   return CORE_STYLES.filter((c) => found.has(c));
 }
 
+export function sceneNightsOfWeek(venues: Pick<VenueRecord, "schedule">[]): NightCount[] {
+  return DAY_LABELS.map((label, day) => ({
+    day,
+    label,
+    count: venues.filter((v) => (v.schedule.daysOfWeek ?? []).includes(day)).length,
+  }));
+}
+
+export function sceneMusicSplit(venues: Pick<VenueRecord, "musicType">[]): MusicSplit {
+  const split: MusicSplit = { live_band: 0, both: 0, dj: 0 };
+  for (const v of venues) {
+    if (v.musicType === "live_band") split.live_band += 1;
+    else if (v.musicType === "both") split.both += 1;
+    else split.dj += 1;
+  }
+  return split;
+}
+
+export function sceneTopStyles(venues: Pick<VenueRecord, "styles">[], limit = 6): StyleCount[] {
+  const counts = new Map<string, number>();
+  for (const v of venues) {
+    const seen = new Set<string>();
+    for (const raw of v.styles ?? []) {
+      const t = raw.trim();
+      if (!t) continue;
+      const style = CORE_STYLES.find((c) => c.toLowerCase() === t.toLowerCase()) ?? t;
+      if (seen.has(style.toLowerCase())) continue;
+      seen.add(style.toLowerCase());
+      counts.set(style, (counts.get(style) ?? 0) + 1);
+    }
+  }
+  return [...counts]
+    .map(([style, count]) => ({ style, venues: count }))
+    .sort((a, b) => b.venues - a.venues || a.style.localeCompare(b.style))
+    .slice(0, limit);
+}
+
 function computeScene(
   kind: SceneKind,
   key: string,
@@ -207,6 +268,10 @@ function computeScene(
     daysCovered,
     liveShare: Math.round(liveShare * 1000) / 1000,
     weeklyShare: Math.round(weeklyShare * 1000) / 1000,
+    weeklyVenueCount: venues.filter((v) => v.schedule.frequency === "weekly").length,
+    nightsOfWeek: sceneNightsOfWeek(venues),
+    musicSplit: sceneMusicSplit(venues),
+    topStyles: sceneTopStyles(venues),
     beginnerShare: Math.round(beginnerShare * 1000) / 1000,
     coreStyles,
     weightedVenues,
@@ -315,4 +380,81 @@ export function browseUrl(scene: Pick<SceneStats, "kind" | "filterState" | "filt
   if (scene.kind === "metro" && scene.filterMetro) params.set("metro", scene.filterMetro);
   params.set("view", "list");
   return "/?" + params.toString();
+}
+
+export interface StatsFilters {
+  /** Selected state code, or null for All USA. */
+  state: string | null;
+  /** Selected metro name, or null for all metros. */
+  metro: string | null;
+  /** Metro's state when it should be constrained to one state; null or "*" = any state (cross-state metros). */
+  metroState: string | null;
+  styles: string[];
+  music: MusicType[];
+  /** Day of week 0 (Sunday) – 6 (Saturday), or null for any day. */
+  day: number | null;
+  college: boolean;
+}
+
+export const EMPTY_STATS_FILTERS: StatsFilters = {
+  state: null,
+  metro: null,
+  metroState: null,
+  styles: [],
+  music: [],
+  day: null,
+  college: false,
+};
+
+export function statsFiltersActive(f: StatsFilters): boolean {
+  return Boolean(f.state || f.metro || f.styles.length || f.music.length || f.day !== null || f.college);
+}
+
+export function statsFilterCount(f: StatsFilters): number {
+  return (f.state ? 1 : 0) + (f.metro ? 1 : 0) + f.styles.length + f.music.length + (f.day !== null ? 1 : 0) + (f.college ? 1 : 0);
+}
+
+type FilterVenue = VenueLike & Partial<Pick<VenueRecord, "organizer" | "ageLimit">>;
+type FilterBand = BandLike & { styles?: string[] };
+
+const sameStyle = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLowerCase();
+
+function inStatsLocation(
+  item: { state?: string | null; metro?: string | null; city?: string | null },
+  f: StatsFilters,
+): boolean {
+  const st = stateOf(item);
+  if (f.state && st !== f.state) return false;
+  if (f.metro) {
+    if (metroKey(normalizeMetro(item.metro, item.city)) !== metroKey(normalizeMetro(f.metro))) return false;
+    const ms = f.metroState && f.metroState !== "*" ? f.metroState : null;
+    if (ms && !f.state && st !== ms) return false;
+  }
+  return true;
+}
+
+/** Applies the /stats filter bar to venues (same semantics as the list view: Live Band / DJ also include "both"). */
+export function filterStatsVenues<T extends FilterVenue>(venues: T[], f: StatsFilters): T[] {
+  return venues.filter((v) => {
+    if (!inStatsLocation(v, f)) return false;
+    if (f.styles.length && !f.styles.some((s) => (v.styles ?? []).some((x) => sameStyle(x, s)))) return false;
+    if (f.music.length && !f.music.some((m) => m === v.musicType || (m !== "both" && v.musicType === "both"))) return false;
+    if (f.day !== null && !(v.schedule.daysOfWeek ?? []).includes(f.day)) return false;
+    if (f.college && !isCollegeClub(v as unknown as VenueRecord)) return false;
+    return true;
+  });
+}
+
+/** Applies the /stats filter bar to bands; attribute filters keep bands only in scenes that still have matching venues. */
+export function filterStatsBands<T extends FilterBand>(bands: T[], f: StatsFilters, filteredVenues: FilterVenue[]): T[] {
+  const attributeFilter = Boolean(f.styles.length || f.music.length || f.day !== null || f.college);
+  const liveScenes = new Set(filteredVenues.map((v) => metroKey(normalizeMetro(v.metro, v.city))));
+  const djOnly = f.music.length > 0 && f.music.every((m) => m === "dj");
+  return bands.filter((b) => {
+    if (!inStatsLocation(b, f)) return false;
+    if (djOnly) return false;
+    if (f.styles.length && (b.styles ?? []).length && !f.styles.some((s) => (b.styles ?? []).some((x) => sameStyle(x, s)))) return false;
+    if (attributeFilter && !liveScenes.has(metroKey(normalizeMetro(b.metro, b.city)))) return false;
+    return true;
+  });
 }

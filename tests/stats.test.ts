@@ -9,6 +9,9 @@ import { createStore } from "../server/store";
 import {
   browseUrl,
   computeStats,
+  EMPTY_STATS_FILTERS,
+  filterStatsBands,
+  filterStatsVenues,
   normalizeMetro,
   STATEWIDE_STATES,
   venueMonthlyNights,
@@ -241,5 +244,134 @@ describe("GET /api/stats", () => {
       expect(s.score).toBeGreaterThanOrEqual(0);
       expect(s.score).toBeLessThanOrEqual(100);
     }
+  });
+});
+
+describe("per-scene breakdowns", () => {
+  const venues = [
+    venue({ metro: "Austin", schedule: { frequency: "weekly", daysOfWeek: [2, 5] }, musicType: "live_band", styles: ["Lindy Hop", "Balboa"] }),
+    venue({ metro: "Austin", schedule: { frequency: "weekly", daysOfWeek: [5] }, musicType: "both", styles: ["Lindy Hop", "lindy hop"] }),
+    venue({ metro: "Austin", schedule: { frequency: "monthly", daysOfWeek: [0], weekOfMonth: [2] }, musicType: "dj", styles: ["West Coast Swing"] }),
+    venue({ metro: "Austin", schedule: { frequency: "select_dates", daysOfWeek: [5] }, musicType: "dj", styles: ["Blues"] }),
+    venue({ metro: "Houston", state: "TX", city: "Houston", schedule: { frequency: "weekly", daysOfWeek: [6] }, musicType: "dj", styles: ["West Coast Swing"] }),
+    venue({ metro: "Houston", state: "TX", city: "Houston", schedule: { frequency: "monthly", daysOfWeek: [6] }, musicType: "live_band", styles: ["West Coast Swing"] }),
+    venue({ metro: "Houston", state: "TX", city: "Houston", schedule: { frequency: "weekly", daysOfWeek: [1] }, musicType: "dj", styles: ["Country Swing"] }),
+  ];
+
+  it("adds weeklyVenueCount, nightsOfWeek, musicSplit and topStyles to every metro", () => {
+    const s = computeStats(venues, []);
+    const austin = s.metros.find((m) => m.name === "Austin")!;
+    expect(austin.weeklyVenueCount).toBe(2);
+    expect(austin.nightsOfWeek).toHaveLength(7);
+    expect(austin.nightsOfWeek.map((n) => n.label)).toEqual(["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]);
+    expect(austin.nightsOfWeek.map((n) => n.count)).toEqual([1, 0, 1, 0, 0, 3, 0]);
+    expect(austin.musicSplit).toEqual({ live_band: 1, both: 1, dj: 2 });
+    expect(austin.topStyles[0]).toEqual({ style: "Lindy Hop", venues: 2 });
+    expect(austin.topStyles.map((t) => t.style).sort()).toEqual(["Balboa", "Blues", "Lindy Hop", "West Coast Swing"]);
+
+    const houston = s.metros.find((m) => m.name === "Houston")!;
+    expect(houston.weeklyVenueCount).toBe(2);
+    expect(houston.nightsOfWeek[6].count).toBe(2);
+    expect(houston.musicSplit).toEqual({ live_band: 1, both: 0, dj: 2 });
+  });
+
+  it("adds the same per-scene breakdowns to every state, including emerging metros", () => {
+    const s = computeStats([...venues, venue({ metro: "Tyler", city: "Tyler", schedule: { frequency: "weekly", daysOfWeek: [3] } })], []);
+    const tx = s.states.find((x) => x.key === "TX")!;
+    expect(tx.weeklyVenueCount).toBe(5);
+    expect(tx.nightsOfWeek).toHaveLength(7);
+    expect(tx.nightsOfWeek[5].count).toBe(3);
+    expect(tx.musicSplit).toEqual({ live_band: 2, both: 1, dj: 5 });
+    expect(tx.topStyles.reduce((sum, t) => sum + t.venues, 0)).toBeGreaterThanOrEqual(tx.venueCount);
+    expect(s.emergingMetros.map((m) => m.name)).toEqual(["Tyler"]);
+    expect(s.emergingMetros[0].weeklyVenueCount).toBe(1);
+    expect(s.emergingMetros[0].nightsOfWeek[3].count).toBe(1);
+  });
+
+  it("keeps the vitality score independent of the new display fields", () => {
+    const s = computeStats(venues, []);
+    const austin = s.metros.find((m) => m.name === "Austin")!;
+    const sum =
+      austin.pillars.rhythm + austin.pillars.liveMusic + austin.pillars.days + austin.pillars.styles + austin.pillars.scale + austin.pillars.beginner;
+    expect(Math.abs(austin.score - sum)).toBeLessThanOrEqual(0.31); // pillars rounded to 1 decimal individually
+  });
+
+  it("serves per-scene breakdowns from GET /api/stats", async () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "sds-stats-scene-"));
+    const db = openDatabase(path.join(tmp, "stats.db"));
+    try {
+      const app = createApp({ store: createStore(db), staticDir: null });
+      const res = await request(app).get("/api/stats");
+      const body = res.body as StatsResponse;
+      for (const scene of [...body.metros, ...body.emergingMetros, ...body.states]) {
+        expect(Number.isInteger(scene.weeklyVenueCount)).toBe(true);
+        expect(scene.weeklyVenueCount).toBeLessThanOrEqual(scene.venueCount);
+        expect(scene.nightsOfWeek).toHaveLength(7);
+        const split = scene.musicSplit;
+        expect(split.live_band + split.both + split.dj).toBe(scene.venueCount);
+        expect(scene.topStyles.length).toBeGreaterThan(0);
+        expect(scene.topStyles.length).toBeLessThanOrEqual(6);
+      }
+      const austin = body.metros.find((m) => m.name === "Austin");
+      expect(austin).toBeDefined();
+      expect(austin!.weeklyVenueCount).toBeGreaterThan(0);
+    } finally {
+      db.close();
+      fs.rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+});
+
+describe("stats filter bar", () => {
+  const venues = [
+    venue({ metro: "Austin", styles: ["Lindy Hop"], musicType: "live_band", schedule: { frequency: "weekly", daysOfWeek: [5] } }),
+    venue({ metro: "Austin", styles: ["West Coast Swing"], musicType: "dj", schedule: { frequency: "weekly", daysOfWeek: [2] } }),
+    venue({ metro: "Austin", styles: ["Lindy Hop"], musicType: "both", schedule: { frequency: "monthly", daysOfWeek: [5] }, isCollegeClub: true }),
+    venue({ metro: "San Diego", state: "CA", city: "San Diego", styles: ["Lindy Hop"], musicType: "dj", schedule: { daysOfWeek: [5] } }),
+    venue({ metro: "Washington, DC", state: "MD", city: "Glen Echo", styles: ["Balboa"], musicType: "live_band", schedule: { daysOfWeek: [6] } }),
+    venue({ metro: "Washington, DC", state: "VA", city: "Arlington", styles: ["Balboa"], musicType: "dj", schedule: { daysOfWeek: [6] } }),
+  ];
+  const bands = [
+    band({ metro: "Austin", styles: ["Lindy Hop"] }),
+    band({ metro: "DFW", city: "Dallas", styles: ["West Coast Swing"] }),
+    band({ metro: "San Diego", state: "CA", city: "San Diego", styles: ["Lindy Hop"] }),
+  ];
+  const f = (p: Partial<typeof EMPTY_STATS_FILTERS>) => ({ ...EMPTY_STATS_FILTERS, ...p });
+
+  it("returns everything with empty filters", () => {
+    expect(filterStatsVenues(venues, EMPTY_STATS_FILTERS)).toHaveLength(venues.length);
+    expect(filterStatsBands(bands, EMPTY_STATS_FILTERS, venues)).toHaveLength(bands.length);
+  });
+
+  it("filters by state and by metro (cross-state metros stay together)", () => {
+    expect(filterStatsVenues(venues, f({ state: "TX" }))).toHaveLength(3);
+    const dc = filterStatsVenues(venues, f({ metro: "Washington, DC" }));
+    expect(dc).toHaveLength(2);
+    expect(filterStatsBands(bands, f({ state: "CA" }), venues).map((b) => b.metro)).toEqual(["San Diego"]);
+  });
+
+  it("filters by style, music (Live band / DJ include both), day and college clubs", () => {
+    expect(filterStatsVenues(venues, f({ styles: ["West Coast Swing"] }))).toHaveLength(1);
+    expect(filterStatsVenues(venues, f({ music: ["live_band"] }))).toHaveLength(3);
+    expect(filterStatsVenues(venues, f({ music: ["dj"] }))).toHaveLength(4);
+    expect(filterStatsVenues(venues, f({ day: 5 }))).toHaveLength(3);
+    expect(filterStatsVenues(venues, f({ college: true }))).toHaveLength(1);
+  });
+
+  it("drops bands for DJ-only music and keeps bands only in scenes with matching venues", () => {
+    const djVenues = filterStatsVenues(venues, f({ music: ["dj"] }));
+    expect(filterStatsBands(bands, f({ music: ["dj"] }), djVenues)).toHaveLength(0);
+    const collegeVenues = filterStatsVenues(venues, f({ college: true }));
+    expect(filterStatsBands(bands, f({ college: true }), collegeVenues).map((b) => b.metro)).toEqual(["Austin"]);
+  });
+
+  it("recomputes per-scene breakdowns on the filtered subset", () => {
+    const filters = f({ day: 5 });
+    const fv = filterStatsVenues(venues, filters);
+    const s = computeStats(fv, filterStatsBands(bands, filters, fv));
+    const austin = [...s.metros, ...s.emergingMetros].find((m) => m.name === "Austin")!;
+    expect(austin.venueCount).toBe(2);
+    expect(austin.nightsOfWeek[5].count).toBe(2);
+    expect(austin.nightsOfWeek[2].count).toBe(0);
   });
 });

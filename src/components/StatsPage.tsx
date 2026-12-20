@@ -1,8 +1,26 @@
-import { ArrowLeft, BarChart3, ChevronDown, Music, Plus } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
-import { browseUrl, PILLAR_MAX, type SceneStats, type StatsResponse } from "../../shared/stats";
-import type { SubmitDanceInput } from "../../shared/types";
+import { ArrowLeft, BarChart3, Check, ChevronDown, GraduationCap, Music, Plus, RotateCcw, SlidersHorizontal, X } from "lucide-react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
+import { DANCE_STYLES, MUSIC_TYPES, WEEKDAY_LONG, WEEKDAY_SHORT } from "../../shared/constants";
+import {
+  browseUrl,
+  computeStats,
+  EMPTY_STATS_FILTERS,
+  filterStatsBands,
+  filterStatsVenues,
+  PILLAR_MAX,
+  statsFilterCount,
+  type SceneStats,
+  type StatsFilters,
+  type StatsResponse,
+} from "../../shared/stats";
+import type { Band, MusicType, RegionsResponse, SubmitDanceInput, Venue } from "../../shared/types";
 import { api } from "../lib/api";
+import { DEFAULT_FILTERS, type FilterState } from "../lib/filters";
+import { regionsFromVenues } from "../lib/regions";
+import { MusicDot } from "./Badges";
+import { CitySelect } from "./CitySelect";
+import { Popover } from "./Popover";
 import { BrandLogo } from "./BrandLogo";
 import { SubmitDanceModal } from "./SubmitDanceModal";
 import { useToast } from "./Toasts";
@@ -13,12 +31,12 @@ type MetroSort = "overall" | "live" | "nights" | "small";
 const METRO_SORTS: { key: MetroSort; label: string }[] = [
   { key: "overall", label: "Overall Score" },
   { key: "live", label: "Best Live Music" },
-  { key: "nights", label: "Most Nights/Mo" },
+  { key: "nights", label: "Most Weekly Dances" },
   { key: "small", label: "Small-Scene Standouts (3–8)" },
 ];
 
 const PILLARS: { key: keyof typeof PILLAR_MAX; label: string; detail: (s: SceneStats) => string }[] = [
-  { key: "rhythm", label: "Weekly Rhythm & Volume", detail: (s) => "~" + s.monthlyNights + " dance nights/mo" },
+  { key: "rhythm", label: "Weekly Rhythm & Volume", detail: (s) => s.weeklyVenueCount + " of " + s.venueCount + " venues dance weekly" },
   {
     key: "liveMusic",
     label: "Live Music & Bands",
@@ -96,6 +114,53 @@ function PillarBreakdown({ scene }: { scene: SceneStats }) {
   );
 }
 
+function SceneNightBars({ scene }: { scene: SceneStats }) {
+  const busiest = Math.max(0, ...scene.nightsOfWeek.map((n) => n.count));
+  const items = scene.nightsOfWeek.map((n) => ({
+    label: n.label.slice(0, 3),
+    value: n.count,
+    highlight: busiest > 0 && n.count === busiest,
+  }));
+  return <BarList testId="scene-nights-bars" items={items} />;
+}
+
+function ScenePanel({ scene }: { scene: SceneStats }) {
+  const music = scene.musicSplit;
+  return (
+    <div className="mt-3 grid gap-2 sm:grid-cols-2 sm:gap-3" data-testid="scene-panel-stats">
+      <div className="rounded-lg border border-line bg-card p-3" data-testid="scene-busiest-nights">
+        <h4 className="mb-2 text-[11px] font-semibold uppercase tracking-wide text-ink-3">Busiest Nights</h4>
+        <SceneNightBars scene={scene} />
+      </div>
+      <div className="rounded-lg border border-line bg-card p-3" data-testid="scene-music-styles">
+        <h4 className="mb-2 flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wide text-ink-3">
+          <Music className="size-3.5" /> Music Split
+        </h4>
+        <BarList
+          testId="scene-music-bars"
+          items={[
+            { label: "Live band", value: music.live_band },
+            { label: "Both", value: music.both },
+            { label: "DJ", value: music.dj },
+          ]}
+        />
+        {scene.topStyles.length > 0 && (
+          <>
+            <h4 className="mb-1.5 mt-3 text-[11px] font-semibold uppercase tracking-wide text-ink-3">Top Styles</h4>
+            <div className="flex flex-wrap gap-1.5" data-testid="scene-top-styles">
+              {scene.topStyles.map((st) => (
+                <span key={st.style} className="rounded-full bg-paper-2 px-2 py-0.5 text-[11px] text-ink-2">
+                  {st.style} <span className="font-semibold text-ink">{st.venues}</span>
+                </span>
+              ))}
+            </div>
+          </>
+        )}
+      </div>
+    </div>
+  );
+}
+
 function LeaderboardRow({
   scene,
   rank,
@@ -137,8 +202,8 @@ function LeaderboardRow({
           </span>
           <span className="mt-0.5 flex flex-wrap gap-x-2 text-[11px] text-ink-3 sm:text-xs">
             <span>{scene.venueCount} venues</span>
+            <span>{scene.weeklyVenueCount} weekly</span>
             <span>{scene.bandCount} bands</span>
-            <span>{scene.monthlyNights} nights/mo</span>
             <span>{pct(scene.liveShare)} live</span>
           </span>
         </span>
@@ -160,6 +225,7 @@ function LeaderboardRow({
             </span>
           </div>
           <PillarBreakdown scene={scene} />
+          <ScenePanel scene={scene} />
           {scene.venueCount >= 3 && scene.venueCount <= 8 && scene.kind === "metro" && (
             <p className="mt-2 text-[11px] text-ink-3">
               Small-scene quality: <span className="font-semibold text-ink-2">{scene.smallSceneScore.toFixed(1)}</span> / 100
@@ -178,10 +244,465 @@ function LeaderboardRow({
   );
 }
 
+/* ------------------------------------------------------------------ */
+/* Filter bar (matches the main list view's filters and visual style)   */
+/* ------------------------------------------------------------------ */
+
+function chipClass(active: boolean): string {
+  return (
+    "inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-[13px] font-semibold transition " +
+    (active ? "border-ink bg-ink text-white" : "border-line-2 bg-card text-ink-2 hover:border-ink-3 hover:text-ink")
+  );
+}
+
+function sheetPill(active: boolean): string {
+  return (
+    "inline-flex min-h-[40px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3.5 py-2 text-sm font-semibold transition " +
+    (active ? "border-ink bg-ink text-white" : "border-line-2 bg-card text-ink-2 hover:border-ink-3 hover:text-ink")
+  );
+}
+
+function MultiSelectChip<T extends string>({
+  label,
+  options,
+  selected,
+  onChange,
+  testId,
+  note,
+}: {
+  label: string;
+  options: { value: T; label: string; icon?: ReactNode }[];
+  selected: T[];
+  onChange: (next: T[]) => void;
+  testId: string;
+  note?: string;
+}) {
+  const ref = useRef<HTMLButtonElement>(null);
+  const [open, setOpen] = useState(false);
+  const toggle = (value: T) => onChange(selected.includes(value) ? selected.filter((v) => v !== value) : [...selected, value]);
+  const summary =
+    selected.length === 0
+      ? label
+      : selected.length === 1
+        ? (options.find((o) => o.value === selected[0])?.label ?? label)
+        : label + " · " + selected.length;
+  return (
+    <>
+      <button
+        ref={ref}
+        type="button"
+        className={chipClass(selected.length > 0)}
+        onClick={() => setOpen((v) => !v)}
+        aria-haspopup="dialog"
+        aria-expanded={open}
+        data-testid={testId}
+      >
+        {summary}
+        <ChevronDown className={"size-3.5 transition " + (open ? "rotate-180" : "")} />
+      </button>
+      <Popover open={open} onClose={() => setOpen(false)} anchorRef={ref} label={label} className="w-64">
+        <div className="p-2" data-testid={testId + "-options"}>
+          <div className="eyebrow px-2 pb-1 pt-1">{label}</div>
+          {options.map((option) => {
+            const on = selected.includes(option.value);
+            return (
+              <button
+                key={option.value}
+                type="button"
+                role="checkbox"
+                aria-checked={on}
+                onClick={() => toggle(option.value)}
+                className={
+                  "flex w-full items-center gap-2.5 rounded-xl px-2 py-2 text-left text-sm transition " +
+                  (on ? "bg-paper-2 font-semibold text-ink" : "text-ink-2 hover:bg-paper")
+                }
+              >
+                <span
+                  className={
+                    "grid size-4.5 shrink-0 place-items-center rounded-md border " +
+                    (on ? "border-ink bg-ink text-white" : "border-line-2 bg-card")
+                  }
+                >
+                  {on && <Check className="size-3" strokeWidth={3} />}
+                </span>
+                {option.icon}
+                <span className="flex-1">{option.label}</span>
+              </button>
+            );
+          })}
+          {note && <p className="px-2 pb-1 pt-2 text-xs text-ink-3">{note}</p>}
+          <div className="mt-1 flex justify-between border-t border-line px-1 pt-2">
+            <button
+              type="button"
+              className="rounded-full px-2 py-1 text-xs font-semibold text-ink-3 hover:text-ink disabled:opacity-40"
+              disabled={selected.length === 0}
+              onClick={() => onChange([])}
+            >
+              Clear
+            </button>
+            <button type="button" className="rounded-full bg-ink px-3 py-1 text-xs font-semibold text-white" onClick={() => setOpen(false)}>
+              Done
+            </button>
+          </div>
+        </div>
+      </Popover>
+    </>
+  );
+}
+
+const STYLE_OPTIONS = DANCE_STYLES.map((s) => ({ value: s as string, label: s as string }));
+const MUSIC_OPTIONS = MUSIC_TYPES.map((m) => ({
+  value: m.value,
+  label: m.label,
+  icon: <MusicDot type={m.value} className="size-3" />,
+}));
+const MUSIC_NOTE = "Live Band and DJ also include nights that feature both.";
+
+function DaySelect({ value, onChange, testId, mobile }: { value: number | null; onChange: (d: number | null) => void; testId: string; mobile?: boolean }) {
+  const active = value !== null;
+  return (
+    <label className="relative inline-flex shrink-0 items-center">
+      <span className="sr-only">Day of week</span>
+      <select
+        data-testid={testId}
+        aria-label="Filter by day of week"
+        value={value === null ? "" : String(value)}
+        onChange={(e) => onChange(e.target.value === "" ? null : Number(e.target.value))}
+        className={
+          (mobile ? "h-10 " : "h-[34px] ") +
+          "shrink-0 appearance-none rounded-full border py-0 pl-3 pr-8 text-[13px] font-semibold outline-none transition " +
+          (active ? "border-ink bg-ink text-white" : "border-line-2 bg-card text-ink hover:border-ink-3")
+        }
+      >
+        <option value="">Any day</option>
+        {WEEKDAY_LONG.map((d, i) => (
+          <option key={d} value={i}>
+            {d}
+          </option>
+        ))}
+      </select>
+      <ChevronDown className={"pointer-events-none absolute right-2.5 size-3.5 " + (active ? "text-white" : "text-ink-3")} />
+    </label>
+  );
+}
+
+interface StatsFilterProps {
+  filters: StatsFilters;
+  regions: RegionsResponse;
+  onChange: (patch: Partial<StatsFilters>) => void;
+  onState: (state: string | null) => void;
+  onCity: (city: { name: string; state: string } | null) => void;
+  onClear: () => void;
+}
+
+function StatsDesktopFilters({ filters, regions, onChange, onState, onCity, onClear }: StatsFilterProps) {
+  const count = statsFilterCount(filters);
+  const cityFilters: FilterState = { ...DEFAULT_FILTERS, state: filters.state, metro: filters.metro, metroState: filters.metroState };
+  return (
+    <div className="mt-5 hidden flex-col gap-2 lg:flex" data-testid="stats-filter-bar">
+      <div className="flex min-w-0 flex-wrap items-center gap-2">
+        <label className="relative inline-flex shrink-0 items-center">
+          <span className="sr-only">State</span>
+          <select
+            data-testid="stats-state-select"
+            aria-label="Filter by state"
+            value={filters.state ?? ""}
+            onChange={(e) => onState(e.target.value || null)}
+            className={
+              "h-[34px] shrink-0 appearance-none rounded-full border py-0 pl-3 pr-8 text-[13px] font-semibold outline-none transition " +
+              (filters.state ? "border-ember bg-ember text-white" : "border-line-2 bg-card text-ink hover:border-ink-3")
+            }
+          >
+            <option value="">All USA ({regions.totalVenues})</option>
+            {regions.states.map((s) => (
+              <option key={s.code} value={s.code}>
+                {s.name} ({s.count})
+              </option>
+            ))}
+          </select>
+          <ChevronDown className={"pointer-events-none absolute right-2.5 size-3.5 " + (filters.state ? "text-white" : "text-ink-3")} />
+        </label>
+        <CitySelect filters={cityFilters} regions={regions} onCity={onCity} variant="desktop" testId="stats-city-select" />
+      </div>
+      <div className="flex flex-wrap items-center gap-2">
+        <MultiSelectChip label="Dance style" testId="stats-filter-style" options={STYLE_OPTIONS} selected={filters.styles} onChange={(styles) => onChange({ styles })} />
+        <MultiSelectChip<MusicType>
+          label="Music"
+          testId="stats-filter-music"
+          options={MUSIC_OPTIONS}
+          selected={filters.music}
+          onChange={(music) => onChange({ music })}
+          note={MUSIC_NOTE}
+        />
+        <DaySelect value={filters.day} onChange={(day) => onChange({ day })} testId="stats-filter-day" />
+        <button
+          type="button"
+          data-testid="stats-filter-college"
+          aria-pressed={filters.college}
+          onClick={() => onChange({ college: !filters.college })}
+          className={chipClass(filters.college)}
+          title="Show only college / university swing clubs"
+        >
+          <GraduationCap className="size-3.5" />
+          College clubs
+        </button>
+        {count > 0 && (
+          <button
+            type="button"
+            onClick={onClear}
+            data-testid="stats-clear-filters"
+            className="inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] font-semibold text-ember hover:bg-ember-soft"
+          >
+            <RotateCcw className="size-3.5" />
+            Clear {count}
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}
+
+function StatsMobileStrip({ filters, regions, onState, onCity }: Omit<StatsFilterProps, "onChange" | "onClear">) {
+  const cityFilters: FilterState = { ...DEFAULT_FILTERS, state: filters.state, metro: filters.metro, metroState: filters.metroState };
+  const stateActive = Boolean(filters.state);
+  const stateLabel = filters.state ? (regions.states.find((s) => s.code === filters.state)?.name ?? filters.state) : "All USA (" + regions.totalVenues + ")";
+  return (
+    <div className="scrollbar-none -mx-3 mt-4 flex items-center gap-1.5 overflow-x-auto px-3 lg:hidden" data-testid="stats-mobile-strip">
+      <label className="relative inline-flex h-8 max-w-[160px] shrink-0 items-center">
+        <span className="sr-only">State</span>
+        <span
+          aria-hidden="true"
+          className={
+            "pointer-events-none inline-flex h-8 max-w-[160px] items-center gap-1 rounded-full border py-0 pl-3 pr-2 text-[13px] font-semibold " +
+            (stateActive ? "border-ember bg-ember text-white" : "border-line-2 bg-card text-ink")
+          }
+        >
+          <span className="truncate">{stateLabel}</span>
+          <ChevronDown className={"size-3.5 shrink-0 " + (stateActive ? "text-white" : "text-ink-3")} />
+        </span>
+        <select
+          data-testid="stats-mobile-state-select"
+          aria-label="Filter by state"
+          value={filters.state ?? ""}
+          onChange={(e) => onState(e.target.value || null)}
+          className="absolute inset-0 h-full w-full cursor-pointer opacity-0"
+        >
+          <option value="">All USA ({regions.totalVenues})</option>
+          {regions.states.map((s) => (
+            <option key={s.code} value={s.code}>
+              {s.name} ({s.count})
+            </option>
+          ))}
+        </select>
+      </label>
+      <CitySelect filters={cityFilters} regions={regions} onCity={onCity} variant="mobile" testId="stats-mobile-city-select" />
+      {filters.day !== null && (
+        <span className="inline-flex h-8 shrink-0 items-center rounded-full bg-ember-soft px-3 text-[13px] font-semibold text-ember">
+          {WEEKDAY_LONG[filters.day]}
+        </span>
+      )}
+    </div>
+  );
+}
+
+function SheetSection({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <section className="border-b border-line px-5 py-4 last:border-b-0">
+      <h3 className="mb-2.5 text-[13px] font-bold uppercase tracking-wide text-ink-3">{title}</h3>
+      {children}
+    </section>
+  );
+}
+
+function StatsFilterSheet({
+  open,
+  onClose,
+  resultLabel,
+  ...p
+}: StatsFilterProps & { open: boolean; onClose: () => void; resultLabel: string }) {
+  const { filters, regions, onChange, onState, onClear } = p;
+  const closeRef = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+    };
+    window.addEventListener("keydown", onKey);
+    closeRef.current?.focus({ preventScroll: true });
+    return () => {
+      document.body.style.overflow = prev;
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [open, onClose]);
+  if (!open || typeof document === "undefined") return null;
+  const toggle = <T,>(list: T[], v: T) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
+  const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  return createPortal(
+    <div className="fixed inset-0 z-[1400] lg:hidden" data-testid="stats-filter-sheet">
+      <button type="button" aria-label="Close filters" tabIndex={-1} onClick={onClose} className="absolute inset-0 bg-ink/45 backdrop-blur-[1px]" />
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-label="Filters"
+        className="animate-sheet-up absolute inset-x-0 bottom-0 flex max-h-[85vh] flex-col rounded-t-2xl bg-paper shadow-[0_-12px_40px_rgb(30_26_22/0.25)]"
+      >
+        <div className="relative flex shrink-0 items-center justify-between border-b border-line px-5 pb-3 pt-4">
+          <span className="absolute left-1/2 top-1.5 h-1 w-10 -translate-x-1/2 rounded-full bg-line-2" aria-hidden />
+          <h2 className="font-display text-xl font-semibold tracking-tight">Filters</h2>
+          <button
+            ref={closeRef}
+            type="button"
+            onClick={onClose}
+            data-testid="stats-close-filters"
+            aria-label="Close filters"
+            className="grid size-9 place-items-center rounded-full bg-paper-2 text-ink-2 hover:text-ink"
+          >
+            <X className="size-4" />
+          </button>
+        </div>
+        <div className="scroll-thin min-h-0 flex-1 overflow-y-auto overscroll-contain">
+          <SheetSection title="Location">
+            <div className="flex flex-wrap items-center gap-2">
+              <label className="relative inline-flex shrink-0 items-center">
+                <span className="sr-only">State</span>
+                <select
+                  data-testid="stats-sheet-state-select"
+                  aria-label="Filter by state"
+                  value={filters.state ?? ""}
+                  onChange={(e) => onState(e.target.value || null)}
+                  className={
+                    "h-10 shrink-0 appearance-none rounded-full border py-0 pl-3.5 pr-9 text-sm font-semibold outline-none " +
+                    (filters.state ? "border-ember bg-ember text-white" : "border-line-2 bg-card text-ink")
+                  }
+                >
+                  <option value="">All USA ({regions.totalVenues})</option>
+                  {regions.states.map((s) => (
+                    <option key={s.code} value={s.code}>
+                      {s.name} ({s.count})
+                    </option>
+                  ))}
+                </select>
+                <ChevronDown className={"pointer-events-none absolute right-3 size-4 " + (filters.state ? "text-white" : "text-ink-3")} />
+              </label>
+              <CitySelect
+                filters={{ ...DEFAULT_FILTERS, state: filters.state, metro: filters.metro, metroState: filters.metroState }}
+                regions={regions}
+                onCity={p.onCity}
+                variant="desktop"
+                testId="stats-sheet-city-select"
+              />
+            </div>
+          </SheetSection>
+          <SheetSection title="Day of week">
+            <div className="flex flex-wrap gap-2" role="group" aria-label="Day of week">
+              <button type="button" aria-pressed={filters.day === null} data-testid="stats-sheet-day-any" onClick={() => onChange({ day: null })} className={sheetPill(filters.day === null)}>
+                Any day
+              </button>
+              {WEEKDAY_SHORT.map((d, i) => (
+                <button
+                  key={d}
+                  type="button"
+                  aria-pressed={filters.day === i}
+                  data-testid={"stats-sheet-day-" + i}
+                  onClick={() => onChange({ day: filters.day === i ? null : i })}
+                  className={sheetPill(filters.day === i)}
+                >
+                  {d}
+                </button>
+              ))}
+            </div>
+          </SheetSection>
+          <SheetSection title="Dance style">
+            <div className="flex flex-wrap gap-2" role="group" aria-label="Dance style">
+              {DANCE_STYLES.map((s) => {
+                const on = filters.styles.includes(s);
+                return (
+                  <button
+                    key={s}
+                    type="button"
+                    role="checkbox"
+                    aria-checked={on}
+                    data-testid={"stats-sheet-style-" + slug(s)}
+                    onClick={() => onChange({ styles: toggle(filters.styles, s) })}
+                    className={sheetPill(on)}
+                  >
+                    {on && <Check className="size-3.5" strokeWidth={3} />}
+                    {s}
+                  </button>
+                );
+              })}
+            </div>
+          </SheetSection>
+          <SheetSection title="Music">
+            <div className="flex flex-wrap gap-2" role="group" aria-label="Music">
+              {MUSIC_TYPES.map((m) => {
+                const on = filters.music.includes(m.value);
+                return (
+                  <button
+                    key={m.value}
+                    type="button"
+                    role="checkbox"
+                    aria-checked={on}
+                    data-testid={"stats-sheet-music-" + m.value}
+                    onClick={() => onChange({ music: toggle(filters.music, m.value) })}
+                    className={sheetPill(on)}
+                  >
+                    <MusicDot type={m.value} className="size-3" />
+                    {m.label}
+                  </button>
+                );
+              })}
+            </div>
+            <p className="mt-2 text-xs text-ink-3">{MUSIC_NOTE}</p>
+          </SheetSection>
+          <SheetSection title="College">
+            <div className="flex flex-wrap gap-2">
+              <button
+                type="button"
+                role="switch"
+                aria-checked={filters.college}
+                data-testid="stats-sheet-college"
+                onClick={() => onChange({ college: !filters.college })}
+                className={sheetPill(filters.college)}
+              >
+                {filters.college ? <Check className="size-3.5" strokeWidth={3} /> : <GraduationCap className="size-4" />}
+                College clubs
+              </button>
+            </div>
+          </SheetSection>
+        </div>
+        <div className="flex shrink-0 items-center justify-between gap-3 border-t border-line bg-paper px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3">
+          <button
+            type="button"
+            onClick={onClear}
+            data-testid="stats-sheet-clear-all"
+            className="rounded-full px-2 py-2 text-sm font-semibold text-ink underline underline-offset-4 hover:text-ember"
+          >
+            Clear all
+          </button>
+          <button
+            type="button"
+            onClick={onClose}
+            data-testid="stats-sheet-show-results"
+            className="inline-flex h-11 items-center gap-1.5 rounded-full bg-ember px-5 text-sm font-semibold text-white shadow-sm hover:bg-ember-dark"
+          >
+            {resultLabel}
+          </button>
+        </div>
+      </div>
+    </div>,
+    document.body,
+  );
+}
+
 export function StatsPage() {
   const toast = useToast();
-  const [stats, setStats] = useState<StatsResponse | null>(null);
+  const [data, setData] = useState<{ venues: Venue[]; bands: Band[] } | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [filters, setFilters] = useState<StatsFilters>(EMPTY_STATS_FILTERS);
+  const [sheetOpen, setSheetOpen] = useState(false);
   const [tab, setTab] = useState<Tab>("metros");
   const [sort, setSort] = useState<MetroSort>("overall");
   const [expanded, setExpanded] = useState<string | null>(null);
@@ -190,12 +711,17 @@ export function StatsPage() {
   useEffect(() => {
     document.title = "US Swing Scene Rankings · SwingDanceSpot";
     let cancelled = false;
-    fetch("/api/stats")
-      .then((r) => {
-        if (!r.ok) throw new Error("Stats unavailable");
-        return r.json() as Promise<StatsResponse>;
-      })
-      .then((s) => !cancelled && setStats(s))
+    Promise.all([
+      fetch("/api/venues").then((r) => {
+        if (!r.ok) throw new Error("Venues unavailable");
+        return r.json() as Promise<{ venues: Venue[] }>;
+      }),
+      fetch("/api/bands").then((r) => {
+        if (!r.ok) throw new Error("Bands unavailable");
+        return r.json() as Promise<{ bands: Band[] }>;
+      }),
+    ])
+      .then(([v, b]) => !cancelled && setData({ venues: v.venues, bands: b.bands }))
       .catch(() => !cancelled && setError("Couldn't load the rankings right now. Please try again."));
     if (window.location.hash === "#methodology") {
       setTimeout(() => document.getElementById("methodology")?.scrollIntoView(), 400);
@@ -205,6 +731,31 @@ export function StatsPage() {
     };
   }, []);
 
+  const regions = useMemo<RegionsResponse>(() => regionsFromVenues(data?.venues ?? []), [data]);
+
+  const filteredVenues = useMemo(() => (data ? filterStatsVenues(data.venues, filters) : []), [data, filters]);
+  const stats = useMemo<StatsResponse | null>(() => {
+    if (!data) return null;
+    const bands = filterStatsBands(data.bands, filters, filteredVenues);
+    return computeStats(filteredVenues, bands);
+  }, [data, filters, filteredVenues]);
+
+  const patchFilters = (patch: Partial<StatsFilters>) => setFilters((f) => ({ ...f, ...patch }));
+  const pickState = (state: string | null) => setFilters((f) => ({ ...f, state, metro: null, metroState: null }));
+  const pickCity = (city: { name: string; state: string } | null) =>
+    setFilters((f) => {
+      if (!city) return { ...f, metro: null, metroState: null };
+      const crossState = city.state === "*";
+      return {
+        ...f,
+        state: crossState ? (f.state && data?.venues.some((v) => v.metro === city.name && (v.state || "TX").toUpperCase() === f.state) ? f.state : null) : (f.state ?? city.state),
+        metro: city.name,
+        metroState: null,
+      };
+    });
+  const clearFilters = () => setFilters(EMPTY_STATS_FILTERS);
+  const filterCount = statsFilterCount(filters);
+
   const rows = useMemo(() => {
     if (!stats) return [];
     if (tab === "states") return stats.states.map((s) => ({ scene: s, score: s.score, label: "Vitality" }));
@@ -212,7 +763,7 @@ export function StatsPage() {
     if (sort === "small") list = list.filter((m) => m.venueCount >= 3 && m.venueCount <= 8);
     const sorted = [...list];
     if (sort === "live") sorted.sort((a, b) => b.pillars.liveMusic - a.pillars.liveMusic || b.score - a.score);
-    else if (sort === "nights") sorted.sort((a, b) => b.monthlyNights - a.monthlyNights || b.score - a.score);
+    else if (sort === "nights") sorted.sort((a, b) => b.weeklyVenueCount - a.weeklyVenueCount || b.score - a.score);
     else if (sort === "small") sorted.sort((a, b) => b.smallSceneScore - a.smallSceneScore || b.score - a.score);
     else sorted.sort((a, b) => a.rank - b.rank);
     return sorted.map((s) => ({
@@ -228,8 +779,14 @@ export function StatsPage() {
     return res.venue;
   };
 
-  const summary = stats?.summary;
-  const stateCountLabel = summary ? summary.states - (stats!.states.some((s) => s.key === "DC") ? 1 : 0) : 0;
+  // Auto-expand when a State or Metro selection leaves exactly one leaderboard row.
+  const locationSelected = Boolean(filters.state || filters.metro);
+  const rowIds = rows.map((r) => r.scene.kind + ":" + r.scene.key);
+  const rowIdsKey = rowIds.join("|");
+  useEffect(() => {
+    if (locationSelected && rows.length === 1) setExpanded(rowIds[0]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [locationSelected, rowIdsKey, tab, sort]);
 
   return (
     <div className="min-h-dvh overflow-x-hidden bg-paper text-ink" data-testid="stats-page">
@@ -251,9 +808,31 @@ export function StatsPage() {
           </a>
           <button
             type="button"
+            onClick={() => setSheetOpen(true)}
+            data-testid="stats-open-filters"
+            aria-haspopup="dialog"
+            aria-label={filterCount > 0 ? "Filters, " + filterCount + " active" : "Filters"}
+            className={
+              "ml-auto inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border px-3 text-sm font-semibold transition lg:hidden " +
+              (filterCount > 0 ? "border-ink bg-ink text-white" : "border-line-2 bg-card text-ink hover:border-ink")
+            }
+          >
+            <SlidersHorizontal className="size-4" />
+            Filters
+            {filterCount > 0 && (
+              <span
+                data-testid="stats-filters-badge"
+                className="grid h-5 min-w-5 place-items-center rounded-full bg-ember px-1.5 text-[11px] font-bold leading-none text-white"
+              >
+                {filterCount}
+              </span>
+            )}
+          </button>
+          <button
+            type="button"
             onClick={() => setSubmitOpen(true)}
             data-testid="stats-submit"
-            className="ml-auto inline-flex h-9 shrink-0 items-center gap-1 rounded-full bg-ember px-3 text-sm font-semibold text-white shadow-sm transition hover:bg-ember-dark"
+            className="inline-flex h-9 shrink-0 items-center gap-1 rounded-full bg-ember px-3 text-sm font-semibold text-white shadow-sm transition hover:bg-ember-dark lg:ml-auto"
           >
             <Plus className="size-4" strokeWidth={2.5} />
             <span className="hidden min-[360px]:inline">Submit a Dance</span>
@@ -270,13 +849,7 @@ export function StatsPage() {
           <div className="min-w-0">
             <h1 className="font-display text-[26px] font-semibold leading-tight tracking-tight sm:text-4xl">US Swing Scene Rankings</h1>
             <p className="mt-1 text-sm text-ink-2" data-testid="stats-subtitle">
-              Listed scenes on SwingDanceSpot
-              {summary && (
-                <>
-                  {" · "}
-                  {summary.venues} venues · {summary.bands} bands · {stateCountLabel} states & DC
-                </>
-              )}
+              Compare swing scenes by metro and state. Tap any row for its score breakdown, busiest nights, music and styles.
             </p>
             <a href="#methodology" className="mt-1 inline-block text-xs font-semibold text-ember underline-offset-2 hover:underline">
               How we rank ↓
@@ -287,58 +860,25 @@ export function StatsPage() {
         {error && <p className="mt-6 rounded-xl border border-line bg-card p-4 text-sm text-alert">{error}</p>}
         {!stats && !error && <p className="mt-6 text-sm text-ink-3">Loading rankings…</p>}
 
-        {stats && summary && (
+        {data && (
           <>
-            <section className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3" data-testid="summary-tiles">
-              {[
-                ["Venues", String(summary.venues)],
-                ["Bands", String(summary.bands)],
-                ["Est. Nights/Month", String(summary.monthlyNights)],
-                ["Busiest Night", summary.busiestNight?.label ?? "—"],
-              ].map(([label, value]) => (
-                <div key={label} className="rounded-xl border border-line bg-card px-3 py-2.5 shadow-card">
-                  <p className="text-[11px] font-medium uppercase tracking-wide text-ink-3">{label}</p>
-                  <p className="mt-0.5 font-display text-xl font-semibold tabular-nums sm:text-2xl">{value}</p>
-                </div>
-              ))}
-            </section>
+            <StatsDesktopFilters filters={filters} regions={regions} onChange={patchFilters} onState={pickState} onCity={pickCity} onClear={clearFilters} />
+            <StatsMobileStrip filters={filters} regions={regions} onState={pickState} onCity={pickCity} />
+          </>
+        )}
 
-            <section className="mt-3 grid gap-3 sm:grid-cols-2">
-              <div className="rounded-xl border border-line bg-card p-3 shadow-card sm:p-4">
-                <h2 className="mb-2 text-xs font-semibold uppercase tracking-wide text-ink-3">Busiest Nights of the Week</h2>
-                <BarList
-                  testId="nights-bars"
-                  items={summary.nightsOfWeek.map((n) => ({
-                    label: n.label.slice(0, 3),
-                    value: n.venues,
-                    highlight: n.day === summary.busiestNight?.day,
-                  }))}
-                />
-              </div>
-              <div className="rounded-xl border border-line bg-card p-3 shadow-card sm:p-4">
-                <h2 className="mb-2 flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-ink-3">
-                  <Music className="size-3.5" /> Music Split
-                </h2>
-                <BarList
-                  testId="music-bars"
-                  items={[
-                    { label: "Live band", value: summary.musicSplit.live_band },
-                    { label: "Both", value: summary.musicSplit.both },
-                    { label: "DJ", value: summary.musicSplit.dj },
-                  ]}
-                />
-                <h2 className="mb-1.5 mt-3 text-xs font-semibold uppercase tracking-wide text-ink-3">Top Dance Styles</h2>
-                <div className="flex flex-wrap gap-1.5">
-                  {summary.styles.slice(0, 6).map((s) => (
-                    <span key={s.style} className="rounded-full bg-paper-2 px-2 py-0.5 text-[11px] text-ink-2">
-                      {s.style} <span className="font-semibold text-ink">{s.venues}</span>
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </section>
+        {stats && filteredVenues.length === 0 && (
+          <p className="mt-6 rounded-xl border border-line bg-card p-4 text-sm text-ink-2" data-testid="stats-empty">
+            No listed dances match these filters.{" "}
+            <button type="button" onClick={clearFilters} className="font-semibold text-ember underline underline-offset-2">
+              Clear all filters
+            </button>
+          </p>
+        )}
 
-            <section className="mt-6">
+        {stats && filteredVenues.length > 0 && (
+          <>
+            <section className="mt-5">
               <div className="flex items-center gap-1 rounded-full border border-line bg-paper-2 p-1 sm:inline-flex" role="tablist" aria-label="Ranking type">
                 {(["metros", "states"] as const).map((t) => (
                   <button
@@ -505,6 +1045,18 @@ export function StatsPage() {
           </div>
         </footer>
       </main>
+
+      <StatsFilterSheet
+        open={sheetOpen}
+        onClose={() => setSheetOpen(false)}
+        filters={filters}
+        regions={regions}
+        onChange={patchFilters}
+        onState={pickState}
+        onCity={pickCity}
+        onClear={clearFilters}
+        resultLabel={"Show " + (tab === "states" ? (stats?.states.length ?? 0) + " states" : (stats?.metros.length ?? 0) + " metros")}
+      />
 
       <SubmitDanceModal open={submitOpen} onClose={() => setSubmitOpen(false)} onSubmit={submitDance} />
     </div>
