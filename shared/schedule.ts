@@ -88,7 +88,14 @@ export function nthWeekdayOfMonth(date: CivilDate): number {
  * schedules with explicit weeks are "confirmed"; monthly-without-week and
  * select-date schedules only tell us the weekday, so matches are "possible".
  */
+/** True when the venue has explicitly cancelled its dance on this date (per-venue excludedDates). */
+export function isExcludedDate(schedule: Pick<Schedule, "excludedDates">, date: CivilDate): boolean {
+  return Array.isArray(schedule.excludedDates) && schedule.excludedDates.includes(date);
+}
+
 export function occurrenceOn(schedule: Schedule, date: CivilDate): Certainty | null {
+  // Per-venue cancellations only; there is deliberately no global holiday rule.
+  if (isExcludedDate(schedule, date)) return null;
   const days = schedule.daysOfWeek ?? [];
   if (!days.includes(dayOfWeek(date))) return null;
   if (schedule.frequency === "weekly") return "confirmed";

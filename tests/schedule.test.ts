@@ -138,7 +138,8 @@ describe("occurrences", () => {
       if (match?.certainty === "confirmed") confirmed++;
       else if (match) possible++;
     }
-    expect({ confirmed, possible }).toEqual({ confirmed: 28, possible: 5 });
+    // 27 confirmed: Austin Swing Syndicate excludes Thu Dec 24 (per-venue excludedDates).
+    expect({ confirmed, possible }).toEqual({ confirmed: 27, possible: 5 });
   });
 
   it("skips tonight's dance once it has ended", () => {
@@ -147,8 +148,8 @@ describe("occurrences", () => {
     expect(nextOccurrence(sundaySocial, SUNDAY_NOON)?.date).toBe("2026-12-20");
     expect(nextOccurrence(sundaySocial, late)?.date).toBe("2026-12-27");
     // Midnight-crossing dances are never "ended" on their own date.
-    const ass = byId("austin-swing-syndicate-thursday");
-    expect(nextOccurrence(ass, { date: "2026-12-24", minutes: 23 * 60 + 50 })?.date).toBe("2026-12-24");
+    const ass = byId("austin-swing-syndicate-thursday"); // excludes Thu Dec 24, so check the next Thursday
+    expect(nextOccurrence(ass, { date: "2026-12-31", minutes: 23 * 60 + 50 })?.date).toBe("2026-12-31");
   });
 
   it("lists the next four dates", () => {

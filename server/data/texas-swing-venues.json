@@ -32,7 +32,10 @@
         ],
         "lessonTime": "8:15 PM – 9:00 PM",
         "socialTime": "9:00 PM – 12:00 AM",
-        "scheduleSummary": "Every Thursday · Style Sampler 7:30 PM · Intro to Swing 8:15 PM · Social 9:00 PM–12:00 AM"
+        "scheduleSummary": "Every Thursday · Style Sampler 7:30 PM · Intro to Swing 8:15 PM · Social 9:00 PM–12:00 AM",
+        "excludedDates": [
+          "2026-12-24"
+        ]
       },
       "beginnerLesson": true,
       "lessonNotes": "Intro to Swing 8:15–9:00 PM included; rotating Style Sampler 7:30–8:30 PM (1st Blues, 2nd Lindy, 3rd Balboa, 4th Shag)",

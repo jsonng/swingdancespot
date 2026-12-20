@@ -11,6 +11,8 @@ export interface Schedule {
   lessonTime: string | null;
   socialTime: string | null;
   scheduleSummary: string;
+  /** Specific dates (ISO YYYY-MM-DD) when this venue's recurring dance is cancelled. */
+  excludedDates?: string[];
 }
 
 export interface YouTubeVideo {
