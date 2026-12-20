@@ -13,6 +13,13 @@ export function normalizeText(value: string): string {
     .replace(/[’']/g, "");
 }
 
+/** Metro aliases so band records stored as "DFW" match the "Dallas-Fort Worth" venue metro. */
+function bandMetroKey(value: string): string {
+  const v = value.toLowerCase().replace(/[’']/g, "").trim();
+  if (/^(dfw|dallas|fort worth|dallas[- ]fort worth|dallas\/fort worth)$/.test(v)) return "dfw";
+  return v;
+}
+
 /** Bands tab filtering: shared search box, metro pills and dance-style filter. */
 export function filterBands(bands: Band[], filters: FilterState): Band[] {
   const terms = normalizeText(filters.query).split(/\s+/).filter(Boolean);
@@ -22,7 +29,7 @@ export function filterBands(bands: Band[], filters: FilterState): Band[] {
     if (filters.state && bandState !== filters.state) return false;
     if (filters.metro) {
       const st = filters.metroState ?? filters.state;
-      if (band.metro !== filters.metro || (st && bandState !== st)) return false;
+      if (bandMetroKey(band.metro) !== bandMetroKey(filters.metro) || (st && bandState !== st)) return false;
     }
     if (filters.styles.length && !filters.styles.some((s) => band.styles.includes(s))) return false;
     if (terms.length) {

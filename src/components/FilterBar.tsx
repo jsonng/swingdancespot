@@ -6,6 +6,7 @@ import { activeFilterCount, type FilterState } from "../lib/filters";
 import type { RegionsResponse } from "../../shared/types";
 import { metroOptions, metroShortName } from "../lib/regions";
 import { MusicDot } from "./Badges";
+import { CitySelect } from "./CitySelect";
 import { Popover } from "./Popover";
 
 interface FilterBarProps {
@@ -14,6 +15,7 @@ interface FilterBarProps {
   regions: RegionsResponse;
   onState: (state: string | null) => void;
   onMetro: (metro: { name: string; state: string } | null) => void;
+  onCity: (city: { name: string; state: string } | null) => void;
   onNearMe: () => void;
   nearMeStatus: "idle" | "locating" | "active";
   onClear: () => void;
@@ -127,7 +129,7 @@ function MultiSelectChip<T extends string>({
   );
 }
 
-export function FilterBar({ filters, onChange, regions, onState, onMetro, onNearMe, nearMeStatus, onClear }: FilterBarProps) {
+export function FilterBar({ filters, onChange, regions, onState, onMetro, onCity, onNearMe, nearMeStatus, onClear }: FilterBarProps) {
   const count = activeFilterCount(filters);
   const metros = metroOptions(regions, filters.state);
   const total = regions.totalVenues;
@@ -159,6 +161,7 @@ export function FilterBar({ filters, onChange, regions, onState, onMetro, onNear
           className={`pointer-events-none absolute right-2.5 size-3.5 ${filters.state && !areaActive ? "text-white" : "text-ink-3"}`}
         />
       </label>
+      <CitySelect filters={filters} regions={regions} onCity={onCity} variant="desktop" testId="city-select" />
       <button
         type="button"
         data-testid="near-me"

@@ -112,6 +112,33 @@ export function App() {
     [data.venues, filters.state, fitVenues],
   );
 
+  /** City / Metro dropdown: picking a city from All USA also selects its state so both pickers agree. */
+  const goToCity = useCallback(
+    (city: { name: string; state: string } | null) => {
+      if (!city) {
+        goToMetro(null);
+        return;
+      }
+      // "*" = a metro spanning several states (Washington, DC across DC/MD/VA): filter by metro only.
+      const crossState = city.state === "*";
+      setFilters((f) => ({
+        ...f,
+        state: crossState ? (f.state && data.venues.some((v) => v.metro === city.name && venueState(v) === f.state) ? f.state : null) : (f.state ?? city.state),
+        metro: city.name,
+        metroState: null,
+        bounds: null,
+        region: "all",
+      }));
+      setNearMe((s) => (s === "active" ? "idle" : s));
+      const state = crossState ? null : (filters.state ?? city.state);
+      fitVenues(
+        data.venues.filter((v) => v.metro === city.name && (!state || venueState(v) === state)),
+        12,
+      );
+    },
+    [data.venues, filters.state, fitVenues, goToMetro],
+  );
+
   const clearRegion = useCallback(() => {
     setFilters((f) => ({ ...f, region: "all", state: null, metro: null, metroState: null }));
   }, []);
@@ -342,6 +369,7 @@ export function App() {
             regions={regions}
             onState={goToState}
             onMetro={goToMetro}
+            onCity={goToCity}
             onNearMe={locateNearMe}
             nearMeStatus={nearMe}
             view={view}
@@ -360,6 +388,7 @@ export function App() {
             regions={regions}
             onState={goToState}
             onMetro={goToMetro}
+            onCity={goToCity}
             onNearMe={locateNearMe}
             nearMeStatus={nearMe}
             onClear={clearAttributeFilters}

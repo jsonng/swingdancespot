@@ -2,6 +2,7 @@ import { ChevronDown, Loader2, LocateFixed, Music, X } from "lucide-react";
 import type { RegionsResponse } from "../../shared/types";
 import type { FilterState } from "../lib/filters";
 import { metroShortName } from "../lib/regions";
+import { CitySelect } from "./CitySelect";
 
 interface MobileQuickStripProps {
   filters: FilterState;
@@ -9,6 +10,7 @@ interface MobileQuickStripProps {
   regions: RegionsResponse;
   onState: (state: string | null) => void;
   onMetro: (metro: { name: string; state: string } | null) => void;
+  onCity: (city: { name: string; state: string } | null) => void;
   onNearMe: () => void;
   nearMeStatus: "idle" | "locating" | "active";
   view: "venues" | "bands";
@@ -31,11 +33,44 @@ export function MobileQuickStrip(p: MobileQuickStripProps) {
   const { filters, nearMeStatus } = p;
   const areaActive = Boolean(filters.bounds);
   const stateActive = Boolean(filters.state) && !areaActive;
+  const stateLabel = filters.state
+    ? (p.regions.states.find((s) => s.code === filters.state)?.name ?? filters.state)
+    : `All USA (${p.regions.totalVenues})`;
   return (
     <div
       className="scrollbar-none flex items-center gap-1.5 overflow-x-auto px-4 py-2 lg:hidden"
       data-testid="mobile-quick-strip"
     >
+      <label className="relative inline-flex h-8 max-w-[160px] shrink-0 items-center">
+        <span className="sr-only">State</span>
+        {/* Visible pill sized to its label; the native select sits transparently on top for one-tap picking. */}
+        <span
+          aria-hidden="true"
+          className={`pointer-events-none inline-flex h-8 max-w-[160px] items-center gap-1 rounded-full border py-0 pl-3 pr-2 text-[13px] font-semibold ${
+            stateActive ? "border-ember bg-ember text-white" : "border-line-2 bg-card text-ink"
+          }`}
+        >
+          <span className="truncate">{stateLabel}</span>
+          <ChevronDown className={`size-3.5 shrink-0 ${stateActive ? "text-white" : "text-ink-3"}`} />
+        </span>
+        <select
+          data-testid="mobile-state-select"
+          aria-label="Filter by state"
+          value={filters.state ?? ""}
+          onChange={(e) => p.onState(e.target.value || null)}
+          className="absolute inset-0 h-full w-full cursor-pointer opacity-0"
+        >
+          <option value="">All USA ({p.regions.totalVenues})</option>
+          {p.regions.states.map((s) => (
+            <option key={s.code} value={s.code}>
+              {s.name} ({s.count})
+            </option>
+          ))}
+        </select>
+      </label>
+
+      <CitySelect filters={filters} regions={p.regions} onCity={p.onCity} variant="mobile" testId="mobile-city-select" />
+
       <div
         className="inline-flex h-8 shrink-0 items-center rounded-full border border-line-2 bg-paper-2 p-0.5"
         role="tablist"
@@ -64,27 +99,6 @@ export function MobileQuickStrip(p: MobileQuickStripProps) {
           </button>
         ))}
       </div>
-
-      <label className="relative inline-flex shrink-0 items-center">
-        <span className="sr-only">State</span>
-        <select
-          data-testid="mobile-state-select"
-          aria-label="Filter by state"
-          value={filters.state ?? ""}
-          onChange={(e) => p.onState(e.target.value || null)}
-          className={`h-8 shrink-0 appearance-none rounded-full border py-0 pl-3 pr-7 text-[13px] font-semibold outline-none ${
-            stateActive ? "border-ember bg-ember text-white" : "border-line-2 bg-card text-ink"
-          }`}
-        >
-          <option value="">All USA ({p.regions.totalVenues})</option>
-          {p.regions.states.map((s) => (
-            <option key={s.code} value={s.code}>
-              {s.name} ({s.count})
-            </option>
-          ))}
-        </select>
-        <ChevronDown className={`pointer-events-none absolute right-2 size-3.5 ${stateActive ? "text-white" : "text-ink-3"}`} />
-      </label>
 
       <button
         type="button"
