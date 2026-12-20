@@ -4,6 +4,7 @@ import express, { type NextFunction, type Request, type Response } from "express
 import { z } from "zod";
 import type { SubmissionFilter, Venue } from "../shared/types";
 import { normalizeState } from "../shared/states";
+import { computeStats } from "../shared/stats";
 import { passcodeMatches } from "./admin";
 import { CONTACT_STATUSES, CONTACT_TOPICS, type ContactStatus, type ContactTopic } from "./contact";
 import { createAdminScraper, type AdminScraper } from "./scraperAdmin";
@@ -227,6 +228,12 @@ export function createApp({
   app.get("/api/regions", (_req, res) => {
     res.setHeader("Cache-Control", PUBLIC_CACHE);
     res.json(store.listRegions());
+  });
+
+  // Scene rankings for /stats (approved venues + verified bands).
+  app.get("/api/stats", (_req, res) => {
+    res.setHeader("Cache-Control", PUBLIC_CACHE);
+    res.json(computeStats(store.listVenues(null), store.listBands({ q: null, metro: null, style: null, state: null })));
   });
 
   app.get("/api/venues/:id", (req, res) => {

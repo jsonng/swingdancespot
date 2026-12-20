@@ -11,6 +11,7 @@ import { MobileQuickStrip } from "./components/MobileQuickStrip";
 import { filterBands } from "./components/BandList";
 import { MapView, type ViewRequest } from "./components/MapView";
 import { ReportModal } from "./components/ReportModal";
+import { StatsPage } from "./components/StatsPage";
 import { SubmitDanceModal } from "./components/SubmitDanceModal";
 import { useToast } from "./components/Toasts";
 import { VenueDetail, type MissingField } from "./components/VenueDetail";
@@ -23,6 +24,24 @@ import { boundsOf, regionsFromVenues, venueState } from "./lib/regions";
 import { useCentralNow } from "./lib/useCentralNow";
 import { useVenueData } from "./lib/useVenueData";
 
+const isStatsPath = () => /^\/stats\/?$/.test(window.location.pathname);
+
+/** Filters from a /stats "Browse venues" link, e.g. /?state=CA&metro=Orange%20County&view=list */
+function filtersFromUrl(): FilterState {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const state = params.get("state");
+    const metro = params.get("metro");
+    return {
+      ...DEFAULT_FILTERS,
+      state: state && /^[A-Za-z]{2}$/.test(state) ? state.toUpperCase() : null,
+      metro: metro ? metro.slice(0, 120) : null,
+    };
+  } catch {
+    return DEFAULT_FILTERS;
+  }
+}
+
 function shortName(venue: Venue): string {
   return venue.name.split(/\s[—(]/)[0];
 }
@@ -31,7 +50,8 @@ export function App() {
   const now = useCentralNow();
   const toast = useToast();
   const data = useVenueData();
-  const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS);
+  const [filters, setFilters] = useState<FilterState>(filtersFromUrl);
+  const [statsPage, setStatsPage] = useState<boolean>(isStatsPath);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [hoverId, setHoverId] = useState<string | null>(null);
   const [mobileTab, setMobileTab] = useState<"list" | "map">("list");
@@ -63,6 +83,36 @@ export function App() {
   const patchFilters = useCallback((patch: Partial<FilterState>) => setFilters((f) => ({ ...f, ...patch })), []);
 
   const regions = data.regions.states.length ? data.regions : regionsFromVenues(data.venues);
+
+  // Track /stats vs / so browser Back/Forward swaps pages without a reload.
+  useEffect(() => {
+    const onRoute = () => setStatsPage(isStatsPath());
+    window.addEventListener("popstate", onRoute);
+    return () => window.removeEventListener("popstate", onRoute);
+  }, []);
+
+  // Deep link from /stats: once venues load, fit the map to the linked state/metro and drop the query string.
+  const urlFiltersRef = useRef(filtersFromUrl());
+  useEffect(() => {
+    const linked = urlFiltersRef.current;
+    if (!linked.state && !linked.metro) return;
+    if (data.status !== "ready" || data.venues.length === 0) return;
+    urlFiltersRef.current = DEFAULT_FILTERS;
+    fittedRef.current = true;
+    const venues = data.venues.filter(
+      (v) => (!linked.state || venueState(v) === linked.state) && (!linked.metro || v.metro === linked.metro),
+    );
+    const bounds = boundsOf(venues);
+    if (bounds) {
+      if (venues.length === 1) requestView({ center: [venues[0].lat, venues[0].lng], zoom: 12 });
+      else requestView({ bounds, maxZoom: linked.metro ? 12 : 8 });
+    }
+    try {
+      window.history.replaceState(window.history.state, "", window.location.pathname);
+    } catch {
+      /* ignore */
+    }
+  }, [data.status, data.venues, requestView]);
 
   // Initial load: center smoothly on the active venues once they arrive.
   useEffect(() => {
@@ -350,6 +400,8 @@ export function App() {
     setUserLocation(null);
   }, []);
   const bandShown = useMemo(() => filterBands(data.bands, filters).length, [data.bands, filters]);
+
+  if (statsPage) return <StatsPage />;
 
   return (
     <div className="flex h-dvh flex-col overflow-hidden">

@@ -1,6 +1,14 @@
-import { Mail, Plus, Search, SlidersHorizontal, X } from "lucide-react";
-import type { ReactNode } from "react";
+import { BarChart3, Mail, Plus, Search, SlidersHorizontal, X } from "lucide-react";
+import type { MouseEvent as ReactMouseEvent, ReactNode } from "react";
 import { BrandLogo } from "./BrandLogo";
+
+/** Client-side navigation to /stats (keeps Back/Forward working); modified clicks fall back to a normal link. */
+function goToStats(event: ReactMouseEvent<HTMLAnchorElement>) {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
+  event.preventDefault();
+  window.history.pushState({ swingdancespotPage: "stats" }, "", "/stats");
+  window.dispatchEvent(new PopStateEvent("popstate"));
+}
 
 function Logo() {
   return (
@@ -108,6 +116,16 @@ export function Header({ query, onQuery, dateControls, filterBar, onSubmitDance,
           onChange={onQuery}
           className="order-3 hidden w-full lg:order-2 lg:ml-auto lg:flex lg:w-auto lg:max-w-sm lg:flex-1 xl:order-3"
         />
+        <a
+          href="/stats"
+          data-testid="open-stats"
+          aria-label="Swing scene rankings and stats"
+          onClick={goToStats}
+          className="order-2 lg:ml-auto hidden h-9 shrink-0 items-center gap-1.5 rounded-full border border-line-2 bg-card px-2.5 lg:inline-flex lg:h-10 lg:px-3.5 text-sm font-semibold text-ink-2 transition hover:border-ink hover:text-ink md:order-3 md:px-3.5 lg:h-10 xl:order-4"
+        >
+          <BarChart3 className="size-4" />
+          <span className="hidden lg:inline">Stats</span>
+        </a>
         <button
           type="button"
           onClick={onContact}
@@ -131,6 +149,15 @@ export function Header({ query, onQuery, dateControls, filterBar, onSubmitDance,
       </div>
       <div className="flex items-center gap-2 px-4 pb-2 lg:hidden" data-testid="mobile-search-row">
         <SearchBox value={query} onChange={onQuery} testId="mobile-search" className="min-w-0 flex-1" />
+        <a
+          href="/stats"
+          data-testid="open-stats-mobile"
+          aria-label="Swing scene rankings and stats"
+          onClick={goToStats}
+          className="grid size-10 shrink-0 place-items-center rounded-full border border-line-2 bg-card text-ink-2 transition hover:border-ink hover:text-ink"
+        >
+          <BarChart3 className="size-4" />
+        </a>
         {onOpenFilters && <MobileFiltersButton count={filterCount} onClick={onOpenFilters} />}
       </div>
       <div className="border-t border-line/70">{filterBar}</div>
