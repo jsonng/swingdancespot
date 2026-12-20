@@ -38,6 +38,6 @@ describe("region filters", () => {
     const country = computeResults(venues, { ...DEFAULT_FILTERS, styles: ["Country Swing"] }, now);
     const countryIds = country.listed.map((r) => r.venue.id);
     expect(countryIds).toContain("texas-tech-country-swing-lubbock");
-    expect(countryIds).toHaveLength(21); // Texas Tech + 19 dance halls + GA Country Swing (Wave 4)
+    expect(countryIds).toHaveLength(29); // Texas Tech + 19 dance halls + GA Country Swing (Wave 4) + 8 Wave 5
   });
 });

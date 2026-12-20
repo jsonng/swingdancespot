@@ -1,0 +1,3397 @@
+{
+  "wave": "us-wave5-statewide",
+  "researchedAt": "2026-12-20",
+  "states": [
+    "FL",
+    "NC",
+    "MN",
+    "TN"
+  ],
+  "coverage": "statewide",
+  "venues": [
+    {
+      "id": "west-orlando-westies-tuesday",
+      "name": "West Orlando Westies (WOW) Tuesday West Coast Swing",
+      "organizer": "West Orlando Westies",
+      "city": "Orlando",
+      "metro": "Orlando",
+      "state": "FL",
+      "address": "Wepa Dance Studio, 4300 Clarcona Ocoee Rd, Orlando, FL 32810",
+      "lat": 28.612553,
+      "lng": -81.434197,
+      "venueType": "dance_studio",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing across two ballrooms following leveled group classes.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:45 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Tuesday · Session A (Level 2 Beginner / Technique Lab) 6:45–7:30 PM · Mini Social 7:30–7:45 PM · Session B (Level 1 Intro / Level 3 Intermediate) 7:45–8:30 PM · Social Dance 8:30–10:30 PM. Takes a brief winter holiday break in late December; check Instagram/website for holiday dates."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Level 1 Intro to WCS runs 7:45–8:30 PM weekly with no experience or partner needed ($10 including social); Level 2 Beginner runs 6:45–7:30 PM on a 4-week progressive cycle; Level 3 Intermediate runs 7:45–8:30 PM.",
+      "coverCharge": "$10 social only; $10 Level 1 + social; $15 1 class + social; $20 2 classes + social",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://westorlandowesties.com/",
+      "calendarUrl": "https://westorlandowesties.com/classes-syllabus/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Orlando's flagship Tuesday night West Coast Swing community at Wepa Dance Studio, featuring leveled classes in two ballrooms, a mid-evening mini social, and two hours of open social dancing."
+    },
+    {
+      "id": "otown-wcs-thursday-orlando",
+      "name": "OTown West Coast Swing Thursday Class & Social",
+      "organizer": "OTown West Coast Swing (501(c)(3) nonprofit)",
+      "city": "Orlando",
+      "metro": "Orlando",
+      "state": "FL",
+      "address": "Jazzercise South Orlando, 3205 Curry Ford Rd, Orlando, FL 32806",
+      "lat": 28.524223,
+      "lng": -81.343314,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing following beginner and social-level group classes.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:00 PM",
+        "scheduleSummary": "Every Thursday · Beginner and all-levels West Coast Swing classes starting at 7:00 PM, followed by social dancing until ~10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly weekly West Coast Swing lesson before social dancing; no partner required.",
+      "coverCharge": "$10 per part; $20 for all classes & social",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://otownwcs.com/",
+      "calendarUrl": "https://www.meetup.com/o-town-wcs/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Thursday night West Coast Swing classes and social dance hosted by Orlando's 501(c)(3) nonprofit WCS community, OTown West Coast Swing."
+    },
+    {
+      "id": "sunset-swing-winter-park-monday",
+      "name": "Sunset Swing Weekly at Winter Park Ballroom",
+      "organizer": "Sunset Swing FL",
+      "city": "Winter Park",
+      "metro": "Orlando",
+      "state": "FL",
+      "address": "Winter Park Ballroom Dance Co., 6904 Aloma Ave, Winter Park, FL 32792",
+      "lat": 28.606727,
+      "lng": -81.296196,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing after evening workshops.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "8:30 PM",
+        "scheduleSummary": "Every Monday · Workshops starting at 7:00 PM followed by social dancing at Winter Park Ballroom."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-levels West Coast Swing workshops before the social dance; no partner required.",
+      "coverCharge": "$10 social only; $10 1 workshop; $15 2 workshops; $20 all workshops + social",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.winterparkballroom.com/public-dance-events",
+      "calendarUrl": "https://www.instagram.com/sunset_swing_fl/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Monday night West Coast Swing workshops and social dance held at Winter Park Ballroom Dance Co. just northeast of downtown Orlando."
+    },
+    {
+      "id": "space-coast-dance-club-melbourne",
+      "name": "Space Coast Dance Club Saturday Social Dance",
+      "organizer": "Space Coast Dance Club, Inc.",
+      "city": "Melbourne",
+      "metro": "Space Coast",
+      "state": "FL",
+      "address": "FOP Hall, 1049 Julia Dr, Melbourne, FL 32935",
+      "lat": 28.141452,
+      "lng": -80.649901,
+      "venueType": "event_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing",
+        "East Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd social dance mix supporting West Coast Swing, East Coast Swing, Night Club 2-Step, Cha-Cha, and Country dances (music varies by theme night).",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 10:30 PM",
+        "scheduleSummary": "Select Saturdays · Group lesson 6:30–7:30 PM · Social dance 7:30–10:30 PM (verified active Dec 19, 2026; check club website for upcoming dates)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Pre-dance group lesson 6:30–7:30 PM ($5 separate fee); dance style rotates by theme night.",
+      "coverCharge": "$10 members / $15 guests ($5 lesson)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.spacecoastdanceclub.live/",
+      "calendarUrl": "https://www.spacecoastdanceclub.live/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Nonprofit social dance club serving Melbourne and Brevard County's Space Coast, hosting Saturday evening lessons and swing/country/ballroom socials at FOP Hall."
+    },
+    {
+      "id": "swing-time-wednesday-bayou-dance-club",
+      "name": "Swing Time! Swing Night Wednesdays at Bayou Dance Club",
+      "organizer": "Swing Time! (Tampa Bay)",
+      "city": "Pinellas Park",
+      "metro": "Tampa Bay",
+      "state": "FL",
+      "address": "Bayou Dance Club, 6541 102nd Ave N, Pinellas Park, FL 33782",
+      "lat": 27.864683,
+      "lng": -82.728228,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing music on professional floating-wood dance floors; Swing Time also hosts periodic Saturday Video Swing Nights and Lindy/Balboa workshops.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Wednesday · Doors open 6:45 PM · Swing dance lesson 7:00–8:00 PM · Social dancing 8:00–11:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:00–8:00 PM swing dance lesson included free with admission; all ages, no partner needed.",
+      "coverCharge": "$10 (includes free lesson)",
+      "ageLimit": "All ages (BYOB 21+)",
+      "parkingNotes": "Free on-site parking lot.",
+      "website": "https://swingtime.info/",
+      "calendarUrl": "https://swingtime.info/gcsn.html",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Tampa Bay's flagship 20+ year running Wednesday swing night, now held at Bayou Dance Club in Pinellas Park (relocated after hurricane damage closed the historic Gulfport Casino). Features professional floating-wood floors, BYOB (21+), and a large welcoming crowd."
+    },
+    {
+      "id": "crossover-swing-thursdays-clearwater",
+      "name": "Crossover Swing Thursdays at District Dance Academy",
+      "organizer": "Dance with Lyla Ruth (Lyla, Jae, Lily & Trent)",
+      "city": "Clearwater",
+      "metro": "Tampa Bay",
+      "state": "FL",
+      "address": "District Dance Academy, 11141 US Hwy 19 N, Suite 204, Clearwater, FL 33764",
+      "lat": 27.873157,
+      "lng": -82.707504,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Mixed crossover social music blending West Coast Swing, Country Swing, and fusion tracks.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:00 PM",
+        "scheduleSummary": "Every Thursday · Basics (both rooms: WCS & Country Swing) 7:00–7:30 PM · Progressive classes 7:30–8:30 PM · Crossover Social 8:30–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Dedicated beginner-friendly basics in two rooms (West Coast Swing with Jae & Lyla; Country Swing with Trent & Lily) from 7:00–7:30 PM, followed by progressive classes 7:30–8:30 PM. No partner needed.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.dancewithlyla.com/dance-events",
+      "calendarUrl": "https://www.dancewithlyla.com/dance-events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly two-room Thursday night West Coast Swing and Country Swing classes and crossover social dance at District Dance Academy in Clearwater."
+    },
+    {
+      "id": "cabaret-dance-club-third-friday-swing",
+      "name": "Third Friday \"Strictly Swing\" Night at Cabaret Dance Club",
+      "organizer": "Cabaret Dance Club",
+      "city": "Palm Harbor",
+      "metro": "Tampa Bay",
+      "state": "FL",
+      "address": "Cabaret Dance Club, 35235 US Hwy 19 N, Palm Harbor, FL 34684",
+      "lat": 28.091887,
+      "lng": -82.7395,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd \"Strictly Swing\" format featuring all types of swing music with all swing dance styles welcome.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every 3rd Friday · Group swing class 7:00–8:00 PM · Strictly Swing dance party 8:00–11:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:00–8:00 PM group swing class before the 8:00–11:00 PM dance party.",
+      "coverCharge": "$10 class; $10 party; $15 both",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.thetampacalendar.com/events/third-friday-swing-night-cabaret-dance-club",
+      "calendarUrl": "https://www.thetampacalendar.com/events/third-friday-swing-night-cabaret-dance-club",
+      "sourcePlatform": "event_calendar",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly 3rd Friday \"Strictly Swing\" social dance at Cabaret Dance Club in North Pinellas (Palm Harbor), welcoming East Coast Swing, West Coast Swing, and Lindy Hop dancers."
+    },
+    {
+      "id": "swing-out-south-florida-wednesday",
+      "name": "Swing Out, South Florida (SOSF) Biweekly Lindy Hop Social",
+      "organizer": "Swing Out, South Florida",
+      "city": "Fort Lauderdale",
+      "metro": "South Florida",
+      "state": "FL",
+      "address": "Lauderdale Tennis Club, 600 Tennis Club Dr, Fort Lauderdale, FL 33311",
+      "lat": 26.151656,
+      "lng": -80.148435,
+      "venueType": "event_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "Solo Jazz"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd vintage swing and jazz at regular biweekly socials, plus special live band nights (e.g., Svetlana and the Delancey Four).",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:45 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "Every other Wednesday (check SOSF calendar for exact dates) · Intro to Lindy taster lesson 7:45–8:30 PM · Social dance 8:30–10:30 PM. Progressive Tuesday classes also held at South Side Cultural Arts Center (701 S Andrews Ave)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:45–8:30 PM Intro to Lindy Hop taster lesson designed for first-timers; no partner or experience needed and partners rotate.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": "Spacious on-site parking lot; enter the main club building on the south side of the lot and go upstairs.",
+      "website": "https://www.swingoutsouthflorida.com/",
+      "calendarUrl": "https://www.swingoutsouthflorida.com/calendar.html",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "South Florida's dedicated Lindy Hop and historical jazz dance community, hosting biweekly Wednesday socials on the wooden floor upstairs at Lauderdale Tennis Club plus periodic live band nights."
+    },
+    {
+      "id": "soflo-westie-thursday-pompano-beach",
+      "name": "SoFlo Westie Weekly Thursday WCS at Star Ballroom",
+      "organizer": "SoFlo Westie (Jeff Mumford, Colleen & Arthur Uspensky, Raquel Safra, Dae Lee, Andrea Gomez)",
+      "city": "Pompano Beach",
+      "metro": "South Florida",
+      "state": "FL",
+      "address": "Star Ballroom, 2309 E Atlantic Blvd, Pompano Beach, FL 33062",
+      "lat": 26.231922,
+      "lng": -80.100781,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing with a rotating roster of South Florida WCS instructors.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "Every Thursday · All-levels West Coast Swing lesson(s) at 7:30 PM followed by social dancing at Star Ballroom."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-levels lesson at 7:30 PM with rotating instructors (Jeff Mumford, Colleen Uspensky, Arthur Uspensky, Raquel Safra, Dae Lee, and Andrea Gomez).",
+      "coverCharge": "$15 ($10 with student ID, 24 & under)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.westcoastswingflorida.com/events.html",
+      "calendarUrl": "https://www.westcoastswingflorida.com/events.html",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Broward County's weekly Thursday night West Coast Swing lesson and social dance hosted by SoFlo Westie at Star Ballroom in Pompano Beach."
+    },
+    {
+      "id": "swinggroove-second-saturday-west-palm-beach",
+      "name": "SwingGroove 2nd Saturday West Coast Swing",
+      "organizer": "Robert Cordoba & Robin Landry (SwingGroove)",
+      "city": "West Palm Beach",
+      "metro": "South Florida",
+      "state": "FL",
+      "address": "Dance All Night Studio, 2250 Palm Beach Lakes Blvd #112, West Palm Beach, FL 33409",
+      "lat": 26.71023,
+      "lng": -80.097231,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "West Coast Swing \"California mix\" DJ'd social dancing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:15 PM – 8:15 PM",
+        "socialTime": "8:15 PM – 11:30 PM",
+        "scheduleSummary": "Every 2nd Saturday · Doors open 7:00 PM · Workshop 7:15 PM · Social dance starts 8:15 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Pre-dance West Coast Swing workshop at 7:15 PM led by Robert Cordoba & Robin Landry (who also host weekly Tuesday WCS classes & social practice at Starpoint Dance Studio in Wellington).",
+      "coverCharge": "$20",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.westcoastswingflorida.com/events.html",
+      "calendarUrl": "https://www.westcoastswingflorida.com/events.html",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Palm Beach County's monthly 2nd Saturday West Coast Swing workshop and social dance hosted by champion instructor Robert Cordoba and Robin Landry at Dance All Night Studio."
+    },
+    {
+      "id": "goldcoast-ballroom-third-saturday-wcs",
+      "name": "Goldcoast Ballroom 3rd Saturday West Coast Swing",
+      "organizer": "Dawn Sgarlata / Goldcoast Ballroom",
+      "city": "Coconut Creek",
+      "metro": "South Florida",
+      "state": "FL",
+      "address": "Goldcoast Ballroom, 1415 Lyons Rd, Coconut Creek, FL 33063",
+      "lat": 26.246176,
+      "lng": -80.186502,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing on Goldcoast Ballroom's spacious main ballroom floor.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 12:00 AM",
+        "scheduleSummary": "Every 3rd Saturday · All-levels West Coast Swing class 7:30–8:30 PM · Social dance 8:30 PM–midnight (plus monthly Friday WCS nights at Goldcoast Ballroom)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Complimentary all-levels West Coast Swing class 7:30–8:30 PM included with admission.",
+      "coverCharge": "$20 (includes complimentary class)",
+      "ageLimit": null,
+      "parkingNotes": "Large free parking lot at Goldcoast Ballroom.",
+      "website": "https://goldcoastballroom.com/",
+      "calendarUrl": "https://www.westcoastswingflorida.com/events.html",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly 3rd Saturday West Coast Swing class and late-night social dance hosted by Dawn Sgarlata at South Florida's premier Goldcoast Ballroom in Coconut Creek."
+    },
+    {
+      "id": "bold-city-swing-sunday-volstead",
+      "name": "Bold City Swing — Swing Dance Sunday at The Volstead",
+      "organizer": "Bold City Swing",
+      "city": "Jacksonville",
+      "metro": "Jacksonville",
+      "state": "FL",
+      "address": "The Volstead, 115 W Adams St, Jacksonville, FL 32202",
+      "lat": 30.328165,
+      "lng": -81.659212,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "1920s–1930s speakeasy-era swing and jazz music in downtown Jacksonville's cocktail lounge.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "1st & 3rd Sundays of every month · Free beginner swing lesson 7:00–8:00 PM · Social dancing 8:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free 7:00–8:00 PM beginner lesson with Bold City Swing instructors; no partner or experience required.",
+      "coverCharge": "Free",
+      "ageLimit": "21+",
+      "parkingNotes": "Downtown Jacksonville street parking and nearby garages.",
+      "website": "https://boldcityswing.com/",
+      "calendarUrl": "https://www.visitjacksonville.com/events/swing-dance-sunday-3/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Jacksonville's signature speakeasy swing night hosted by Bold City Swing every 1st and 3rd Sunday at The Volstead in downtown Jacksonville, with a free beginner lesson and vintage jazz social dancing."
+    },
+    {
+      "id": "san-marco-swing-second-friday-jacksonville",
+      "name": "San Marco Swing 2nd Friday Social",
+      "organizer": "San Marco Swing",
+      "city": "Jacksonville",
+      "metro": "Jacksonville",
+      "state": "FL",
+      "address": "San Marco Community Center, 1936 Hendricks Ave, Jacksonville, FL 32207",
+      "lat": 30.305912,
+      "lng": -81.653813,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Lindy Hop",
+        "Balboa",
+        "Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd mix of swing music for East Coast Swing, West Coast Swing, Shag, Balboa, and Lindy Hop (plus occasional salsa and cha-cha).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every 2nd Friday · Beginner swing lesson 7:00–8:00 PM · Social dancing 8:00–10:00 PM (verified through May 2027)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:00 PM beginner-friendly swing lesson with partner rotation encouraged; come solo, with a partner, or with family.",
+      "coverCharge": "Free (donations welcome to support the community center)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://sanmarcoswing.com/",
+      "calendarUrl": "https://sanmarcoswing.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Free, all-ages 2nd Friday swing dance at the San Marco Community Center in Jacksonville featuring a 7 PM beginner lesson and two hours of multi-style swing social dancing."
+    },
+    {
+      "id": "gainesville-swing-dancing-thursday",
+      "name": "Gainesville Swing Dancing Free Weekly Thursday",
+      "organizer": "Gainesville Swing Dancing (GSD)",
+      "city": "Gainesville",
+      "metro": "Gainesville",
+      "state": "FL",
+      "address": "Rosa B. Williams Center, 524 NW 1st St, Gainesville, FL 32601",
+      "lat": 29.656163,
+      "lng": -82.325937,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Vintage swing and Big Band jazz music focused on Savoy-style Lindy Hop and 1920s–1940s swing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:30 PM – 8:15 PM",
+        "socialTime": "8:15 PM – 10:30 PM",
+        "scheduleSummary": "Every Thursday · 7:30–10:30 PM (begins with a drop-in beginner lesson followed by social dancing). Winter break after Dec 17, 2026; returns Jan 14, 2027.",
+        "excludedDates": [
+          "2026-12-24",
+          "2026-12-31",
+          "2027-01-07"
+        ]
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in beginner lesson for absolute newcomers at the start of every Thursday dance; partners rotate every ~2 minutes, no partner or experience needed.",
+      "coverCharge": "Free (donations encouraged via cash or Venmo)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free street parking in front of and beside the building, plus the nearby Friends of the Library lot.",
+      "website": "https://www.gainesvilleswingdancing.com/",
+      "calendarUrl": "https://www.gainesvillefl.gov/Events-directory/PRCA-Events/GNV-Arts-Gainesville-Swing-Dance",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Gainesville's beloved free weekly Thursday swing dance in the air-conditioned, historic hardwood dance hall at Rosa B. Williams Center, dedicated to preserving Savoy-style Lindy Hop for UF students and locals alike."
+    },
+    {
+      "id": "tallahassee-swing-band-american-legion",
+      "name": "Tallahassee Swing Band Weekly Tuesday Dance",
+      "organizer": "Tallahassee Swing Band",
+      "city": "Tallahassee",
+      "metro": "Tallahassee",
+      "state": "FL",
+      "address": "American Legion Hall Post 13, 229 Lake Ella Dr, Tallahassee, FL 32303",
+      "lat": 30.462426,
+      "lng": -84.280111,
+      "venueType": "event_hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Ballroom Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live big band dance music every Tuesday by the Tallahassee Swing Band (a continuous weekly tradition at Post 13 since 1989; 37th anniversary celebrated July 2026).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "Every Tuesday · Free dance lesson with Michael Webb at 6:30 PM · Live big band dancing 7:30–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free dance lesson led by Michael Webb starting at 6:30 PM before the live big band takes the stage at 7:30 PM.",
+      "coverCharge": "$10 ($7 students)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Parking available at American Legion Hall Post 13 along Lake Ella.",
+      "website": "https://www.tallahasseeswing.com/",
+      "calendarUrl": "https://www.tallahasseeswing.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "North Florida's iconic weekly Tuesday live big band dance at Tallahassee's historic American Legion Hall Post 13 on Lake Ella, running continuously since 1989 with a free 6:30 PM lesson and student discount."
+    },
+    {
+      "id": "pensacola-swing-dance-society-monday-ragon-hall",
+      "name": "Pensacola Swing Dance Society Monday Night WCS at Ragon Hall",
+      "organizer": "Pensacola Swing Dance Society (PSDS)",
+      "city": "Pensacola",
+      "metro": "Pensacola",
+      "state": "FL",
+      "address": "Ragon Hall, 2600 Stratford Rd, Pensacola, FL 32526",
+      "lat": 30.510533,
+      "lng": -87.309638,
+      "venueType": "event_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing across pop, R&B, blues, and contemporary tracks; PSDS also hosts 1st Saturday extended workshops & socials at Ragon Hall.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "6:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "Every Monday · Fundamentals & Theory 6:00–7:00 PM · Beyond the Basics 7:00–8:00 PM · Social dance 8:00–10:30 PM. PSDS also hosts a 1st Saturday WCS beginner track (6:00–8:00 PM) and extended social at Ragon Hall."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "6:00–7:00 PM Fundamentals & Theory is built for complete beginners, followed by Beyond the Basics 7:00–8:00 PM. Partners rotate in class; no partner needed.",
+      "coverCharge": "Free for ages 18–25; check PSDS at door for adult admission",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free on-site parking at Ragon Hall just off I-10.",
+      "website": "https://pensacolaswingdancesociety.com/",
+      "calendarUrl": "https://pensacolaswingdancesociety.com/schedule",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Pensacola's home for West Coast Swing, hosted weekly on Mondays (plus 1st Saturday socials) by the Pensacola Swing Dance Society at Ragon Hall, with free admission for young adults ages 18–25."
+    },
+    {
+      "id": "sara-dance-center-wcs-sarasota",
+      "name": "Sara Dance Center Wednesday West Coast Swing",
+      "organizer": "Sara Dance Center & Dance with Lyla Ruth",
+      "city": "Sarasota",
+      "metro": "Sarasota",
+      "state": "FL",
+      "address": "Sara Dance Center, 2821 Cattlemen Rd, Sarasota, FL 34232",
+      "lat": 27.307771,
+      "lng": -82.451446,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing music for classes and social dancing across Sara Dance Center's two ballrooms.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Wednesday · Beginner WCS class 7:00 PM · Intermediate class & social dancing 8:00 PM (verified active Dec 2026; studio also hosts monthly weekend WCS workshops)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:00 PM Beginner West Coast Swing class open to drop-ins; no partner needed.",
+      "coverCharge": "$10–$20",
+      "ageLimit": null,
+      "parkingNotes": "Free shopping-plaza parking on Cattlemen Rd.",
+      "website": "https://saradancecenter.com/",
+      "calendarUrl": "https://www.dancewithlyla.com/dance-events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Sarasota's active weekly Wednesday West Coast Swing night at Sara Dance Center, pairing beginner and intermediate WCS instruction with social dancing and regular guest-pro weekend workshops."
+    },
+    {
+      "id": "tsds-monthly-dance-carrboro",
+      "name": "Triangle Swing Dance Society Monthly Dance Party",
+      "organizer": "Triangle Swing Dance Society (TSDS)",
+      "city": "Carrboro",
+      "metro": "Raleigh-Durham",
+      "state": "NC",
+      "address": "Carrboro Century Center, 100 N Greensboro St, Carrboro, NC 27510",
+      "lat": 35.91036,
+      "lng": -79.0722,
+      "venueType": "community_center",
+      "sizeTier": "large",
+      "crowdSizeLabel": "100–200",
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Charleston",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live swing bands most months (including Mint Julep Jazz Band, Queen Bee and the Honeylovers, Clark Stern & the Musical Rewards) with occasional all-star DJ nights.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Monthly Saturday (typically 3rd Saturday) · Beginner lesson 7:00–8:00 PM (optional Beyond the Basics 6:45–7:45 PM at Carrboro Civic Club for $5) · Social dancing 8:00–11:00 PM. Primary home is Carrboro Century Center (occasional dances at Shared Visions Event Center in Durham). Verified upcoming: Sat Jan 16, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Introductory swing lesson 7:00–8:00 PM included with admission (no partner or experience required). Optional Beyond the Basics lesson 6:45–7:45 PM at Carrboro Civic Club (108 Bim St) for $5.",
+      "coverCharge": "$20 non-members / $16 members in advance (+$5 at door; card only) for live band nights; $14/$10 advance for DJ nights",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free/public parking available at the Drakeford Library Complex parking deck (171 spaces) near Carrboro Century Center.",
+      "website": "https://www.triangleswingdance.org/",
+      "calendarUrl": "https://www.triangleswingdance.org/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "The Research Triangle's flagship nonprofit swing dance society, hosting monthly Saturday dance parties featuring live swing bands and top local DJs at Carrboro Century Center and select Triangle venues."
+    },
+    {
+      "id": "carolina-dance-club-sunday-swing-raleigh",
+      "name": "Carolina Dance Club Sunday Night Swing Dance",
+      "organizer": "Carolina Dance Club (DJ Wesley Boz)",
+      "city": "Raleigh",
+      "metro": "Raleigh-Durham",
+      "state": "NC",
+      "address": "Raleigh Elks Lodge #735, 5538 Lead Mine Rd, Raleigh, NC 27612",
+      "lat": 35.855949,
+      "lng": -78.671665,
+      "venueType": "lodge",
+      "sizeTier": "large",
+      "crowdSizeLabel": "100–200",
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "West Coast Swing",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ Wesley Boz spins Lindy Hop, East Coast Swing, and Blues from 7:00–8:45 PM, transitioning to West Coast Swing and Hustle from 8:45–10:15 PM.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 10:15 PM",
+        "scheduleSummary": "Every Sunday · Beginner swing lesson 6:00–7:00 PM · Social dancing 7:00–10:15 PM (7:00–8:45 PM Lindy/ECS/Blues; 8:45–10:15 PM WCS/Hustle). Holiday exceptions posted on website/Dance Gumbo."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "6:00 PM beginner swing lesson is free with evening admission; no partner or experience required.",
+      "coverCharge": "$15 public, $12 CDC members, $10 students (14–24 yrs); $8 late-night admission after 8:30 PM",
+      "ageLimit": "All ages (14+ student discount)",
+      "parkingNotes": "Convenient free on-site parking at Raleigh Elks Lodge.",
+      "website": "https://www.carolinadanceclub.com/",
+      "calendarUrl": "https://www.carolinadanceclub.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Long-running weekly Sunday swing social in North Raleigh at the Elks Lodge, featuring a large hardwood floor, cash bar, table seating, and a two-part evening covering Lindy/ECS/Blues early and West Coast Swing late."
+    },
+    {
+      "id": "the-swing-space-wednesday-wcs-durham",
+      "name": "The Swing Space Wednesday West Coast Swing",
+      "organizer": "The Swing Space",
+      "city": "Durham",
+      "metro": "Raleigh-Durham",
+      "state": "NC",
+      "address": "Triangle Dance Studios, 2603 S Miami Blvd, Durham, NC 27703",
+      "lat": 35.932361,
+      "lng": -78.842854,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": "40–100",
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Rotating local West Coast Swing DJs playing contemporary, blues, and acoustic WCS tracks; alcohol-free social with light refreshments.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Wednesday · Novice class 6:15 PM, Intermediate 6:30 PM, Newcomer & open-level Cosmic Moves classes 7:30–8:30 PM · Social dance 8:30–10:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Newcomer class at 7:30 PM is free for first-time attendees; open-level Cosmic Moves class also runs at 7:30 PM. No partner needed.",
+      "coverCharge": "First-time social dance free (with valid ID); juniors free; see website for weekly class/social pricing",
+      "ageLimit": "All ages (alcohol-free event)",
+      "parkingNotes": "Free lot parking at Triangle Dance Studios / Triangle Meeting Space.",
+      "website": "https://www.theswingspace.dance/",
+      "calendarUrl": "https://www.theswingspace.dance/social-dance",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Wednesday West Coast Swing classes and social dance in Durham featuring tiered progressive classes, an open-level Cosmic Moves workshop, wood dance floor, and rotating DJs."
+    },
+    {
+      "id": "rdu-blues-dance-blues-friday-durham",
+      "name": "RDU Blues — Dance Blues Friday",
+      "organizer": "RDU Blues",
+      "city": "Durham",
+      "metro": "Raleigh-Durham",
+      "state": "NC",
+      "address": "Triangle Meeting Space (Studio 5), 2603 S Miami Blvd, Durham, NC 27703",
+      "lat": 35.932361,
+      "lng": -78.842854,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": "<40",
+      "floorType": "Hardwood",
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Experienced local Blues DJs spinning traditional, acoustic, and modern blues dance music.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "1st & 3rd Fridays · Beginner-friendly Blues lesson 7:00–8:00 PM · Social dance 8:00–10:30 PM (verified active through Dec 18, 2026)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:00 PM beginner-friendly lesson included with admission; no partner or prior experience needed.",
+      "coverCharge": "$10 general admission / $8 students & seniors (cash, Zelle, Venmo, or PayPal +$0.25)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free on-site parking lot at Triangle Meeting Space.",
+      "website": "https://rdublues.com/",
+      "calendarUrl": "https://rdublues.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Twice-monthly Friday Blues dance in Durham hosted by RDU Blues in Studio 5 at Triangle Meeting Space, with an accessible 7 PM intro lesson followed by 2.5 hours of DJ'd blues social dancing."
+    },
+    {
+      "id": "back-studio-stomp-tuesday-swing-durham",
+      "name": "Back Studio Stomp — Tuesday Lindy & Balboa",
+      "organizer": "Dee Mathews / Back Studio Stomp",
+      "city": "Durham",
+      "metro": "Raleigh-Durham",
+      "state": "NC",
+      "address": "Triangle Meeting Space, 2603 S Miami Blvd, Durham, NC 27703",
+      "lat": 35.932361,
+      "lng": -78.842854,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": "<40",
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "Balboa"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing music tailored for Lindy Hop and Balboa dancers.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Tuesday · Swing lesson 7:30–8:30 PM · DJ'd Lindy & Balboa social 8:30–10:30 PM (holiday cancellations posted on Dance Gumbo; Dec 22, 2026 cancelled for holidays)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:30–8:30 PM weekly Lindy Hop or Balboa lesson (sometimes structured as a monthly series; check weekly listing on Dance Gumbo).",
+      "coverCharge": "Pay-what-you-can (suggested $15 lesson & dance, $10 dance only)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free on-site parking lot at Triangle Meeting Space.",
+      "website": "https://www.dancegumbo.com/upcoming/",
+      "calendarUrl": "https://www.dancegumbo.com/upcoming/",
+      "sourcePlatform": "community_calendar",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "The Triangle's weekly Tuesday night Lindy Hop and Balboa lesson and social dance hosted by Dee Mathews at Triangle Meeting Space in Durham, with pay-what-you-can admission."
+    },
+    {
+      "id": "charlotte-westies-tuesday-wcs-matthews",
+      "name": "Charlotte Westies Weekly Tuesday West Coast Swing",
+      "organizer": "Charlotte Westies",
+      "city": "Matthews",
+      "metro": "Charlotte",
+      "state": "NC",
+      "address": "Levine Senior Center, 1050 DeVore Ln, Matthews, NC 28105",
+      "lat": 35.129139,
+      "lng": -80.698206,
+      "venueType": "community_center",
+      "sizeTier": "large",
+      "crowdSizeLabel": "100–200",
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing practice and social dance following three concurrent class tracks.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 10:45 PM",
+        "scheduleSummary": "Every Tuesday · 3 concurrent lessons (Beginner, 15-week Essentials, Variations) 8:00–9:00 PM · Practice/social dance 9:00–10:45 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Dedicated 8:00–9:00 PM Beginner Lesson requires no prior experience or partner; Essentials and Variations tracks run simultaneously.",
+      "coverCharge": "$15 (includes lessons and social dance)",
+      "ageLimit": "All ages (family-friendly)",
+      "parkingNotes": "Plenty of free on-site parking at Levine Senior Center (near I-485 & Independence Blvd).",
+      "website": "https://www.charlottewesties.com/",
+      "calendarUrl": "https://www.charlottewesties.com/tuesday-dance/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Charlotte's premier weekly Tuesday West Coast Swing night at Matthews' Levine Senior Center, featuring a spacious 3,100 sq. ft. hardwood floor, three concurrent lesson levels, and nearly two hours of social dancing."
+    },
+    {
+      "id": "lynns-dance-club-wcs-charlotte",
+      "name": "Lynn's Dance Club Friday & Saturday West Coast Swing",
+      "organizer": "Lynn's Dance Club & Charlotte Westies",
+      "city": "Charlotte",
+      "metro": "Charlotte",
+      "state": "NC",
+      "address": "Lynn's Dance Club, 4819 S Tryon St, Charlotte, NC 28217",
+      "lat": 35.179895,
+      "lng": -80.889992,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": "40–100",
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Pure late-night DJ'd West Coast Swing social dancing (3.5 hours, no lessons).",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          5,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "8:30 PM – 12:00 AM",
+        "scheduleSummary": "Twice monthly on select Friday & Saturday nights · Social dancing 8:30 PM–12:00 AM (no lessons). Full 2027 dates published (next: Fri Jan 15, Sat Jan 30, Fri Feb 12, Sat Feb 27, 2027)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "No lessons offered; pure social dance starting at 8:30 PM.",
+      "coverCharge": "$12",
+      "ageLimit": null,
+      "parkingNotes": "On-site parking at Lynn's Dance Club; no outside beverages permitted.",
+      "website": "https://www.charlottewesties.com/lynns/",
+      "calendarUrl": "https://www.charlottewesties.com/lynns/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Twice-monthly late-night West Coast Swing socials coordinated with Charlotte Westies at historic Lynn's Dance Club in South Charlotte, running until midnight."
+    },
+    {
+      "id": "charlotte-swing-dance-2nd-friday",
+      "name": "Charlotte Swing Dance — 2nd Friday Swing",
+      "organizer": "CharlotteSwingDance.com",
+      "city": "Charlotte",
+      "metro": "Charlotte",
+      "state": "NC",
+      "address": "King David Christian Conservatory, 2200-B Coronation Blvd, Charlotte, NC 28227",
+      "lat": 35.142676,
+      "lng": -80.73223,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": "40–100",
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd vintage swing music covering Lindy Hop, East Coast Swing, Charleston, Balboa, and Blues.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:10 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "2nd Friday of every month · Check-in 6:30 PM, Move of the Month 7:00 PM, Beginner lesson 7:10–8:00 PM · Open dancing 8:00–10:00 PM. Full 2027 schedule published on website."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:00 PM Dance Move of the Month (returning dancers) followed by 7:10 PM beginner lesson; no partner required.",
+      "coverCharge": "Pay-what-it's-worth (donation)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free parking lot at King David Christian Conservatory.",
+      "website": "https://charlotteswingdance.com/",
+      "calendarUrl": "https://charlotteswingdance.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Welcoming monthly 2nd Friday Lindy Hop and East Coast Swing social in East Charlotte with a pay-what-it's-worth model and beginner-friendly instruction."
+    },
+    {
+      "id": "gottaswing-charlotte-first-friday",
+      "name": "GottaSwing Charlotte — First Friday ($5 Friday) Swing Dance",
+      "organizer": "GottaSwing Charlotte",
+      "city": "Charlotte",
+      "metro": "Charlotte",
+      "state": "NC",
+      "address": "First United Methodist Church, 501 N Tryon St, Charlotte, NC 28202",
+      "lat": 35.230327,
+      "lng": -80.838728,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": "40–100",
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd 1930s–40s swing on $5 First Fridays, plus select live-band swing dances throughout the year.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "1st Friday of the month ($5 Friday dances verified Oct 2, Nov 6, Dec 4, 2026) plus select live-band Fridays · Intro lesson 7:00–8:00 PM · Social dance 8:00–10:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Introductory swing lesson before the social; no partner or experience required.",
+      "coverCharge": "$5 ($5 Fridays); typically $15 for live-band nights",
+      "ageLimit": "All ages",
+      "parkingNotes": "Uptown Charlotte church lot / street and nearby deck parking.",
+      "website": "https://www.gottaswingcharlotte.com/",
+      "calendarUrl": "https://www.meetup.com/charlotte-swing-dance/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Charlotte's longtime Lindy Hop and swing-era dance organization (est. 2007), hosting affordable $5 First Friday dances, periodic live-band nights, and progressive classes in Uptown Charlotte."
+    },
+    {
+      "id": "asheville-swing-night-haw-creek",
+      "name": "Asheville Swing Night (2nd Fridays)",
+      "organizer": "Asheville Swing Night",
+      "city": "Asheville",
+      "metro": "Asheville",
+      "state": "NC",
+      "address": "Haw Creek Commons, 315 Old Haw Creek Rd, Asheville, NC 28805",
+      "lat": 35.597242,
+      "lng": -82.505798,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": "40–100",
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd 1920s–1940s jazz and swing era dance music.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "2nd Friday of every month · Beginner swing lesson 7:00–8:00 PM · DJ'd social dance 8:00–10:30 PM (verified upcoming: Fri Jan 8, 2027)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:00 PM beginner-friendly swing lesson included; partners rotate and no partner or experience is required.",
+      "coverCharge": "$10",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free on-site parking at Haw Creek Commons, 2 minutes off Tunnel Rd.",
+      "website": "https://ashevilleswingnight.com/",
+      "calendarUrl": "https://swingdanceavl.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly 2nd Friday vintage swing social in East Asheville at the historic Haw Creek Commons, featuring real hardwood floors, A/C, a welcoming beginner lesson, and 2.5 hours of DJ'd Lindy Hop, ECS, Charleston, and Balboa."
+    },
+    {
+      "id": "swing-asheville-wednesday-banks-ave",
+      "name": "Swing Asheville Wednesday Swing at Banks Ave. Bar",
+      "organizer": "Swing Asheville",
+      "city": "Asheville",
+      "metro": "Asheville",
+      "state": "NC",
+      "address": "Banks Ave. Bar, 32 Banks Ave #101, Asheville, NC 28801",
+      "lat": 35.589225,
+      "lng": -82.553664,
+      "venueType": "bar_lounge",
+      "sizeTier": "small",
+      "crowdSizeLabel": "<40",
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "musicNotes": "Free weekly DJ'd practice sessions most Wednesdays, plus monthly 'Swing Asheville Live!' nights featuring local vintage swing bands like the Carolina Footwarmers.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "7:00 PM – 8:30 PM",
+        "scheduleSummary": "Every Wednesday · Free DJ'd practice session 7:00–8:30 PM (no lesson) most Wednesdays · Monthly 'Swing Asheville Live!' band nights: 7:00–8:00 PM lesson, 8:00–10:00 PM live band social (e.g. Dec 16, 2026 w/ Carolina Footwarmers)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "No lesson on regular free practice Wednesdays; monthly Swing Asheville Live! nights include a 7:00–8:00 PM Level 1 lesson and a 7:30 PM beginner intro near the pool tables.",
+      "coverCharge": "Free (weekly practice sessions); $15 (monthly live-band nights incl. lesson)",
+      "ageLimit": "21+",
+      "parkingNotes": "South Slope downtown street and garage parking (located left of Chai Pani).",
+      "website": "https://swingasheville.com/",
+      "calendarUrl": "https://swingdanceavl.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Asheville's weekly Wednesday swing hangout in South Slope at Banks Ave. Bar, offering free DJ'd practice sessions most weeks and monthly live-band swing dances with regional vintage jazz ensembles."
+    },
+    {
+      "id": "haw-creek-west-coast-swing-asheville",
+      "name": "Haw Creek West Coast Swing",
+      "organizer": "Haw Creek West Coast Swing",
+      "city": "Asheville",
+      "metro": "Asheville",
+      "state": "NC",
+      "address": "Haw Creek Commons, 315 Old Haw Creek Rd, Asheville, NC 28805",
+      "lat": 35.597242,
+      "lng": -82.505798,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": "40–100",
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing on real wood floors.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "6:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:10 PM",
+        "scheduleSummary": "Monthly Friday (3rd Friday; verified upcoming Fri Jan 15, 2027) · Continuation lesson 6:00–7:00 PM · Beginner lesson 7:00–8:00 PM · Free social dancing 8:00–10:10 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Two back-to-back lessons: 6:00 PM continuation (for dancers with basics) and 7:00 PM beginner (for newcomers). Partners rotate all night; no partner required.",
+      "coverCharge": "Free (social dancing 8:00–10:10 PM); $20 covers both lessons",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free on-site parking at Haw Creek Commons.",
+      "website": "https://hawcreekwcs.com/",
+      "calendarUrl": "https://hawcreekwcs.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "East Asheville's monthly West Coast Swing night at Haw Creek Commons, pairing two progressive evening lessons with free open social dancing from 8:00 to 10:10 PM."
+    },
+    {
+      "id": "white-horse-black-mountain-ajo-swing",
+      "name": "White Horse Black Mountain — Asheville Jazz Orchestra Swing Matinee",
+      "organizer": "White Horse Black Mountain & Asheville Jazz Orchestra",
+      "city": "Black Mountain",
+      "metro": "Asheville",
+      "state": "NC",
+      "address": "White Horse Black Mountain, 105C Montreat Rd, Black Mountain, NC 28711",
+      "lat": 35.618331,
+      "lng": -82.321351,
+      "venueType": "music_venue",
+      "sizeTier": "medium",
+      "crowdSizeLabel": "40–100",
+      "floorType": "Concrete / Bar Floor",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live 17-piece Asheville Jazz Orchestra playing Ellington, Basie, and classic swing-era big band charts.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "2:00 PM – 4:30 PM",
+        "scheduleSummary": "Monthly 3rd Sunday · Asheville Jazz Orchestra Swing Dance Matinee at 2:00 PM (special evening editions at 7:30 PM, e.g., Big Band Christmas Sun Dec 20, 2026; next matinee Sun Jan 17, 2027 at 2:00 PM)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Pay-what-you-can (suggested donation)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Downtown Black Mountain street and nearby public lot parking.",
+      "website": "https://whitehorseblackmountain.org/",
+      "calendarUrl": "https://swingdanceavl.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Beloved Western NC big band swing dance matinee in Black Mountain featuring the 17-piece Asheville Jazz Orchestra at White Horse Black Mountain (note: concrete floor, so smooth-soled shoes recommended)."
+    },
+    {
+      "id": "psds-monthly-swing-kernersville",
+      "name": "Piedmont Swing Dance Society (PSDS) Monthly Swing Dance",
+      "organizer": "Piedmont Swing Dance Society (PSDS)",
+      "city": "Kernersville",
+      "metro": "Piedmont Triad",
+      "state": "NC",
+      "address": "VFW Post 5352, 612 Edgewood St, Kernersville, NC 27284",
+      "lat": 36.111938,
+      "lng": -80.065703,
+      "venueType": "lodge",
+      "sizeTier": "medium",
+      "crowdSizeLabel": "40–100",
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live swing bands on most 4th Saturdays (Greensboro Big Band, Clark Stern & the Musical Rewards, Smitty & the JumpStarters, Salem Swing Band, Poplar Tent Revival), plus occasional 2nd Saturday DJ dances at Guilford Grange in Greensboro.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "4th Saturday of most months at Kernersville VFW Post 5352 · Free Jitterbug/Swing lesson 7:00–8:00 PM · Live band social dance 8:00–10:30 PM (occasional 2nd Saturday DJ dances at Guilford Grange)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free Jitterbug / Swing group lesson 7:00–8:00 PM with local instructors; no partner needed.",
+      "coverCharge": "$15 non-members / $12 PSDS members & students (21 and under with ID); annual membership $20",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free on-site parking lot at VFW Post 5352 in Kernersville.",
+      "website": "http://piedmontswingdance.org/",
+      "calendarUrl": "https://www.meetup.com/piedmontswingdancesociety/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "The Piedmont Triad's flagship monthly live-band swing dance serving Greensboro, Winston-Salem, and High Point, hosted centrally at VFW Post 5352 in Kernersville with regional big bands and jump blues groups."
+    },
+    {
+      "id": "greensboro-westies-tuesday-wcs",
+      "name": "Greensboro Westies Weekly Tuesday West Coast Swing",
+      "organizer": "Greensboro Westies",
+      "city": "Greensboro",
+      "metro": "Piedmont Triad",
+      "state": "NC",
+      "address": "Greensboro Cultural Center (Room 413), 200 N Davie St, Greensboro, NC 27401",
+      "lat": 36.073432,
+      "lng": -79.788936,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": "40–100",
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd contemporary West Coast Swing music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:00 PM",
+        "scheduleSummary": "Every Tuesday · Sign-in 6:45 PM · Beginner/Fundamentals 7:00–7:30 PM, Practice 7:30–7:45 PM, Beginner+ & Level 2 Intermediate 7:45–8:30 PM · Social dance 8:30–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:00–7:30 PM Beginner/Fundamentals class open to all levels, followed by 7:45–8:30 PM Beginner+ and Level 2 Intermediate tracks; no partner required.",
+      "coverCharge": "$10 (drop-in class & dance or dance only; cash preferred, Venmo/Zelle/PayPal accepted)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Best parking is Church Street Deck (215 N Church St), free after 6 PM (mention dance class at Cultural Center if Tanger Center event fee is active), or free metered spaces on Friendly Ave after 6 PM. Do not park in gravel lot behind Cultural Center.",
+      "website": "https://greensborowesties.weebly.com/",
+      "calendarUrl": "https://greensborowesties.weebly.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Greensboro's weekly Tuesday West Coast Swing community at the downtown Greensboro Cultural Center (Room 413), offering structured beginner-to-intermediate classes and a welcoming social dance."
+    },
+    {
+      "id": "cape-fear-swing-wilmington-uso",
+      "name": "Cape Fear Swing Dance Society Monthly Social & Thursday Swing",
+      "organizer": "Cape Fear Swing Dance Society (CFSDS)",
+      "city": "Wilmington",
+      "metro": "Wilmington",
+      "state": "NC",
+      "address": "Hannah Block Historic USO / Community Arts Center, 120 S 2nd St, Wilmington, NC 28401",
+      "lat": 34.233505,
+      "lng": -77.947261,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": "40–100",
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live swing bands every other month (including Wilmington Big Band and Speakeasy 7) alternating with DJ'd socials.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 10:30 PM",
+        "scheduleSummary": "Monthly Saturday social dances (live music every other month: Jan 9, 2027 w/ Wilmington Big Band; Feb 13 Valentine's; Mar 6 w/ Speakeasy 7) · Beginner lesson 6:30 PM · Social until 10:30 PM. Weekly Thursday 3-part series classes 7:00–9:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "6:30 PM beginner lesson before monthly Saturday socials; weekly Thursday 3-part series classes 7:00–9:00 PM ($10 each or $20 for all 3). No partner required.",
+      "coverCharge": "Thursday classes $10 drop-in ($20 for 3-week series); check calendar for monthly social cover",
+      "ageLimit": "All ages",
+      "parkingNotes": "Downtown Wilmington street parking and nearby municipal decks around 2nd & Orange St.",
+      "website": "https://www.capefearswing.com/",
+      "calendarUrl": "https://www.capefearswing.com/calendar-of-events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Wilmington's community swing dance society dancing in the historic WWII-era Hannah Block USO building downtown, with weekly Thursday series classes, monthly Saturday socials, alternating live big-band nights, and the annual Sea Jam weekend."
+    },
+    {
+      "id": "buccaneer-music-hall-wednesday-swing-greenville",
+      "name": "Buccaneer Music Hall Wednesday Line & Country Swing",
+      "organizer": "Buccaneer Music Hall",
+      "city": "Greenville",
+      "metro": "Greenville",
+      "state": "NC",
+      "address": "Buccaneer Music Hall, 2120 E Fire Tower Rd, Greenville, NC 27858",
+      "lat": 35.56703,
+      "lng": -77.34858,
+      "venueType": "bar_lounge",
+      "sizeTier": "medium",
+      "crowdSizeLabel": "40–100",
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country swing and line dancing music led by instructor Skye.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "7:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Wednesday · Free Country Swing & line dance lessons and open dancing 7:00–9:30 PM (verified weekly through June 2027 on Visit Greenville NC)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free lessons led by Skye; all skill levels welcome, no partner required.",
+      "coverCharge": "Free (free entry & free lessons)",
+      "ageLimit": null,
+      "parkingNotes": "Free shopping-center lot parking at Buccaneer Music Hall.",
+      "website": "https://www.visitgreenvillenc.com/event/line-%2b-swing-dancing!/23486/",
+      "calendarUrl": "https://www.visitgreenvillenc.com/event/line-%2b-swing-dancing!/23486/",
+      "sourcePlatform": "tourism_calendar",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Eastern North Carolina's free weekly Wednesday Country Swing and line dancing night at Buccaneer Music Hall in Greenville near ECU, welcoming beginners and experienced dancers alike."
+    },
+    {
+      "id": "wabasha-street-caves-thursday-swing",
+      "name": "Thursday Night Swing Dancing at Wabasha Street Caves",
+      "organizer": "Wabasha Street Caves",
+      "city": "St. Paul",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "address": "Wabasha Street Caves, 215 Wabasha St S, St. Paul, MN 55107",
+      "lat": 44.937083,
+      "lng": -93.087603,
+      "venueType": "event_venue",
+      "sizeTier": "large",
+      "crowdSizeLabel": "100–200",
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live big band swing every Thursday night (rotating bands including Westwind Swing Band on 1st Thursdays, Swingin' on a Star, Moonlight Serenaders, Beasley's Big Band, and Minnesota Jazz Orchestra).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "6:15 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Thursday · Doors 6:00 PM · Free dance lesson 6:15 PM · Live big band & dancing 7:00–10:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner swing dance lesson at 6:15 PM included with admission; no partner required.",
+      "coverCharge": "$15 general ($10 cash / $11 card for students & seniors)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Free on-site parking lot.",
+      "website": "https://www.wabashacaves.com/swing-dance-and-events",
+      "calendarUrl": "https://www.wabashacaves.com/swing-dance-and-events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Historic Prohibition-era cave venue along the Mississippi River in St. Paul hosting live big band swing dancing every Thursday night on a large hardwood floor with a full bar."
+    },
+    {
+      "id": "swing-dance-wednesday-eagles-34",
+      "name": "Swing Dance Wednesday Night Twin Cities at Eagles #34",
+      "organizer": "Shannon & Bill Butler",
+      "city": "Minneapolis",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "address": "Minneapolis Eagles Club #34, 2507 E 25th St, Minneapolis, MN 55406",
+      "lat": 44.957296,
+      "lng": -93.236075,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": "100–200",
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Collegiate Shag"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Curated weekly rotation of live local and regional bands across traditional New Orleans jazz, hot club, jump blues, small-combo swing, western swing, and rockabilly (Southside Aces, Twin Cities Hot Club, Riverside Swing Band, The Bad Companions, Kinda Fonda Wanda, and more).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Wednesday · Miss Shannon's dance lesson 7:00 PM · Live swing band & dancing 8:00–11:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Miss Shannon's beginner-friendly swing dance lesson at 7:00 PM is included in admission. No registration or partner needed.",
+      "coverCharge": "$10 at the door (includes lesson)",
+      "ageLimit": "All ages (under 21 with legal guardian)",
+      "parkingNotes": null,
+      "website": "https://www.shannonandbill.com/about-5",
+      "calendarUrl": "https://www.shannonandbill.com/about-5",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "The Twin Cities' longest-running weekly live-music swing dance, founded more than two decades ago at Lee's Liquor Lounge and hosted since 2019 on the large dance floor at Minneapolis Eagles #34."
+    },
+    {
+      "id": "miss-shannons-sock-hop-eagles-34",
+      "name": "Miss Shannon's Sock Hop at Eagles #34",
+      "organizer": "Shannon & Bill Butler",
+      "city": "Minneapolis",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "address": "Minneapolis Eagles Club #34, 2507 E 25th St, Minneapolis, MN 55406",
+      "lat": 44.957296,
+      "lng": -93.236075,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing, jump blues, and 1950s rock & roll bands curated by Shannon & Bill (including Charmin Michelle Swing Combo, J-Mo on the Beat & The J-Lighters, Lena & the LoveKills, and Tinglers).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "4th Friday of the month · Beginner swing lesson 7:00 PM · Live band & dancing 8:00 PM (check schedule for holiday/summer exceptions)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:00 PM beginner swing lesson included with door admission. No partner or prior experience needed.",
+      "coverCharge": "$15 at the door (special holiday/prom events may vary)",
+      "ageLimit": "All ages (under 21 with legal guardian)",
+      "parkingNotes": null,
+      "website": "https://www.shannonandbill.com/about-5",
+      "calendarUrl": "https://www.shannonandbill.com/about-5",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly 4th Friday live-music swing dance and sock hop curated by Shannon & Bill Butler at Minneapolis Eagles #34."
+    },
+    {
+      "id": "rhythm-junction-monday-lindy",
+      "name": "Rhythm Junction Monday Night Swing",
+      "organizer": "Rhythm Junction",
+      "city": "Minneapolis",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "address": "Four Seasons Dance Studio, 1637 Hennepin Ave, Minneapolis, MN 55403",
+      "lat": 44.972142,
+      "lng": -93.286384,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop"
+      ],
+      "musicType": "both",
+      "musicNotes": "Curated classic swing and jazz DJs weekly, with periodic live band nights.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:15 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Monday · Uptown Swing Lindy Hop classes 7:00–8:15 PM (separate registration) · Rhythm Junction social dance 8:00–11:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Uptown Swing runs Monday Lindy Hop courses at Four Seasons Ballroom from 7:00–8:15 PM right before Rhythm Junction opens at 8:00 PM.",
+      "coverCharge": "$6 regular ($12 with live music)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.uptownswing.net/courses",
+      "calendarUrl": "https://allevents.in/org/rhythm-junction/1576941",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Minneapolis' dedicated weekly Lindy Hop social dance ('for Lindy Hoppers by Lindy Hoppers') held every Monday night at Four Seasons Dance Studio near Loring Park."
+    },
+    {
+      "id": "tc-swing-thursday-late-night",
+      "name": "TC Swing Thursday Classes & Late Night Swing",
+      "organizer": "TC Swing (Terry & Cindy Gardner)",
+      "city": "St. Paul",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "address": "St. Mark's Event Center, 1954 Marshall Ave, St. Paul, MN 55104",
+      "lat": 44.948342,
+      "lng": -93.182968,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ Terry Gardner spins Big Band, swing, jazz, and blues for Late Night Swing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 9:30 PM",
+        "socialTime": "9:45 PM – 1:00 AM",
+        "scheduleSummary": "Every Thursday · East Coast Swing class 7:00–8:15 PM · Lindy Hop class 8:15–9:30 PM · Late Night Swing DJ dance 9:45 PM–1:00 AM (1st Thursday is Basics Night)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in East Coast Swing (7:00–8:15 PM) and Lindy Hop (8:15–9:30 PM) classes taught by Terry & Cindy Gardner; 1st Thursday of each month covers fundamentals of each style. No pre-registration required.",
+      "coverCharge": "$12 general / $10 students & military (classes + dance); $9 general / $7 students & military (dance only)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.tcswing.com/",
+      "calendarUrl": "https://www.tcswing.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Popular St. Paul weekly Thursday swing night hosted by TC Swing at St. Mark's Event Center, pairing two drop-in swing classes with a late-night DJ dance running until 1:00 AM."
+    },
+    {
+      "id": "tc-swing-first-saturday-dance",
+      "name": "TC Swing First Saturday Swing Dance",
+      "organizer": "TC Swing (Terry & Cindy Gardner)",
+      "city": "St. Paul",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "address": "St. Mark's Event Center, 1954 Marshall Ave, St. Paul, MN 55104",
+      "lat": 44.948342,
+      "lng": -93.182968,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live Twin Cities swing bands (such as The Jaztronauts and NorthStar Big Band) with DJ Terry Gardner on band breaks.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:30 PM – 8:20 PM",
+        "socialTime": "8:30 PM – 12:00 AM",
+        "scheduleSummary": "1st Saturday of the month · Swing dance lesson 7:30–8:20 PM · Live band & dancing 8:30 PM–12:00 AM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "50-minute beginner-friendly swing dance lesson from 7:30–8:20 PM included with admission.",
+      "coverCharge": "$16 general / $14 students & military / $45 family (2 parents + kids 12 & under)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.tcswing.com/",
+      "calendarUrl": "https://www.tcswing.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly First Saturday live-band swing dance hosted by TC Swing at St. Mark's Event Center in St. Paul, welcoming all ages with an included beginner lesson."
+    },
+    {
+      "id": "swingesota-wednesday-wcs",
+      "name": "SWINGesota Wednesday West Coast Swing",
+      "organizer": "SWINGesota",
+      "city": "St. Paul",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "address": "Triune Masonic Temple, 1898 Iglehart Ave, St. Paul, MN 55104",
+      "lat": 44.949393,
+      "lng": -93.180673,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd contemporary, pop, R&B, and blues West Coast Swing social music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Wednesday · Leveled WCS classes 7:00–9:00 PM (or Free Beginner Month 7:30–9:00 PM) · Social dance 9:00–11:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Structured leveled WCS modules (Levels 1–3) plus periodic Free Beginner Months (e.g., February 2027). No partner or prior experience needed.",
+      "coverCharge": "$8 social dance only; $18 drop-in class + dance (4-pack $60, 10-pack $120)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.swingesota.com/",
+      "calendarUrl": "https://www.swingesota.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Wednesday West Coast Swing classes and social dance at historic Triune Masonic Temple in St. Paul, run by the SWINGesota instructor team."
+    },
+    {
+      "id": "twin-cities-rebels-friday-wcs",
+      "name": "Twin Cities Rebels West Coast Swing Dance",
+      "organizer": "Twin Cities Rebels Swing Dance Club",
+      "city": "St. Paul",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "address": "Triune Masonic Temple, 1898 Iglehart Ave, St. Paul, MN 55104",
+      "lat": 44.949393,
+      "lng": -93.180673,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing rotation (slow, medium, and fast WCS with occasional variety tracks such as Nightclub Two-Step or Country Two-Step).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "8:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "1st & 3rd Fridays · Lesson 8:00–8:30 PM · West Coast Swing social dance 8:30–11:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Pre-dance West Coast Swing lesson at 8:00 PM included with admission; the club also hosts Sunday evening Beginner WCS series classes at Triune Masonic Temple.",
+      "coverCharge": "$10 members / $15 non-members",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.tcrebels.com/",
+      "calendarUrl": "https://www.tcrebels.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Long-running 501(c)(7) nonprofit West Coast Swing club hosting 1st and 3rd Friday social dances with a pre-dance lesson at St. Paul's Triune Masonic Temple."
+    },
+    {
+      "id": "mwcsdc-friday-wcs-roseville",
+      "name": "Minnesota West Coast Swing Dance Club Friday Dance",
+      "organizer": "Minnesota West Coast Swing Dance Club (MWCSDC)",
+      "city": "Roseville",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "address": "B-Dale Club, 2100 Dale St N, Roseville, MN 55113",
+      "lat": 45.004034,
+      "lng": -93.126057,
+      "venueType": "club",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "2nd & 4th Fridays · Lesson 7:30–8:30 PM · West Coast Swing social dance 8:30–11:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "1-hour West Coast Swing lesson from 7:30–8:30 PM included with admission; no partner or prior experience needed.",
+      "coverCharge": "$10 members & students / $15 non-members ($5 after 10:00 PM)",
+      "ageLimit": null,
+      "parkingNotes": "Large off-street parking lot at the B-Dale Club.",
+      "website": "https://mwcsdc.com/",
+      "calendarUrl": "https://mwcsdc.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Twin Cities West Coast Swing club hosting 2nd and 4th Friday social dances with a full-hour lesson beforehand at the B-Dale Club in Roseville (complementary to the Rebels' 1st and 3rd Fridays)."
+    },
+    {
+      "id": "wilebskis-blues-saloon-tuesday-jam",
+      "name": "Wilebski's Blues Saloon Tuesday Blues Jam & Dance",
+      "organizer": "Wilebski's Blues Saloon",
+      "city": "St. Paul",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "address": "Wilebski's Blues Saloon, 1638 Rice St, St. Paul, MN 55117",
+      "lat": 44.990598,
+      "lng": -93.105794,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Blues",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live open blues jam ('Greatest Blues Jam & Dance On Earth') popular with Twin Cities blues and slow-swing dancers.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Tuesday · Live blues jam & social dancing 7:00–11:00 PM (no lesson)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free (no cover)",
+      "ageLimit": "21+",
+      "parkingNotes": null,
+      "website": "https://www.bluessaloon.org/",
+      "calendarUrl": "https://www.jazz88.fm/series/blues-jam-at-the-blues-saloon/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Roadhouse-style St. Paul blues saloon with a large dance floor hosting a free weekly Tuesday night live blues jam frequented by local blues and swing dancers."
+    },
+    {
+      "id": "tccd-sunday-country-dance-eagles-34",
+      "name": "Twin Cities Country Dancers Sunday Dance at Eagles #34",
+      "organizer": "Twin Cities Country Dancers",
+      "city": "Minneapolis",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "address": "Minneapolis Eagles Club #34, 2507 E 25th St, Minneapolis, MN 55406",
+      "lat": 44.957296,
+      "lng": -93.236075,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Country Swing",
+        "East Coast Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd country partner and line dance mix including two-step, country waltz, East Coast Swing, West Coast Swing, triple two, and polka.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "Every Sunday · Rotating lessons 6:30 & 7:00 PM · Open social dancing 7:30–10:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Rotating weekly country partner and line dance lessons before open social dancing; no partner required.",
+      "coverCharge": "$8",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.twincitiescountrydancers.org/",
+      "calendarUrl": "https://www.twincitiescountrydancers.org/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Welcoming volunteer-run weekly Sunday country dance club for LGBTQ+ dancers and friends at Minneapolis Eagles #34, featuring two-step, line dancing, East Coast Swing, and West Coast Swing."
+    },
+    {
+      "id": "north-shore-ballroom-sunday-wcs-duluth",
+      "name": "North Shore Ballroom Sunday West Coast Swing",
+      "organizer": "North Shore Ballroom",
+      "city": "Duluth",
+      "metro": "Duluth",
+      "state": "MN",
+      "address": "North Shore Ballroom, 1515 Kenwood Ave, Suite 300, Duluth, MN 55811",
+      "lat": 46.821378,
+      "lng": -92.100494,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing open social dancing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "6:00 PM – 6:30 PM",
+        "socialTime": "6:30 PM – 8:00 PM",
+        "scheduleSummary": "Every Sunday · 30-minute all-levels West Coast Swing group class 6:00–6:30 PM · Open social dancing 6:30–8:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "30-minute all-levels West Coast Swing group class (beginners to advanced welcome); come solo or with a partner.",
+      "coverCharge": "$10 in advance / $15 at the door",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://northshoreballroom.dance/events/group-social-dance-west-coast/",
+      "calendarUrl": "https://northshoreballroom.dance/lessons-classes/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Duluth's weekly Sunday evening West Coast Swing group class and open social dance at North Shore Ballroom."
+    },
+    {
+      "id": "st-cloud-ballroom-dance-club-saturday",
+      "name": "St. Cloud Ballroom Dance Club Saturday Social Dance",
+      "organizer": "St. Cloud Ballroom Dance Club",
+      "city": "Sartell",
+      "metro": "St. Cloud",
+      "state": "MN",
+      "address": "Just for Kix, 2450 8th Ave S, Sartell, MN 56377",
+      "lat": 45.588183,
+      "lng": -94.21894,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd social variety dance covering West Coast Swing, East Coast Swing, ballroom, and Latin, with a monthly featured dance style (e.g., West Coast Swing Dance of the Month).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Every Saturday · Doors 6:00 PM · Dance lesson 6:30–7:30 PM · Variety social dance 7:30–9:30 PM (Special Dances until 10:30 PM)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "1-hour beginner-friendly lesson at 6:30 PM with partner rotation; singles and couples welcome.",
+      "coverCharge": "$10 non-members / $5 members",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://stcloudballroomdanceclub.com/come-dance",
+      "calendarUrl": "https://stcloudballroomdanceclub.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Central Minnesota social dance club celebrating 20 years in the St. Cloud area, hosting weekly Saturday evening lessons and variety social dances (including West Coast Swing and ballroom/Latin) at Just for Kix."
+    },
+    {
+      "id": "river-city-dancers-winona-monthly",
+      "name": "River City Dancers Monthly Ballroom, Latin & Swing Dance",
+      "organizer": "River City Dance Club (Stan & Molly Breitlow)",
+      "city": "Winona",
+      "metro": "Winona",
+      "state": "MN",
+      "address": "The ARC (2nd Floor Ballroom), 251 Main St, Winona, MN 55987",
+      "lat": 44.050215,
+      "lng": -91.63926,
+      "venueType": "ballroom",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd mix of Single & Triple Swing, West Coast Swing, ballroom, and Latin, plus periodic live-band swing nights (e.g., Speakeasy Swing).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "Monthly Saturdays (check calendar for dates) · 1-hour lesson 7:00–8:00 PM · Social dancing 8:00–10:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "1-hour beginner-friendly lesson taught by Stan & Molly Breitlow before every dance; singles and couples welcome.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://rivercitydancers.org/",
+      "calendarUrl": "https://rivercitydancers.org/upcoming-dances/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Southeastern Minnesota's monthly ballroom, Latin, and swing social dance in downtown Winona's second-floor ARC ballroom, drawing dancers from Winona, Rochester, and western Wisconsin."
+    },
+    {
+      "id": "swing-dance-nashville-global-education-center",
+      "name": "Swing Dance Nashville (2nd & 4th Fridays)",
+      "organizer": "Swing Dance Nashville",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "state": "TN",
+      "address": "Global Education Center, 4822 Charlotte Ave #3, Nashville, TN 37209",
+      "lat": 36.152153,
+      "lng": -86.845055,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "musicNotes": "Mix of live swing bands on select nights (including Nic Roulette & The Ricochets in Dec 2026 and Joe Folan Quartet in Nov 2026) and vintage swing DJs celebrating 1920s–1950s jazz.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "2nd & 4th Fridays · Beginner lesson 7:30 PM · Social dancing (DJ or live band) 8:30 PM – 10:30 PM · Enter through the back of Global Education Center."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in beginner swing lesson at 7:30 PM before the dance. Swing Dance Nashville also runs Tuesday night progressive Lindy Hop class series at Construct Nashville (2121 Gains St, Nashville, TN 37207).",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": "Enter through the back entrance at 4822 Charlotte Ave #3.",
+      "website": "https://swingdancenashville.com/",
+      "calendarUrl": "https://swingdancenashville.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Nashville's vintage jazz and Lindy Hop social dance hosted by Swing Dance Nashville on the 2nd and 4th Fridays of every month at the Global Education Center, featuring beginner lessons, swing DJs, and frequent live local swing bands."
+    },
+    {
+      "id": "ballroom-of-nashville-monday-wcs",
+      "name": "The Ballroom of Nashville — Monday West Coast Swing",
+      "organizer": "The Ballroom of Nashville & Nashville West Coast Swing (NWCS Teaching Team)",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "state": "TN",
+      "address": "The Ballroom of Nashville, 4928 Edmondson Pike #107, Nashville, TN 37211",
+      "lat": 36.076248,
+      "lng": -86.727501,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing dance party immediately following Monday evening classes.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – late",
+        "scheduleSummary": "Every Monday · Beginner WCS (NWCS Teaching Team) & Next Level WCS (with Laynee) at 7:00 PM · West Coast Swing Dance Party starts at 8:00 PM · Walk-ins welcome, no membership required."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:00 PM West Coast Swing Beginner Class with the NWCS Teaching Team runs alongside Next Level West Coast Swing with Laynee (plus 6:00 PM Elevating Artistry with Eavan). Open to the public; no partner or membership required.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.theballroomofnashville.com/",
+      "calendarUrl": "https://www.theballroomofnashville.com/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Monday night West Coast Swing classes and social dance party at The Ballroom of Nashville in South Nashville, co-hosted with the Nashville West Coast Swing teaching team."
+    },
+    {
+      "id": "ballroom-of-nashville-wednesday-lindy",
+      "name": "The Ballroom of Nashville — Wednesday Lindy Hop & Swing Party",
+      "organizer": "The Ballroom of Nashville (Laynee Day)",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "state": "TN",
+      "address": "The Ballroom of Nashville, 4928 Edmondson Pike #107, Nashville, TN 37211",
+      "lat": 36.076248,
+      "lng": -86.727501,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing dance party hosted by Laynee following the weekly Lindy Hop class.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – late",
+        "scheduleSummary": "Every Wednesday · Lindy Hop class with Laynee at 7:00 PM · Swing Dance Party starts at 8:00 PM · Open to the public, walk-ins welcome."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:00 PM Lindy Hop group class with Laynee precedes the 8:00 PM Swing Dance Party. Open to the public with no membership required.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.theballroomofnashville.com/",
+      "calendarUrl": "https://www.theballroomofnashville.com/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Wednesday night Lindy Hop class and swing social dance party at The Ballroom of Nashville."
+    },
+    {
+      "id": "nashville-swing-dance-club-brentwood-monday",
+      "name": "Nashville Swing Dance Club — Monday Night Social at Brentwood Skate Center",
+      "organizer": "Nashville Swing Dance Club (NSDC)",
+      "city": "Brentwood",
+      "metro": "Nashville",
+      "state": "TN",
+      "address": "Brentwood Skate Center, 402 Wilson Pike Cir, Brentwood, TN 37027",
+      "lat": 36.023837,
+      "lng": -86.783314,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd mix of Swing, Country, Ballroom, and Latin dance music tailored for social partner dancing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "5:00 PM – 7:30 PM & 8:30 PM – 10:00 PM",
+        "scheduleSummary": "Every Monday · Doors & General Dancing 5:00 PM – 7:30 PM · Beginner Class 7:30 PM – 8:30 PM · General Dancing 8:30 PM – 10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "1-hour beginner class (7:30–8:30 PM) runs in 4-week cycles rotating through partner dance styles, included with door admission. Partner rotation encouraged; singles and couples welcome.",
+      "coverCharge": "$11 members / $14 guests (includes beginner class)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://nashvilleswingdanceclub.com/",
+      "calendarUrl": "https://nashvilleswingdanceclub.com/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Celebrating 34 years in 2026, the Nashville Swing Dance Club's flagship weekly Monday night social dance at the Brentwood Skate Center features a huge floor, a beginner class included with admission, and hours of general partner dancing."
+    },
+    {
+      "id": "dance-murfreesboro-wednesday-social",
+      "name": "Dance Murfreesboro — Wednesday Night Class & Social Dance",
+      "organizer": "Dance Murfreesboro",
+      "city": "Murfreesboro",
+      "metro": "Murfreesboro",
+      "state": "TN",
+      "address": "Dance Murfreesboro, 730 Middle Tennessee Blvd, Ste 14, Murfreesboro, TN 37129",
+      "lat": 35.828784,
+      "lng": -86.39968,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing",
+        "East Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd social partner dancing covering swing and ballroom/country styles.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Wednesday · Drop-in class 7:00 PM – 8:00 PM · Social dance 8:00 PM – 10:00 PM · No partner or experience needed."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:00 PM beginner-friendly group class precedes the 8:00–10:00 PM social dance. Dance Murfreesboro also offers West Coast Swing and East Coast Swing group classes on its 2026–2027 schedule.",
+      "coverCharge": "$15 at the door (or Dance Murfreesboro Punch Card)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://dancemurfreesboro.com/",
+      "calendarUrl": "https://dancemurfreesboro.com/group-classes/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Wednesday night drop-in partner dance class and social dance in Murfreesboro, serving dancers across Rutherford County and Middle Tennessee."
+    },
+    {
+      "id": "knoxville-swing-dance-association-wednesday",
+      "name": "Knoxville Swing Dance Association — Wednesday Night Swing",
+      "organizer": "Knoxville Swing Dance Association (KSDA)",
+      "city": "Knoxville",
+      "metro": "Knoxville",
+      "state": "TN",
+      "address": "Laurel Theater, 1538 Laurel Ave, Knoxville, TN 37916",
+      "lat": 35.960012,
+      "lng": -83.930368,
+      "venueType": "theater",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "Solo Jazz"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd vintage swing music from the 1920s–1950s by local Knoxville swing DJs.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:45 PM – 8:15 PM",
+        "socialTime": "8:15 PM – 10:00 PM",
+        "scheduleSummary": "Every Wednesday at the Laurel Theater · Beginner drop-in lesson 7:45 PM – 8:15 PM · Social dancing 8:15 PM – 10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Weekly beginner drop-in lesson at 7:45 PM included with dance admission. Monthly Level 1 and Level 2 series in Lindy Hop, Charleston, Balboa, and Solo Jazz are also offered ($8 regular / $6 cardholders including dance). No partner required.",
+      "coverCharge": "$5 regular ($3 cardholders) for dance + beginner lesson",
+      "ageLimit": "All ages (family-friendly)",
+      "parkingNotes": null,
+      "website": "https://www.knoxswingdance.org/wednesday-night-swing",
+      "calendarUrl": "https://www.knoxswingdance.org/classes",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Knoxville's home for vintage Lindy Hop, Charleston, Balboa, and Solo Jazz every Wednesday night at the historic Laurel Theater in Fort Sanders."
+    },
+    {
+      "id": "knoxville-swing-and-blues-tuesday",
+      "name": "Knoxville Swing & Blues Community — Tuesday Lindy & Blues Fusion",
+      "organizer": "Knoxville Swing & Blues Community",
+      "city": "Knoxville",
+      "metro": "Knoxville",
+      "state": "TN",
+      "address": "Timeless Ballroom, 7544 Oak Ridge Hwy, Ste 13, Knoxville, TN 37931",
+      "lat": 35.980306,
+      "lng": -84.09928,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing and blues fusion music; special community parties occasionally feature live performers.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:30 PM – 8:15 PM",
+        "socialTime": "8:15 PM – 9:30 PM",
+        "scheduleSummary": "Every Tuesday at Timeless Ballroom · Charleston & Lindy Class 7:30 PM · Blues Fusion Dance 8:15 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:30 PM Charleston & Lindy Hop syllabus class ($15) followed by 8:15 PM Blues Fusion class/dance ($15). Beginners welcome; no partner needed.",
+      "coverCharge": "$15 per person",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.meetup.com/knoxville-swing-blues-community/",
+      "calendarUrl": "https://www.meetup.com/knoxville-swing-blues-community/",
+      "sourcePlatform": "meetup",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Tuesday night Charleston, Lindy Hop, and Blues Fusion classes and dancing hosted by the Knoxville Swing & Blues Community at Timeless Ballroom in West Knoxville."
+    },
+    {
+      "id": "knoxville-westies-social",
+      "name": "Knoxville Westies — West Coast Swing Social",
+      "organizer": "Knoxville Westies (PJ & Lisa Turner)",
+      "city": "Knoxville",
+      "metro": "Knoxville",
+      "state": "TN",
+      "address": "Cotton Eyed Joe, 11220 Outlet Dr, Knoxville, TN 37932",
+      "lat": 35.906578,
+      "lng": -84.1523,
+      "venueType": "bar_club",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing socials hosted by Knoxville Westies DJs.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "6:00 PM – 9:00 PM",
+        "scheduleSummary": "Select Saturdays · West Coast Swing Social 6:00 PM – 9:00 PM at Cotton Eyed Joe (check Knoxville Westies socials calendar for upcoming dates; weekly WCS classes also held at Timeless Ballroom, 7544 Oak Ridge Hwy)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Knoxville Westies offers weekly drop-in and progressive West Coast Swing group classes at Timeless Ballroom (7544 Oak Ridge Hwy, Knoxville). First-time dancers complete a brief online waiver.",
+      "coverCharge": "$10",
+      "ageLimit": null,
+      "parkingNotes": "Cotton Eyed Joe enforces a venue dress code; check the Knoxville Westies site before attending.",
+      "website": "https://www.knoxvillewesties.com/",
+      "calendarUrl": "https://www.knoxvillewesties.com/socials-events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Knoxville's dedicated West Coast Swing community, hosting DJ'd West Coast Swing social dances at Cotton Eyed Joe alongside weekly WCS group classes."
+    },
+    {
+      "id": "chattanooga-westies-monday-wcs",
+      "name": "Chattanooga Westies — Monday Night West Coast Swing",
+      "organizer": "Chattanooga Westies",
+      "city": "Chattanooga",
+      "metro": "Chattanooga",
+      "state": "TN",
+      "address": "G2G Salsa Chattanooga, 2255 Center St, Ste 100, Chattanooga, TN 37421",
+      "lat": 35.042406,
+      "lng": -85.161182,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing following Monday evening classes.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:15 PM – 8:00 PM",
+        "socialTime": "8:00 PM – late",
+        "scheduleSummary": "Every Monday · Beginner + Intermediate West Coast Swing Classes 7:15 PM – 8:00 PM · Social dancing starts at 8:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and Intermediate West Coast Swing classes run 7:15–8:00 PM every Monday. Beginners welcomed and no partner required.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://linktr.ee/chattanoogawesties",
+      "calendarUrl": "https://www.instagram.com/chattanooga_westies/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Chattanooga's weekly Monday night West Coast Swing club at G2G Salsa Chattanooga, offering beginner and intermediate lessons followed by social dancing."
+    },
+    {
+      "id": "scenic-city-swing-thursday-chattanooga",
+      "name": "Scenic City Swing — Thursday West Coast Swing",
+      "organizer": "Scenic City Swing",
+      "city": "Chattanooga",
+      "metro": "Chattanooga",
+      "state": "TN",
+      "address": "Broad Street Ballroom, 2628 Broad St, Chattanooga, TN 37408",
+      "lat": 35.027062,
+      "lng": -85.316974,
+      "venueType": "ballroom",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing music during Thursday classes and social dancing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "6:30 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:30 PM",
+        "scheduleSummary": "Thursdays 6:30 PM – 9:30 PM at Broad Street Ballroom · WCS classes followed by social dancing (check Scenic City Swing Instagram/Facebook for monthly Thursday schedule)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Offers tiered West Coast Swing classes (including WCS Level 2 and WCS Fundamentals) starting at 6:30 PM. Note: WCS Fundamentals is technique-focused rather than absolute beginner.",
+      "coverCharge": "$15 per class ($5 for students)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.instagram.com/sceniccityswing/",
+      "calendarUrl": "https://www.instagram.com/sceniccityswing/",
+      "sourcePlatform": "instagram",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Thursday evening West Coast Swing classes and social dancing in Southside Chattanooga at Broad Street Ballroom."
+    },
+    {
+      "id": "rumba-room-memphis-third-saturday-swing",
+      "name": "Rumba Room Memphis — Third Saturday Swing",
+      "organizer": "Rumba Room Memphis",
+      "city": "Memphis",
+      "metro": "Memphis",
+      "state": "TN",
+      "address": "Rumba Room Memphis, 303 S Main St, Memphis, TN 38103",
+      "lat": 35.137988,
+      "lng": -90.056527,
+      "venueType": "bar_club",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd monthly swing dance social in Downtown Memphis's South Main Arts District.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – late",
+        "scheduleSummary": "3rd Saturday of each month · Swing lesson at 7:00 PM · Social dancing follows."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in swing dance lesson starts at 7:00 PM before open social dancing.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.facebook.com/ClubRumbaMemphis/",
+      "calendarUrl": "https://www.facebook.com/ClubRumbaMemphis/",
+      "sourcePlatform": "facebook",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Downtown Memphis's recurring monthly Third Saturday Swing dance at Rumba Room on South Main Street, featuring a 7:00 PM lesson and social dancing."
+    },
+    {
+      "id": "whiskey-jills-memphis-friday-country-swing",
+      "name": "Whiskey Jill's Memphis — Friday Country Swing Night",
+      "organizer": "Whiskey Jill's Memphis",
+      "city": "Memphis",
+      "metro": "Memphis",
+      "state": "TN",
+      "address": "Whiskey Jill's, 6160 Macon Rd, Memphis, TN 38134",
+      "lat": 35.163058,
+      "lng": -89.857151,
+      "venueType": "bar_club",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd country swing and partner dancing all night following Friday lessons.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 2:00 AM",
+        "scheduleSummary": "Every Friday · Doors open 7:00 PM · Country Swing lessons at 7:30 PM · Social dancing until 2:00 AM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-levels Country Swing lessons every Friday at 7:30 PM; no partner needed (partners available). Saturday nights also feature couples and line dance lessons starting around 7:30 PM.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://whiskeyjills.wpcomstaging.com/",
+      "calendarUrl": "https://whiskeyjills.wpcomstaging.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Memphis's weekly Friday night Country Swing dance hall at Whiskey Jill's on Macon Road, with all-levels Country Swing lessons at 7:30 PM and dancing into the night."
+    },
+    {
+      "id": "the-line-up-cowboy-capones-johnson-city",
+      "name": "The Line Up — Wednesday Country Swing at Cowboy Capone's",
+      "organizer": "The Line Up (Nikki & Derrick Minor)",
+      "city": "Johnson City",
+      "metro": "Tri-Cities",
+      "state": "TN",
+      "address": "Capone's, 227 E Main St, Johnson City, TN 37604",
+      "lat": 36.316643,
+      "lng": -82.352053,
+      "venueType": "bar_club",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Three hours of all-request DJ'd country swing and line dance music with steal circles.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "6:30 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Wednesday · Doors 6:00 PM · Level 1 Country Swing 6:30–7:00 PM · Level 2 Country Swing & Line Dance 7:00–8:00 PM · All-Request Social Dancing 8:00–11:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Level 1 beginner Country Swing lesson 6:30–7:00 PM followed by Level 2 Country Swing (7:00–8:00 PM) and a Line Dance lesson (7:00–8:00 PM). No partner needed.",
+      "coverCharge": "$10 at the door",
+      "ageLimit": "18+",
+      "parkingNotes": null,
+      "website": "https://www.dancethelineup.com/",
+      "calendarUrl": "https://www.dancethelineup.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "The Tri-Cities' flagship weekly Wednesday Country Swing and line dance night in downtown Johnson City, founded by Nikki and Derrick Minor at Capone's."
+    },
+    {
+      "id": "johnson-city-ballroom-monday-swing",
+      "name": "Johnson City Ballroom — Monday Swing Classes & Social Dance",
+      "organizer": "Johnson City Ballroom",
+      "city": "Johnson City",
+      "metro": "Tri-Cities",
+      "state": "TN",
+      "address": "Johnson City Ballroom, 2116 N Roan St, Ste 4, Johnson City, TN 37601",
+      "lat": 36.341321,
+      "lng": -82.375262,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing music during weekly studio classes and social dancing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "6:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:00 PM",
+        "scheduleSummary": "Every Monday · East Coast Swing at 6:00 PM · West Coast Swing at 7:00 PM (with Lindy Hop & social dancing on select nights; check Johnson City Ballroom Facebook for weekly updates)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Weekly Monday evening swing classes (6:00 PM East Coast Swing, 7:00 PM West Coast Swing) open to beginners and experienced dancers alike.",
+      "coverCharge": "$15 general public ($5 students)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.facebook.com/jcballroom/",
+      "calendarUrl": "https://www.facebook.com/jcballroom/",
+      "sourcePlatform": "facebook",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Tri-Cities ballroom and swing dance studio in Johnson City offering weekly Monday East Coast Swing and West Coast Swing classes along with regular social dances."
+    }
+  ],
+  "bands": [
+    {
+      "id": "tallahassee-swing-band",
+      "name": "Tallahassee Swing Band",
+      "city": "Tallahassee",
+      "metro": "Tallahassee",
+      "state": "FL",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Ballroom Swing"
+      ],
+      "subgenre": "Big Band / Swing Era Dance Orchestra",
+      "bio": "North Florida's beloved big band dance orchestra, founded in the late 1970s to keep the music of the Big Band era alive. Since 1989 they have anchored a continuous weekly Tuesday night dance at Tallahassee's American Legion Hall Post 13 (celebrating their 37th anniversary in July 2026), playing big band swing, jazz standards, waltzes, rock 'n' roll, and Motown.",
+      "members": [],
+      "website": "https://www.tallahasseeswing.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "tallahassee-swing-band-american-legion",
+          "venueName": "American Legion Hall Post 13",
+          "city": "Tallahassee",
+          "frequency": "weekly",
+          "dayOfWeek": "Tuesday",
+          "startTime": "19:30",
+          "endTime": "22:00",
+          "scheduleText": "Every Tuesday, 7:30–10:00 PM (free dance lesson with Michael Webb at 6:30 PM)",
+          "cover": "$10 ($7 students)",
+          "notes": "Weekly Tuesday dance tradition running since 1989."
+        }
+      ],
+      "sourceUrl": "https://www.tallahasseeswing.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "hot-club-of-srq",
+      "name": "Hot Club of SRQ",
+      "city": "Sarasota",
+      "metro": "Sarasota",
+      "state": "FL",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "East Coast Swing"
+      ],
+      "subgenre": "Gypsy Jazz / Jazz Manouche Swing",
+      "bio": "Sarasota's acoustic string swing ensemble rooted in the Gypsy Jazz tradition of Django Reinhardt and Stéphane Grappelli. Active for over a decade across Sarasota and Tampa Bay, performing Django-era swing, Great American Songbook standards, bossa nova, and vintage jazz.",
+      "members": [
+        "Keven Aland (violin, vocals)",
+        "Jon McLaughlin (guitar)",
+        "Glenn Stevenson (double bass)"
+      ],
+      "website": "https://www.hotclubsrq.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Post Kitchen & Bar (Cooper Creek UTC)",
+          "city": "Sarasota",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "18:00",
+          "endTime": "21:00",
+          "scheduleText": "Regular Sarasota & Tampa Bay dates including Fri Dec 18 & Sat Dec 26, 2026 (6:00–9:00 PM) at Post Kitchen & Bar",
+          "cover": null,
+          "notes": "Covered veranda live acoustic swing jazz."
+        },
+        {
+          "venueId": null,
+          "venueName": "Boulon Brasserie",
+          "city": "Tampa",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "18:00",
+          "endTime": "21:00",
+          "scheduleText": "Select Sundays in Downtown Tampa's Water Street District (including Sun Dec 27, 2026, 6:00–9:00 PM)",
+          "cover": null,
+          "notes": "Hot Club SRQ Trio Gypsy Jazz dinner & swing sets."
+        }
+      ],
+      "sourceUrl": "https://www.hotclubsrq.com/hotclubsrq",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "hot-tonic-orchestra",
+      "name": "Hot Tonic Orchestra",
+      "city": "St. Petersburg",
+      "metro": "Tampa Bay",
+      "state": "FL",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues"
+      ],
+      "subgenre": "Swing / Vintage Jazz & Latin Jazz",
+      "bio": "Tampa Bay jazz and swing ensemble founded by guitarist Josh Hindmarsh and bassist/vocalist Victoria Woods, performing vintage swing, jazz, blues, and Latin jazz across St. Petersburg, Gulfport, Tampa, and Sarasota venues including COPA and Fogartyville.",
+      "members": [
+        "Josh Hindmarsh (guitar)",
+        "Victoria Woods (bass, vocals)",
+        "Mark Griffith (drums)",
+        "Kenny Anderson (saxophone)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "COPA",
+          "city": "St. Petersburg",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "15:00",
+          "endTime": "18:00",
+          "scheduleText": "Select Sunday Jazz sessions at COPA (1047 Central Ave, St. Petersburg), e.g., Dec 6, 2026 (3:00 PM & 5:00 PM sets)",
+          "cover": "$8 per session",
+          "notes": "Two seated afternoon sessions; check COPA calendar for upcoming 2027 dates."
+        }
+      ],
+      "sourceUrl": "https://thegabber.com/meet-hot-tonic-orchestra-one-of-tampa-bays-jazz-ensembles/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "the-french-horn-collective",
+      "name": "The French Horn Collective",
+      "city": "Miami",
+      "metro": "South Florida",
+      "state": "FL",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "East Coast Swing"
+      ],
+      "subgenre": "French Swing / Gypsy Jazz / Old School Jazz",
+      "bio": "Miami-based international collective of professional musicians specializing in French swing, Gypsy Jazz, old-school American jazz, and Latin jazz, performing regularly at Miami Beach's Art Deco Weekend, Lincoln Road, and South Florida jazz clubs.",
+      "members": [
+        "Vincent Raffard (bandleader, vocals, guitar)"
+      ],
+      "website": "https://www.thefrenchhorncollective.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Euclid Folly on Lincoln Road",
+          "city": "Miami Beach",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "19:00",
+          "endTime": "21:00",
+          "scheduleText": "Live on Lincoln Road free outdoor concerts (including Sat Dec 19, 2026, 7:00–9:00 PM) and Art Deco Weekend performances",
+          "cover": "Free",
+          "notes": "Presented by the Lincoln Road Shopping District beneath Euclid Folly's canopy."
+        }
+      ],
+      "sourceUrl": "https://www.miamiandbeaches.com/event/the-french-horn-collective-live-on-lincoln-road/44298",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "z-street-speakeasy-band",
+      "name": "The Z Street Speakeasy Band",
+      "city": "Orlando",
+      "metro": "Orlando",
+      "state": "FL",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "East Coast Swing"
+      ],
+      "subgenre": "1920s Gatsby / 1940s Speakeasy Swing & Jazz",
+      "bio": "Orlando-based 2-to-5-piece vintage jazz and swing band specializing in Roaring 20s Gatsby, speakeasy jazz, and 1940s big-band-style swing for dance events across Orlando, Tampa Bay, and Central Florida (~140 events annually).",
+      "members": [],
+      "website": "https://www.zstreetspeakeasyband.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Orlando & Tampa Bay Speakeasy / Swing Events",
+          "city": "Orlando",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Booked ~140 dates annually across Orlando, Tampa Bay, and Central Florida (public & private swing/Gatsby events)",
+          "cover": null,
+          "notes": "Check official website or Band Source Productions for upcoming public dates."
+        }
+      ],
+      "sourceUrl": "https://www.zstreetspeakeasyband.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "mint-julep-jazz-band-durham",
+      "name": "Mint Julep Jazz Band",
+      "city": "Durham",
+      "metro": "Raleigh-Durham",
+      "state": "NC",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Charleston",
+        "East Coast Swing"
+      ],
+      "subgenre": "Hot Jazz / 1920s–40s Swing",
+      "bio": "Durham-based 'little big band' (4 horns, rhythm section, and vocalist) founded in 2011 by trombonist Lucian Cobb and vocalist/swing DJ Laura Windley. Recreates hot jazz and swing-era arrangements built specifically for swing dancers.",
+      "members": [
+        "Laura Windley (vocals)",
+        "Lucian Cobb (trombone)"
+      ],
+      "website": "https://mintjulepjazzband.com/",
+      "instagram": "https://www.instagram.com/mintjulepjazzband/",
+      "gigs": [
+        {
+          "venueId": "tsds-monthly-dance-carrboro",
+          "venueName": "Triangle Swing Dance Society Monthly Dance Party",
+          "city": "Carrboro",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Featured band at select TSDS Saturday dances at Carrboro Century Center",
+          "cover": "$20 non-members / $16 members advance",
+          "notes": "Also plays Duke Swing dances at Ruby Lounge and Lindy Focus in Asheville."
+        }
+      ],
+      "sourceUrl": "https://mintjulepjazzband.com/about/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "queen-bee-and-the-honeylovers-asheville",
+      "name": "Queen Bee and the Honeylovers",
+      "city": "Asheville",
+      "metro": "Asheville",
+      "state": "NC",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Blues"
+      ],
+      "subgenre": "Original 1930s–40s Swing & Hot Jazz",
+      "bio": "Asheville swing jazz band rooted in 1930s and 1940s jazz and blues, blending original storytelling compositions with vintage small-combo and hot-club swing energy.",
+      "members": [],
+      "website": "https://www.queenbeeswing.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "tsds-monthly-dance-carrboro",
+          "venueName": "Triangle Swing Dance Society Monthly Dance Party",
+          "city": "Carrboro",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Featured guest band at select TSDS Saturday dances (e.g. Feb 21, 2026)",
+          "cover": "$20 non-members / $16 members advance",
+          "notes": null
+        },
+        {
+          "venueId": null,
+          "venueName": "Highland Brewing Company",
+          "city": "Asheville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "2:00 PM",
+          "endTime": null,
+          "scheduleText": "Select Asheville dates (verified Sun Dec 27, 2026 at 2:00 PM)",
+          "cover": null,
+          "notes": "Listed on Asheville Area Swing Dance Calendar (swingdanceavl.com)."
+        }
+      ],
+      "sourceUrl": "https://www.queenbeeswing.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "asheville-jazz-orchestra",
+      "name": "Asheville Jazz Orchestra",
+      "city": "Asheville",
+      "metro": "Asheville",
+      "state": "NC",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "17-Piece Big Band Swing",
+      "bio": "Full 17-piece Western North Carolina big band founded in 2006 by Dr. David Wilken, performing Duke Ellington, Count Basie, and classic swing-era dance charts across the Asheville and Black Mountain region.",
+      "members": [],
+      "website": "https://www.ashevillejazzorchestra.org/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "white-horse-black-mountain-ajo-swing",
+          "venueName": "White Horse Black Mountain — Asheville Jazz Orchestra Swing Matinee",
+          "city": "Black Mountain",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "2:00 PM",
+          "endTime": "4:30 PM",
+          "scheduleText": "Monthly 3rd Sunday Swing Dance Matinee at White Horse Black Mountain (verified Dec 20, 2026 7:30 PM & Jan 17, 2027 2:00 PM)",
+          "cover": "Pay-what-you-can",
+          "notes": "Regular home residency at White Horse Black Mountain."
+        }
+      ],
+      "sourceUrl": "https://www.ashevillejazzorchestra.org/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "wilmington-big-band",
+      "name": "Wilmington Big Band",
+      "city": "Wilmington",
+      "metro": "Wilmington",
+      "state": "NC",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "17-Piece Big Band Swing",
+      "bio": "Coastal North Carolina's 17-piece big band orchestra preserving classic Glenn Miller, Tommy Dorsey, and Lumina Ballroom swing-era dance music alongside upbeat modern standards.",
+      "members": [],
+      "website": "https://wbb.azurewebsites.net/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "cape-fear-swing-wilmington-uso",
+          "venueName": "Cape Fear Swing Dance Society Monthly Social & Thursday Swing",
+          "city": "Wilmington",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Featured live band at Cape Fear Swing Dance Society USO dances (verified Sat Jan 9, 2027 8:00–10:00 PM & Sea Jam)",
+          "cover": null,
+          "notes": "Also hosts seasonal 4th Thursday evening shows at The Eagles Dare Pub and Beer Garden (Apr–Oct, 7:00–9:30 PM)."
+        }
+      ],
+      "sourceUrl": "https://wbb.azurewebsites.net/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "clark-stern-and-the-musical-rewards",
+      "name": "Clark Stern and the Musical Rewards",
+      "city": "Durham",
+      "metro": "Raleigh-Durham",
+      "state": "NC",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Blues"
+      ],
+      "subgenre": "Classic Swing & Jump Blues",
+      "bio": "Popular North Carolina swing dance band that regularly headlines monthly live-band swing dances across both the Research Triangle and Piedmont Triad.",
+      "members": [
+        "Clark Stern"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "tsds-monthly-dance-carrboro",
+          "venueName": "Triangle Swing Dance Society Monthly Dance Party",
+          "city": "Carrboro",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Featured live band at TSDS dances at Carrboro Century Center (verified Sat Nov 21, 2026)",
+          "cover": "$20 non-members / $16 members advance",
+          "notes": null
+        },
+        {
+          "venueId": "psds-monthly-swing-kernersville",
+          "venueName": "Piedmont Swing Dance Society (PSDS) Monthly Swing Dance",
+          "city": "Kernersville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "Recurring live band at PSDS 4th Saturday dances at Kernersville VFW (verified Feb 28 & Nov 28, 2026)",
+          "cover": "$15 non-members / $12 members & students",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "http://piedmontswingdance.org/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "westwind-swing-band-mn",
+      "name": "Westwind Swing Band",
+      "city": "Hopkins",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "1930s–40s Big Band Swing",
+      "bio": "17-piece Twin Cities big band founded in 2014 as an offshoot of the Hopkins Westwind Concert Band, inspired by Artie Shaw and classic 1920s–40s swing repertoire. Featured house band on the first Thursday of every month at Wabasha Street Caves.",
+      "members": [],
+      "website": "https://sites.google.com/westwindswing.com/westwindswing/home",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "wabasha-street-caves-thursday-swing",
+          "venueName": "Thursday Night Swing Dancing at Wabasha Street Caves",
+          "city": "St. Paul",
+          "frequency": "monthly",
+          "dayOfWeek": "Thursday",
+          "startTime": "7:00 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "1st Thursday of every month, 7:00–10:00 PM (verified Dec 3, 2026 & Jan 7, 2027)",
+          "cover": "$15 general ($10 cash / $11 card students & seniors)",
+          "notes": "Free beginner swing lesson at 6:15 PM included with admission."
+        }
+      ],
+      "sourceUrl": "https://sites.google.com/westwindswing.com/westwindswing/events",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "swingin-on-a-star-mn",
+      "name": "Swingin' on a Star",
+      "city": "St. Paul",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Swing Era Jazz & Great American Songbook",
+      "bio": "Twin Cities swing jazz ensemble performing America's Swing Era classics and Great American Songbook standards for social dancers at Wabasha Street Caves, Como Lakeside Pavilion, and Twin Cities summer concerts.",
+      "members": [],
+      "website": "https://swinginonastarband.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "wabasha-street-caves-thursday-swing",
+          "venueName": "Thursday Night Swing Dancing at Wabasha Street Caves",
+          "city": "St. Paul",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "7:00 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Regular rotating Thursdays (verified Nov 27, 2026 & Jan 28, Mar 25, May 27, 2027), 7:00–10:00 PM",
+          "cover": "$15 general ($10 students & seniors)",
+          "notes": "Complimentary swing dance lesson at 6:15 PM included with admission."
+        }
+      ],
+      "sourceUrl": "https://swinginonastarband.com/upcoming-shows",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "southside-aces-mn",
+      "name": "Southside Aces",
+      "city": "Minneapolis",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "East Coast Swing"
+      ],
+      "subgenre": "Traditional New Orleans Jazz & Swing",
+      "bio": "Minneapolis traditional New Orleans jazz sextet founded in 2003, performing Jazz Age dance-hall repertoire from Jelly Roll Morton, King Oliver, Louis Armstrong, and early Duke Ellington. Released two albums in 2026 (Les Oignons and The Big Beat).",
+      "members": [
+        "Tony Balluff (clarinet)",
+        "Dan Eikmeier (trumpet)",
+        "Eric Johnson (trombone)",
+        "Erik Jacobson (sousaphone)",
+        "Dave Michael (drums)",
+        "Robert Bell (guitar)"
+      ],
+      "website": "https://southsideaces.bandcamp.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "swing-dance-wednesday-eagles-34",
+          "venueName": "Swing Dance Wednesday Night Twin Cities at Eagles #34",
+          "city": "Minneapolis",
+          "frequency": "select_dates",
+          "dayOfWeek": "Wednesday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Regular rotating Wednesdays (verified Mar 4, Jun 3 & Dec 17, 2026), 8:00–11:00 PM",
+          "cover": "$10 at the door (includes 7:00 PM lesson)",
+          "notes": "Part of Miss Shannon & Bill's curated Wednesday live-band rotation at Eagles #34."
+        }
+      ],
+      "sourceUrl": "https://www.shannonandbill.com/about-5",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "twin-cities-hot-club-mn",
+      "name": "Twin Cities Hot Club",
+      "city": "Minneapolis",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "Hot Club / Gypsy Jazz Swing",
+      "bio": "Minneapolis acoustic gypsy jazz ensemble inspired by the 1930s Paris Hot Club music of Django Reinhardt and Stéphane Grappelli, performing regularly for Twin Cities swing dancers.",
+      "members": [],
+      "website": "https://twincitieshotclub.com/home",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "swing-dance-wednesday-eagles-34",
+          "venueName": "Swing Dance Wednesday Night Twin Cities at Eagles #34",
+          "city": "Minneapolis",
+          "frequency": "select_dates",
+          "dayOfWeek": "Wednesday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Regular rotating Wednesdays (verified Feb 25, Apr 29, Jun 17 & Aug 26, 2026), 8:00–11:00 PM",
+          "cover": "$10 at the door (includes 7:00 PM lesson)",
+          "notes": "Regular band in Miss Shannon & Bill's Wednesday night rotation at Minneapolis Eagles #34."
+        }
+      ],
+      "sourceUrl": "https://www.shannonandbill.com/about-5",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "riverside-swing-band-mn",
+      "name": "The Riverside Swing Band",
+      "city": "Minneapolis",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Vintage Swing & Jump Blues",
+      "bio": "Twin Cities vintage swing band featuring trumpet, saxophone, trombone, guitars, upright bass, drums, and four vocalists, performing for swing dances, sock hops, and festivals across the Midwest.",
+      "members": [],
+      "website": "https://www.riversideentertainmentmn.com/riverside-swing-band",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "swing-dance-wednesday-eagles-34",
+          "venueName": "Swing Dance Wednesday Night Twin Cities at Eagles #34",
+          "city": "Minneapolis",
+          "frequency": "select_dates",
+          "dayOfWeek": "Wednesday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Regular rotating Wednesdays (verified Apr 1 & Dec 3, 2026), 8:00–11:00 PM",
+          "cover": "$10 at the door (includes 7:00 PM lesson)",
+          "notes": "Regular band in Miss Shannon & Bill's Wednesday live-music swing rotation at Eagles #34."
+        }
+      ],
+      "sourceUrl": "https://www.shannonandbill.com/about-5",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "nic-roulette-and-the-ricochets-nashville",
+      "name": "Nic Roulette & The Ricochets",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "state": "TN",
+      "styles": [
+        "Western Swing",
+        "Lindy Hop",
+        "East Coast Swing",
+        "Country Swing"
+      ],
+      "subgenre": "Western Swing / Rockabilly Swing",
+      "bio": "Nashville Western Swing and rockabilly swing powerhouse bringing classic dance hall sounds back to life with steel guitar, saxophone, upright bass, and electric guitar.",
+      "members": [
+        "Nic Roulette"
+      ],
+      "website": "https://www.bandsintown.com/a/15644491-nic-roulette-and-the-ricochets",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "swing-dance-nashville-global-education-center",
+          "venueName": "Swing Dance Nashville (Global Education Center)",
+          "city": "Nashville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:30 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "Select Fridays at Swing Dance Nashville (played Dec 11, 2026, 8:30–10:30 PM)",
+          "cover": null,
+          "notes": "Featured live band for Swing Dance Nashville's 'A Rockabilly Christmas' dance at 4822 Charlotte Ave #3."
+        },
+        {
+          "venueId": null,
+          "venueName": "Eastside Bowl (Rockabilly Roundup)",
+          "city": "Nashville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "7:00 PM",
+          "endTime": null,
+          "scheduleText": "Select Thursdays at Eastside Bowl (played Dec 17, 2026, 7:00 PM)",
+          "cover": "Free",
+          "notes": "Rockabilly Roundup live set in Nashville."
+        }
+      ],
+      "sourceUrl": "https://swingdancenashville.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "joe-folan-quartet-nashville",
+      "name": "Joe Folan Quartet",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "state": "TN",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Charleston"
+      ],
+      "subgenre": "Small-Group Swing / Vintage Jazz",
+      "bio": "Nashville-based jazz guitar quartet led by guitarist and composer Joe Folan, performing swinging vintage jazz sets for live-band Lindy Hop socials in Music City.",
+      "members": [
+        "Joe Folan (guitar)"
+      ],
+      "website": "https://www.joefolan.com",
+      "instagram": "https://www.instagram.com/jfolan7/",
+      "gigs": [
+        {
+          "venueId": "swing-dance-nashville-global-education-center",
+          "venueName": "Swing Dance Nashville (Global Education Center)",
+          "city": "Nashville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:30 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "Select Fridays at Swing Dance Nashville (played Nov 13, 2026)",
+          "cover": null,
+          "notes": "Live-band swing dance set at Global Education Center, 4822 Charlotte Ave #3."
+        }
+      ],
+      "sourceUrl": "https://www.joefolan.com",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "ryan-middagh-jazz-orchestra-nashville",
+      "name": "The Ryan Middagh Jazz Orchestra",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "state": "TN",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Nashville big band led by saxophonist and arranger Ryan Middagh, featuring top-call studio musicians and touring jazz artists performing Swing Era big band classics and original arrangements.",
+      "members": [
+        "Ryan Middagh (bandleader / saxophone)"
+      ],
+      "website": "https://www.nashvillejazz.org/concerts-1/the-ryan-middagh-jazz-orchestra-the-swing-era",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Nashville Jazz Workshop",
+          "city": "Nashville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "7:30 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "Select concerts at Nashville Jazz Workshop (performed 'The Swing Era' on Sun, Feb 8, 2026, 7:30–9:00 PM)",
+          "cover": "$40",
+          "notes": "1012 Buchanan St, Nashville, TN 37208."
+        }
+      ],
+      "sourceUrl": "https://www.nashvillejazz.org/concerts-1/the-ryan-middagh-jazz-orchestra-the-swing-era",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "swingbooty-knoxville",
+      "name": "Swingbooty",
+      "city": "Knoxville",
+      "metro": "Knoxville",
+      "state": "TN",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "East Coast Swing"
+      ],
+      "subgenre": "Gypsy Jazz / Swing Manouche",
+      "bio": "Knoxville's seven-piece Gypsy Swing band founded in 2010 specifically to play driving, danceable Swing Manouche for swing dancers in clubs and festivals across East Tennessee.",
+      "members": [
+        "Christian Lange (violin)",
+        "Adam Friedman (guitar)",
+        "Les Cunningham (guitar)",
+        "Mike Benjamin (keyboards)",
+        "Tom Smith (bass)",
+        "Sean Mantione (drums)",
+        "Jeanine Fuller (vocals)"
+      ],
+      "website": "https://www.allaboutjazz.com/musicians/swingbooty/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Open Chord",
+          "city": "Knoxville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:00 PM",
+          "endTime": null,
+          "scheduleText": "Select dates at Open Chord (played Fri, Nov 27, 2026, 8:00 PM)",
+          "cover": null,
+          "notes": "8502 Kingston Pike, Knoxville, TN — venue features a wood dance floor."
+        }
+      ],
+      "sourceUrl": "https://www.jazznearyou.com/knoxville/events/swingbooty-at-open-chord-on-november-27",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "chattanooga-monday-nite-big-band",
+      "name": "Chattanooga Monday Nite Big Band",
+      "city": "Chattanooga",
+      "metro": "Chattanooga",
+      "state": "TN",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "A 17-piece Chattanooga institution playing big band swing jazz for over 40 years, founded by pianist Paul Lohorn and saxophonist Ed Leamon and featuring vocalist Paige Denton.",
+      "members": [
+        "Paul Lohorn (founder / piano)",
+        "Ed Leamon (founder / saxophone)",
+        "Paige Denton (vocals)"
+      ],
+      "website": "https://www.barkinglegs.org/ourevents/monday-night-big-band-1",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Barking Legs Theater",
+          "city": "Chattanooga",
+          "frequency": "monthly",
+          "dayOfWeek": "Monday",
+          "startTime": "7:30 PM",
+          "endTime": "8:30 PM",
+          "scheduleText": "1st Monday of each month ('First Mondays at Barking Legs', 7:30–8:30 PM; verified active Apr & Dec 2026)",
+          "cover": null,
+          "notes": "1307 Dodds Ave, Chattanooga, TN 37404."
+        }
+      ],
+      "sourceUrl": "https://www.barkinglegs.org/ourevents/monday-night-big-band-1",
+      "lastVerified": "2026-12-20"
+    }
+  ]
+}
