@@ -1,0 +1,380 @@
+{
+  "region": "california-orange-county",
+  "researchedAt": "2026-12-20",
+  "venues": [
+    {
+      "metro": "Orange County",
+      "state": "CA",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "atomic-ballroom-swing-shift-fridays",
+      "name": "Swing Shift Fridays (ATOMIC Ballroom)",
+      "organizer": "ATOMIC Ballroom",
+      "city": "Irvine",
+      "address": "17961 Sky Park Circle, Suite C, Irvine, CA 92614",
+      "lat": 33.6900943,
+      "lng": -117.8629093,
+      "venueType": "studio",
+      "sizeTier": "large",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "House DJ Chris Do spins Swing, Jazz and Big Band in the main ballroom. Some Fridays are 'Live Swing Music Friday' with a live band, e.g. Lindy Christmas with Jonathan Stout and his Campus Five (Dec 18, 2026) and the New Year's Day Swing Dance with The Good Time Jazz Band (Jan 1, 2027).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:45 PM (Intro to Swing)",
+        "socialTime": "8:30 PM – Midnight",
+        "scheduleSummary": "Every Friday · Group dance lessons 6:15–9:15 PM · Intro to Swing 7:45 PM · Swing social in the Main Ballroom 8:30 PM–Midnight (separate Salsa/Bachata and Fusion rooms run at the same time)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Intro to Swing at 7:45 PM for brand-new dancers; no partner or experience required. Taking a group class includes admission to all three social dances.",
+      "coverCharge": "$16 social dance, included with a group class ($28) per ATOMIC pricing page; live band nights $20 pre-sale / $25 at the door",
+      "ageLimit": "All ages",
+      "website": "https://atomicballroom.com/swing-shift-fridays/",
+      "calendarUrl": "https://atomicballroom.com/calendar/",
+      "sourcePlatform": "official_website",
+      "description": "ATOMIC Ballroom's weekly Friday night swing social in Irvine, with big band swing spun by DJ Chris Do in the main ballroom for Lindy Hop, Charleston, Balboa and Collegiate Shag, plus Salsa/Bachata and Fusion rooms under one admission. SwingDance.LA lists the Friday swing social at 8:30–11:55 PM."
+    },
+    {
+      "metro": "Orange County",
+      "state": "CA",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "atomic-ballroom-monday-b-side-boogie-wcs",
+      "name": "B-Side Boogie – Monday West Coast Swing (ATOMIC Ballroom)",
+      "organizer": "ATOMIC Ballroom (Monday WCS classes with Sam & Matt)",
+      "city": "Irvine",
+      "address": "17961 Sky Park Circle, Suite C, Irvine, CA 92614",
+      "lat": 33.6900943,
+      "lng": -117.8629093,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Featured DJs Hans & Michelle play contemporary hits, R&B, Blues and Pop.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM (WCS Level 1) through 9:15 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "Every Monday · WCS lessons with Samantha Buckwalter & Matt Richey 7:00–9:15 PM · B-Side Boogie WCS social in studios B1 & B2 8:30–11:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "West Coast Swing Level 1 at 7:00 PM is the beginner starting point; no partner or experience needed. A group class includes social dance admission.",
+      "coverCharge": "$16 social dance, included with a group class ($28) per ATOMIC pricing page",
+      "ageLimit": null,
+      "website": "https://atomicballroom.com/b-side-boogie/",
+      "calendarUrl": "https://atomicballroom.com/calendar/",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Monday night West Coast Swing classes and social dance at ATOMIC Ballroom in Irvine, on two floors (B1 & B2). Page updated Dec 17, 2026."
+    },
+    {
+      "metro": "Orange County",
+      "state": "CA",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "atomic-ballroom-bobby-mcgees-dance-party",
+      "name": "Bobby McGee's Dance Party (ATOMIC Ballroom)",
+      "organizer": "ATOMIC Ballroom (hosted by Nick Williams)",
+      "city": "Irvine",
+      "address": "17961 Sky Park Circle, Suite C, Irvine, CA 92614",
+      "lat": 33.6900943,
+      "lng": -117.8629093,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Guest DJs, e.g. DJ Shana Worel on Dec 6, 2026.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "12:00 PM – 12:45 PM (Balboa 1)",
+        "socialTime": "12:00 PM – 4:00 PM",
+        "scheduleSummary": "Monthly Sunday afternoon, 12:00–4:00 PM, with a Balboa 1 class 12:00–12:45 PM. Held Dec 6, 2026; upcoming dates listed by ATOMIC: Jan 17, Feb 7 and Mar 21, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly Balboa 1 group class with Nick Williams, 12:00–12:45 PM; no partner needed, and the class fee includes entry to the party.",
+      "coverCharge": "$16 social dance (or 1 cover charge); $28 for class (or 1 group class credit)",
+      "ageLimit": null,
+      "website": "https://atomicballroom.com/blog/specialevents/bobby-mcgees-dance-party/",
+      "calendarUrl": "https://atomicballroom.com/calendar/",
+      "sourcePlatform": "official_website",
+      "description": "Monthly Sunday afternoon swing dance party at ATOMIC Ballroom celebrating the legacy of Bobby McGee's, the Southern California swing club that ran from the 1970s to the 2000s, with Lindy Hop, Balboa, Collegiate Shag and more."
+    },
+    {
+      "metro": "Orange County",
+      "state": "CA",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "danscene-friday-west-coast-swing-costa-mesa",
+      "name": "DanScene Friday West Coast Swing Class & Social Dance",
+      "organizer": "DanScene Dance Studio (Martin Parker & Michele Adams)",
+      "city": "Costa Mesa",
+      "address": "DanScene Dance Studio, 2980 McClintock Way, Suite A&B, Costa Mesa, CA 92626",
+      "lat": 33.6793778,
+      "lng": -117.9095312,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "6:30 PM (WCS Basics); 7:30 PM (WCS Intermediate)",
+        "socialTime": "8:30 PM",
+        "scheduleSummary": "Every Friday · WCS Basics 6:30 PM · WCS Intermediate 7:30 PM · Social dance 8:30 PM · 1st & 4th Fridays 'Swing Break' with Martin Parker; 2nd Friday 'Friday Vibes Swing Night' with Martin & Michele; 3rd Friday Michele's Party (WCS, Hustle, Night Club 2-Step, Country 2-Step; dinner & social from 8 PM)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "WCS Basics at 6:30 PM (beginners) on 1st & 4th Fridays; beginners must sign up in advance no later than the 2nd class.",
+      "coverCharge": "$20 per person, class & refreshments included",
+      "ageLimit": null,
+      "website": "https://danscene.com/",
+      "calendarUrl": "https://danscene.com/?page_id=3787",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Friday night West Coast Swing classes followed by a social dance at DanScene Dance Studio in Costa Mesa, one of OC's longest-running dance studios. Verified from the studio's class schedule and December 2026 flyers."
+    },
+    {
+      "metro": "Orange County",
+      "state": "CA",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "danscene-swing-affair-saturday-costa-mesa",
+      "name": "Swing Affair Saturday (DanScene Dance Studio)",
+      "organizer": "DanScene Dance Studio (DJ & Host Sharlot Bott)",
+      "city": "Costa Mesa",
+      "address": "DanScene Dance Studio, 2980 McClintock Way, Suite A&B, Costa Mesa, CA 92626",
+      "lat": 33.6793778,
+      "lng": -117.9095312,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ & host Sharlot Bott.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM (Class & Dance)",
+        "socialTime": "8:30 PM – Midnight",
+        "scheduleSummary": "Monthly Saturday, usually the 3rd Saturday · Class & Dance 7:30–8:30 PM · Dance 8:30 PM–Midnight. 2027 dates on the studio flyer: Jan 30, Feb 20, Mar 20, Apr 17, May 15, Jun 19, Jul 31, Aug 21, Sep 18, Oct 30, Nov 20, Dec 18. The Dec 19, 2026 edition was a Christmas party."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Class & Dance hour 7:30–8:30 PM before the dance; level not specified on the flyer.",
+      "coverCharge": "$20 class & dance (7:30–8:30 PM); $15 dance only (8:30 PM–Midnight)",
+      "ageLimit": null,
+      "website": "https://danscene.com/?page_id=4665",
+      "calendarUrl": "https://danscene.com/",
+      "sourcePlatform": "official_website",
+      "description": "Monthly Saturday swing dance party at DanScene Dance Studio in Costa Mesa, hosted by DJ Sharlot Bott, with a class hour followed by social dancing until midnight. DanScene is primarily a West Coast Swing studio."
+    },
+    {
+      "metro": "Orange County",
+      "state": "CA",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "avant-garde-sunday-west-coast-swing-party-santa-ana",
+      "name": "Sunday West Coast Swing Party (Avant Garde Ballroom)",
+      "organizer": "Avant Garde Ballroom (Lisa Narita)",
+      "city": "Santa Ana",
+      "address": "Avant Garde Ballroom, 1502 E Warner Ave, Santa Ana, CA 92705",
+      "lat": 33.7157703,
+      "lng": -117.8503822,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "6:30 PM (WCS lesson)",
+        "socialTime": "7:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Sunday · WCS lesson 6:30 PM · Open dancing 7:00–9:30 PM (Ballroom AGB2). Listed on the studio's TeamUp calendar every Sunday from Dec 20, 2026 through Jan 31, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "WCS lesson at 6:30 PM; level not stated.",
+      "coverCharge": "$15",
+      "ageLimit": null,
+      "website": "https://avantgardeballroom.com/",
+      "calendarUrl": "https://teamup.com/ksyacrp49mgoumdunm",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Sunday evening West Coast Swing lesson and open dancing at Avant Garde Ballroom in Santa Ana. The ballroom also lists monthly Saturday swing/WCS parties: Disco, Freestyle & WCSwing Party with Michele Adams (1st Saturday), Lisa's WC Swing Party (2nd Saturday, intermediate WCS lesson 7–8 PM, $20) and WCS & Country Western Party with Michal Sloth (3rd Saturday, lessons 6–8 PM, dancing 8–11 PM, $22)."
+    },
+    {
+      "metro": "Orange County",
+      "state": "CA",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "huntington-beach-senior-center-4th-monday-swing",
+      "name": "4th Monday Swing with the Beach Cities Big Band (Huntington Beach Senior Center)",
+      "organizer": "4th Monday Swing at HBSC / Huntington Beach Council on Aging",
+      "city": "Huntington Beach",
+      "address": "Senior Center in Central Park, 18041 Goldenwest St, Huntington Beach, CA 92648",
+      "lat": 33.7002057,
+      "lng": -118.0077271,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live music by Craig McKnight and the Beach Cities Big Band, with recorded music during the band break.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          1
+        ],
+        "weekOfMonth": [
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Monthly, usually the 4th Monday, 7:30–9:30 PM (HBCOA lists the dance at 7:00). Next listed: Monday, Jan 25, 2027 (SwingDance.LA). December 2026's dance was moved to Monday, Dec 14."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free (SwingDance.LA); HBCOA lists it under free activities",
+      "ageLimit": null,
+      "website": "https://www.facebook.com/4thMondaySwingAtHBSC",
+      "calendarUrl": "https://www.swingdance.la/mobile/",
+      "sourcePlatform": "community_calendar",
+      "description": "Free monthly big-band swing dance at the Huntington Beach Senior Center in Central Park with live music from the Beach Cities Big Band. Verified via SwingDance.LA's January 2027 calendar, the organizer's Facebook page, and the HBCOA November/December 2026 newsletters."
+    },
+    {
+      "metro": "Orange County",
+      "state": "CA",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "parkingNotes": null,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "id": "swing-dance-at-uci-tuesday-lessons",
+      "name": "Swing Dance @ UCI Tuesday Lessons & Social",
+      "organizer": "Swing Dance @ UCI (UC Irvine student club)",
+      "city": "Irvine",
+      "address": "ICS Back Patio, Information and Computer Science, UC Irvine, Irvine, CA 92697",
+      "lat": 33.6442821,
+      "lng": -117.8415575,
+      "venueType": "other",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Shag",
+        "Balboa",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 9:30 PM",
+        "scheduleSummary": "Every Tuesday during the academic year (excluding club outings to ATOMIC Ballroom) · Free lessons 7:30–8:30 PM · Social dancing 8:30–9:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly lessons; all welcome, no partner necessary.",
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "website": "https://zotspot.uci.edu/swingdance",
+      "calendarUrl": "https://linktr.ee/swingdanceatuci",
+      "sourcePlatform": "official_website",
+      "description": "UC Irvine's swing dance club meets Tuesdays on the ICS Back Patio during the school year for free lessons (mostly Lindy Hop, also Charleston, Collegiate Shag, Balboa and West Coast Swing) and social dancing, and organizes carpool outings to ATOMIC Ballroom. Location geocoded to the ICS building.",
+      "isCollegeClub": true,
+      "locationApproximate": true
+    }
+  ],
+  "bands": [
+    {
+      "id": "beach-cities-big-band-hb",
+      "name": "Craig McKnight and the Beach Cities Big Band",
+      "city": "Huntington Beach",
+      "metro": "Orange County",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Big band billed as the live music for the monthly 4th Monday Swing dance at the Huntington Beach Senior Center, with recorded music played during the band's break. The band's home base is not stated on the sources checked.",
+      "members": [
+        "Craig McKnight"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "huntington-beach-senior-center-4th-monday-swing",
+          "venueName": "4th Monday Swing at Huntington Beach Senior Center",
+          "city": "Huntington Beach",
+          "frequency": "monthly",
+          "dayOfWeek": "Monday",
+          "startTime": "7:30 PM",
+          "endTime": "9:30 PM",
+          "scheduleText": "Usually the 4th Monday monthly, 7:30–9:30 PM (next listed Jan 25, 2027)",
+          "cover": "Free",
+          "notes": "Named as the live band in the organizer's Facebook post (July 2026) and on SwingDance.LA's calendar."
+        }
+      ],
+      "sourceUrl": "https://www.facebook.com/4thMondaySwingAtHBSC",
+      "lastVerified": "2026-12-20"
+    }
+  ]
+}
