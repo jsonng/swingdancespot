@@ -1,0 +1,2081 @@
+{
+  "wave": "us-wave4",
+  "researchedAt": "2026-12-20",
+  "metros": [
+    "Boston (MA)",
+    "Washington DC Metro (DC/MD/VA)",
+    "Atlanta (GA)",
+    "Portland (OR)"
+  ],
+  "venues": [
+    {
+      "id": "boston-swing-central-epic-ballroom-cambridge",
+      "name": "Boston Swing Central Friday Night Swing Dance (Epic Ballroom)",
+      "organizer": "Boston Swing Central (dancer-run 501(c)(3) nonprofit)",
+      "city": "Cambridge",
+      "metro": "Boston",
+      "state": "MA",
+      "address": "Epic Ballroom (formerly Q Ballroom), 26 New St, Suite 3, Cambridge, MA 02138",
+      "lat": 42.387523,
+      "lng": -71.140852,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live bands most Fridays (e.g., Annie & the Fur Trappers Dec 4, Beantown Swing Orchestra Dec 11, Whozit/Whatzit All-Star Band Dec 18, 2026), with DJ Jams on some nights (e.g., Nov 27, 2026; Jan 1, 2027)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 11:45 PM",
+        "scheduleSummary": "Nearly every Friday · Beginner swing lesson 8:00–9:00 PM · Social dancing 9:00–11:45 PM · Specials: NYE dance Dec 31, 2026 and New Year DJ Jam Fri Jan 1, 2027 (8 PM lesson, 9:00–11:45 PM); sometimes closed around Christmas/New Year's; moves venue for Kind of a Big Deal Weekend and Dirty Water Lindy"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly swing lesson 8–9 PM included with admission; no partner required",
+      "coverCharge": "DJ nights: $11 advance / $13 door ($8/$10 students & seniors). Live-band nights typically $18 advance / $20 door ($13/$15 students & seniors); Beantown Swing Orchestra night $20/$22 ($14/$16). Advance tickets by 11 PM Thursday",
+      "ageLimit": null,
+      "parkingNotes": "Onsite lot at Epic Ballroom plus some nearby businesses; parking nearby has been reduced. Do NOT park in the Apple Cinemas lot, Danehy Park lot, auto shop lots, or spaces marked Enterprise/Fire Dept. MBTA bus 78 from Harvard Square",
+      "website": "https://www.bostonswingcentral.org/",
+      "calendarUrl": "https://www.bostonswingcentral.org/category/dances/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Boston's flagship weekly Friday-night Lindy Hop/swing dance, run by the nonprofit Boston Swing Central at Epic Ballroom near Fresh Pond in Cambridge, with a beginner lesson and live bands most weeks."
+    },
+    {
+      "id": "swing-city-west-cambridge-youth-center",
+      "name": "Swing City Saturday Night Swing Dance (West Cambridge Youth Center)",
+      "organizer": "Swing City Boston (Swing City Productions)",
+      "city": "Cambridge",
+      "metro": "Boston",
+      "state": "MA",
+      "address": "West Cambridge Youth Center, 680 Huron Ave, Cambridge, MA 02138",
+      "lat": 42.380634,
+      "lng": -71.153749,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live New England swing bands every dance (e.g., The Love Dogs Dec 12, 2026; Annie and the Fur Trappers Feb 13, 2027; Compaq Big Band Apr 17, 2027); organizer describes a spacious sprung bamboo dance floor",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Saturday dances roughly monthly (DanceNet lists Swing City on select Saturdays) · Doors 6:25 PM · Optional 90-min workshop 6:30–8:00 PM some weeks · Free intro swing lesson 8:00–9:00 PM · Live band 9:00 PM–midnight · Listed dates: Dec 12, 2026; Feb 13, 2027; Apr 17, 2027"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free (with cover) introductory East Coast/6-step swing lesson 8–9 PM; no partner needed; no lesson admissions after 8:15 PM",
+      "coverCharge": "Typically $17–$20 ($2 off with college ID); some bands higher (Feb 13, 2027: $24/$22; Apr 17, 2027 Compaq Big Band: $25/$23)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Complimentary lot parking and free street parking",
+      "website": "http://swingcityboston.com/",
+      "calendarUrl": "http://swingcityboston.com/calendar/calendar.cgi?num=all",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Boston-area Saturday-night swing dance running since 1994, held on select Saturdays at the West Cambridge Youth Center on Huron Ave, with a free intro lesson and live swing bands."
+    },
+    {
+      "id": "free-swing-wednesday-odd-fellows-belmont",
+      "name": "Free Swing Dance & Lesson (Wednesday at Odd Fellows Hall, Belmont)",
+      "organizer": "Free Swing / Boston Lindy Bomb Squad",
+      "city": "Belmont",
+      "metro": "Boston",
+      "state": "MA",
+      "address": "Odd Fellows Hall (Friendship Lodge #20 IOOF), 16 Maple St, Belmont, MA 02478",
+      "lat": 42.385433,
+      "lng": -71.185619,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Recorded music (DJed social dance)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Wednesday · Free beginner swing lesson 8:00–9:00 PM · Free social swing dancing 9:00–11:00 PM (listed weekly on The Boston Calendar, e.g., Wed Dec 16, 2026; Eventbrite series runs through 2029)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner swing lesson at 8 PM taught by members of the Boston Lindy Bomb Squad",
+      "coverCharge": "Free",
+      "ageLimit": "All ages",
+      "parkingNotes": "On-street parking (listed as free parking); #73 bus about 20 minutes from Harvard Square",
+      "website": "https://www.eventbrite.com/e/free-swing-dance-and-lesson-tickets-1313344100559",
+      "calendarUrl": "https://www.thebostoncalendar.com/events/free-swing-dance-and-lesson--93",
+      "sourcePlatform": "eventbrite",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Free weekly Wednesday swing dance in Belmont with a beginner lesson from the Boston Lindy Bomb Squad followed by social dancing to recorded music."
+    },
+    {
+      "id": "bluesy-tuesy-nesfa-somerville",
+      "name": "Bluesy Tuesy (Tuesday Blues Dance, NESFA Library)",
+      "organizer": "Bluesy Tuesy (volunteer-led, not-for-profit)",
+      "city": "Somerville",
+      "metro": "Boston",
+      "state": "MA",
+      "address": "NESFA Library (NESFA Clubhouse), 504 Medford St, Somerville, MA 02145",
+      "lat": 42.396149,
+      "lng": -71.103547,
+      "venueType": "other",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Blues",
+        "Fusion"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed blues (fusion with some blues on 4th Tuesdays); rotating DJs (Dec 2026: Desiree & Omari, Steve, DJ Duckfeet; Fusey Bluesy Tuesy with Balter Dance on Nov 24 & Dec 22)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM onward",
+        "scheduleSummary": "Every Tuesday · Lesson 7:30–8:30 PM · Social dancing 8:30 PM onward · 2nd Tuesdays are a potluck from 6:30 PM · 4th Tuesdays are fusion with some blues · Listed dates Nov 24–Dec 29, 2026"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly lesson 7:30–8:30 PM (many lessons layered for multiple levels); no partner or experience required",
+      "coverCharge": "Sliding scale, pay what you can, $5–$25 (cash only, IOUs accepted)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://bluesytuesy.com/",
+      "calendarUrl": "https://bluesytuesy.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Friendly weekly Tuesday blues (and monthly fusion) social dance in Somerville run by volunteers, queer-friendly and all ages, with a lesson before social dancing."
+    },
+    {
+      "id": "blues-union-dance-union-somerville",
+      "name": "Blues Union (Thursday Blues Dance, Dance Union)",
+      "organizer": "Blues Union Boston",
+      "city": "Somerville",
+      "metro": "Boston",
+      "state": "MA",
+      "address": "Dance Union, upstairs at 16 Bow St, Union Square, Somerville, MA 02143",
+      "lat": 42.380722,
+      "lng": -71.097085,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "both",
+      "musicNotes": "Usually DJed, sometimes live music (e.g., Blues Union End of Year party with live music Thu Dec 17, 2026)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Thursday, 7–11 PM · 7–8 PM intermediate/all-levels (beyond-beginner) lesson · 8–9 PM community studio (beginner lesson on 1st Thursdays; all-levels Blues Clinic on last Thursdays) · Blues dance party 9–11 PM · Holiday break after Dec 17, 2026; next dance Thu Jan 14, 2027"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in beginner blues lesson 8–9 PM on first Thursdays (plus a monthly beginner blues series per DanceNet); 7–8 PM class is intermediate/all-levels. No partner needed",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": "Parking pass available at check-in for the nearby Citizens Bank lot; metered street parking and Somerville permit parking. Green Line to Union Square",
+      "website": "https://bluesunionboston.com/",
+      "calendarUrl": "https://bluesunionboston.com/boston-blues-calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Thursday blues dance in Union Square, Somerville, with classes, community studio time and a 9–11 PM blues dance party; keeps mask requirements (announced June 2026). Second floor, not wheelchair accessible."
+    },
+    {
+      "id": "gottabal-arts-at-the-armory-somerville",
+      "name": "GottaBal! Monthly Balboa Dance (Arts at the Armory)",
+      "organizer": "GottaBal!",
+      "city": "Somerville",
+      "metro": "Boston",
+      "state": "MA",
+      "address": "Center for Arts at the Armory, 191 Highland Ave, Somerville, MA 02143",
+      "lat": 42.389482,
+      "lng": -71.106228,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Balboa",
+        "Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd dance",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "4:00 PM – 8:00 PM",
+        "scheduleSummary": "Monthly, usually a Sunday afternoon, 4:00–8:00 PM (Sep 20, Oct 18, Nov 22, 2026; holiday edition Wed Dec 9, 2026) · Upcoming: Sun Jan 3, Sun Feb 14, Sun Mar 7, 2027"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://artsatthearmory.org/events/gottabal-dance-22/",
+      "calendarUrl": "https://artsatthearmory.org/upcoming-events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Free monthly DJ'd Balboa/swing dance at the Center for Arts at the Armory in Somerville; dancers are asked to bring separate dance shoes with leather or suede soles."
+    },
+    {
+      "id": "kbal-kbok-boston-balboa-somerville",
+      "name": "K-BAL at K-BOK (Boston Balboa Speakeasy)",
+      "organizer": "Boston Balboa",
+      "city": "Somerville",
+      "metro": "Boston",
+      "state": "MA",
+      "address": "K-BOK Korean Fried Chicken, 247 Washington St, Union Square, Somerville, MA 02143",
+      "lat": 42.37971,
+      "lng": -71.094092,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Balboa",
+        "Bal-Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Recorded Balboa tunes provided by Boston Balboa",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "5:30 PM – 8:00 PM",
+        "scheduleSummary": "Monthly-ish Sunday early evening, 5:30–8:00 PM · Upcoming: Jan 10, Feb 21, Mar 14, Apr 25, 2027 (no December 2026 dance) · Follows Boston Balboa's Sunday afternoon Balboa practice (BoaSA)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free (buy food and drink)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://bostonbalboa.org/practicesdances/speakeasy/",
+      "calendarUrl": "https://bostonbalboa.org/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Casual Sunday-evening Balboa social from Boston Balboa at K-BOK in Union Square, Somerville — food, drinks and social Balboa dancing; the early time slot lets new parents bring kids."
+    },
+    {
+      "id": "danceboston-wcs-tuesdays-lexington",
+      "name": "DanceBoston West Coast Swing Tuesdays (Lexington)",
+      "organizer": "DanceBoston (Anne Fleming & staff)",
+      "city": "Lexington",
+      "metro": "Boston",
+      "state": "MA",
+      "address": "959 Waltham St, Lexington, MA 02421",
+      "lat": 42.416644,
+      "lng": -71.231656,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ social dancing",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:15 PM – 9:15 PM",
+        "socialTime": "9:15 PM – 11:30 PM",
+        "scheduleSummary": "Every Tuesday ('OPEN every Tuesday!') · 7:15 PM Intermediate & Beginner group lessons · 8:15 PM Int/Adv & Advanced Beginner lessons · Social dancing 9:15–11:30 PM · Separate monthly WCS dance party (typically 1st Saturday) at Kadanse Studio, Woburn"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and Advanced Beginner group lessons downstairs at 7:15 and 8:15 PM; brand-new beginners welcomed; no partner necessary",
+      "coverCharge": "$20 lessons + dance before 9 PM; $15 dance only after 9 PM; students under 24 with ID $15 lessons / $10 dance",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.danceboston.com/",
+      "calendarUrl": "https://www.danceboston.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Tuesday West Coast Swing night in Lexington with leveled group lessons followed by social dancing; dancers asked to wear clean leather or hard plastic soles."
+    },
+    {
+      "id": "new-columbia-social-tuesday-dc",
+      "name": "The New Columbia Social (Tuesday Nights)",
+      "organizer": "New Columbia Swing",
+      "city": "Washington",
+      "state": "DC",
+      "address": "Josephine Butler Parks Center, 2437 15th Street NW, Washington, DC 20009",
+      "lat": 38.921828,
+      "lng": -77.035159,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Charleston",
+        "East Coast Swing",
+        "Shag"
+      ],
+      "musicType": "both",
+      "musicNotes": "Mostly DC-area DJs, with occasional live bands (e.g., John Wriggle's Little Slam 7 on Dec 15, 2026; Jon Tigert and the Corner Pocket Jazz Band on Jan 5, 2027) and vinyl nights",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM (drop-in beginner lesson)",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Tuesday · Drop-in beginner lesson 8:00–9:00 PM · Social dance 9:00–11:00 PM (NCS's DC dancing page says until 11:30 PM)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free drop-in beginner lesson 8–9 PM included with dance admission; no partner or experience required. Weekly series classes (Swing 1: Intro to Lindy Hop, Swing 2: Charleston) also run Tuesdays 8–9 PM.",
+      "coverCharge": "$12 in advance / $15 at the door on DJ nights ($10 students/military); band night prices vary; first-time visitors free with voucher code FIRSTTIME (per NCS site)",
+      "ageLimit": null,
+      "parkingNotes": "No on-site parking; street parking, many nearby streets free after 6:30 PM on weekdays (best bet 16th Street). Closest Metro: Columbia Heights (Yellow/Green).",
+      "website": "https://newcolumbiaswing.org/",
+      "calendarUrl": "https://newcolumbiaswing.org/dancing/",
+      "sourcePlatform": "official_website",
+      "description": "New Columbia Swing's weekly Tuesday Lindy Hop social at the Josephine Butler Parks Center across from Meridian Hill Park in Northwest DC. NCS also runs occasional 'New Columbia Special' live-band dances at Glen Echo Park's Spanish Ballroom (next: Sat Mar 20, 2027).",
+      "metro": "Washington, DC",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "capital-blues-back-room-thursday-glen-echo",
+      "name": "Back Room Blues on Thursday Nights (Capital Blues)",
+      "organizer": "Capital Blues",
+      "city": "Glen Echo",
+      "state": "MD",
+      "address": "Back Room of the Spanish Ballroom, Glen Echo Park, 7300 MacArthur Blvd, Glen Echo, MD 20812",
+      "lat": 38.969763,
+      "lng": -77.141549,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "both",
+      "musicNotes": "Typically two DJs playing classic blues, sometimes mixed with contemporary blues and soul; occasional live blues bands experienced at playing for dancers ($15 nights)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "8:15 PM – 9:00 PM (all-levels blues foundations lesson)",
+        "socialTime": "9:00 PM – 11:30 PM",
+        "scheduleSummary": "Every Thursday · Blues foundations lesson 8:15–9:00 PM · DJ blues dance 9:00–11:30 PM. No dance on Thanksgiving (Nov 26)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly all-levels blues dance foundations lesson at 8:15 PM included with admission; optional intermediate lesson 7–8 PM ($25, or $20 for the January 2027 intermediate close-embrace series) also includes dance admission.",
+      "coverCharge": "$10 on DJ nights, $15 when there's a band (includes lesson); cash or credit accepted",
+      "ageLimit": null,
+      "parkingNotes": "Park in Glen Echo Park's small or big lots, or on Oberlin Ave / Tulane Ave (not the Irish Inn lot unless a customer). Ride-On Route 29 from Friendship Heights or Bethesda Metro.",
+      "website": "https://capitalblues.org/",
+      "calendarUrl": "https://capitalblues.org/dances/",
+      "sourcePlatform": "official_website",
+      "description": "Capital Blues' weekly Thursday blues dance in the Back Room of the historic Spanish Ballroom at Glen Echo Park, just outside Washington, DC. Capital Blues also hosts the annual Red Hot Blues & BBQ weekend on Memorial Day weekend.",
+      "metro": "Washington, DC",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "gottaswing-saturday-spanish-ballroom-glen-echo",
+      "name": "Gottaswing Saturday Swing Dances (Spanish Ballroom)",
+      "organizer": "Gottaswing",
+      "city": "Glen Echo",
+      "state": "MD",
+      "address": "Spanish Ballroom, Glen Echo Park, 7300 MacArthur Blvd, Glen Echo, MD 20812",
+      "lat": 38.969763,
+      "lng": -77.141549,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Jitterbug"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing bands most Saturdays, e.g., Silver Tones Swing Band (Jan 9, 2027), One Guy Named Moe: King Teddy, The Grandsons and Moe (Jan 16), Loudoun Jazz Ensemble (Jan 23), Big Joe and the Dynaflows (Jan 30), King Soul (Feb 6), Marianna and the DC Jumpers (Feb 13), Natty Beaux (Apr 10), John Wriggle's Little Slam 7 (Jun 12), Boilermaker Jazz Band (Jul 10)",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM (beginner swing lesson)",
+        "socialTime": "9:00 PM – 11:30 PM",
+        "scheduleSummary": "Select Saturday nights (weekly through January–mid-February 2027, then occasional) · Beginner swing lesson 8:00–9:00 PM · Live band 9:00–11:30 PM. Upcoming: Jan 9, 16, 23, 30; Feb 6, 13; Apr 10; Jun 12; Jul 10, 2027. NYE dance Dec 31, 2026 with Russ Wilson and His Famous Orchestra."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner swing lesson 8–9 PM included in admission (often taught by Tom Koerner and Debra Sternberg); no partner needed.",
+      "coverCharge": "$20 in advance online / $30 at the door (advance sales end noon the day of the dance); NYE $30 advance / $40 door",
+      "ageLimit": "All ages; children younger than 14 must be accompanied by an adult (Gottaswing policy)",
+      "parkingNotes": null,
+      "website": "https://gottaswing.com/",
+      "calendarUrl": "https://gottaswing.com/dances/",
+      "sourcePlatform": "official_website",
+      "description": "Gottaswing's live-band swing dances in the historic Spanish Ballroom at Glen Echo Park, Maryland, a flagship DC-area swing venue.",
+      "metro": "Washington, DC",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "gottaswing-balboa-dj-dance-back-room-glen-echo",
+      "name": "Gottaswing Monthly Balboa DJ Dance (Ballroom Back Room)",
+      "organizer": "Gottaswing (Dabe and Janelle Murphy)",
+      "city": "Glen Echo",
+      "state": "MD",
+      "address": "Ballroom Back Room, Spanish Ballroom, Glen Echo Park, 7300 MacArthur Blvd, Glen Echo, MD 20812",
+      "lat": 38.969763,
+      "lng": -77.141549,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Balboa"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ music for Balboa",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "8:30 PM – 9:00 PM (Balboa lesson)",
+        "socialTime": "9:00 PM – 11:30 PM",
+        "scheduleSummary": "Monthly Friday night (usually the 2nd Friday) · Balboa lesson 8:30–9:00 PM · DJ dance 9:00–11:30 PM. Upcoming: Jan 8, Feb 12, Mar 12, Apr 9, May 14, Jun 11, Jul 9, Aug 13, Sep 10, Oct 8, Nov 12, Dec 10, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Balboa lesson with Dabe and Janelle Murphy 8:30–9 PM; new and experienced dancers welcome (event page is tagged intermediate level).",
+      "coverCharge": "$12; $10 if paying cash/check (credit cards accepted)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://gottaswing.com/",
+      "calendarUrl": "https://gottaswing.com/events/1-8-27-balboa/",
+      "sourcePlatform": "official_website",
+      "description": "Dabe and Janelle Murphy's monthly Friday Balboa dance series presented by Gottaswing in the Back Room of the Spanish Ballroom at Glen Echo Park.",
+      "metro": "Washington, DC",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "dance-jam-productions-wcs-fridays-hollywood-ballroom",
+      "name": "West Coast Swing Fridays at Hollywood Ballroom",
+      "organizer": "Dance Jam Productions (Dave Moldover)",
+      "city": "Silver Spring",
+      "state": "MD",
+      "address": "Hollywood Ballroom Dance Center, 2126 Industrial Parkway, Silver Spring, MD 20904",
+      "lat": 39.054992,
+      "lng": -76.970047,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": "Over 250 dancers (per Dance Jam Productions)",
+      "floorType": "Floating maple dance floor (7,200 sq ft)",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJs Dave Moldover, Ian, John, Casey, Stef, Geoff and more",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:30 PM (beginner series / Beginner 2); 8:15 PM (intermediate / beginner practice)",
+        "socialTime": "9:00 PM – 1:00 AM (or later)",
+        "scheduleSummary": "Every Friday (closed occasional holidays, e.g., Dec 25, 2026, and for 4 annual weekend events) · Doors 7:00 PM · Drop-in WCS classes 7:30 & 8:15 PM · Social dance party 9:00 PM–1:00 AM or later"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Progressive Basic Beginner series starts on 1st Fridays; drop-in Beginner 2 at 7:30 PM; intermediate and beginner practice at 8:15 PM. No partner or experience required.",
+      "coverCharge": "$25 before 9 PM (workshops + party); $20 after 9 PM (party only); online admission only, no at-the-door cash sales",
+      "ageLimit": null,
+      "parkingNotes": "Free, easy, well-lit, abundant parking in the surrounding lot.",
+      "website": "https://dancejamproductions.com/fridays/",
+      "calendarUrl": "https://dancejamproductions.com/fridays/",
+      "sourcePlatform": "official_website",
+      "description": "Dance Jam Productions' weekly Friday West Coast Swing party, billed as the 'World's Largest, Weekly, West Coast Swing Party', running for over 20 years at Hollywood Ballroom in Silver Spring.",
+      "metro": "Washington, DC",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "gottaswing-friday-swing-colvin-run-dance-hall",
+      "name": "Gottaswing Friday Swing Dances at Colvin Run Dance Hall",
+      "organizer": "Gottaswing",
+      "city": "Great Falls",
+      "state": "VA",
+      "address": "Colvin Run Dance Hall, 10201 Colvin Run Road, Great Falls, VA 22066",
+      "lat": 38.974193,
+      "lng": -77.297759,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Oak dance floor (1,850 sq ft)",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Jitterbug"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live bands, e.g., King Teddy (Dec 4, 2026; Mar 5, Jun 4, Oct 1, Dec 3, 2027), The Rockits Band (Jan 15, 2027), Reggie Right Eye and the Missing Pieces (Jan 29), The Fabulettes (Feb 5, Mar 19), The Hula Monsters (Feb 19)",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "8:00 PM – 8:30 PM (beginner swing lesson)",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "Select Friday nights, usually about twice a month · Beginner swing lesson 8:00–8:30 PM · Live band dance 8:30–11:00 PM. Upcoming: Jan 15, Jan 29, Feb 5, Feb 19, Mar 5, Mar 19, Apr 2, Apr 16, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner swing lesson 8–8:30 PM (often Sue Caley) included in admission.",
+      "coverCharge": "$20 online until 5 PM the day of the dance / $25 at the door (some special events $30 / $35)",
+      "ageLimit": "All ages; children younger than 14 must be accompanied by an adult (Gottaswing policy)",
+      "parkingNotes": null,
+      "website": "https://gottaswing.com/",
+      "calendarUrl": "https://gottaswing.com/dances/",
+      "sourcePlatform": "official_website",
+      "description": "Gottaswing's live-band Friday swing dances at historic Colvin Run Dance Hall in Great Falls, Virginia, which has hosted dances since 1931.",
+      "metro": "Washington, DC",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "beltway-connection-weekly-wcs-thursday-burke",
+      "name": "Beltway Connection Weekly West Coast Swing (Thursdays)",
+      "organizer": "RJDC West Coast Swing (Rebecca & Jeff)",
+      "city": "Burke",
+      "state": "VA",
+      "address": "10125 Lakehaven Ct, Burke, VA 22015",
+      "lat": 38.774625,
+      "lng": -77.29723,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:30 PM (WCS group classes)",
+        "socialTime": "8:15 PM (social dance after party)",
+        "scheduleSummary": "Every Thursday · WCS group classes 7:30 PM · Social dance after party from 8:15 PM. 2026 closures: Nov 19 & 26, Dec 17, 24 & 31."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in rotating beginner Foundation Series (Sugar Push, Side Passes, etc.) plus a Technique class for dancers with WCS experience, both at 7:30 PM.",
+      "coverCharge": "$15 class + dance ($10 students); $10 dance-only at the door after 8:15 PM",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://rjdcwestcoastswing.com/",
+      "calendarUrl": "https://rjdcwestcoastswing.com/beltconn-weekly-dance/",
+      "sourcePlatform": "official_website",
+      "description": "RJDC West Coast Swing's weekly Thursday Beltway Connection classes and social in Burke, Virginia. RJDC also hosts a monthly Sunday Beltway Monthly Dance at 1909 Windmill Ln, Alexandria, VA.",
+      "metro": "Washington, DC",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "capitol-hill-swing-dance-st-marks-dc",
+      "name": "Capitol Hill Swing Dance with the Capitol Hillbillies (St. Mark's)",
+      "organizer": "Gottaswing / Capitol Hillbillies",
+      "city": "Washington",
+      "state": "DC",
+      "address": "St. Mark's Episcopal Church, 301 A Street SE, Washington, DC 20003",
+      "lat": 38.88862,
+      "lng": -77.001962,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Jitterbug"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live music by the Capitol Hillbillies, described as capturing the spirit of New Orleans",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM (beginner swing lesson)",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Monthly, usually the 3rd Thursday · Beginner swing lesson 7:00–7:30 PM · Live band dance 7:30–9:30 PM. Upcoming: Jan 21, Feb 18, Mar 18, Apr 15, May 20, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner swing lesson with Caitlin Smith and Robert Hanson 7–7:30 PM.",
+      "coverCharge": "$10 at the door (teens $5, per HillRag Aug 2026)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://gottaswing.com/",
+      "calendarUrl": "https://gottaswing.com/events/1-21-27-st-marks/",
+      "sourcePlatform": "official_website",
+      "description": "Monthly early-evening live swing dance on Capitol Hill with the Capitol Hillbillies at St. Mark's Episcopal Church, listed on Gottaswing's calendar.",
+      "metro": "Washington, DC",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "hot-jam-monday-lindy-hop-atlanta",
+      "name": "Hot Jam Monday Night Lindy Hop (Ambient+ Studio)",
+      "organizer": "Hot Jam (Hot Jam Swings)",
+      "city": "Atlanta",
+      "address": "Ambient+ Studio, 585 Wells St SW, Atlanta, GA 30312",
+      "lat": 33.73995,
+      "lng": -84.406657,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Wood floors (newly installed wood floor at Ambient+ Studio, per Hot Jam FAQ)",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Blues",
+        "Charleston",
+        "Collegiate Shag"
+      ],
+      "musicType": "both",
+      "musicNotes": "Experienced DJs play classic swing (Count Basie, Benny Goodman, Sidney Bechet and more); occasional live-band nights (e.g., Malik Henry & the Vision at the Mon Dec 21, 2026 holiday party). Hot Jam also runs a separate Sunday Brunch Jam, e.g., Sun Dec 20, 2026, 2:30–5:30 PM at Round Trip Brewing Co., 1279 Seaboard Industrial Blvd NW.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM (Foundations of Jazz warm-up); 7:30 PM – 8:30 PM (Fresh to Swing beginner lesson / monthly class series)",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Monday · Foundations of Jazz warm-up 7:00–7:30 PM · Free Fresh to Swing beginner lesson 7:30–8:30 PM (monthly Fundamentals/Expressions series also 7:30 PM) · DJ'd music & dancing 8:30–10:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free drop-in beginner 'Fresh to Swing' (6-count swing) lesson at 7:30 PM, complimentary with dance admission; 30-minute Foundations of Jazz solo warm-up at 7 PM free with dance; 4-week progressive series $75 ($65 sponsors/seniors/students)",
+      "coverCharge": "DJ dances $12 ($10 sponsors/students/seniors); live-band nights $20 ($15 sponsors/students)",
+      "ageLimit": null,
+      "parkingNotes": "Park at the back of the building; parking-lot entrance is at 520 Northside Dr SW, just north of Wells St (Ambient+ Parking signs). Garage lot and gravel lot available; enter through the garage. A train occasionally blocks Wells St.",
+      "website": "https://www.hotjamatlanta.com/",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "description": "Atlanta's long-running weekly Monday Lindy Hop social, established in 2005 and now owned by Christopher Cohen and Rachel Pitner, held at Ambient+ Studio in southwest Atlanta. Free beginner lesson, DJ'd swing dancing, and occasional live bands on a wood floor.",
+      "metro": "Atlanta",
+      "state": "GA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "triple-step-studios-friday-night-swing-atlanta",
+      "name": "Triple Step Studios Friday Night Swing Dance (Elements Dance Studio)",
+      "organizer": "Triple Step Studios (501(c)(3) nonprofit)",
+      "city": "Atlanta",
+      "address": "Elements Dance Studio, 2700 Northeast Expy C500, Atlanta, GA 30345",
+      "lat": 33.857838,
+      "lng": -84.294613,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Floating floor",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "Mostly DJ'd; occasional live-band nights (e.g., The Riffraff Apr 17, 2026; Feline Dilemma Feb 27, 2026; Jana Rose Jazz Duo at the Dec 18, 2026 season finale)",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 10:45 PM",
+        "scheduleSummary": "Select Fridays during the dance season (autumn 2026 dates: Oct 2, Oct 16, Nov 6, Nov 20, Dec 4, Dec 18) · Doors 7:45 PM · Beginner & intermediate classes 8–9 PM · Social dance 9–10:45 PM. The 2026 season wrapped with the Dec 18 live-band party; 2027 dates not yet posted as of Dec 20, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and intermediate classes 8–9 PM (all-level class on band nights); no partner needed, partner rotation",
+      "coverCharge": "Class & social $15 ($10 students); social only $12 ($7 students/seniors). Band nights: class & live music $20 ($15 students); band night without class $17 ($12 students/seniors)",
+      "ageLimit": null,
+      "parkingNotes": "Well-lit parking lot with plenty of space; store valuables in the trunk. Enter Phoenix Business Park and find Building C.",
+      "website": "https://www.triplestepstudios.com/",
+      "calendarUrl": "https://www.triplestepstudios.com/events",
+      "sourcePlatform": "official_website",
+      "description": "Women-owned nonprofit Triple Step Studios runs a Friday-night vernacular jazz/swing lesson and Lindy Hop social at Elements Dance Studio in northeast Atlanta, with occasional live-band nights.",
+      "metro": "Atlanta",
+      "state": "GA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "wicked-westie-wednesday-west-coast-swing-atlanta",
+      "name": "Wicked Westie Wednesday West Coast Swing (Volga Dance Academy)",
+      "organizer": "Wicked Westie, LLC (Alan Annicella)",
+      "city": "Atlanta",
+      "address": "Volga Dance Academy, 3855 Presidential Pkwy, Atlanta, GA 30340",
+      "lat": 33.8882,
+      "lng": -84.264025,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:30 PM – 8:25 PM",
+        "socialTime": "8:30 PM – 10:45 PM",
+        "scheduleSummary": "Every Wednesday · Beginner, Beyond Beginner and Specialty WCS classes 7:30–8:25 PM · Open dancing 8:30–10:45 PM. Monthly themes: 1st & 4th week Bring a Friend Night, 2nd week Contest night, 3rd week So You Think You Can DJ."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner West Coast Swing class for new dancers at 7:30 PM; Beyond Beginner and Specialty classes run at the same time",
+      "coverCharge": "Dance only, or beginner class + dance: $7 ($5 students); Beyond Beginner class + dance $10 ($8 students); Specialty class + dance $12 ($10 students)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.wickedwestie.com/",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "description": "'Atlanta's gateway to West Coast Swing' since 2009: weekly Wednesday leveled WCS classes followed by open social dancing at Volga Dance Academy in northeast Atlanta.",
+      "metro": "Atlanta",
+      "state": "GA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "atlanta-swing-dancers-club-saturday-wcs-atlanta",
+      "name": "Atlanta Swing Dancers Club Saturday West Coast Swing (Volga Dance Academy)",
+      "organizer": "Atlanta Swing Dancers Club (ASDC)",
+      "city": "Atlanta",
+      "address": "Volga Dance Academy, 3855 Presidential Pkwy, Atlanta, GA 30340",
+      "lat": 33.8882,
+      "lng": -84.264025,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Saturday · Level 1 Beginner, Level 2 Bridge and Level 3 Intermediate classes at 7:30 PM · Open dancing 8:30–10:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner (Level 1), Bridge (Level 2) and Intermediate (Level 3) WCS classes at 7:30 PM",
+      "coverCharge": "Members $10 class and dance, $5 dance only; non-members $15 class and dance, $10 dance only (membership $20/year)",
+      "ageLimit": null,
+      "parkingNotes": "Plenty of free parking (per ASDC location page)",
+      "website": "https://www.atlantaswingdancers.com/",
+      "calendarUrl": "https://www.atlantaswingdancers.com/calendar.html",
+      "sourcePlatform": "official_website",
+      "description": "Volunteer-run Georgia nonprofit founded in 1995 and owner of the annual Atlanta Swing Classic; hosts Saturday-night West Coast Swing classes and a dance party at Volga Dance Academy.",
+      "metro": "Atlanta",
+      "state": "GA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "swing-invasion-sunday-west-coast-swing-alpharetta",
+      "name": "Swing Invasion Sunday West Coast Swing (Club 201 Dance)",
+      "organizer": "Swing Invasion",
+      "city": "Alpharetta",
+      "address": "Club 201 Dance, American Legion Post 201, 201 Wills Rd, Alpharetta, GA 30009",
+      "lat": 34.075225,
+      "lng": -84.309937,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Open social dance with rotating DJs (e.g., DJ Rich Kopels, DJ Virgil Breeden)",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "6:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "Every Sunday 6–10 PM · Beginners & Beyond the Basics (Levels I & II) 6:00–6:45 PM · Contemporary Patterns / Advanced Skills classes 6:45–7:30 PM · Open social dance 7:30–10:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Four levels of lessons weekly; beginner class 6:00–6:45 PM, often with guest instructors for advanced classes",
+      "coverCharge": "$12 classes + social dance; $15 Advanced Skills & Technique class + social; $7 social dance only (cash or Venmo only)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.swinginvasion.com/",
+      "calendarUrl": "https://www.swinginvasion.com/calendar-2",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Sunday West Coast Swing night in north metro Atlanta at Club 201 Dance (American Legion Post 201) in Alpharetta, with leveled lessons and a DJ social.",
+      "metro": "Atlanta",
+      "state": "GA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "flow-state-dancing-thursday-wcs-kennesaw",
+      "name": "Flow State Dancing Thursday West Coast Swing (The 1808)",
+      "organizer": "Flow State Dancing",
+      "city": "Kennesaw",
+      "address": "The 1808, 2871 Cherokee St, Kennesaw, GA 30144",
+      "lat": 34.023479,
+      "lng": -84.613514,
+      "venueType": "other",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM (Level Up class); 7:45 PM (Beginner class)",
+        "socialTime": "8:30 PM – 10:45 PM",
+        "scheduleSummary": "Every Thursday · Level Up class 7:00 PM · Beginner class 7:45 PM · Social dance 8:30 PM · Last song 10:45 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner class at 7:45 PM and Level Up class at 7:00 PM, both included in admission",
+      "coverCharge": "$15, includes lessons (credit card, Venmo, cash)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://flowstatedancing.com/",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "description": "Weekly Thursday West Coast Swing classes and social dance at The 1808 in Kennesaw.",
+      "metro": "Atlanta",
+      "state": "GA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "terminus-blues-monthly-blues-dance-atlanta",
+      "name": "Terminus Blues Monthly Blues Dance (Elements Dance Studio)",
+      "organizer": "Terminus Blues Dance LLC",
+      "city": "Atlanta",
+      "address": "Elements Dance Studio, 2700 Northeast Expy C500, Atlanta, GA 30345",
+      "lat": 33.857838,
+      "lng": -84.294613,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd music at the monthly social",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          4
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM or later",
+        "scheduleSummary": "4th Saturday monthly · Beginner lesson 8–9 PM · DJ'd social dance 9 PM–midnight or later. Recent/upcoming: Sat Nov 28 and Sat Dec 26, 2026 (December Fancy Terminus end-of-year party)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner lesson 8–9 PM; advanced topics offered on occasion",
+      "coverCharge": "$12 general; $10 students & seniors; free for volunteers",
+      "ageLimit": null,
+      "parkingNotes": "Plentiful well-lit on-site parking; don't leave valuables in the car. Enter Phoenix Business Park via the I-85 S access road.",
+      "website": "https://www.terminusbluesdance.com/",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "description": "Atlanta's monthly blues social dance, held on the 4th Saturday at Elements Dance Studio in northeast Atlanta with an all-levels lesson before the DJ'd social.",
+      "metro": "Atlanta",
+      "state": "GA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "ga-country-swing-first-saturday-grand-ballroom-atlanta",
+      "name": "GA Country Swing First Saturday Country Swing (Grand Ballroom at 207 Peachtree)",
+      "organizer": "GA Country Swing",
+      "city": "Atlanta",
+      "address": "Grand Ballroom at 207 Peachtree, 207 Peachtree St NE, Atlanta, GA 30303",
+      "lat": 33.761841,
+      "lng": -84.387477,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood (century-old hardwood floors, per venue)",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ with song requests; country swing and line dancing",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:30 PM (group lesson)",
+        "socialTime": "7:00 PM music start, dancing until late",
+        "scheduleSummary": "First Saturday monthly (announced starting Sat Dec 5, 2026, 'every first Saturday of the month') · Music starts 7 PM · Group lesson 7:30 PM · Dancing until late"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Group lesson at 7:30 PM included with entry; beginner friendly, no partner required",
+      "coverCharge": "$10 entry includes group lesson",
+      "ageLimit": null,
+      "parkingNotes": "Parking deck attached to the venue (GPS: 17 Andrew Young International Blvd); $15 flat rate on Saturdays for stays under 10 hours. MARTA and carpooling recommended.",
+      "website": "https://www.instagram.com/gacountryswing/",
+      "calendarUrl": null,
+      "sourcePlatform": "instagram",
+      "description": "GA Country Swing's monthly first-Saturday country swing and line dance night in the restored historic Grand Ballroom at 207 Peachtree in downtown Atlanta. GA Country Swing also ran Friday nights at Pontoon Brewing in Sandy Springs in 2026.",
+      "metro": "Atlanta",
+      "state": "GA",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": []
+    },
+    {
+      "id": "pls-thursday-swing-norse-hall-portland",
+      "name": "Thursday Swing (Portland Lindy Society) – Norse Hall",
+      "organizer": "Portland Lindy Society",
+      "city": "Portland",
+      "address": "Norse Hall, 111 NE 11th Ave, Portland, OR 97232",
+      "metro": "Portland",
+      "state": "OR",
+      "lat": 45.523744,
+      "lng": -122.654697,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Charleston",
+        "Shag",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live local swing jazz bands every week (e.g., Stomp Off Party Jan 7, Rhythm Wrecker Dance Band Jan 14, Courtney Freed Five Jan 21, Tuba Django Jan 28, 2027); DJ during the set break",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "6:45 PM – 7:45 PM (Swing Foundations / beginner lesson)",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "Every Thursday · Doors 6:30 PM · Foundations lesson 6:45–7:45 PM · Live band 8:00–10:30 PM. No dance Dec 24 & Dec 31, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Hour-long beginner 'Swing Foundations' lesson (usually 6-count swing or Charleston depending on the band), included with the dance; the former Skill Builder lesson is currently on hold",
+      "coverCharge": "$20 cover for dance + beginner lesson (monthly PLS memberships available)",
+      "ageLimit": "All ages (bar available)",
+      "parkingNotes": null,
+      "website": "https://www.portlandlindysociety.com/thursday-swing",
+      "calendarUrl": "https://www.portlandlindysociety.com/calendar",
+      "sourcePlatform": "official_website",
+      "description": "Portland's longest-running swing dance, hosted weekly by the Portland Lindy Society at Norse Hall with live jazz from local swing bands and a beginner lesson before the dance."
+    },
+    {
+      "id": "pls-monday-swing-baker-building-portland",
+      "name": "Monday Swing (Portland Lindy Society) – The Baker Building",
+      "organizer": "Portland Lindy Society",
+      "city": "Portland",
+      "address": "The Baker Building, 5511 N Albina Ave, Portland, OR 97217",
+      "metro": "Portland",
+      "state": "OR",
+      "lat": 45.562806,
+      "lng": -122.675042,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'ed vintage swing; practicum format where dancers can request music for what they're working on",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (intermediate lesson series)",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Monday · Intermediate lesson 7:00–8:00 PM · DJ practicum & social dance 8:00–10:00 PM. No dance Dec 28, 2026."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "7–8 PM lesson is an intermediate 4–5 week series (e.g., Competition Dancing w/ Austin in December; Lindy Hop Musicality & Rhythm w/ Kellie & Casey in January) and is typically not appropriate for brand-new dancers",
+      "coverCharge": "$10 lesson or dance; $15 for both",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.portlandlindysociety.com/monday-swing",
+      "calendarUrl": "https://www.portlandlindysociety.com/calendar",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Monday vintage swing practicum and social dance with DJ'ed music in a cozy North Portland setting. The building is not physically accessible to enter."
+    },
+    {
+      "id": "stumptown-sunday-swing-norse-hall-portland",
+      "name": "Sunday Swing & Crash Course (Stumptown Dance) – Norse Hall",
+      "organizer": "Stumptown Dance",
+      "city": "Portland",
+      "address": "Norse Hall, 111 NE 11th Ave, Portland, OR 97232",
+      "metro": "Portland",
+      "state": "OR",
+      "lat": 45.523744,
+      "lng": -122.654697,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": "About 85 dancers recently (per Stumptown Dance; ~150 average before 2020)",
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'ed swing music",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "7:30 PM (Crash Course & instructor demo)",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Sunday · Crash Course & demo 7:30 PM · DJ swing social 8:00–11:00 PM · Birthday jam/announcements/snowball 9:30 PM. Dress Up Night on the last Sunday of the month. Closed Christmas Eve/Day and New Year's Eve/Day when they fall on Sunday, and for ice."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Crash course at 7:30 PM for people with no experience; taking it qualifies you for the 'Beginners Getting Serious' classes",
+      "coverCharge": "$10 ($8 with valid student ID)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://stumptowndance.com/?page_id=653",
+      "calendarUrl": "https://stumptowndance.com/?page_id=653",
+      "sourcePlatform": "official_website",
+      "description": "Stumptown Dance's weekly Sunday swing dance, billed as Oregon's largest weekly swing dance. Occasional one-day moves to VMAC (2648 E Burnside) are listed on the site."
+    },
+    {
+      "id": "tuesday-blues-hoku-portland",
+      "name": "Tuesday Blues (Portland Blues & Jazz Dance Society) – Hōkū on Madison",
+      "organizer": "Portland Blues & Jazz Dance Society",
+      "city": "Portland",
+      "address": "Hōkū Events on Madison, 1125 SE Madison St, Portland, OR 97214",
+      "metro": "Portland",
+      "state": "OR",
+      "lat": 45.512984,
+      "lng": -122.654397,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live music for 2 hours followed by 1 hour of DJ music. 1st Tuesdays: open live blues jam led by Karen Maria Capo; 2nd Tuesdays: rotating live music then Blues & Jazz karaoke with DJ Robert Ragtime; 4th Tuesdays: collaboration with Cascade Zydeco",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM (doors & all-levels lesson)",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Tuesday · Doors & all-levels lesson 7:00 PM · Social dance 8:00–11:00 PM (live music ~8–10 PM, DJ ~10–11 PM)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-levels lesson at 7:00 PM",
+      "coverCharge": "$20–$0 sliding scale",
+      "ageLimit": "21+",
+      "parkingNotes": "Parking info in the venue's FAQ",
+      "website": "https://pdxblues.com/tuesday-blues",
+      "calendarUrl": "https://pdxblues.com/schedule",
+      "sourcePlatform": "official_website",
+      "description": "Portland's weekly blues social since 2003, held at the Hōkū jazz lounge on SE Madison. A POC & LGBTQIA safer event; venue is wheelchair accessible."
+    },
+    {
+      "id": "swing-club-pdx-tuesday-night-swing-portland",
+      "name": "Tuesday Night Swing (The Swing Club PDX) – Waverly Heights UCC",
+      "organizer": "The Swing Club PDX",
+      "city": "Portland",
+      "address": "Waverly Heights UCC, 3300 SE Woodward St, Portland, OR 97202",
+      "metro": "Portland",
+      "state": "OR",
+      "lat": 45.501886,
+      "lng": -122.631457,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Wooden floors",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'ed swing",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (open practice from 6:45 PM)",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Tuesday · Open practice 6:45 PM · Lesson 7:00–8:00 PM · DJ social dance 8:00–10:00 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "4-week Lindy 1 (absolute beginner) and Lindy 2 series restart the first Tuesday of each month; all levels welcome, no partner needed",
+      "coverCharge": "Drop-in $20/person; 4-week series $60/person (portlanddancing lists a $10–$20 sliding scale)",
+      "ageLimit": null,
+      "parkingNotes": "Free parking in parking lot and neighborhood",
+      "website": "https://www.theswingclubpdx.com",
+      "calendarUrl": "https://www.theswingclubpdx.com/calendar",
+      "sourcePlatform": "official_website",
+      "description": "Community swing club's weekly Tuesday lesson and social at Waverly Heights church, with high vaulted ceilings and wooden floors."
+    },
+    {
+      "id": "swing-club-pdx-first-saturday-live-jazz-portland",
+      "name": "First Saturday Live Jazz (The Swing Club PDX) – Waverly Heights UCC",
+      "organizer": "The Swing Club PDX",
+      "city": "Portland",
+      "address": "Waverly Heights UCC, 3300 SE Woodward St, Portland, OR 97202",
+      "metro": "Portland",
+      "state": "OR",
+      "lat": 45.501886,
+      "lng": -122.631457,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Wooden floors",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live local jazz bands (e.g., Cascade Zephyr Swing Band on Nov 21, 2026; recent Dec 19, 2026 listing showed the band as TBA)",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (free beginner lesson)",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "First Saturday of the month · Free beginner lesson 7:00–7:55 PM · Live jazz social 8:00–10:00 PM. No dance Jan 2, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Complimentary beginner lesson 7–8 PM",
+      "coverCharge": "Sliding scale $18–$30+ (Nov 2026 listing: $18–$40 general, $15 students; 4-social package $60)",
+      "ageLimit": null,
+      "parkingNotes": "Free parking in parking lot and neighborhood",
+      "website": "https://www.theswingclubpdx.com",
+      "calendarUrl": "https://www.theswingclubpdx.com/saturdaylivemusic",
+      "sourcePlatform": "official_website",
+      "description": "Monthly first-Saturday live jazz swing dance hosted by The Swing Club PDX; listeners welcome."
+    },
+    {
+      "id": "wcs-wednesdays-norse-hall-portland",
+      "name": "West Coast Swing Wednesdays – Norse Hall",
+      "organizer": "West Coast Swing Wednesdays",
+      "city": "Portland",
+      "address": "Norse Hall, 111 NE 11th Ave, Portland, OR 97232",
+      "metro": "Portland",
+      "state": "OR",
+      "lat": 45.523744,
+      "lng": -122.654697,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM (Beginning and Intermediate/Advanced WCS lessons)",
+        "socialTime": "8:30 PM – 11:30 PM",
+        "scheduleSummary": "Every Wednesday · Beginning & Int/Adv WCS lessons 7:30–8:30 PM · Open WCS dancing 8:30–11:30 PM or later"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginning WCS lesson 7:30–8:30 PM alongside an Intermediate/Advanced lesson",
+      "coverCharge": "Beginning lesson + dance: $10 general / $8 student / $5 under 18; Int/Adv lesson + dance: $16 / $13 / $10",
+      "ageLimit": "No age limit",
+      "parkingNotes": null,
+      "website": "http://www.facebook.com/wcswednesdays",
+      "calendarUrl": "https://www.portlanddancing.com/moreinfo.aspx?moreinfo=3438",
+      "sourcePlatform": "community_calendar",
+      "description": "Weekly Wednesday West Coast Swing lessons and social dance at Norse Hall, listed on PortlandDancing (updated Sep 27, 2026) and the Eugene Swing Dance Club regional list."
+    },
+    {
+      "id": "dance-with-joy-wcs-mondays-portland",
+      "name": "Dance With Joy Studios WCS Mondays",
+      "organizer": "Dance With Joy Studios",
+      "city": "Portland",
+      "address": "Dance With Joy Studios (Community Church for Joy), 8051 SE 16th Ave, Portland, OR 97202",
+      "metro": "Portland",
+      "state": "OR",
+      "lat": 45.464976,
+      "lng": -122.649103,
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "6:30 PM & 7:30 PM (WCS classes)",
+        "socialTime": "8:30 PM",
+        "scheduleSummary": "Every Monday · WCS Level 7 and Level 1–2 series at 6:30 PM · WCS Level 1–2 and Level 3+ drop-in at 7:30 PM · WCS social dancing from 8:30 PM (until ~10:30 PM). Some Saturday WCS parties also listed."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "WCS Level 1–2 series (A/B, restarting at the beginning of the month) plus Level 3+ drop-in",
+      "coverCharge": "$10–$18 (classes $18 drop-in or flex pass; $8 social only; social included if you take a lesson)",
+      "ageLimit": "No age limit",
+      "parkingNotes": null,
+      "website": "https://www.dancewithjoystudios.com/",
+      "calendarUrl": "https://www.portlanddancing.com/moreinfo.aspx?moreinfo=6451",
+      "sourcePlatform": "community_calendar",
+      "description": "Weekly Monday West Coast Swing classes and social at Dance With Joy Studios in Sellwood, per PortlandDancing and the Eugene Swing Dance Club regional list. The studio also hosts Fast Feet Friday balboa/shag socials."
+    }
+  ],
+  "bands": [
+    {
+      "id": "beantown-swing-orchestra-boston",
+      "name": "Beantown Swing Orchestra",
+      "city": "Boston",
+      "metro": "Boston",
+      "state": "MA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Swing Era Big Band",
+      "bio": "18-piece Boston big band founded in 2006, made up of young musicians playing period-accurate vintage instruments and dedicated to authentic Swing Era (1935–1946) music; performs for dances, weddings, festivals and concerts across Greater Boston and New England.",
+      "members": [],
+      "website": "https://beantownswing.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "boston-swing-central-epic-ballroom-cambridge",
+          "venueName": "Boston Swing Central at Epic Ballroom",
+          "city": "Cambridge",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "21:00",
+          "endTime": "23:45",
+          "scheduleText": "Played Boston Swing Central's Friday dance at Epic Ballroom on Dec 11, 2026 (lesson 8–9 PM, dancing 9:00–11:45 PM)",
+          "cover": "$20 advance / $22 door ($14/$16 students & seniors)",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.bostonswingcentral.org/category/dances/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "compaq-big-band-boston",
+      "name": "Compaq Big Band",
+      "city": "Boston",
+      "metro": "Boston",
+      "state": "MA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Swing"
+      ],
+      "subgenre": "19-Piece Big Band",
+      "bio": "Internationally acclaimed 19-piece big band (14 horns plus rhythm section and vocalists) that has kept New England swingin' since 1975, playing classics of the 1930s–40s alongside later big-band swing; a regular at Boston-area public swing dances.",
+      "members": [],
+      "website": "https://compaqbigband.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "swing-city-west-cambridge-youth-center",
+          "venueName": "Swing City at West Cambridge Youth Center",
+          "city": "Cambridge",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "21:00",
+          "endTime": "00:00",
+          "scheduleText": "Swing City, Sat Apr 17, 2027, 9:00 PM–midnight",
+          "cover": "$25 ($23 with college ID)",
+          "notes": "Lindy workshop 6:30–8 PM"
+        },
+        {
+          "venueId": null,
+          "venueName": "Boston College BC Full Swing Winter Social Swing Dance (Walsh Hall Function Room)",
+          "city": "Chestnut Hill",
+          "frequency": "annual",
+          "dayOfWeek": "Friday",
+          "startTime": "19:00",
+          "endTime": "21:00",
+          "scheduleText": "BC Full Swing's free Winter Social Swing Dance, Fri Dec 4, 2026, 7:00–9:00 PM (lesson 6:00 PM), per DanceNet calendar",
+          "cover": "Free",
+          "notes": null
+        },
+        {
+          "venueId": null,
+          "venueName": "City Winery Boston – A Big Band Christmas",
+          "city": "Boston",
+          "frequency": "one-off",
+          "dayOfWeek": "Sunday",
+          "startTime": "17:30",
+          "endTime": "19:00",
+          "scheduleText": "Sun Dec 20, 2026, 5:30–7:00 PM",
+          "cover": "$30–$54",
+          "notes": "Concert"
+        }
+      ],
+      "sourceUrl": "https://compaqbigband.com/gigs.php",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "annie-and-the-fur-trappers-boston",
+      "name": "Annie and the Fur Trappers",
+      "city": "Boston",
+      "metro": "Boston",
+      "state": "MA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues"
+      ],
+      "subgenre": "Traditional Jazz & Blues (1920s–30s)",
+      "bio": "Boston-based traditional jazz and blues band founded in 2016 in St. Louis, playing clarinet, trumpet, trombone, bass, banjo, guitar and washboard; dedicated to the traditional jazz, delta blues, ragtime and swing of the 1920s and 30s, and annual headliner of the Bay State Hot Jazz Festival.",
+      "members": [],
+      "website": "https://sites.google.com/view/annie-and-the-fur-trappers/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "boston-swing-central-epic-ballroom-cambridge",
+          "venueName": "Boston Swing Central at Epic Ballroom",
+          "city": "Cambridge",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "21:00",
+          "endTime": "23:45",
+          "scheduleText": "Boston Swing Central Fridays: Dec 4, 2026 (also Mar 6, 2026; Aug 29, 2025; Mar 28, 2025)",
+          "cover": "$18 advance / $20 door ($13/$15 students & seniors)",
+          "notes": null
+        },
+        {
+          "venueId": "swing-city-west-cambridge-youth-center",
+          "venueName": "Swing City at West Cambridge Youth Center",
+          "city": "Cambridge",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "21:00",
+          "endTime": "00:00",
+          "scheduleText": "Swing City Valentine's Day Social, Sat Feb 13, 2027, 9:00 PM–midnight",
+          "cover": "$24/$22",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "http://swingcityboston.com/calendar/calendar.cgi?num=all",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "the-love-dogs-boston",
+      "name": "The Love Dogs",
+      "city": "Boston",
+      "metro": "Boston",
+      "state": "MA",
+      "styles": [
+        "Swing",
+        "Blues",
+        "Lindy Hop"
+      ],
+      "subgenre": "Jump Blues, Swing & New Orleans R&B",
+      "bio": "Boston-based hard-swinging seven-piece blending jump blues, New Orleans R&B and early rock 'n' roll, fronted by vocalist Eddie Scheer; a long-time Swing City favorite.",
+      "members": [],
+      "website": "https://thelovedogs.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "swing-city-west-cambridge-youth-center",
+          "venueName": "Swing City at West Cambridge Youth Center",
+          "city": "Cambridge",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "21:00",
+          "endTime": "00:00",
+          "scheduleText": "Swing City Holiday Potluck Special with The Love Dogs, Sat Dec 12, 2026, 9:00 PM–midnight (lesson 8 PM)",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "http://havetodance.com/calendar.html",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "king-teddy",
+      "name": "King Teddy",
+      "city": "Washington",
+      "state": "DC",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Jitterbug"
+      ],
+      "subgenre": "Swing, Jump & Vintage Rock and Roll",
+      "bio": "A proud part of the Washington DC-area swing scene, King Teddy plays swing dances, summer concerts and festivals with music made famous by Nat King Cole, Louis Prima, Sam Cooke, Elvis Presley and the Beatles, plus award-winning original tunes, all chosen for danceability.",
+      "members": [],
+      "website": "https://www.kingteddy.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "gottaswing-friday-swing-colvin-run-dance-hall",
+          "venueName": "Gottaswing Swing Dance at Colvin Run Dance Hall",
+          "city": "Great Falls",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "20:00",
+          "endTime": "23:00",
+          "scheduleText": "Fri Dec 4, 2026 and Fri Mar 5, Jun 4, Oct 1, Dec 3, 2027, 8:00–11:00 PM (band plays two long sets 8:30–11:00 PM)",
+          "cover": "$20 online / $25 at the door",
+          "notes": "10201 Colvin Run Road, Great Falls, VA"
+        },
+        {
+          "venueId": null,
+          "venueName": "Hank Dietle's Tavern – Music & Dancing in Rockville",
+          "city": "Rockville",
+          "frequency": "one-off",
+          "dayOfWeek": "Sunday",
+          "startTime": "18:00",
+          "endTime": "21:00",
+          "scheduleText": "Sun Jan 31, 2027, 6:00–9:00 PM",
+          "cover": null,
+          "notes": "Dance floor busy when King Teddy performs"
+        },
+        {
+          "venueId": "gottaswing-saturday-spanish-ballroom-glen-echo",
+          "venueName": "Gottaswing Spanish Ballroom – One Guy Named Moe: King Teddy, The Grandsons and Moe",
+          "city": "Glen Echo",
+          "frequency": "one-off",
+          "dayOfWeek": "Saturday",
+          "startTime": "21:00",
+          "endTime": "23:30",
+          "scheduleText": "Sat Jan 16, 2027, band 9:00–11:30 PM",
+          "cover": "$20 advance / $30 door",
+          "notes": "Shared bill with The Grandsons"
+        }
+      ],
+      "sourceUrl": "http://www.kingteddy.com/dates/",
+      "metro": "Washington, DC",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "marianna-and-the-dc-jumpers",
+      "name": "Marianna and the DC Jumpers",
+      "city": "Washington",
+      "state": "DC",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Harlem Swing, Jump Blues & New Orleans R&B",
+      "bio": "Formed by some members of the J Street Jumpers, the nine-piece DC swing band that was ubiquitous at DC-area dances in the late 1990s–early 2000s, Marianna and the DC Jumpers are headlined by vocalist Marianna Previti and play 1930s Harlem swing, 1940s LA jump blues and 1950s New Orleans R&B. They made their swing dance debut with Gottaswing in September 2026.",
+      "members": [
+        "Marianna Previti (vocals)",
+        "Robbie Lebrick (drums)",
+        "Tom Ruggieri (saxophone)",
+        "Steve Shaw (trombone)",
+        "Tim Ford (keyboards)",
+        "John Leonard (bass)",
+        "Vince McCool (trumpet)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "gottaswing-saturday-spanish-ballroom-glen-echo",
+          "venueName": "Gottaswing 'Make it RED' Swing Dance, Spanish Ballroom",
+          "city": "Glen Echo",
+          "frequency": "one-off",
+          "dayOfWeek": "Saturday",
+          "startTime": "21:00",
+          "endTime": "23:30",
+          "scheduleText": "Sat Feb 13, 2027, band 9:00–11:30 PM",
+          "cover": "$20 advance / $30 door",
+          "notes": "Also played Sep 26, 2026"
+        }
+      ],
+      "sourceUrl": "https://gottaswing.com/events/2-13-27-spanish-ballroom/",
+      "metro": "Washington, DC",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "capitol-hillbillies",
+      "name": "The Capitol Hillbillies",
+      "city": "Washington",
+      "state": "DC",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "New Orleans-style Swing & Jazz",
+      "bio": "Long-running Capitol Hill band led by pianist Joel Bailes, with his wife Pearl Bailes on harmonica. They have played on the Hill for decades and host the monthly Capitol Hill Swing Dance at St. Mark's Episcopal Church, plus a monthly Cajun jam at the Hill Center.",
+      "members": [
+        "Joel Bailes (piano, leader)",
+        "Pearl Bailes (harmonica)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "capitol-hill-swing-dance-st-marks-dc",
+          "venueName": "Capitol Hill Swing Dance at St. Mark's Episcopal Church",
+          "city": "Washington",
+          "frequency": "monthly",
+          "dayOfWeek": "Thursday",
+          "startTime": "19:30",
+          "endTime": "21:30",
+          "scheduleText": "Usually 3rd Thursday monthly, dance 7:30–9:30 PM (Jan 21, Feb 18, Mar 18, Apr 15, May 20, 2027)",
+          "cover": "$10 at the door",
+          "notes": "301 A Street SE, Washington, DC"
+        }
+      ],
+      "sourceUrl": "https://gottaswing.com/events/1-21-27-st-marks/",
+      "metro": "Washington, DC",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "john-wriggles-little-slam-7",
+      "name": "John Wriggle's Little Slam 7",
+      "city": "Washington",
+      "state": "DC",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Post-War Swing & Jump Blues",
+      "bio": "Septet led by trombonist, musicologist, composer and arranger John Wriggle (trumpet, trombone, tenor sax, baritone sax, piano, bass, drums), playing post-war swing and jump blues dance music in the style of Illinois Jacquet, Gene Ammons and Johnny Hodges.",
+      "members": [
+        "John Wriggle (trombone, leader)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "gottaswing-saturday-spanish-ballroom-glen-echo",
+          "venueName": "Gottaswing Swing Dance, Spanish Ballroom",
+          "city": "Glen Echo",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "21:00",
+          "endTime": "23:30",
+          "scheduleText": "Sat Dec 12, 2026 (Gottaswing debut) and Sat Jun 12, 2027, band 9:00–11:30 PM",
+          "cover": "$20 advance / $30 door",
+          "notes": null
+        },
+        {
+          "venueId": "new-columbia-social-tuesday-dc",
+          "venueName": "New Columbia Social",
+          "city": "Washington",
+          "frequency": "one-off",
+          "dayOfWeek": "Tuesday",
+          "startTime": "21:00",
+          "endTime": "23:00",
+          "scheduleText": "Tue Dec 15, 2026, live music at the Tuesday social",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://gottaswing.com/events/12-12-26-spanish-ballroom/",
+      "metro": "Washington, DC",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "joe-gransden-little-big-band",
+      "name": "Joe Gransden & His Little Big Band",
+      "city": "Atlanta",
+      "styles": [
+        "Swing",
+        "Big Band",
+        "Jazz"
+      ],
+      "subgenre": "Swing / Great American Songbook Big Band",
+      "bio": "Atlanta trumpeter, singer and bandleader Joe Gransden leads a swingin' band (billed as 'Joe and His Little Big Band' and his 16-piece big band) playing swing, big-band and Great American Songbook repertoire; he hosts a weekly Monday jam session at Napoleon's in Decatur.",
+      "members": [],
+      "website": "https://joegransden.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Napoleon's",
+          "city": "Decatur",
+          "frequency": "weekly",
+          "dayOfWeek": "Monday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Joe's Jam Session every Monday at Napoleon's (e.g., Mon Dec 21 and Mon Dec 28, 2026)",
+          "cover": null,
+          "notes": "2836 Lavista Rd, Decatur, GA 30033; jazz jam session"
+        },
+        {
+          "venueId": null,
+          "venueName": "Roswell Cultural Arts Center",
+          "city": "Roswell",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "16:00",
+          "endTime": null,
+          "scheduleText": "Holiday concert with special guest Lavahi, Sun Dec 20, 2026, 4 PM",
+          "cover": null,
+          "notes": "Concert; 950 Forrest St, Roswell, GA 30075"
+        },
+        {
+          "venueId": null,
+          "venueName": "Eddie's Attic",
+          "city": "Decatur",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "'Sing Me a Song for Christmas' holiday shows with Lavahi, Dec 22–23, 2026, early show 6:30 PM and late show 9 PM",
+          "cover": null,
+          "notes": "Concert; 515 N McDonough St, Decatur, GA 30030"
+        },
+        {
+          "venueId": null,
+          "venueName": "Eddie Owen Presents at Red Clay Theatre",
+          "city": "Duluth",
+          "frequency": "select_dates",
+          "dayOfWeek": "Monday",
+          "startTime": "20:00",
+          "endTime": null,
+          "scheduleText": "Yearly holiday residency with special guest Lavahi, Mon Dec 21, 2026, 8 PM",
+          "cover": null,
+          "notes": "Concert"
+        }
+      ],
+      "sourceUrl": "https://joegransden.com/shows/",
+      "metro": "Atlanta",
+      "state": "GA",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "dukes-of-swing-big-band",
+      "name": "The Dukes of Swing",
+      "city": "Woodstock",
+      "styles": [
+        "Swing",
+        "Big Band",
+        "East Coast Swing"
+      ],
+      "subgenre": "Swing-Era Big Band",
+      "bio": "A full-size 17-piece big band presented by MadLife and Big Band Contractors, LLC, in the tradition of Count Basie, Tommy Dorsey, Duke Ellington and Glenn Miller, featuring male and female vocalists and playing big-band, beach music and Motown favorites. Held a 'Swing Dance Night' at MadLife in March 2026.",
+      "members": [
+        "Saunders Jones, Jr (tenor saxophone)",
+        "Drew Lafferty (vocals)",
+        "Toni Byrd (vocals)",
+        "Ben Bailey Jr (drums)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "MadLife Stage & Studios",
+          "city": "Woodstock",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Dukes of Swing Big Christmas Show, Sun Dec 20, 2026 (afternoon shows)",
+          "cover": null,
+          "notes": "Concert show; 8722 Main St, Woodstock, GA"
+        },
+        {
+          "venueId": null,
+          "venueName": "MadLife Stage & Studios",
+          "city": "Woodstock",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "14:00",
+          "endTime": "15:30",
+          "scheduleText": "Big Band Jazz — Performing Motown and Soul Music, Sun Jul 18, 2027, 2:00 PM",
+          "cover": null,
+          "notes": "Concert show"
+        }
+      ],
+      "sourceUrl": "https://www.jazznearyou.com/atlanta/events/dukes-of-swing-big-christmas-show-at-madlife-stage-and-studio-on-december-20",
+      "metro": "Atlanta",
+      "state": "GA",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "jana-rose-jazz-duo",
+      "name": "Jana Rose Jazz Duo",
+      "city": "Atlanta",
+      "styles": [
+        "Swing",
+        "Jazz",
+        "Lindy Hop"
+      ],
+      "subgenre": "Vintage Jazz / Swing Duo",
+      "bio": "Atlanta singer, pianist and guitarist Jana Rose leads small combos for social swing dances; she is also part of the swing band Feline Dilemma (with Brian Reid and Jonathan Mills), which played Triple Step Studios in February 2026, and performed with the Jana Rose Jazz Duo at Triple Step Studios' December 2026 season finale.",
+      "members": [],
+      "website": "https://janarose.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "triple-step-studios-friday-night-swing-atlanta",
+          "venueName": "Triple Step Studios Friday Night Swing Dance (Elements Dance Studio)",
+          "city": "Atlanta",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "21:00",
+          "endTime": "22:30",
+          "scheduleText": "Live music for the Ugly Sweater Swing Dance Party, Fri Dec 18, 2026, social 9–10:30 PM",
+          "cover": "Band night: $20 class & social; $17 social only",
+          "notes": "Billed as the Jana Rose Jazz Duo"
+        }
+      ],
+      "sourceUrl": "https://www.triplestepstudios.com/events",
+      "metro": "Atlanta",
+      "state": "GA",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "malik-henry-and-the-vision",
+      "name": "Malik Henry & the Vision",
+      "city": "Atlanta",
+      "styles": [
+        "Lindy Hop",
+        "Swing",
+        "Jazz",
+        "Blues"
+      ],
+      "subgenre": "Live Jazz / Blues for Lindy Hop",
+      "bio": "Atlanta jazz group led by Malik Henry that performs live for Hot Jam's Lindy Hop dances, including Hot Jam's Atlanta Jazz Festival appearance and the Hot Jam Holiday Party on Monday, December 21, 2026.",
+      "members": [],
+      "website": null,
+      "instagram": "https://www.instagram.com/the_malikhenry/",
+      "gigs": [
+        {
+          "venueId": "hot-jam-monday-lindy-hop-atlanta",
+          "venueName": "Hot Jam Holiday Party & Annual Baking Contest (Ambient+ Studio)",
+          "city": "Atlanta",
+          "frequency": "select_dates",
+          "dayOfWeek": "Monday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Live music at Hot Jam Holiday Party & Annual Baking Contest, Mon Dec 21, 2026 (doors 7 PM)",
+          "cover": "Live-band nights $20 ($15 sponsors/students)",
+          "notes": "520 Northside Dr SW is the parking entrance for Ambient+ Studio, 585 Wells St SW"
+        }
+      ],
+      "sourceUrl": "https://allevents.in/atlanta/hot-jam-holiday-party-and-annual-baking-contest/200031189403332",
+      "metro": "Atlanta",
+      "state": "GA",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "rhythm-wrecker-dance-band",
+      "name": "Rhythm Wrecker Dance Band",
+      "city": "Portland",
+      "metro": "Portland",
+      "state": "OR",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Four-to-the-bar Swing, Jump & Vintage Rock n' Roll",
+      "bio": "Founded in 2020, the Rhythm Wrecker Dance Band is a Portland, OR based swing band led by drummer and swing dancer Eddie Montejo. Formed by dancers and for dancers, it plays solid, four-to-the-bar swing with a commitment to making danceable music for Lindy Hop and swing.",
+      "members": [
+        "Eddie Montejo (drums, bandleader)"
+      ],
+      "website": "https://www.rhythmwreckerdanceband.com",
+      "instagram": "https://instagram.com/rhythmwreckerdanceband",
+      "gigs": [
+        {
+          "venueId": "pls-thursday-swing-norse-hall-portland",
+          "venueName": "Thursday Swing (Portland Lindy Society) – Norse Hall",
+          "city": "Portland",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "20:00",
+          "endTime": "22:30",
+          "scheduleText": "Featured live band at PLS Thursday Swing, Thu Jan 14, 2027 (also played Nov 5, 2026)",
+          "cover": "$20 dance + beginner lesson",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.portlandlindysociety.com/calendar?month=01-2027",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "hot-lovin-jazz-babies",
+      "name": "Hot Lovin' Jazz Babies",
+      "city": "Portland",
+      "metro": "Portland",
+      "state": "OR",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "1930s Small-Band Swing",
+      "bio": "High-powered Portland swing ensemble featuring Doug Sammons and Dee Settlemier of the long-time Portland swing band the Midnight Serenaders. Formed in early 2015 for the Secret Society's Thursday Swing series, it resurrects the spirit of late-1930s small bands such as Fats Waller & his Rhythm and Teddy Wilson.",
+      "members": [
+        "Dee Settlemier (drums/vocals)",
+        "Doug Sammons (guitar/vocals)",
+        "Pete Lampe (bass)",
+        "John Moak (trombone)",
+        "David Evans (sax/clarinet)",
+        "Garner Pruitt (trumpet)",
+        "Ralph Huntley / Andrew Oliver (piano)"
+      ],
+      "website": "https://hotlovinjazzbabies.com",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Alberta Street Pub",
+          "city": "Portland",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "16:00",
+          "endTime": "18:00",
+          "scheduleText": "Monthly residency on the 1st Sunday, 4–6 PM (band site lists Sun Dec 6, 2026; Swing Things PDX lists it under monthly swing nights)",
+          "cover": "$10",
+          "notes": "1036 NE Alberta St, Portland, OR 97211; all ages; swing dancers and listeners welcome"
+        },
+        {
+          "venueId": "pls-thursday-swing-norse-hall-portland",
+          "venueName": "Thursday Swing (Portland Lindy Society) – Norse Hall",
+          "city": "Portland",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "20:00",
+          "endTime": "22:30",
+          "scheduleText": "Featured band at PLS Thursday Swing on select dates (e.g., Oct 1, 2026)",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://hotlovinjazzbabies.com",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "bundyband-sweet-preserves",
+      "name": "BundyBand \"Sweet Preserves\"",
+      "city": "Portland",
+      "metro": "Portland",
+      "state": "OR",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Traditional New Orleans Jazz",
+      "bio": "The traditional New Orleans jazz offshoot of Portland's BundyBand, playing in the style of Preservation Hall. Its musicians have played together for nearly four decades in groups including 12th Avenue Hot Club and Kung Pao Chickens.",
+      "members": [],
+      "website": "https://bundyband.com",
+      "instagram": "https://www.instagram.com/bundys_bands/",
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "LaurelThirst Public House",
+          "city": "Portland",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "scheduleText": "Monthly residency on the 2nd Sunday, 1–3 PM: Jan 10, Feb 14, Mar 14, Apr 11, May 9, Jun 13, 2027",
+          "cover": "Free",
+          "notes": "2958 NE Glisan St, Portland, OR 97232; all ages"
+        },
+        {
+          "venueId": null,
+          "venueName": "Rock Creek McMenamins",
+          "city": "Portland",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "20:00",
+          "endTime": "22:00",
+          "scheduleText": "Thu Jan 21, 2027, 8–10 PM",
+          "cover": "Free",
+          "notes": "All ages"
+        },
+        {
+          "venueId": "pls-thursday-swing-norse-hall-portland",
+          "venueName": "Thursday Swing (Portland Lindy Society) – Norse Hall",
+          "city": "Portland",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "20:00",
+          "endTime": "22:30",
+          "scheduleText": "Played PLS Thursday Swing on Thu Dec 3, 2026",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://bundyband.com",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "pete-krebs-catnip-brothers",
+      "name": "Pete Krebs & the Catnip Brothers",
+      "city": "Portland",
+      "metro": "Portland",
+      "state": "OR",
+      "styles": [
+        "Lindy Hop",
+        "Country Swing"
+      ],
+      "subgenre": "Western Swing",
+      "bio": "A Pete Krebs project described as a classic Western swing quintet/sextet — \"Bob Wills meets Charlie Christian\" — with Portland roots.",
+      "members": [
+        "Pete Krebs",
+        "Jeremy Wakefield (steel)",
+        "James Mason (violin)",
+        "Brother Ian Miller (take-off guitar)",
+        "Brent Martens (bass)",
+        "Rusty Blake (steel and take-off guitar)"
+      ],
+      "website": "https://www.heypetekrebs.com/tour",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "LaurelThirst Public House",
+          "city": "Portland",
+          "frequency": "monthly",
+          "dayOfWeek": "Monday",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "scheduleText": "Third Mondays, 6–8 PM, free (listed for Mon Dec 21, 2026)",
+          "cover": "Free",
+          "notes": "2958 NE Glisan St, Portland, OR 97232"
+        },
+        {
+          "venueId": null,
+          "venueName": "McMenamins Edgefield Wine Cellar",
+          "city": "Troutdale",
+          "frequency": "monthly",
+          "dayOfWeek": "Friday",
+          "startTime": "19:00",
+          "endTime": "22:00",
+          "scheduleText": "Last Fridays, 7–10 PM, free (trio with Brother Ian Miller and Brent Martens)",
+          "cover": "Free",
+          "notes": "Per Pete Krebs' regular-shows list"
+        },
+        {
+          "venueId": null,
+          "venueName": "Miss Delta",
+          "city": "Portland",
+          "frequency": "monthly",
+          "dayOfWeek": "Thursday",
+          "startTime": "19:00",
+          "endTime": "21:00",
+          "scheduleText": "First Thursdays, 7–9 PM, free (trio)",
+          "cover": "Free",
+          "notes": "Mississippi neighborhood"
+        }
+      ],
+      "sourceUrl": "https://swingthingspdx.com/events/the-catnip-brothers-2026-12-21/",
+      "lastVerified": "2026-12-20"
+    }
+  ]
+}

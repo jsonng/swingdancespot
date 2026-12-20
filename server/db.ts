@@ -7,15 +7,17 @@ import wave2File from "./data/us-wave2-research.json";
 import caRegionalFile from "./data/california-regional-research.json";
 import txRegionalFile from "./data/texas-regional-research.json";
 import denverFile from "./data/us-denver-research.json";
+import wave4File from "./data/us-wave4-research.json";
 import type { VenueRecord } from "../shared/types";
 import { migrateBands, seedBands } from "./bands";
 
 export const TEXAS_SEED_VENUES = (seedFile as unknown as { venues: VenueRecord[] }).venues;
 /**
  * US research waves: Wave 1 (NYC, LA, Chicago, New Orleans), Wave 2 (SF Bay Area, Seattle),
- * plus regional expansions (California regional, Texas regional, Denver / Front Range).
+ * plus regional expansions (California regional, Texas regional, Denver / Front Range),
+ * and Wave 4 (Boston, Washington DC metro, Atlanta, Portland).
  */
-export const US_WAVE_VENUES: VenueRecord[][] = [wave1File, wave2File, caRegionalFile, txRegionalFile, denverFile].map(
+export const US_WAVE_VENUES: VenueRecord[][] = [wave1File, wave2File, caRegionalFile, txRegionalFile, denverFile, wave4File].map(
   (f) => (f as unknown as { venues: VenueRecord[] }).venues,
 );
 /** All seed venues nationwide (Texas first, then US waves), de-duplicated by id. */
