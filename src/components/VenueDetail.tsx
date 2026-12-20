@@ -23,6 +23,7 @@ import {
   isSemesterBased,
   occurrenceLabel,
   upcomingOccurrences,
+  nowForVenue,
   type CentralNow,
 } from "../../shared/schedule";
 import type { TagKind, Venue } from "../../shared/types";
@@ -295,7 +296,7 @@ export function VenueDetail({ result, now, dateActive, onClose, actions, onRepor
                   <li key={occ.date} className="flex items-center gap-3 bg-card px-3 py-2.5 text-sm">
                     <Clock className="size-4 shrink-0 text-ink-3" />
                     <span className="flex-1 font-medium">{occurrenceLabel(venue, occ.date, now)}</span>
-                    {occ.date === now.date && (
+                    {occ.date === nowForVenue(venue, now).date && (
                       <span className="rounded-full bg-mustard px-2 py-0.5 text-[11px] font-bold">Today</span>
                     )}
                     {holiday && (

@@ -1,6 +1,7 @@
 import type { MusicType, SizeTier, VenueRecord } from "./types";
 
-const COLLEGE_PATTERN = /\b(college|campus|universit(y|ies)|semesters?|UTSA|UT Dallas|Texas A&M|TAMU|Texas Tech|TTU)\b/i;
+const COLLEGE_PATTERN =
+  /\b(college|campus|universit(y|ies)|semesters?|student club|student organi[sz]ation|UC Davis|UTSA|UT Dallas|Texas A&M|TAMU|Texas Tech|TTU)\b/i;
 
 /**
  * The seed data has no explicit college flag, so campus clubs are recognised from

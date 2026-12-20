@@ -2,6 +2,8 @@ import type { MusicType, SizeTier, Venue } from "../../shared/types";
 import {
   addDays,
   diffDays,
+  displayClock,
+  nowForVenue,
   formatRange,
   matchInRange,
   nextOccurrence,
@@ -191,10 +193,15 @@ function compareResults(a: VenueResult, b: VenueResult): number {
 }
 
 export function computeResults(venues: Venue[], filters: FilterState, now: CentralNow): Results {
-  const window = activeWindow(filters, now);
+  // Header/label window uses the display clock (selected state or viewer zone); each venue is
+  // matched against the window computed in its own state time zone.
+  const window = activeWindow(filters, displayClock(now, filters.state).now);
   const region = regionByKey(filters.region);
   const all: VenueResult[] = venues.map((venue) => {
-    const occurrence = window ? matchInRange(venue, window.from, window.to, now) : nextOccurrence(venue, now);
+    const venueWindow = activeWindow(filters, nowForVenue(venue, now));
+    const occurrence = venueWindow
+      ? matchInRange(venue, venueWindow.from, venueWindow.to, now)
+      : nextOccurrence(venue, now);
     let status: DateStatus;
     if (window) status = occurrence ? occurrence.certainty : "inactive";
     else status = occurrence?.certainty === "possible" ? "possible" : "confirmed";

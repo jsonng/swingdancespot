@@ -11,6 +11,8 @@ interface VenueListProps {
   filters: FilterState;
   now: CentralNow;
   windowLabel: string;
+  /** Friendly time-zone name for the list header (selected state or viewer zone). */
+  timeZoneLabel?: string;
   status: "loading" | "ready" | "error";
   error: string | null;
   selectedId: string | null;
@@ -56,6 +58,7 @@ function Skeleton() {
 
 export function VenueList(props: VenueListProps) {
   const { results, filters, now, windowLabel, status } = props;
+  const zoneLabel = props.timeZoneLabel ?? "Central Time";
   const dateActive = filters.dateMode !== "any";
   const regionActive = filters.region !== "all" || Boolean(filters.state) || Boolean(filters.metro);
   const label = regionLabel(filters);
@@ -129,7 +132,7 @@ export function VenueList(props: VenueListProps) {
       </div>
 
       <div className="hidden shrink-0 border-b border-line bg-paper px-4 pb-3 pt-4 lg:block lg:px-5">
-        <p className="eyebrow">{eyebrow} · Central Time</p>
+        <p className="eyebrow">{eyebrow} · {zoneLabel}</p>
         <h2 className="mt-1 font-display text-[26px] font-semibold leading-tight tracking-tight" data-testid="result-heading">
           {dateActive ? (
             <>

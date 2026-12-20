@@ -6,6 +6,7 @@ import {
   isSemesterBased,
   lessonStartLabel,
   occurrenceLabel,
+  nowForVenue,
   type CentralNow,
 } from "../../shared/schedule";
 import { isCollegeClub } from "../../shared/venue-utils";
@@ -37,7 +38,7 @@ export function DateChip({ result, now, dateActive }: { result: VenueResult; now
     );
   }
   const label = occurrenceLabel(venue, occurrence.date, now);
-  const isToday = occurrence.date === now.date;
+  const isToday = occurrence.date === nowForVenue(venue, now).date;
   if (status === "possible") {
     const days = venue.schedule.daysOfWeek.map((d) => WEEKDAY_SHORT[d]).join("/");
     const cadence = venue.schedule.frequency === "monthly" ? `Monthly ${days}` : `Select ${days}`;

@@ -1,4 +1,5 @@
 import { ORDINALS, TIME_ZONE, WEEKDAY_LONG, WEEKDAY_SHORT } from "./constants";
+import { getStateTimeZone } from "./states";
 import type { Schedule, VenueRecord } from "./types";
 
 /** A calendar date in Central Time, formatted YYYY-MM-DD. */
@@ -17,24 +18,92 @@ export interface Occurrence {
   certainty: Certainty;
 }
 
-let centralFormatter: Intl.DateTimeFormat | null = null;
+const zoneFormatters = new Map<string, Intl.DateTimeFormat>();
 
-export function centralNow(now: Date = new Date()): CentralNow {
-  centralFormatter ??= new Intl.DateTimeFormat("en-US", {
-    timeZone: TIME_ZONE,
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-    hour: "2-digit",
-    minute: "2-digit",
-    hourCycle: "h23",
-  });
-  const parts = centralFormatter.formatToParts(now);
+function zoneFormatter(timeZone: string): Intl.DateTimeFormat {
+  let formatter = zoneFormatters.get(timeZone);
+  if (!formatter) {
+    formatter = new Intl.DateTimeFormat("en-US", {
+      timeZone,
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+      hourCycle: "h23",
+    });
+    zoneFormatters.set(timeZone, formatter);
+  }
+  return formatter;
+}
+
+/** Wall-clock date + minutes of an instant in the given IANA time zone. */
+export function zonedNow(instant: Date, timeZone: string): CentralNow {
+  const parts = zoneFormatter(timeZone).formatToParts(instant);
   const get = (type: Intl.DateTimeFormatPartTypes) => parts.find((p) => p.type === type)?.value ?? "0";
   return {
     date: `${get("year")}-${get("month")}-${get("day")}`,
     minutes: (Number(get("hour")) % 24) * 60 + Number(get("minute")),
   };
+}
+
+/**
+ * The absolute instant a clock snapshot came from. Stored non-enumerably so plain
+ * { date, minutes } comparisons keep working; when present, venue helpers can
+ * re-express "now" in each venue's own state time zone.
+ */
+const INSTANT = Symbol("swingmap.instant");
+
+export function withInstant(clock: CentralNow, instant: Date): CentralNow {
+  Object.defineProperty(clock, INSTANT, { value: instant, enumerable: false, configurable: true });
+  return clock;
+}
+
+export function instantOf(now: CentralNow | null | undefined): Date | null {
+  const value = now ? (now as unknown as Record<symbol, unknown>)[INSTANT] : undefined;
+  return value instanceof Date ? value : null;
+}
+
+/** Snapshot of "now" from a real instant (carries the instant for per-venue time zones). */
+export function clockFromInstant(instant: Date, timeZone: string = TIME_ZONE): CentralNow {
+  return withInstant(zonedNow(instant, timeZone), instant);
+}
+
+export function centralNow(now: Date = new Date()): CentralNow {
+  return clockFromInstant(now, TIME_ZONE);
+}
+
+/**
+ * "Now" as seen by a venue: in the venue's own state time zone when the clock carries
+ * its instant (live app), otherwise the clock as given (plain test fixtures stay as-is).
+ */
+export function nowForVenue(
+  venue: Pick<VenueRecord, "schedule"> & { state?: string | null },
+  now: CentralNow,
+): CentralNow {
+  const instant = instantOf(now);
+  if (!instant) return now;
+  return withInstant(zonedNow(instant, getStateTimeZone(venue.state)), instant);
+}
+
+/** The browser's own IANA time zone (falls back to Central when unavailable). */
+export function localTimeZone(): string {
+  try {
+    return Intl.DateTimeFormat().resolvedOptions().timeZone || TIME_ZONE;
+  } catch {
+    return TIME_ZONE;
+  }
+}
+
+/**
+ * Clock used for page-level labels ("Today is …", Tonight/weekend headers): the selected
+ * state's zone when one state is filtered, otherwise the viewer's own zone.
+ */
+export function displayClock(now: CentralNow, state?: string | null): { now: CentralNow; timeZone: string } {
+  const timeZone = state ? getStateTimeZone(state) : localTimeZone();
+  const instant = instantOf(now);
+  if (!instant) return { now, timeZone: state ? timeZone : TIME_ZONE };
+  return { now: withInstant(zonedNow(instant, timeZone), instant), timeZone };
 }
 
 export function civilToUTC(date: CivilDate): Date {
@@ -152,15 +221,61 @@ export function formatHHMM(value: string): string | null {
   return minutes === null ? null : formatMinutes(minutes);
 }
 
-export function socialRange(venue: Pick<VenueRecord, "schedule">): TimeRange {
-  return parseTimeRange(venue.schedule.socialTime);
+const WEEKDAY_WORDS: RegExp[] = [
+  /\b(sun|sunday)s?\b/i,
+  /\b(mon|monday)s?\b/i,
+  /\b(tue|tues|tuesday)s?\b/i,
+  /\b(wed|weds|wednesday)s?\b/i,
+  /\b(thu|thur|thurs|thursday)s?\b/i,
+  /\b(fri|friday)s?\b/i,
+  /\b(sat|saturday)s?\b/i,
+];
+
+/**
+ * Multi-day socialTime strings list one segment per day, e.g.
+ * "Tuesday until midnight; Friday 9:00 PM – 2:00 AM". Pick the segment naming the
+ * occurrence's weekday; otherwise a segment that names no weekday (the default);
+ * otherwise the whole string.
+ */
+export function socialTimeForDay(socialTime: string | null | undefined, dow: number | null): string | null | undefined {
+  if (!socialTime || dow === null || !socialTime.includes(";")) return socialTime;
+  const segments = socialTime.split(";").map((part) => part.trim()).filter(Boolean);
+  if (segments.length < 2) return socialTime;
+  const named = segments.find((seg) => WEEKDAY_WORDS[dow]?.test(seg));
+  if (named) return named;
+  const generic = segments.find((seg) => !WEEKDAY_WORDS.some((re) => re.test(seg)));
+  return generic ?? socialTime;
+}
+
+const LEADING_WEEKDAY =
+  /^\s*(?:(?:sun|mon|tue|tues|wed|weds|thu|thur|thurs|fri|sat)(?:day|sday|nesday|rsday|urday)?s?)\b[:,]?\s*/i;
+const UNTIL_MIDNIGHT = /\b(until|till|til|to)\s+midnight\b/i;
+const EARLY_MORNING_CUTOFF = 6 * 60;
+
+/**
+ * Social time range for a venue, optionally for one occurrence date (so multi-day
+ * strings use that weekday's segment). "until midnight" ends at 24:00, and an end
+ * before 6:00 AM with no explicit morning start is the next day's early morning.
+ */
+export function socialRange(venue: Pick<VenueRecord, "schedule">, date?: CivilDate | null): TimeRange {
+  const segment = socialTimeForDay(venue.schedule.socialTime, date ? dayOfWeek(date) : null);
+  // Drop a leading weekday label ("Friday 9:00 PM – 2:00 AM") so the start clock parses.
+  const text = segment?.replace(LEADING_WEEKDAY, "");
+  const parsed = parseTimeRange(text);
+  const start = parsed.start;
+  let end = parsed.end;
+  if (end === null && text && UNTIL_MIDNIGHT.test(text)) end = 1440;
+  if (end !== null && end < EARLY_MORNING_CUTOFF && (start === null || start >= EARLY_MORNING_CUTOFF)) {
+    end += 1440;
+  }
+  return { start, end };
 }
 
 /** Headline start time for a dance night (the social start). */
-export function startTimeLabel(venue: Pick<VenueRecord, "schedule">): string | null {
-  const { start } = socialRange(venue);
+export function startTimeLabel(venue: Pick<VenueRecord, "schedule">, date?: CivilDate | null): string | null {
+  const { start } = socialRange(venue, date);
   if (start !== null) return formatMinutes(start);
-  const raw = venue.schedule.socialTime?.trim();
+  const raw = socialTimeForDay(venue.schedule.socialTime, date ? dayOfWeek(date) : null)?.trim();
   return raw ? raw.replace(/\s*\(.*\)\s*$/, "") : null;
 }
 
@@ -170,21 +285,27 @@ export function lessonStartLabel(venue: Pick<VenueRecord, "schedule">): string |
 }
 
 /** True when today's occurrence has already wrapped up. */
-export function hasEnded(venue: Pick<VenueRecord, "schedule">, date: CivilDate, now: CentralNow): boolean {
+export function hasEnded(
+  venue: Pick<VenueRecord, "schedule"> & { state?: string | null },
+  date: CivilDate,
+  clock: CentralNow,
+): boolean {
+  const now = nowForVenue(venue, clock);
   if (date < now.date) return true;
   if (date > now.date) return false;
-  const { end } = socialRange(venue);
+  const { end } = socialRange(venue, date);
   if (end === null || end > 1440) return false;
   return now.minutes >= end;
 }
 
 export function occurrencesBetween(
-  venue: Pick<VenueRecord, "schedule">,
+  venue: Pick<VenueRecord, "schedule"> & { state?: string | null },
   from: CivilDate,
   to: CivilDate,
-  now: CentralNow,
+  clock: CentralNow,
   limit = Infinity,
 ): Occurrence[] {
+  const now = nowForVenue(venue, clock);
   const out: Occurrence[] = [];
   let date = from < now.date ? now.date : from;
   while (date <= to && out.length < limit) {
@@ -207,15 +328,22 @@ export function matchInRange(
 }
 
 export function upcomingOccurrences(
-  venue: Pick<VenueRecord, "schedule">,
-  now: CentralNow,
+  venue: Pick<VenueRecord, "schedule"> & { state?: string | null },
+  clock: CentralNow,
   count = 4,
   horizonDays = 190,
 ): Occurrence[] {
+  // Start from today in the venue's own state time zone.
+  const now = nowForVenue(venue, clock);
   return occurrencesBetween(venue, now.date, addDays(now.date, horizonDays), now, count);
 }
 
-export function nextOccurrence(venue: Pick<VenueRecord, "schedule">, now: CentralNow): Occurrence | null {
+export function nextOccurrence(
+  venue: Pick<VenueRecord, "schedule"> & { state?: string | null },
+  clock: CentralNow,
+): Occurrence | null {
+  // Start from today in the venue's own state time zone (the passed clock may be Central/display time).
+  const now = nowForVenue(venue, clock);
   return matchInRange(venue, now.date, addDays(now.date, 62), now);
 }
 
@@ -274,9 +402,14 @@ export function relativeDayLabel(date: CivilDate, now: CentralNow, startMinutes:
 }
 
 /** "Tonight · 9:00 PM" or "Thu Dec 24 · 9:00 PM". */
-export function occurrenceLabel(venue: Pick<VenueRecord, "schedule">, date: CivilDate, now: CentralNow): string {
-  const day = relativeDayLabel(date, now, socialRange(venue).start);
-  const time = startTimeLabel(venue);
+export function occurrenceLabel(
+  venue: Pick<VenueRecord, "schedule"> & { state?: string | null },
+  date: CivilDate,
+  clock: CentralNow,
+): string {
+  const now = nowForVenue(venue, clock);
+  const day = relativeDayLabel(date, now, socialRange(venue, date).start);
+  const time = startTimeLabel(venue, date);
   return time ? `${day} · ${time}` : day;
 }
 
@@ -293,7 +426,7 @@ export function holidayName(date: CivilDate): string | null {
 }
 
 export function isSemesterBased(venue: Pick<VenueRecord, "schedule">): boolean {
-  return /semester/i.test(`${venue.schedule.scheduleSummary} ${venue.schedule.socialTime ?? ""}`);
+  return /semesters?|school session|academic year|quarters?|school year|school term/i.test(`${venue.schedule.scheduleSummary} ${venue.schedule.socialTime ?? ""}`);
 }
 
 export function isIrregular(venue: Pick<VenueRecord, "schedule">): boolean {

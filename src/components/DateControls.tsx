@@ -133,7 +133,7 @@ export function DateControls({ filters, now, onChange }: DateControlsProps) {
               setOpen(null);
             }}
           />
-          <p className="px-1 pt-1 text-xs text-ink-3">Dates are in Central Time.</p>
+          <p className="px-1 pt-1 text-xs text-ink-3">Dates follow the selected state's time zone (or your own for All USA).</p>
         </div>
       </Popover>
 

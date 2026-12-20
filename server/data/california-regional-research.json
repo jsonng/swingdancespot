@@ -1417,6 +1417,7 @@
       "parkingNotes": null,
       "calendarUrl": "https://aggielife.ucdavis.edu/davisswingdancers/events/",
       "sourcePlatform": "official_website",
+      "isCollegeClub": true,
       "id": "davis-swing-dancers-monday-uc-davis",
       "name": "Davis Swing Dancers Monday Night Swing (UC Davis)",
       "organizer": "Davis Swing Dancers (UC Davis student club)",

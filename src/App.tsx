@@ -22,6 +22,8 @@ import { ApiError } from "./lib/api";
 import { activeFilterCount, computeResults, DEFAULT_FILTERS, windowLabel, type BoundsBox, type FilterState } from "./lib/filters";
 import { boundsOf, regionsFromVenues, venueState } from "./lib/regions";
 import { useCentralNow } from "./lib/useCentralNow";
+import { displayClock } from "../shared/schedule";
+import { timeZoneLabel } from "../shared/states";
 import { useVenueData } from "./lib/useVenueData";
 
 const isStatsPath = () => /^\/stats\/?$/.test(window.location.pathname);
@@ -47,10 +49,14 @@ function shortName(venue: Venue): string {
 }
 
 export function App() {
-  const now = useCentralNow();
+  const centralClock = useCentralNow();
   const toast = useToast();
   const data = useVenueData();
   const [filters, setFilters] = useState<FilterState>(filtersFromUrl);
+  // Page-level clock: the selected state's time zone, or the viewer's own zone for All USA.
+  // Venue matching still uses each venue's own state zone (see nowForVenue).
+  const display = useMemo(() => displayClock(centralClock, filters.state), [centralClock, filters.state]);
+  const now = display.now;
   const [statsPage, setStatsPage] = useState<boolean>(isStatsPath);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [hoverId, setHoverId] = useState<string | null>(null);
@@ -399,7 +405,7 @@ export function App() {
     setNearMe((s) => (s === "active" ? "idle" : s));
     setUserLocation(null);
   }, []);
-  const bandShown = useMemo(() => filterBands(data.bands, filters).length, [data.bands, filters]);
+  const bandShown = useMemo(() => filterBands(data.bands, filters, data.venues).length, [data.bands, filters, data.venues]);
 
   if (statsPage) return <StatsPage />;
 
@@ -503,6 +509,7 @@ export function App() {
             filters={filters}
             now={now}
             windowLabel={label}
+            timeZoneLabel={timeZoneLabel(display.timeZone)}
             status={data.status}
             error={data.error}
             selectedId={selectedId}

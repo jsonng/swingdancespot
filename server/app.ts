@@ -312,7 +312,9 @@ export function createApp({
   app.post("/api/contact", (req, res) => {
     const body = (req.body ?? {}) as Record<string, unknown>;
     // Honeypot: bots that fill the hidden field get a fake success and nothing is stored.
-    if (typeof body.website === "string" && body.website.trim() !== "") {
+    // Any non-empty value counts, whatever its type (strings, arrays, numbers, objects, booleans).
+    const honeypot = body.website;
+    if (honeypot !== undefined && honeypot !== null && !(typeof honeypot === "string" && honeypot.trim() === "")) {
       return res.status(201).json({ id: null, ok: true });
     }
     if (!contactLimit.check(req.ip ?? "unknown")) {

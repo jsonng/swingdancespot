@@ -1,7 +1,9 @@
 /* SwingDanceSpot service worker: installability + basic offline fallback.
    HTML navigations and /api/* are always network-first so updates are never stale;
-   only hashed /assets/* bundles and static icons/manifest are cache-first. */
-const VERSION = "v1";
+   only hashed /assets/* bundles and static icons/manifest are cache-first.
+   /api/admin and /api/admin/* are never cached (they carry private contact/admin data);
+   only public read-only GET endpoints are cached for offline fallback. */
+const VERSION = "v2";
 const STATIC_CACHE = `sds-static-${VERSION}`;
 const PAGE_CACHE = `sds-pages-${VERSION}`;
 const KEEP = [STATIC_CACHE, PAGE_CACHE];
@@ -63,6 +65,8 @@ async function cacheFirst(request) {
   return response;
 }
 
+const PUBLIC_API_PATHS = new Set(["/api/venues", "/api/bands", "/api/regions", "/api/stats", "/api/health"]);
+
 const STATIC_PATHS = new Set([...PRECACHE, "/swingdancespot-logo.png"]);
 
 self.addEventListener("fetch", (event) => {
@@ -76,8 +80,16 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(networkFirst(request, PAGE_CACHE, url.pathname.startsWith("/admin") ? undefined : "/"));
     return;
   }
+  if (url.pathname === "/api/admin" || url.pathname.startsWith("/api/admin/")) {
+    // Never cache admin responses: go straight to the network, no cache read or write.
+    event.respondWith(fetch(request));
+    return;
+  }
   if (url.pathname.startsWith("/api/")) {
-    event.respondWith(networkFirst(request, PAGE_CACHE));
+    if (PUBLIC_API_PATHS.has(url.pathname)) {
+      event.respondWith(networkFirst(request, PAGE_CACHE));
+    }
+    // Other API routes: default browser handling (network, never cached).
     return;
   }
   if (url.pathname.startsWith("/assets/") || STATIC_PATHS.has(url.pathname)) {

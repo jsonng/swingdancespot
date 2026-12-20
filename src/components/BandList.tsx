@@ -4,6 +4,7 @@ import type { Band, BandGig, Venue } from "../../shared/types";
 import type { FilterState } from "../lib/filters";
 import { cityState, regionByKey } from "../lib/regions";
 import { stateName } from "../../shared/states";
+import { isCollegeClub } from "../../shared/venue-utils";
 
 export function normalizeText(value: string): string {
   return value
@@ -21,7 +22,9 @@ function bandMetroKey(value: string): string {
 }
 
 /** Bands tab filtering: shared search box, metro pills and dance-style filter. */
-export function filterBands(bands: Band[], filters: FilterState): Band[] {
+export function filterBands(bands: Band[], filters: FilterState, venues: Venue[] = []): Band[] {
+  // College clubs toggle: keep bands with a verified gig at a college club venue.
+  const collegeVenueIds = filters.college ? new Set(venues.filter(isCollegeClub).map((v) => v.id)) : null;
   const terms = normalizeText(filters.query).split(/\s+/).filter(Boolean);
   return bands.filter((band) => {
     if (filters.region !== "all" && filters.region !== "college" && !regionByKey(filters.region).match({ metro: band.metro } as never)) return false;
@@ -32,6 +35,7 @@ export function filterBands(bands: Band[], filters: FilterState): Band[] {
       if (bandMetroKey(band.metro) !== bandMetroKey(filters.metro) || (st && bandState !== st)) return false;
     }
     if (filters.styles.length && !filters.styles.some((s) => band.styles.includes(s))) return false;
+    if (collegeVenueIds && !band.gigs.some((g) => g.venueId && collegeVenueIds.has(g.venueId))) return false;
     if (terms.length) {
       const text = normalizeText(
         [
@@ -221,7 +225,7 @@ interface BandListProps {
 }
 
 export function BandList({ bands, venues, filters, status, activeBandId, onOpenVenue, onFilterByBand, onClearFilters }: BandListProps) {
-  const shown = useMemo(() => filterBands(bands, filters), [bands, filters]);
+  const shown = useMemo(() => filterBands(bands, filters, venues), [bands, filters, venues]);
   const where = filters.metro
     ? `in ${filters.metro}${(filters.metroState ?? filters.state) ? `, ${filters.metroState ?? filters.state}` : ""}`
     : filters.state
@@ -243,6 +247,11 @@ export function BandList({ bands, venues, filters, status, activeBandId, onOpenV
           <span data-testid="band-count">{shown.length}</span> swing band{shown.length === 1 ? "" : "s"}
           <span className="font-normal italic text-ink-3"> {where}</span>
         </h2>
+        {filters.college && (
+          <p className="mt-1 text-xs text-ink-3" data-testid="band-college-note">
+            College clubs only — showing bands that play at a college club.
+          </p>
+        )}
         {filters.query && (
           <span className="mt-2 inline-flex items-center rounded-full bg-paper-2 px-2.5 py-1 text-xs font-semibold text-ink-2">
             “{filters.query}”
@@ -254,7 +263,7 @@ export function BandList({ bands, venues, filters, status, activeBandId, onOpenV
           <p className="p-5 text-sm text-ink-3">Loading bands…</p>
         ) : shown.length === 0 ? (
           <div className="p-6 text-center text-sm text-ink-2">
-            <p>No swing bands match.</p>
+            <p>{filters.college ? "No swing bands listed at college clubs match." : "No swing bands match."}</p>
             <button type="button" onClick={onClearFilters} className="mt-2 inline-flex items-center gap-1 font-semibold text-ember hover:underline">
               <X className="size-3.5" /> Clear search & filters
             </button>
