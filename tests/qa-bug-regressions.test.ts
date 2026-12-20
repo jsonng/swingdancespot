@@ -86,12 +86,13 @@ describe("Bug 1: Beaumont multi-day socialTime", () => {
 });
 
 describe("Bug 2: college clubs", () => {
-  it("College clubs filter returns all 8 clubs including UC Davis", () => {
+  it("College clubs filter returns all 10 clubs including UC Davis and the Arizona Swing Cats", () => {
     expect(isCollegeClub(venue("davis-swing-dancers-monday-uc-davis"))).toBe(true);
     const college = computeResults(venues, { ...DEFAULT_FILTERS, college: true }, centralNow(new Date("2026-12-20T18:00:00Z")));
     const ids = college.listed.map((r) => r.venue.id).sort();
     expect(ids).toContain("davis-swing-dancers-monday-uc-davis");
-    expect(ids).toHaveLength(8);
+    expect(ids).toContain("arizona-swing-cats-monday-tucson");
+    expect(ids).toHaveLength(10);
   });
 
   it("recognises 'student club' text without an explicit flag", () => {

@@ -1,0 +1,3135 @@
+{
+  "wave": "us-wave6-statewide",
+  "researchedAt": "2026-12-20",
+  "states": [
+    "AZ",
+    "UT",
+    "NV",
+    "NM"
+  ],
+  "coverage": "statewide",
+  "venues": [
+    {
+      "id": "hepkats-monday-swing-mesa",
+      "name": "Hepkats Monday Night Swing at Guild of the Vale",
+      "organizer": "Hepkats / The Kats Korner (Dabney Hopkins)",
+      "city": "Mesa",
+      "metro": "Phoenix",
+      "state": "AZ",
+      "address": "Guild of the Vale, 200 N Macdonald, Mesa, AZ 85201",
+      "lat": 33.419526,
+      "lng": -111.834126,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd swing music most Mondays, with special live-band swing nights such as the Aiden Oh Quintet Holiday Swing Dance (Dec 21, 2026).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:15 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Monday · Beginner Lindy Hop lesson 7:15–8:00 PM · Social dancing 8:00–11:00 PM (with occasional free Jazz Cafe solo routines practice beforehand at 6:00–6:45 PM)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in beginner Lindy Hop lesson taught by Dabney Hopkins covering 6-count and 8-count patterns; partner rotation, no partner required.",
+      "coverCharge": "$10 (live band nights $20)",
+      "ageLimit": "All ages welcome",
+      "parkingNotes": "Street parking and empty lot directly west of the building.",
+      "website": "https://www.thekatskorner.com/",
+      "calendarUrl": "https://www.swingdancingphoenix.com/calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Downtown Mesa's signature weekly Monday Lindy Hop social hosted by Hepkats in the historic 1931 Guild of the Vale (formerly The Women's Club of Mesa), featuring a vintage wood dance floor, beginner lesson, DJ'd social dancing, and periodic live swing bands."
+    },
+    {
+      "id": "fatcat-ballroom-triple-step-tuesdays-phoenix",
+      "name": "Fatcat Ballroom – Triple Step Tuesdays",
+      "organizer": "Fatcat Ballroom",
+      "city": "Phoenix",
+      "metro": "Phoenix",
+      "state": "AZ",
+      "address": "Fatcat Ballroom, 3131 E Thunderbird Rd Suite 33, Phoenix, AZ 85032",
+      "lat": 33.611475,
+      "lng": -112.015122,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd East Coast Swing and Lindy Hop dance party immediately following the group class.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Tuesday · All-levels East Coast Swing & Lindy Hop lesson 7:00–8:00 PM · Social dance party 8:00–9:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-levels East Coast Swing and Lindy Hop class led by Keith Cyrnek with partner rotation; no partner or prior experience required.",
+      "coverCharge": "$10",
+      "ageLimit": "All ages welcome",
+      "parkingNotes": "Free shopping-plaza parking lot on site.",
+      "website": "https://www.fatcatballroom.com/phoenix-dance-studio-adult-classes/triple-step-tuesdays",
+      "calendarUrl": "https://www.swingdancingphoenix.com/calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "North Phoenix's weekly Tuesday East Coast Swing and Lindy Hop lesson and social dance party at Fatcat Ballroom."
+    },
+    {
+      "id": "gpsdc-friday-wcs-fatcat-phoenix",
+      "name": "Greater Phoenix Swing Dance Club (GPSDC) – Friday WCS",
+      "organizer": "Greater Phoenix Swing Dance Club (GPSDC)",
+      "city": "Phoenix",
+      "metro": "Phoenix",
+      "state": "AZ",
+      "address": "Fatcat Ballroom, 3131 E Thunderbird Rd Suite 33, Phoenix, AZ 85032",
+      "lat": 33.611475,
+      "lng": -112.015122,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Local and guest West Coast Swing DJs.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "1st through 4th Fridays of each month · Fundamentals WCS lesson 7:00–7:45 PM, Intermediate lesson 7:45–8:30 PM · Social dancing 8:30–11:00 PM (no 5th-Friday dance; also hosts a 1st Sunday social at NRG Ballroom)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginning/Fundamentals WCS lesson 7:00–7:45 PM and Intermediate lesson 7:45–8:30 PM included with admission. No partner required.",
+      "coverCharge": "$10 club members / $15 non-members",
+      "ageLimit": null,
+      "parkingNotes": "Free shopping-plaza parking lot on site.",
+      "website": "https://greaterphoenixswingdanceclub.com/",
+      "calendarUrl": "https://greaterphoenixswingdanceclub.com/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Founded in 1981, the Greater Phoenix Swing Dance Club is one of the longest-running West Coast Swing clubs in the US, hosting 1st–4th Friday lessons and social dancing at Fatcat Ballroom."
+    },
+    {
+      "id": "desert-city-swing-friday-wcs-tempe",
+      "name": "Desert City Swing – Friday Night WCS",
+      "organizer": "Desert City Swing Dance Club (Mike Gadberry)",
+      "city": "Tempe",
+      "metro": "Phoenix",
+      "state": "AZ",
+      "address": "NRG Ballroom, 931 E Elliot Rd Suite 101, Tempe, AZ 85284",
+      "lat": 33.349126,
+      "lng": -111.927469,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Rotating local WCS DJs including Mike Gadberry, Mike Sanders, and Julian Lee.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 11:30 PM",
+        "scheduleSummary": "Every Friday · Beginner WCS lesson 7:00–7:45 PM, Intermediate lesson 7:45–8:30 PM · Open social dancing 8:30–11:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner WCS 7:00–7:45 PM and Intermediate WCS 7:45–8:30 PM taught by local and national instructors; open to the public, no partner or membership required.",
+      "coverCharge": "$15 lesson & dance / $10 dance only",
+      "ageLimit": "All ages welcome",
+      "parkingNotes": "Plenty of free lot parking at NRG Ballroom.",
+      "website": "https://desertcityswing.com/weekly-dance",
+      "calendarUrl": "https://whiterabbitwcs.com/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Southeast Valley's flagship weekly Friday West Coast Swing dance at NRG Ballroom in Tempe, featuring a floating hardwood dance floor, two leveled lessons, and three hours of DJ'd social dancing."
+    },
+    {
+      "id": "nrg-ballroom-tuesday-country-wcs-takeover-tempe",
+      "name": "NRG Ballroom – Tuesday Country & WCS Takeover",
+      "organizer": "NRG Ballroom",
+      "city": "Tempe",
+      "metro": "Phoenix",
+      "state": "AZ",
+      "address": "NRG Ballroom, 931 E Elliot Rd Suite 101, Tempe, AZ 85284",
+      "lat": 33.349126,
+      "lng": -111.927469,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing and Country dance social following dual-track lessons.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Tuesday · Beginner WCS or Progressive 2-Step 7:00–7:30 PM, Intermediate WCS or 2-Step 7:30–8:00 PM · Social dancing 8:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Choose between West Coast Swing (Beginner 7:00 PM / Intermediate 7:30 PM) or Progressive 2-Step; no partner required.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": "Free parking lot on site.",
+      "website": "https://nrgballroom.com/events-and-parties/",
+      "calendarUrl": "https://nrgballroom.com/events-and-parties/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Tuesday night West Coast Swing and Country partner dance lessons and social at Tempe's NRG Ballroom."
+    },
+    {
+      "id": "the-cove-swing-club-funday-monday-phoenix",
+      "name": "The Cove Swing Club – Funday Monday WCS",
+      "organizer": "The Cove Swing Club",
+      "city": "Phoenix",
+      "metro": "Phoenix",
+      "state": "AZ",
+      "address": "The Cove Swing Club, 2240 W Desert Cove Ave Suite 110, Phoenix, AZ 85029",
+      "lat": 33.585828,
+      "lng": -112.106183,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:00 PM",
+        "scheduleSummary": "Every Monday · Beginner WCS lesson 7:00 PM, Beyond the Basics 7:45 PM · Social dancing 8:30–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner West Coast Swing at 7:00 PM followed by Beyond the Basics at 7:45 PM; no partner needed.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": "Abundant on-site parking off I-17.",
+      "website": "https://thecoveswingclub.com/",
+      "calendarUrl": "https://whiterabbitwcs.com/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Dedicated Phoenix swing club off I-17 hosting weekly Funday Monday West Coast Swing lessons and social dancing, plus periodic weekend Lindy Hop and Balboa workshops."
+    },
+    {
+      "id": "scootin-boots-thursday-wcs-country-swing-mesa",
+      "name": "Scootin' Boots Dance Hall – Thursday WCS & Nightly Country Swing",
+      "organizer": "Scootin' Boots Dance Hall",
+      "city": "Mesa",
+      "metro": "Phoenix",
+      "state": "AZ",
+      "address": "Scootin' Boots Dance Hall, 515 N Stapley Dr, Mesa, AZ 85203",
+      "lat": 33.424293,
+      "lng": -111.805215,
+      "venueType": "dance_hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing",
+        "Country Swing",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd Country Swing, West Coast Swing, and Traditional Country partner music across dual ballrooms.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "lessonTime": "6:30 PM – 9:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Mon–Sat weekly · Thursdays feature dedicated WCS lessons 6:30–8:00 PM + combined WCS/Traditional Country social 8:00–10:00 PM, plus Country Swing lessons 8:00–9:00 PM & open dancing 9:00–11:00 PM (until 12:00 AM Fri–Sat)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and Intermediate Country Swing lessons nightly Mon–Sat, plus Beginner & Beyond the Basics West Coast Swing every Thursday 6:30–8:00 PM.",
+      "coverCharge": "$10 Mon–Thu ($7 students Thu) / $12 Fri–Sat (cash discount)",
+      "ageLimit": "18+ (minors welcome with an adult; alcohol-free venue)",
+      "parkingNotes": "Free on-site parking lot.",
+      "website": "https://www.scootinboots.com/",
+      "calendarUrl": "https://scootinbootsaz.com/schedule/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Family-owned, alcohol-free Mesa dance hall operating since 2016 with nightly Country Swing lessons and open dancing Monday through Saturday plus dedicated Thursday night West Coast Swing."
+    },
+    {
+      "id": "desert-lights-monday-big-red-barn-queen-creek",
+      "name": "Desert Lights Monday – Country Swing at The Big Red Barn",
+      "organizer": "Desert Lights Productions",
+      "city": "Queen Creek",
+      "metro": "Phoenix",
+      "state": "AZ",
+      "address": "The Big Red Barn at Schnepf Farms, 22601 E Cloud Rd, Queen Creek, AZ 85142",
+      "lat": 33.226883,
+      "lng": -111.599975,
+      "venueType": "dance_hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd Country Swing and line dance social.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "6:30 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Monday · Doors 6:00 PM · Line dance lesson 6:30 PM, Country Swing partner lesson 7:00 PM · Social dancing 8:00–11:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly line dance lesson at 6:30 PM and Country Swing partner lesson at 7:00 PM; no partner required.",
+      "coverCharge": "$12 lessons & social / $10 social only / $6 kids 12 & under",
+      "ageLimit": "All ages welcome (family friendly)",
+      "parkingNotes": "Free farm parking lot at Schnepf Farms.",
+      "website": "https://schnepffarms.com/venue/the-big-red-barn-at-schnepf-farms/",
+      "calendarUrl": "https://azdancedirectory.com/country-swing/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Popular East Valley weekly Monday Country Swing and line dance social hosted by Desert Lights Productions inside The Big Red Barn at Schnepf Farms in Queen Creek."
+    },
+    {
+      "id": "tsdc-thursday-wcs-tucson",
+      "name": "Tucson Swing Dance Club (TSDC) – Thursday WCS",
+      "organizer": "Tucson Swing Dance Club (TSDC)",
+      "city": "Tucson",
+      "metro": "Tucson",
+      "state": "AZ",
+      "address": "Dream Dance, 401 E Wetmore Rd, Tucson, AZ 85705",
+      "lat": 32.286626,
+      "lng": -110.966209,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Rotating club West Coast Swing DJs including Julian Waldburger, Alex Diekmann, and Rosanne Crago.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Thursday (except major holidays) · Beginning WCS 7:00–7:50 PM, open practice 7:50–8:00 PM, Intermediate WCS 8:00–8:30 PM · Social dancing 8:30–10:30 PM. Closed Dec 24 & Dec 31, 2026; special workshop night Jan 7, 2027.",
+        "excludedDates": [
+          "2026-12-24",
+          "2026-12-31"
+        ]
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Structured monthly repeating 50-minute Foundations/Beginning WCS syllabus at 7:00 PM plus Intermediate WCS at 8:00 PM; no partner needed and first-time visitors get in free.",
+      "coverCharge": "$7 members / $10 guests (first visit free; workshop nights $10/$15)",
+      "ageLimit": "All ages welcome",
+      "parkingNotes": "Large well-lit parking lot on site.",
+      "website": "https://tsdc.net/",
+      "calendarUrl": "https://tsdc.net/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Founded in 1977, the Tucson Swing Dance Club is Arizona's oldest West Coast Swing club, hosting weekly Thursday night lessons and social dancing at Dream Dance."
+    },
+    {
+      "id": "arizona-swing-cats-monday-tucson",
+      "name": "Arizona Swing Cats – Monday Night Swing",
+      "organizer": "Arizona Swing Cats (University of Arizona Swing Club)",
+      "city": "Tucson",
+      "metro": "Tucson",
+      "state": "AZ",
+      "address": "Solar Culture Room, 31 E Toole Ave, Tucson, AZ 85701",
+      "lat": 32.226299,
+      "lng": -110.971313,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing, jazz, Lindy Hop, and vintage blues music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Every Monday · Drop-in beginner swing/Lindy Hop lesson 6:30–7:30 PM · Social dance 7:30–9:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly Lindy Hop and swing lesson at 6:30 PM; open to both University of Arizona students and the Tucson community, no partner needed.",
+      "coverCharge": "$10 general ($5 students) lesson & social",
+      "ageLimit": "All ages welcome",
+      "parkingNotes": "Downtown Tucson street and lot parking along E Toole Ave.",
+      "website": "https://sites.google.com/view/arizonaswingcats",
+      "calendarUrl": "https://sites.google.com/view/arizonaswingcats",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Tucson's weekly Monday Lindy Hop home, run by the student-led 501(c)(3) Arizona Swing Cats at Downtown Tucson's Solar Culture Room.",
+      "isCollegeClub": true
+    },
+    {
+      "id": "arizona-swing-cats-jittercat-jive-tucson",
+      "name": "Arizona Swing Cats – 3rd Saturday Jittercat Jive",
+      "organizer": "Arizona Swing Cats (University of Arizona Swing Club)",
+      "city": "Tucson",
+      "metro": "Tucson",
+      "state": "AZ",
+      "address": "Tucson Creative Dance Center, 3131 N Cherry Ave, Tucson, AZ 85719",
+      "lat": 32.263552,
+      "lng": -110.948169,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd Lindy Hop and vintage swing social.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "3rd Saturday of every month · Swing/Lindy Hop lesson 7:30–8:30 PM · Social dance 8:30–10:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in swing/Lindy Hop lesson at 7:30 PM; no partner or experience required.",
+      "coverCharge": "$15 lesson & social / $10 social only ($10 / $7 students)",
+      "ageLimit": "All ages welcome",
+      "parkingNotes": "Free on-site parking lot at Tucson Creative Dance Center.",
+      "website": "https://sites.google.com/view/arizonaswingcats",
+      "calendarUrl": "https://sites.google.com/view/arizonaswingcats",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly 3rd Saturday Lindy Hop and swing dance hosted by Arizona Swing Cats at the spacious Tucson Creative Dance Center.",
+      "isCollegeClub": true
+    },
+    {
+      "id": "invictus-dancesport-wcs-wednesdays-tucson",
+      "name": "Invictus Dancesport – WCS Wednesdays",
+      "organizer": "Invictus Dancesport (Burgundy Weathersbee)",
+      "city": "Tucson",
+      "metro": "Tucson",
+      "state": "AZ",
+      "address": "Invictus Dancesport, 1980 W River Rd Suite 140, Tucson, AZ 85704",
+      "lat": 32.304813,
+      "lng": -111.008231,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social following class.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Wednesday · West Coast Swing class 7:00–8:00 PM · Social dance 8:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Weekly West Coast Swing group class with Burgundy Weathersbee at 7:00 PM; no partner needed.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": "Free plaza parking on site.",
+      "website": "https://invictusdancesport.com/",
+      "calendarUrl": "https://whiterabbitwcs.com/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Northwest Tucson's weekly Wednesday West Coast Swing group class and social dance at Invictus Dancesport."
+    },
+    {
+      "id": "flagstaff-rhythm-and-roots-thursday-swing",
+      "name": "Flagstaff Swing Dancing – Thursday Night Swing at Firecreek",
+      "organizer": "Flagstaff Rhythm & Roots Dance Co. / Flagstaff Swing Dancing",
+      "city": "Flagstaff",
+      "metro": "Flagstaff",
+      "state": "AZ",
+      "address": "Firecreek Coffee, 22 E Historic Route 66, Flagstaff, AZ 86001",
+      "lat": 35.197382,
+      "lng": -111.648193,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd big band swing, jazz, blues, rock 'n' roll, and country swing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Thursday · Intermediate lesson 7:00–8:00 PM, FREE Beginner lesson 7:30–8:00 PM · Social dance 8:00–10:00 PM. (In summer, also hosts free Wednesday 'Dancing on the Square' at Heritage Square.)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free drop-in beginner swing lesson 7:30–8:00 PM (Lindy Hop, Charleston, Jitterbug) and intermediate lesson 7:00–8:00 PM; no partner needed.",
+      "coverCharge": "Free (beginner lesson & social)",
+      "ageLimit": "All ages welcome",
+      "parkingNotes": "Downtown Flagstaff street and garage parking along Route 66.",
+      "website": "https://flagstaffswing.com/",
+      "calendarUrl": "https://flagstaffswing.com/schedule/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Flagstaff's beloved weekly Thursday night swing dance in historic downtown at Firecreek Coffee, featuring a free beginner Lindy Hop/Charleston lesson and vibrant community social."
+    },
+    {
+      "id": "prescott-beatmob-wcs-prescott",
+      "name": "Prescott BeatMob – West Coast Swing Social",
+      "organizer": "Prescott BeatMob",
+      "city": "Prescott",
+      "metro": "Prescott",
+      "state": "AZ",
+      "address": "208 N Marina St, Prescott, AZ 86301",
+      "lat": 34.543977,
+      "lng": -112.467314,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "6:30 PM – 9:00 PM",
+        "scheduleSummary": "Once a month on Wednesdays · 6:30–9:00 PM. Confirmed 2027 dates: Jan 13, Feb 10, Mar 24, Apr 21, and May 19, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Monthly WCS social dance; check @PrescottBeatMob for occasional pre-dance workshops.",
+      "coverCharge": "$5",
+      "ageLimit": null,
+      "parkingNotes": "Downtown Prescott street and lot parking near Marina St.",
+      "website": "https://linktr.ee/PrescottBeatMob",
+      "calendarUrl": "https://whiterabbitwcs.com/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Northern Arizona's welcoming monthly Wednesday West Coast Swing social in downtown Prescott."
+    },
+    {
+      "id": "cottonwood-swing-dance-socials-otca",
+      "name": "Cottonwood Swing Dance Socials & Lessons (Old Town Center for the Arts)",
+      "organizer": "Juliet Frew / Silver Body Studio",
+      "city": "Cottonwood",
+      "metro": "Sedona",
+      "state": "AZ",
+      "address": "Old Town Center for the Arts, Studio B, 633 N 5th St, Cottonwood, AZ 86326",
+      "lat": 34.746027,
+      "lng": -112.023195,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing dancing following a 20-minute beginner lesson.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "6:30 PM – 6:50 PM",
+        "socialTime": "6:50 PM – 8:30 PM",
+        "scheduleSummary": "Select Saturdays · 20-minute beginner swing lesson 6:30 PM, DJ'd social dancing until 8:30 PM (plus drop-in Tuesday East Coast Swing classes 7:00–8:00 PM at Studio B, e.g., Dec 22 & Dec 29, 2026)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "20-minute beginner lesson included at Saturday socials, plus $10 drop-in Tuesday classes covering East Coast Swing, Charleston, and Lindy Hop foundations; no partner needed.",
+      "coverCharge": "$10",
+      "ageLimit": "All ages welcome",
+      "parkingNotes": "Free parking at Old Town Center for the Arts in Old Town Cottonwood.",
+      "website": "https://silverbodystudio.com/dance",
+      "calendarUrl": "https://oldtowncenter.org/classes.html",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Verde Valley and Sedona area's recurring East Coast Swing and Lindy Hop socials and Tuesday drop-in classes led by Juliet Frew at Old Town Center for the Arts Studio B in Cottonwood."
+    },
+    {
+      "id": "whiskey-road-saloon-thursday-swing-yuma",
+      "name": "Whiskey Road Saloon – Thursday Country Swing & Line Dance",
+      "organizer": "Whiskey Road Saloon",
+      "city": "Yuma",
+      "metro": "Yuma",
+      "state": "AZ",
+      "address": "Whiskey Road Saloon, 3780 S 4th Ave, Yuma, AZ 85365",
+      "lat": 32.65824,
+      "lng": -114.624436,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd country swing and line dance music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 9:00 PM",
+        "socialTime": "8:30 PM – 10:00 PM",
+        "scheduleSummary": "Every Thursday · Free line dance lessons starting 7:00 PM followed by Country Swing lessons and open dancing until 10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free Thursday night line dancing and Country Swing lessons; no partner required.",
+      "coverCharge": "Free",
+      "ageLimit": "21+",
+      "parkingNotes": "Free on-site saloon parking lot.",
+      "website": "https://www.visityuma.com/event/line-dancing-and-swing-dancing-lessons-free/5708/",
+      "calendarUrl": "https://www.visityuma.com/event/line-dancing-and-swing-dancing-lessons-free/5708/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Yuma's weekly Thursday night free Country Swing and line dance lessons and social dancing at Whiskey Road Saloon."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "musicNotes": "Mostly DJ'd swing; occasional live-band nights (Salt City Swing notes class passes exclude nights with live music). Park and enter through the back entrance on Thursdays.",
+      "lessonNotes": "Beginner Lindy Hop drop-in and leveled series classes (Level 1 Lindy Hop Fundamentals, Charleston, Collegiate Shag) run Thursdays 7–8 PM; no partner needed. January 2027 Level 1 series: Jan 7 – Feb 25.",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://saltcityswing.org/calendar/",
+      "description": "Salt Lake City's home Lindy Hop night, run by the nonprofit Salt City Swing (which also hosts the annual Salt City Stomp, Feb 19–21, 2027). Weekly Thursday social at Ballroom Utah with classes beforehand covering Lindy Hop, Charleston, Balboa and Collegiate Shag.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "salt-city-special-thursday-ballroom-utah",
+      "name": "Salt City Special – Thursday Lindy Hop Dance",
+      "organizer": "Salt City Swing",
+      "city": "Salt Lake City",
+      "metro": "Salt Lake City",
+      "address": "Ballroom Utah Dance Studio, 3030 S Main St, Salt Lake City, UT 84115",
+      "lat": 40.704962,
+      "lng": -111.891202,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "Collegiate Shag"
+      ],
+      "musicType": "both",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Thursday (unless otherwise announced) · Lindy Hop/Charleston/Shag classes 7:00–8:00 PM · Swing dance to DJ'd music 8:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$10 general admission; $7 students or military with ID; 10-punch card $70",
+      "website": "https://saltcityswing.org/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "DJ'd West Coast Swing social.",
+      "lessonNotes": "Beginner WCS class at 8 PM (no partner needed) included with general admission; intermediate class runs at the same time.",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "description": "West Coast Swing social on the 1st and 3rd Friday of each month at DF Dance Studio, run by WestieHive, which has taught swing in Salt Lake since 2008. Classes at 8 PM, social 9 PM to midnight.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "westiehive-wcs-social-1st-3rd-friday",
+      "name": "WestieHive West Coast Swing Social (1st & 3rd Friday)",
+      "organizer": "WestieHive (SwinginUtah), led by Maria Ivanova",
+      "city": "South Salt Lake",
+      "metro": "Salt Lake City",
+      "address": "DF Dance Studio, 2978 S State St, South Salt Lake, UT 84115",
+      "lat": 40.706361,
+      "lng": -111.888336,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "1st & 3rd Friday of the month · Beginner and Intermediate WCS classes 8:00–9:00 PM · Social dancing 9:00 PM–midnight. Special: Black & Gold NYE Latin & Swing Party Thu Dec 31, 2026, 9 PM–2 AM."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$15 general admission (includes class); Student & ages 18–24 passes $8 before 9 PM / $10 after",
+      "website": "https://www.swinginutah.com/socials/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "DJ'd; one admission covers all three dance floors (country swing & line dance, plus a separate West Coast Swing floor from 9:00 PM).",
+      "lessonNotes": "Level 0 Modern Country Swing for brand-new dancers at 8:15 PM; intro line dance at 8:00 PM; WCS Level 1&2 class at 8:00 PM.",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "description": "Dusty Boot Dancing's biggest night: a Saturday social at Ballroom Utah with country swing and line dancing plus a dedicated West Coast Swing room, all on one ticket.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "dusty-boot-saturday-combined-wcs-social",
+      "name": "Dusty Boot Dancing Saturday Combined Social + West Coast Swing Social",
+      "organizer": "Dusty Boot Dancing",
+      "city": "Salt Lake City",
+      "metro": "Salt Lake City",
+      "address": "Ballroom Utah Dance Studio, 3030 S Main St, Salt Lake City, UT 84115",
+      "lat": 40.704962,
+      "lng": -111.891202,
+      "venueType": "dance_studio",
+      "sizeTier": "large",
+      "styles": [
+        "Country Swing",
+        "West Coast Swing",
+        "Line Dance"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:00 PM – 9:30 PM",
+        "socialTime": "9:30 PM – 12:00 AM",
+        "scheduleSummary": "Every Saturday · Advanced line dance 7:00 PM · WCS Level 1&2 class and intro line dance 8:00 PM · Modern Country Swing Levels 0–2 at 8:15 PM · Separate WCS floor opens 9:00 PM · Country Swing & Line Dance social 9:30 PM–midnight."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$5 early bird 8:00–8:15 PM; $8 during lessons until 9:30 PM; $10 after 9:30 PM; $30 30-day social pass (student/military discounts)",
+      "website": "https://www.dustybootdance.com/dance",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": "Intro line dance lesson at 8:00 PM and Levels 0 & 1 Modern Country Swing partner lessons at 8:15 PM.",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "description": "Thursday night modern country swing and line dance social hosted by Dusty Boot Dancing at Ballroom Utah, with beginner partner lessons before the social.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "dusty-boot-thursday-combined-social",
+      "name": "Dusty Boot Dancing Thursday Combined Social",
+      "organizer": "Dusty Boot Dancing",
+      "city": "Salt Lake City",
+      "metro": "Salt Lake City",
+      "address": "Ballroom Utah Dance Studio, 3030 S Main St, Salt Lake City, UT 84115",
+      "lat": 40.704962,
+      "lng": -111.891202,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing",
+        "Line Dance"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "8:00 PM – 9:30 PM",
+        "socialTime": "9:30 PM – 12:00 AM",
+        "scheduleSummary": "Every Thursday · Doors 8:00 PM with intro line dance lesson · Modern Country Swing Levels 0 & 1 partner lessons 8:15 PM · Intermediate line dance 9:00 PM · Social 9:30 PM–midnight or later."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$5 early bird 8:00–8:15 PM; $8 during lessons until 9:30 PM; $10 after 9:30 PM",
+      "website": "https://www.dustybootdance.com/dance",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "description": "Monthly first-Tuesday West Coast Swing social in Sandy run by Pulse – Utah WCS, which also runs an HDDC qualifier event.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "pulse-wcs-first-tuesday-sandy",
+      "name": "Pulse Utah WCS – First Tuesday West Coast Swing Social",
+      "organizer": "Pulse – Utah WCS",
+      "city": "Sandy",
+      "metro": "Salt Lake City",
+      "address": "Ladu Dance Studio, 57 W 10600 S, Sandy, UT 84070",
+      "lat": 40.558841,
+      "lng": -111.892592,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every 1st Tuesday of the month · West Coast Swing social 8:00–11:00 PM."
+      },
+      "beginnerLesson": false,
+      "coverCharge": "$10/person (pre-register on Venmo per Westie Kim's listing)",
+      "website": "https://www.utahpulse.dance/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "Live big bands and swing/jazz orchestras on most Tuesdays (2026 lineup included Voodoo Orchestra, Riverton Big Band, Phoenix Jazz Band, Summit Big Band, Timpanogos Big Band, Night Star Jazz Orchestra, New Deal Swing, City Jazz Band, Corner Pocket Big Band, Crosstown Big Band and Crescent Super Band); some weeks are line dancing or Latin.",
+      "lessonNotes": "Free 30-minute all-levels drop-in lesson from Ballroom Utah at 7:00 PM, plus a short lesson at intermission.",
+      "ageLimit": "All ages",
+      "parkingNotes": "201 Tower Parking Garage below the plaza (paid).",
+      "calendarUrl": null,
+      "description": "Free outdoor summer dance series in downtown Salt Lake City with live big bands most Tuesday nights and swing dancing on the plaza, listed by Salt City Swing as a community dance night (June–September).",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "gallivan-center-dance-nights-summer",
+      "name": "Gallivan Center Dance Nights (Summer Swing Tuesdays)",
+      "organizer": "The Gallivan Center, with dance lessons by Ballroom Utah",
+      "city": "Salt Lake City",
+      "metro": "Salt Lake City",
+      "address": "Gallivan Center, 239 S Main St, Salt Lake City, UT 84111",
+      "lat": 40.764142,
+      "lng": -111.891017,
+      "venueType": "event_venue",
+      "sizeTier": "large",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Swing"
+      ],
+      "musicType": "live_band",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:15 PM",
+        "scheduleSummary": "Seasonal: every Tuesday, June through September (2026 season June 2 – Sept 29; 2027 season begins June 1) · Drop-in lesson 7:00–7:30 PM · Live band 7:30–9:15 PM with a short lesson during intermission. Outdoor plaza; dress for weather."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "Free",
+      "website": "https://thegallivancenter.com/event/dance-nights-4/2026-06-02/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": "Drop-in West Coast Swing Skills and Drills class 7:45–8:15 PM.",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "description": "Weekly Wednesday West Coast Swing and blues social in Davis County at Premier Ballroom & Dance Academy in Layton.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "premier-ballroom-wednesday-wcs-blues-layton",
+      "name": "Premier Ballroom Wednesday West Coast Swing & Blues Social",
+      "organizer": "Premier Ballroom & Dance Academy",
+      "city": "Layton",
+      "metro": "Ogden",
+      "address": "Premier Ballroom & Dance Academy, 967 McCormick Way, Suite 2, Layton, UT 84041",
+      "lat": 41.074127,
+      "lng": -111.993292,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:45 PM – 8:15 PM",
+        "socialTime": "8:15 PM – 10:30 PM",
+        "scheduleSummary": "Every Wednesday · Drop-in WCS Skills & Drills class 7:45–8:15 PM · West Coast Swing and Blues social 8:15–10:30 PM."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$10 per person",
+      "website": "https://www.premierballroomacademy.com/premieradults",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": "30-minute Country Swing & Line Dance class included.",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "description": "Weekly Friday country swing night in Layton with a class followed by open dancing.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "premier-ballroom-friday-country-swing-layton",
+      "name": "Premier Ballroom Friday Night Country Swing",
+      "organizer": "Premier Ballroom & Dance Academy (Country Swing at Premier)",
+      "city": "Layton",
+      "metro": "Ogden",
+      "address": "Premier Ballroom & Dance Academy, 967 McCormick Way, Suite 2, Layton, UT 84041",
+      "lat": 41.074127,
+      "lng": -111.993292,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing",
+        "Line Dance"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "8:15 PM – 8:45 PM",
+        "socialTime": "8:45 PM – 12:00 AM",
+        "scheduleSummary": "Every Friday · Country Swing & Line Dance class 8:15–8:45 PM · Open dancing 8:45 PM–midnight. First Friday of each month, ladies get in free."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$6 per person",
+      "website": "https://www.premierballroomacademy.com/premieradults",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "musicNotes": null,
+      "lessonNotes": "Lessons 8:30–9:00 PM each night.",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "calendarUrl": "https://www.theogdenite.com/goings-on-about-otown",
+      "description": "Ogden's regular country swing and line dance nights, hosted by Dance Ogden three nights a week on Neptune Skating Center's hardwood maple floor.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "dance-ogden-neptune-country-swing",
+      "name": "Dance Ogden Country Swing & Line Dancing at Neptune",
+      "organizer": "Dance Ogden",
+      "city": "Ogden",
+      "metro": "Ogden",
+      "address": "Neptune Skating Center, 2770 Washington Blvd, Ogden, UT 84401",
+      "lat": 41.21501,
+      "lng": -111.970532,
+      "venueType": "event_venue",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing",
+        "Line Dance"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1,
+          3,
+          4
+        ],
+        "lessonTime": "8:30 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Mondays, Wednesdays & Thursdays · Lessons 8:30–9:00 PM · Country swing/line dancing 8:30 PM–midnight (listed in The Ogdenite's December 2026 calendar)."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$6",
+      "website": "https://www.facebook.com/theunioncountrydance",
+      "sourcePlatform": "community_calendar"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": "Beginner-friendly lesson at 8:15 PM; no partner needed.",
+      "ageLimit": null,
+      "parkingNotes": "Free parking in the large lot.",
+      "calendarUrl": null,
+      "description": "Cache Valley's Monday country swing dance hall in the new Tractor Barn at the American West Heritage Center, run by Handlebar Country Dance.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "awhc-monday-night-country-swing-wellsville",
+      "name": "Monday Night Country Swing at the American West Heritage Center",
+      "organizer": "Handlebar Country Dance, hosted by the American West Heritage Center",
+      "city": "Wellsville",
+      "metro": "Logan",
+      "address": "American West Heritage Center (Tractor Barn), 4025 S Hwy 89-91, Wellsville, UT 84339",
+      "lat": 41.659623,
+      "lng": -111.89905,
+      "venueType": "event_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "8:15 PM",
+        "socialTime": "9:00 PM – 11:50 PM",
+        "scheduleSummary": "Every Monday in the Tractor Barn · Beginner lesson 8:15 PM · Open country swing dancing 9:00–11:50 PM (season opened Monday, Nov 30, 2026)."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$3 at 8:00 PM; $5 at 9:00 PM (card or cash at the door)",
+      "website": "https://www.awhc.org/country-swing-dancing/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "Custom-railed dance floor; mechanical bull, pool tables.",
+      "lessonNotes": "Lesson at the start of the night; no experience required.",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "description": "Flagship Friday country swing night of Swingin' Dance Co. at The Barn inside Provo Towne Centre Mall, open until 1 AM.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "swingin-dance-co-barn-friday-provo",
+      "name": "Swingin' Dance Co. Friday Night at The Barn",
+      "organizer": "Swingin' Dance Co.",
+      "city": "Provo",
+      "metro": "Provo-Orem",
+      "address": "The Barn, Provo Towne Centre Mall (first floor), 1200 Towne Centre Blvd, Suite 1130, Provo, UT 84601",
+      "lat": 40.217761,
+      "lng": -111.660659,
+      "venueType": "dance_studio",
+      "sizeTier": "large",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "8:30 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 1:00 AM",
+        "scheduleSummary": "Every Friday · Doors 8:30 PM, lesson + dance 8:30–9:00 PM · Open dance 9:00 PM–1:00 AM. (The Barn also hosts Monday advanced lessons 8:30–9:15 PM + open swing 9:15–10:00 PM.)"
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$6 early admission (8:30–9:00 PM, includes lesson); $9 after 9:00 PM",
+      "website": "https://www.swingindanceco.com/venue/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": "Beginner lesson + open dance.",
+      "ageLimit": null,
+      "parkingNotes": "Parking available on-site.",
+      "calendarUrl": null,
+      "description": "Swingin' Dance Co.'s Thursday country swing night in west Provo, billed as their most popular night.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "swingin-dance-co-sparks-museum-thursday-provo",
+      "name": "Swingin' Dance Co. Thursday Night at Sparks Museum",
+      "organizer": "Swingin' Dance Co.",
+      "city": "Provo",
+      "metro": "Provo-Orem",
+      "address": "Sparks Museum, 4134 W Center St, Provo, UT 84601",
+      "lat": 40.235796,
+      "lng": -111.729299,
+      "venueType": "event_venue",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "8:30 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Every Thursday · Doors 8:30 PM, beginner lesson + dance · Open dance until midnight."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$6 early admission (8:30 PM, includes lesson); $9 from 9:00 PM",
+      "website": "https://www.swingindanceco.com/venue/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": "Beginner lesson + open dance.",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "description": "Swingin' Dance Co.'s Tuesday country swing night at the spacious Grove Station venue in Pleasant Grove.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "swingin-dance-co-grove-station-tuesday",
+      "name": "Swingin' Dance Co. Tuesday Night at Grove Station",
+      "organizer": "Swingin' Dance Co.",
+      "city": "Pleasant Grove",
+      "metro": "Provo-Orem",
+      "address": "Grove Station, 273 S 2000 W, Pleasant Grove, UT 84062",
+      "lat": 40.366834,
+      "lng": -111.769136,
+      "venueType": "event_venue",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "8:30 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Every Tuesday · Doors 8:30 PM, beginner lesson + dance · Open dance until midnight."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$6 early admission (8:30 PM, includes lesson); $9 from 9:00 PM",
+      "website": "https://www.swingindanceco.com/venue/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "musicNotes": null,
+      "lessonNotes": "Lessons 8:30–9:30 PM.",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://arlingtonhalls.com/live-event-schedule/",
+      "description": "Downtown Provo country swing and line dance nights on Wednesday and Saturday in Arlington Hall's white-oak-floored halls.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "tippin-point-country-swing-provo",
+      "name": "The Tippin' Point Country Swing + Line Dancing (Arlington Hall)",
+      "organizer": "The Tippin' Point / Swingin' Dance Co. at Arlington Hall",
+      "city": "Provo",
+      "metro": "Provo-Orem",
+      "address": "Tippin' Point at Arlington Hall, 266 W 100 S, Provo, UT 84601",
+      "lat": 40.232398,
+      "lng": -111.663358,
+      "venueType": "event_hall",
+      "sizeTier": "large",
+      "styles": [
+        "Country Swing",
+        "Line Dance"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3,
+          6
+        ],
+        "lessonTime": "8:30 PM – 9:30 PM",
+        "socialTime": "9:30 PM – 1:00 AM",
+        "scheduleSummary": "Wednesdays & Saturdays · Lessons 8:30–9:30 PM · Country dancing 9:30 PM–1:00 AM."
+      },
+      "beginnerLesson": true,
+      "coverCharge": null,
+      "website": "https://www.swingindanceco.com/venue/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "musicNotes": "DJ'd, with a song request board.",
+      "lessonNotes": "Beginner class at 9 PM for people who have never danced; instructors keep teaching on the floor until close.",
+      "ageLimit": null,
+      "parkingNotes": "Free parking on site.",
+      "calendarUrl": null,
+      "description": "Four-nights-a-week country swing and line dance venue in Provo with two ballrooms across 11,000 sq ft and instruction all night.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "peak-dance-nights-provo",
+      "name": "Peak Dance Nights – Country Swing & Line Dancing",
+      "organizer": "Peak Dance Nights (Peak Dance Center)",
+      "city": "Provo",
+      "metro": "Provo-Orem",
+      "address": "Peak Dance Nights, 525 E Lakeview Pkwy, Provo, UT 84606",
+      "lat": 40.209891,
+      "lng": -111.649766,
+      "venueType": "dance_studio",
+      "sizeTier": "large",
+      "styles": [
+        "Country Swing",
+        "Line Dance"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "lessonTime": "9:00 PM",
+        "socialTime": "9:00 PM – 1:00 AM",
+        "scheduleSummary": "Tuesday, Thursday, Friday & Saturday · Opens 9:00 PM with a beginner class and an advanced line dance class in separate ballrooms · Instructors teach on the floor all night until 1:00 AM."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$8 per person (classes included); $30/month unlimited membership",
+      "website": "https://peaknightsutah.com/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": "Music by DJ Gooey.",
+      "lessonNotes": "Fundamentals and Beyond (8:30–9:15 PM) is a welcoming class for dancers learning the basics.",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "description": "Utah County's twice-monthly West Coast Swing social, focused on growth, connection and community.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "uplift-wcs-pleasant-grove",
+      "name": "UPLIFT West Coast Swing Social (2nd & 4th Friday)",
+      "organizer": "UPLIFT (Shalay Andrus)",
+      "city": "Pleasant Grove",
+      "metro": "Provo-Orem",
+      "address": "Gio Danceworld, 527 W State St, Suite #101, Pleasant Grove, UT 84062",
+      "lat": 40.361809,
+      "lng": -111.747918,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "8:00 PM – 9:15 PM",
+        "socialTime": "9:15 PM – 12:00 AM",
+        "scheduleSummary": "2nd & 4th Friday of the month · Deep Dive advanced session 8:00–8:30 PM · Fundamentals and Beyond 8:30–9:15 PM · Social dancing 9:15 PM–midnight (e.g., Fri Jan 8, 2027)."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$12 social only ($10 preregistered); $15 lesson + social ($12 preregistered)",
+      "website": "https://www.dancetouplift.com/westcoastswingsocialutahcounty",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "description": "Southern Utah country swing night on Tuesdays in Washington, just outside St. George.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "red-rock-country-swing-tuesday-washington",
+      "name": "Red Rock Country Swing – Tuesday Night",
+      "organizer": "Red Rock Country Swing",
+      "city": "Washington",
+      "metro": "St. George",
+      "address": "25 N 300 W, Washington, UT 84780",
+      "lat": 37.130572,
+      "lng": -113.514887,
+      "venueType": "event_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 11:30 PM",
+        "scheduleSummary": "Every Tuesday · Class 7:00–8:30 PM · Open dance 8:30–11:30 PM."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$8 dance; $10 dance + class; monthly memberships $18 dance / $28 dance + class",
+      "website": "https://redrockcountryswing.net/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "description": "Southern Utah's Saturday country swing dance in St. George, with a class before open dancing.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "red-rock-country-swing-saturday-st-george",
+      "name": "Red Rock Country Swing – Saturday Night",
+      "organizer": "Red Rock Country Swing",
+      "city": "St. George",
+      "metro": "St. George",
+      "address": "1094 W 1600 S, St. George, UT 84770",
+      "lat": 37.081095,
+      "lng": -113.607205,
+      "venueType": "event_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 12:00 AM",
+        "scheduleSummary": "Every Saturday · Class 7:00–8:30 PM · Open dance 8:30 PM–midnight."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$8 dance; $10 dance + class; monthly memberships $18 dance / $28 dance + class",
+      "website": "https://redrockcountryswing.net/",
+      "sourcePlatform": "official_website"
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "musicNotes": null,
+      "lessonNotes": "Partner and line dancing instruction at every event 8–9 PM.",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://435locals.com/event/big-iron-country-swing-dance-3/",
+      "description": "Cedar City's twice-weekly country swing and line dance night at The Venue on Main Street.",
+      "youtubeVideos": [],
+      "state": "UT",
+      "lastVerified": "2026-12-20",
+      "id": "big-iron-country-swing-cedar-city",
+      "name": "Big Iron Country Swing Dance",
+      "organizer": "Big Iron Country Swing",
+      "city": "Cedar City",
+      "metro": "Cedar City",
+      "address": "The Venue Cedar City, 33 N Main St, Cedar City, UT 84720",
+      "lat": 37.677933,
+      "lng": -113.061744,
+      "venueType": "event_venue",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing",
+        "Line Dance"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3,
+          5
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Every Wednesday & Friday · Partner and line dance instruction 8:00–9:00 PM · Open partner and line dancing until midnight (listed through Jan 27, 2027 on 435 Locals)."
+      },
+      "beginnerLesson": true,
+      "coverCharge": "$5 during instruction (8–9 PM); $7 during open dance (9 PM–midnight)",
+      "website": "https://linktr.ee/bigironswing",
+      "sourcePlatform": "event_listing"
+    },
+    {
+      "id": "swing-dance-vegas-coffee-note-thursday",
+      "name": "Swing Dance Vegas Thursday Night Social at The Coffee Note",
+      "organizer": "Swing Dance Vegas & The Coffee Note",
+      "city": "Las Vegas",
+      "metro": "Las Vegas",
+      "state": "NV",
+      "address": "The Coffee Note, 7018 W Charleston Blvd, Las Vegas, NV 89117",
+      "lat": 36.159221,
+      "lng": -115.251152,
+      "venueType": "jazz_club",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Collegiate Shag"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live swing band on 1st and 3rd Thursdays (including The Coffee Note Swing Quartet), plus DJ'd swing dancing on other Thursdays and after 10:00 PM.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 12:00 AM",
+        "scheduleSummary": "Every Thursday · Doors 5:00 PM · Beginner drop-in lesson 6:30–7:30 PM · Social dancing 7:30–10:00 PM (live band 1st & 3rd Thursdays) · DJ'd social dancing & jazz vinyl lounge 10:00 PM–12:00 AM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner drop-in swing lesson with Swing Dance Vegas from 6:30–7:30 PM before social dancing. Included with cover; no partner or experience required.",
+      "coverCharge": "$22 (includes 1 drink & beginner lesson)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://swingdance.vegas/",
+      "calendarUrl": "https://www.thecoffeenotelv.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Southern Nevada's flagship weekly vintage swing social, hosted by Swing Dance Vegas (active 20+ years) at The Coffee Note jazz club starting December 2026. Features a beginner drop-in lesson, live swing bands on 1st and 3rd Thursdays, craft mocktails, fresh pastries, and late-night DJ'd dancing."
+    },
+    {
+      "id": "swing-dance-vegas-blue-ox-tavern",
+      "name": "Swing Dance Vegas 4th Saturday at Blue Ox Tavern",
+      "organizer": "Swing Dance Vegas",
+      "city": "Las Vegas",
+      "metro": "Las Vegas",
+      "state": "NV",
+      "address": "Blue Ox Tavern, 5825 W Sahara Ave Ste A, Las Vegas, NV 89146",
+      "lat": 36.144118,
+      "lng": -115.221371,
+      "venueType": "bar_lounge",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd vintage and modern swing social hosted by Swing Dance Vegas.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "4th Saturday of every month · Social dancing 8:30–11:00 PM (occasionally shifts when conflicting with major weekend events; check Swing Dance Vegas Instagram/calendar)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free (no cover)",
+      "ageLimit": "21+",
+      "parkingNotes": null,
+      "website": "https://swingdance.vegas/",
+      "calendarUrl": "https://www.vegasdancesport.com/places_to_dance/swing-dance-las-vegas/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly 4th Saturday neighborhood tavern swing night hosted by Swing Dance Vegas near Sahara Ave & Jones Blvd. Free admission, 21+, welcoming vintage and modern swing dancers."
+    },
+    {
+      "id": "rs-wcs-fridays-alchemy-las-vegas",
+      "name": "Rhythmic Souls West Coast Swing Fridays",
+      "organizer": "Rhythmic Souls (RS WCS)",
+      "city": "Las Vegas",
+      "metro": "Las Vegas",
+      "state": "NV",
+      "address": "Alchemy Breaking Academy, 5154 W Patrick Ln, Ste 110-A, Las Vegas, NV 89118",
+      "lat": 36.078908,
+      "lng": -115.21161,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Friday · Workshop 6:30–7:30 PM · West Coast Swing social dancing 7:30–10:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Pre-social West Coast Swing workshop 6:30–7:30 PM ($15 workshop only, or $25 combined workshop & social dance; 4-week monthly package $80).",
+      "coverCharge": "$15 social ($25 workshop & dance)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.westcoastswinglasvegas.com/where-to-dance-wcs-in-vegas/",
+      "calendarUrl": "https://www.westcoastswingvegas.com/lv/las-vegas-dance-calendar/",
+      "sourcePlatform": "community_calendar",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Las Vegas's primary weekly Friday night West Coast Swing workshop and social dance, hosted by Rhythmic Souls at Alchemy Breaking Academy near Patrick Ln & Decatur Blvd."
+    },
+    {
+      "id": "vegas-westie-fix-djmb-las-vegas",
+      "name": "Vegas Westie Fix at D'JMB Ballroom",
+      "organizer": "Pete & Kathie Castro (Vegas Westie Fix)",
+      "city": "Las Vegas",
+      "metro": "Las Vegas",
+      "state": "NV",
+      "address": "D'JMB Ballroom Studio, 633 N Decatur Blvd, Las Vegas, NV 89107",
+      "lat": 36.179339,
+      "lng": -115.206129,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "Every other Tuesday (2nd & 4th Tuesdays) · West Coast Swing social dancing 7:00–10:00 PM."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$15",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.westcoastswinglasvegas.com/where-to-dance-wcs-in-vegas/",
+      "calendarUrl": "https://www.westcoastswingvegas.com/lv/las-vegas-dance-calendar/",
+      "sourcePlatform": "community_calendar",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Bi-weekly Tuesday night West Coast Swing social hosted by Pete & Kathie Castro at D'JMB Ballroom & Event Center near Decatur Blvd & Washington Ave."
+    },
+    {
+      "id": "hearts-on-fire-wcs-ballroom-addiction-las-vegas",
+      "name": "Hearts On Fire Thirsty Thursday WCS",
+      "organizer": "Kim Kelch & DJ Papi Chulo",
+      "city": "Las Vegas",
+      "metro": "Las Vegas",
+      "state": "NV",
+      "address": "Ballroom Addiction Dance Studio, 2301 Renaissance Dr, Las Vegas, NV 89119",
+      "lat": 36.103189,
+      "lng": -115.122389,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing music by DJ Papi Chulo.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "3rd Thursday of every month · West Coast Swing social dancing 7:00–10:00 PM."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$15",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.westcoastswinglasvegas.com/where-to-dance-wcs-in-vegas/",
+      "calendarUrl": "https://www.westcoastswingvegas.com/lv/las-vegas-dance-calendar/",
+      "sourcePlatform": "community_calendar",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly 3rd Thursday West Coast Swing social hosted by Kim Kelch & DJ Papi Chulo at Ballroom Addiction Dance Studio near Tropicana Ave & Eastern Ave."
+    },
+    {
+      "id": "all-in-swing-saturday-jordance-las-vegas",
+      "name": "All-In Swing Saturday at Jordance Studios",
+      "organizer": "All-In Swing Saturday",
+      "city": "Las Vegas",
+      "metro": "Las Vegas",
+      "state": "NV",
+      "address": "Jordance Dance Studio, 8665 W Flamingo Rd, Ste 200, Las Vegas, NV 89147",
+      "lat": 36.114846,
+      "lng": -115.280517,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "2nd Saturday of every month · All-levels WCS class 7:00–8:00 PM · Beginner WCS class 8:00–8:30 PM (included with dance) · Social dancing 8:00–11:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-levels class 7:00–8:00 PM and beginner WCS class 8:00–8:30 PM (included with $15 dance admission).",
+      "coverCharge": "$15",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.westcoastswinglasvegas.com/where-to-dance-wcs-in-vegas/",
+      "calendarUrl": "https://www.westcoastswingvegas.com/lv/las-vegas-dance-calendar/",
+      "sourcePlatform": "community_calendar",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly 2nd Saturday West Coast Swing social and classes at Jordance Dance Studio in west Las Vegas near Flamingo Rd & Durango Dr."
+    },
+    {
+      "id": "the-dam-dance-boulder-city",
+      "name": "The Dam Dance (Boulder City)",
+      "organizer": "Boulder City Swing / The Dam Dance",
+      "city": "Boulder City",
+      "metro": "Las Vegas",
+      "state": "NV",
+      "address": "DWP Building, 600 Nevada Way, Boulder City, NV 89005",
+      "lat": 35.976766,
+      "lng": -114.838646,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd Country social dancing 6:00–8:00 PM followed by West Coast Swing social dancing 8:00–11:00 PM.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": null,
+        "socialTime": "6:00 PM – 11:00 PM",
+        "scheduleSummary": "1st Saturday of every month · Country social dancing 6:00–8:00 PM · West Coast Swing social dancing 8:00–11:00 PM (occasionally skips holiday months; check Las Vegas WCS calendar)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$5",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.westcoastswinglasvegas.com/where-to-dance-wcs-in-vegas/",
+      "calendarUrl": "https://www.westcoastswingvegas.com/lv/las-vegas-dance-calendar/",
+      "sourcePlatform": "community_calendar",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Affordable monthly 1st Saturday community social dance at the historic DWP Building in Boulder City, featuring two hours of Country dancing followed by three hours of West Coast Swing for just $5."
+    },
+    {
+      "id": "reno-swings-wednesday-american-legion",
+      "name": "Reno Swings! Wednesday Night Lindy Hop",
+      "organizer": "Reno Swings!",
+      "city": "Reno",
+      "metro": "Reno",
+      "state": "NV",
+      "address": "American Legion Hall, 877 Ralston St, Reno, NV 89503",
+      "lat": 39.53494,
+      "lng": -119.822834,
+      "venueType": "community_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Reno Swings rotating DJs spinning vintage swing and Lindy Hop.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Wednesday · Beginner lesson & open practice room 7:00–8:00 PM (intermediate lesson & dress-up theme night on last Wednesday of the month) · Social dancing 8:00–9:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Monthly progressive beginner series every Wednesday 7:00–8:00 PM (plus an intermediate room on the last Wednesday of the month). No partner required.",
+      "coverCharge": "Donation-based",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://renoswings.com/",
+      "calendarUrl": "https://renoswings.com/category/dancing/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Northern Nevada's welcoming weekly Lindy Hop and vintage swing dance community, hosting donation-based Wednesday night lessons and DJ'd social dancing at Reno's American Legion Hall."
+    },
+    {
+      "id": "blsdc-west-coast-swing-ballroom-of-reno",
+      "name": "Biggest Little Swing Dance Club (BLSDC) Monthly WCS Social",
+      "organizer": "Biggest Little Swing Dance Club (BLSDC)",
+      "city": "Reno",
+      "metro": "Reno",
+      "state": "NV",
+      "address": "The Ballroom of Reno, 2540 Sutro St, Ste 4, Reno, NV 89512",
+      "lat": 39.552056,
+      "lng": -119.798518,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd West Coast Swing most months, with occasional special live-band nights.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 9:00 PM",
+        "scheduleSummary": "2nd Saturday of every month · Lesson 6:00–7:00 PM · West Coast Swing social dance party 7:00–9:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Pre-dance West Coast Swing lesson 6:00–7:00 PM ($10 club/sister-club members & students with ID, $15 non-members; The Ballroom of Reno also offers a free beginner WCS class Mondays at 6:00 PM).",
+      "coverCharge": "$15 non-members ($10 members & students; cash, check, or Venmo)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "http://blsdc.org/",
+      "calendarUrl": "https://www.meetdaisy.co/calendars/the-ballroom-of-reno-school-of-dance/events/west-coast-swing-social-by-blsdc",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Reno's longstanding West Coast Swing club (Biggest Little Swing Dance Club), hosting monthly 2nd Saturday lessons and social dances at the nonprofit Ballroom of Reno."
+    },
+    {
+      "id": "high-desert-country-swing-south-40-reno",
+      "name": "High Desert Country Tuesday Country Swing at South 40",
+      "organizer": "High Desert Country",
+      "city": "Reno",
+      "metro": "Reno",
+      "state": "NV",
+      "address": "South 40, 1445 S Meadows Pkwy, Reno, NV 89521",
+      "lat": 39.442332,
+      "lng": -119.74773,
+      "venueType": "bar_lounge",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd country swing, two-step, and line dance requests before and after lessons.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:30 PM – 8:30 PM",
+        "socialTime": "6:00 PM – 9:00 PM",
+        "scheduleSummary": "Every Tuesday · Doors & open music 6:00 PM · Beginner Country Swing Fundamentals 6:30 PM · Country Swing Moves & Combos 7:45 PM · Open dancing before and after lessons (3rd Tuesday focuses on Two-Step)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner Country Swing Fundamentals at 6:30 PM followed by Moves & Combos at 7:45 PM. No partner or experience required.",
+      "coverCharge": "Free",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.highdesertcountry.com/schedule-1",
+      "calendarUrl": "https://www.highdesertcountry.com/schedule-1",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "South Reno's weekly all-ages Country Swing night taught by High Desert Country every Tuesday at South 40, featuring beginner fundamentals, combo classes, and open social dancing."
+    },
+    {
+      "id": "high-desert-country-pure-country-canteen-reno",
+      "name": "High Desert Country Monthly Country Swing at Pure Country Canteen",
+      "organizer": "High Desert Country",
+      "city": "Reno",
+      "metro": "Reno",
+      "state": "NV",
+      "address": "Pure Country Canteen, 1537 S Virginia St, Reno, NV 89502",
+      "lat": 39.509224,
+      "lng": -119.804999,
+      "venueType": "honky_tonk",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd country swing music for workshop and open dancing at Midtown Reno's authentic honky-tonk.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "2:00 PM – 4:00 PM",
+        "socialTime": "2:00 PM – 6:00 PM",
+        "scheduleSummary": "One Sunday per month · Upper-level Country Swing workshop & open social dancing 2:00–6:00 PM (check High Desert Country schedule for exact monthly Sunday)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Upper-level Country Swing workshop focusing on technique, connection, and combos ($10 lesson fee, no partner required; basic Country Swing pattern recommended).",
+      "coverCharge": "$10",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.highdesertcountry.com/schedule-1",
+      "calendarUrl": "https://www.highdesertcountry.com/schedule-1",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly Sunday afternoon upper-level Country Swing workshop and social dance hosted by High Desert Country at Pure Country Canteen, Reno-Sparks's Midtown honky-tonk."
+    },
+    {
+      "id": "high-sierra-swing-dance-club-carson-city",
+      "name": "High Sierra Swing Dance Club Monthly WCS Dance",
+      "organizer": "High Sierra Swing Dance Club (HSSDC)",
+      "city": "Carson City",
+      "metro": "Carson City",
+      "state": "NV",
+      "address": "Brewery Arts Center, 449 W King St, Carson City, NV 89703",
+      "lat": 39.163851,
+      "lng": -119.769921,
+      "venueType": "arts_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Club DJs spinning West Coast Swing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          4
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Usually 4th Saturday of every month · Intermediate WCS lesson 6:30–7:30 PM · All-levels social dance 7:30–9:30 PM (December holiday party moves to early December; check HSSDC calendar)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Intermediate West Coast Swing lesson 6:30–7:30 PM ($10 HSSDC & sister club members, $15 non-members); social dance open to all levels, no partner required.",
+      "coverCharge": "$15 non-members ($10 HSSDC & sister club members)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://hssdc.org/",
+      "calendarUrl": "https://hssdc.org/upcoming-dances",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Carson City's welcoming West Coast Swing club, hosting monthly 4th Saturday lessons and social dances at the historic Brewery Arts Center in downtown Carson City."
+    },
+    {
+      "id": "duke-city-swing-tuesday-albuquerque",
+      "name": "Duke City Swing (Swingin' Tuesdays)",
+      "organizer": "Duke City Swing",
+      "city": "Albuquerque",
+      "metro": "Albuquerque",
+      "state": "NM",
+      "address": "In Motion Dance Studio, 222 Truman St NE, Albuquerque, NM 87108",
+      "lat": 35.08056,
+      "lng": -106.587355,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "musicNotes": "Weekly DJ'd swing dancing plus periodic live-band nights (e.g., Dec 15, 2026 Sleigh Bell Swing with Burque Jazz Bandits).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:15 PM – 8:15 PM",
+        "socialTime": "8:15 PM – 10:00 PM",
+        "scheduleSummary": "Every Tuesday · Beginner & intermediate swing lessons 7:15–8:15 PM · Social dancing 8:15–10:00 PM at In Motion Dance Studio."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and intermediate lessons at 7:15 PM before the social dance; no partner required.",
+      "coverCharge": "$7–$14 (includes beginner or intermediate lesson and social dance)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.instagram.com/dukecityswing/",
+      "calendarUrl": "https://www.visitalbuquerque.org/event/duke-citys-swingin-tuesdays/58684/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Albuquerque's flagship weekly Lindy Hop and vintage swing dance at In Motion Dance Studio, featuring beginner and intermediate drop-in lessons followed by social dancing and occasional live swing bands."
+    },
+    {
+      "id": "southwesties-abq-thursday-wcs",
+      "name": "SouthWesties ABQ Thursday West Coast Swing",
+      "organizer": "SouthWesties ABQ",
+      "city": "Albuquerque",
+      "metro": "Albuquerque",
+      "state": "NM",
+      "address": "Lloyd Shaw Dance Center, 5506 Coal Ave SE, Albuquerque, NM 87108",
+      "lat": 35.075673,
+      "lng": -106.584287,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing music spanning blues, pop, R&B, country, and hip-hop.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 7:45 PM",
+        "socialTime": "7:45 PM – 10:00 PM",
+        "scheduleSummary": "Every Thursday · Beginner West Coast Swing lesson 7:00–7:45 PM · Open social dance 7:45–10:00 PM at Lloyd Shaw Dance Center."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner lesson included every Thursday 7:00–7:45 PM; partners rotate throughout class, no partner or prior experience needed.",
+      "coverCharge": "First time free; $3 thereafter (lesson included)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://southwestiesabq.com/",
+      "calendarUrl": "https://southwestiesabq.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Albuquerque's welcoming weekly Thursday West Coast Swing community at the Lloyd Shaw Dance Center, with an inclusive beginner lesson every week and budget-friendly $3 admission."
+    },
+    {
+      "id": "strictly-swing-nm-third-saturday-wcs",
+      "name": "Strictly Swing New Mexico Monthly WCS Dance",
+      "organizer": "Strictly Swing New Mexico (SSNM)",
+      "city": "Albuquerque",
+      "metro": "Albuquerque",
+      "state": "NM",
+      "address": "CSP Dance Studios, 1624 Eubank Blvd NE, Albuquerque, NM 87112",
+      "lat": 35.098741,
+      "lng": -106.532754,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social music hosted by Strictly Swing New Mexico.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "3rd Saturday of the month · West Coast Swing social dance 7:30–10:00 PM at CSP Dance Studios (check calendar for special holiday start times)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$10 cash",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://strictlyswing.com/",
+      "calendarUrl": "https://strictlyswing.com/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly West Coast Swing social dance hosted by Strictly Swing New Mexico, a nonprofit dedicated to promoting WCS in New Mexico, held on 3rd Saturdays at CSP Dance Studios."
+    },
+    {
+      "id": "albuquerque-dance-club-saturday-social",
+      "name": "Albuquerque Dance Club 2nd & 4th Saturday Dances",
+      "organizer": "Albuquerque Dance Club (ADC)",
+      "city": "Albuquerque",
+      "metro": "Albuquerque",
+      "state": "NM",
+      "address": "Albuquerque Square Dance Center, 4909 Hawkins St NE, Albuquerque, NM 87109",
+      "lat": 35.161742,
+      "lng": -106.590469,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing",
+        "East Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd variety social mix featuring West Coast Swing, East Coast Swing, Country Two-Step, Nightclub Two-Step, Hustle, Ballroom, and Latin.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "2nd & 4th Saturdays of the month · Open variety social dance 7:00–10:00 PM at Albuquerque Square Dance Center."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$5 members / $8 non-members",
+      "ageLimit": "All ages",
+      "parkingNotes": "Located one block west of I-25 off Ellison/San Antonio exit with on-site lot parking.",
+      "website": "https://nmdance.com/",
+      "calendarUrl": "https://nmdance.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Albuquerque's largest social dance club (600+ members) hosting twice-monthly Saturday variety dances with heavy West Coast Swing, Country, and Ballroom rotation on one of the city's largest dance floors."
+    },
+    {
+      "id": "usa-dance-nm-sunday-social-albuquerque",
+      "name": "USA Dance of North Central New Mexico Sunday Dances",
+      "organizer": "USA Dance of North Central New Mexico (Chapter #5047)",
+      "city": "Albuquerque",
+      "metro": "Albuquerque",
+      "state": "NM",
+      "address": "Albuquerque Square Dance Center, 4915 Hawkins St NE, Albuquerque, NM 87109",
+      "lat": 35.161742,
+      "lng": -106.590469,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd social mix of Ballroom, Latin, East Coast Swing, West Coast Swing, Country-Western, and Hustle.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "1:45 PM – 3:00 PM",
+        "socialTime": "3:00 PM – 5:00 PM",
+        "scheduleSummary": "1st & 3rd Sundays · Preceded by beginner & intermediate lessons · Social dance 3:00–5:00 PM (Sep–May) and 6:30–8:30 PM (Jun–Aug) at Albuquerque Square Dance Center."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All regular dances are preceded by beginner and intermediate/advanced lessons included with admission; no partner required.",
+      "coverCharge": "$5 USA Dance members / $10 non-members (lessons included)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.usadancenm.org/",
+      "calendarUrl": "https://www.usadancenm.org/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Twice-monthly Sunday social dances hosted by USA Dance Chapter #5047 at the Albuquerque Square Dance Center, welcoming all levels with included lessons and a mix of Swing, Ballroom, and Latin."
+    },
+    {
+      "id": "csp-dance-studios-friday-country-variety-abq",
+      "name": "CSP Dance Studios Friday Country & Variety Swing Dances",
+      "organizer": "CSP Dance Studios",
+      "city": "Albuquerque",
+      "metro": "Albuquerque",
+      "state": "NM",
+      "address": "CSP Dance Studios, 1624 Eubank Blvd NE, Albuquerque, NM 87112",
+      "lat": 35.098741,
+      "lng": -106.532754,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd Country and Variety social music including East Coast Swing, West Coast Swing, Two Step, Cha Cha, Waltz, and Salsa.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          3,
+          5
+        ],
+        "lessonTime": "6:00 PM – 6:30 PM",
+        "socialTime": "6:30 PM – 9:00 PM",
+        "scheduleSummary": "Select Fridays (typically 3rd & 5th Fridays; e.g., Jan 15 & Jan 29, 2027) · Welcome beginner lesson 6:00–6:30 PM · Social dancing 6:30–9:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "30-minute welcome/beginner lesson 6:00–6:30 PM covering basics of 2–3 dances; no partner needed.",
+      "coverCharge": "$10 cash (welcome lesson included)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.cspdancestudios.com/",
+      "calendarUrl": "https://www.cspdancestudios.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Friendly Friday evening Country and Variety social dances at CSP Dance Studios in Albuquerque featuring East Coast Swing, West Coast Swing, and Two Step with an included beginner welcome lesson."
+    },
+    {
+      "id": "dirty-bourbon-csp-friday-country-swing-abq",
+      "name": "The Dirty Bourbon 2nd & 4th Friday Intro Country Dance Night",
+      "organizer": "CSP Dance Studios & The Dirty Bourbon Dance Hall & Saloon",
+      "city": "Albuquerque",
+      "metro": "Albuquerque",
+      "state": "NM",
+      "address": "The Dirty Bourbon Dance Hall & Saloon, 9800 Montgomery Blvd NE, Albuquerque, NM 87111",
+      "lat": 35.13059,
+      "lng": -106.532184,
+      "venueType": "bar",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Country Swing",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Country dance music with weekly live country bands and DJ sets on a 1,300 sq ft dance floor.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "6:15 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 2:00 AM",
+        "scheduleSummary": "2nd & 4th Fridays of the month (e.g., Jan 8 & Jan 22, 2027) · Doors 6:00 PM · Intro Country Dance Lesson by CSP at 6:15 PM · Live music & open dancing until 2:00 AM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Intro Country Dance Lesson led by CSP Dance Studios starting at 6:15 PM on 2nd and 4th Fridays (doors open at 6:00 PM).",
+      "coverCharge": "$5 (6:00–8:00 PM), $7 after 8:00 PM",
+      "ageLimit": "21+",
+      "parkingNotes": null,
+      "website": "https://thedirtybourbon.com/about-us",
+      "calendarUrl": "https://www.cspdancestudios.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Albuquerque's flagship Country Western dance hall and saloon featuring a 1,300 sq ft dance floor, weekly live bands, and 2nd & 4th Friday beginner country dance lessons taught by CSP Dance Studios."
+    },
+    {
+      "id": "tractor-brewing-wells-park-gin-and-jazz-abq",
+      "name": "Gin & Jazz at Tractor Brewing – Wells Park",
+      "organizer": "Tractor Brewing Company – Wells Park",
+      "city": "Albuquerque",
+      "metro": "Albuquerque",
+      "state": "NM",
+      "address": "Tractor Brewing – Wells Park, 1800 4th St NW, Albuquerque, NM 87102",
+      "lat": 35.102064,
+      "lng": -106.648189,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Concrete / Bar Floor",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live hot jazz and swing bands including Burque Jazz Bandits, Swing Magique, and local jazz combos.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "5:00 PM – 10:00 PM",
+        "scheduleSummary": "Monthly on 4th Fridays (verified Oct 23, Nov 27, 2026 & Jan 22, 2027) · Live swing & jazz sets 5:00–10:00 PM."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://getplowed.com/",
+      "calendarUrl": "https://www.burquejazzbandits.com/schedule",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly 4th Friday live jazz and swing night at Tractor Brewing's Wells Park taproom featuring rotating local hot jazz bands like Burque Jazz Bandits and Swing Magique."
+    },
+    {
+      "id": "santa-fe-swing-monday-night-odd-fellows",
+      "name": "Santa Fe Swing — Monday Night Swing! (MNS!)",
+      "organizer": "Santa Fe Swing Dance Society (SFSDS, est. 1997)",
+      "city": "Santa Fe",
+      "metro": "Santa Fe",
+      "state": "NM",
+      "address": "Odd Fellows Hall, 1125 Cerrillos Rd, Santa Fe, NM 87505",
+      "lat": 35.673912,
+      "lng": -105.960419,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "Weekly DJ'd swing dancing with occasional live-band nights ($20 admission when live bands play).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:15 PM – 8:15 PM",
+        "socialTime": "8:15 PM – 9:30 PM",
+        "scheduleSummary": "Every Monday · Drop-in swing lesson 7:15–8:15 PM · DJ'd social dance 8:15–9:30 PM+ at Odd Fellows Hall."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in lesson at 7:15 PM included with $10 admission; no partner needed, all levels welcome.",
+      "coverCharge": "$10 lesson & dance / $5 social dance only ($20 on live-band nights)",
+      "ageLimit": "All ages (smoke- and alcohol-free)",
+      "parkingNotes": null,
+      "website": "https://www.santafeswing.org/",
+      "calendarUrl": "https://www.ioofsfnm.org/copy-of-swing-dance",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Santa Fe's long-running weekly Monday night swing dance (since 1997), hosted by the nonprofit Santa Fe Swing Dance Society at Odd Fellows Hall with a top-notch wood floor, drop-in lesson, and Balboa/Lindy community."
+    },
+    {
+      "id": "studio-cinco-sunday-swing-dance-station-santa-fe",
+      "name": "Studio Cinco Sunday Swing at Dance Station",
+      "organizer": "Studio Cinco (Mike & Elli)",
+      "city": "Santa Fe",
+      "metro": "Santa Fe",
+      "state": "NM",
+      "address": "Dance Station, 947B W Alameda St, Santa Fe, NM 87501",
+      "lat": 35.688488,
+      "lng": -105.958822,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd classic swing music for drop-in Jitterbug and 6- and 8-count Lindy Hop classes and partner rotation.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "5:30 PM – 7:30 PM",
+        "socialTime": null,
+        "scheduleSummary": "Every Sunday · Basic Swing (Jitterbug & 6-count Lindy Hop) 5:30–6:15 PM · Intermediate Swing/Lindy Hop 6:30–7:30 PM at Dance Station."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-ins welcome every Sunday (no partner or experience needed for the 5:30 PM Basic Swing class; partners rotate). Fragrance-free policy.",
+      "coverCharge": "$20/class or sliding scale",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://studiocinco.org/Swing-Classes/",
+      "calendarUrl": "https://studiocinco.org/Swing-Classes/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Weekly Sunday evening drop-in Jitterbug and Lindy Hop swing classes taught by Mike & Elli of Studio Cinco at Santa Fe's Dance Station, with verified weekly sessions running through December 2026 and January 2027."
+    },
+    {
+      "id": "los-alamos-monday-ballroom-swing-dance",
+      "name": "Los Alamos Monday Night Ballroom & Swing Dance",
+      "organizer": "Los Alamos County Recreation Division & Los Alamos Ballroom Dancers",
+      "city": "Los Alamos",
+      "metro": "Los Alamos",
+      "state": "NM",
+      "address": "Los Alamos County Golf Course Community Room, 4244 Diamond Dr, Los Alamos, NM 87544",
+      "lat": 35.900961,
+      "lng": -106.3063,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd social practice mix featuring West Coast Swing, East Coast Swing, Waltz, Foxtrot, Cha-Cha, and Rumba.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:00 PM",
+        "scheduleSummary": "Every Monday · Free lesson 7:00–8:00 PM · Open social dancing & practice 8:00–9:00 PM (temporarily at Los Alamos County Golf Course Community Room while Betty Ehart Senior Center is closed)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free rotating-style lessons at 7:00 PM covering beginner basics and styling tips (including West Coast Swing and East Coast Swing); teens and adults welcome, no partner needed.",
+      "coverCharge": "Free",
+      "ageLimit": "Teens and adults",
+      "parkingNotes": null,
+      "website": "https://www.losalamosnm.gov/Community/Events/Ballroom-Dancing",
+      "calendarUrl": "https://losalamos.dance/events.html",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Free weekly Monday night community dance lesson and open social practice in Los Alamos featuring West Coast Swing, East Coast Swing, and Ballroom styles, hosted by Los Alamos County Recreation."
+    },
+    {
+      "id": "sol-ballroom-friday-dance-party-las-cruces",
+      "name": "SOL Ballroom Every-Other-Friday Dance Party",
+      "organizer": "SOL Ballroom Dance Center",
+      "city": "Las Cruces",
+      "metro": "Las Cruces",
+      "state": "NM",
+      "address": "SOL Ballroom Dance Center, 200 S Solano Dr Ste 1, Las Cruces, NM 88001",
+      "lat": 32.311848,
+      "lng": -106.765162,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd social party mix spanning Swing, Country, Ballroom, Latin, and Nightclub dances.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every other Friday (typically 2nd & 4th Fridays) · Group dance lesson 7:00–8:00 PM · Social dance party 8:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-levels group dance lesson 7:00–8:00 PM included with party admission; no partner or experience needed. Dance shoes or non-streaking street shoes required (no boots).",
+      "coverCharge": "$20 adults / $11 students under 25 / Free kids under 12 (includes lesson & party)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.solballroom.com/",
+      "calendarUrl": "https://www.solballroom.com/partiesandevents.html",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Las Cruces's premier social dance center hosting lively every-other-Friday dance parties with a 7:00 PM beginner group lesson and social dancing across Swing, Country, Ballroom, and Latin."
+    }
+  ],
+  "bands": [
+    {
+      "id": "wholly-cats-swing-club-tucson",
+      "name": "Wholly Cats Swing Club",
+      "city": "Tucson",
+      "metro": "Tucson",
+      "state": "AZ",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "Benny Goodman & Charlie Christian Small-Group Swing",
+      "bio": "Tucson's premier swing dance band led by musical director Marc Rosen (clarinet/tenor sax) and guitarist Tony Spear, specializing in Benny Goodman Sextet and Charlie Christian-era swing alongside Duke Ellington, Peggy Lee, and Louis Prima with vocalist Chelsee Hicks.",
+      "members": [
+        "Marc Rosen (clarinet, tenor saxophone)",
+        "Tony Spear (guitar)",
+        "Chelsee Hicks (vocals)"
+      ],
+      "website": "https://www.facebook.com/whollycatsswingclub",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "The Century Room at Hotel Congress",
+          "city": "Tucson",
+          "frequency": "monthly",
+          "dayOfWeek": "Thursday",
+          "startTime": "6:30 PM",
+          "endTime": null,
+          "scheduleText": "Monthly residency (typically 1st Thursday) at The Century Room at Hotel Congress, plus annual appearances at Phoenix Lindy Exchange.",
+          "cover": "$15–$25",
+          "notes": "21+ jazz club residency; check Hotel Congress calendar for upcoming monthly dates."
+        }
+      ],
+      "sourceUrl": "https://www.imc-az.com/post/local-spotlight-wholly-cats-swing-club",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "new-guard-big-band-phoenix",
+      "name": "The New Guard Big Band",
+      "city": "Mesa",
+      "metro": "Phoenix",
+      "state": "AZ",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "Count Basie-Style 17-Piece Big Band Swing",
+      "bio": "17-piece Phoenix-area jazz orchestra based at Mesa Community College and managed by Kevin Tangney, focusing on the swinging arrangements of Count Basie and his Famous Orchestra for both concert and live swing dance floors.",
+      "members": [
+        "Kevin Tangney (manager / director)",
+        "Erin Lindsey (guest vocals)",
+        "Joe Giacinto (guest clarinet)"
+      ],
+      "website": "https://www.mesacc.edu/arts/event/2026-12/new-guard-big-band",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "The Duce (South Central Swing) & Mesa Community College PAC Lobby",
+          "city": "Phoenix / Mesa",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": "7:00 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "Select live swing dances and big-band concerts across Phoenix & Mesa (e.g., South Central Swing at The Duce Nov 20, 2026; MCC Performing Arts Center Lobby dance Dec 15, 2026).",
+          "cover": "$10+",
+          "notes": "Regularly partners with Phoenix Lindy Hop organizers for live big-band dance nights."
+        }
+      ],
+      "sourceUrl": "https://www.mesacc.edu/arts/event/2026-12/new-guard-big-band",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "aiden-oh-quintet-phoenix",
+      "name": "Aiden Oh Quintet",
+      "city": "Chandler",
+      "metro": "Phoenix",
+      "state": "AZ",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Small-Group Swing & Straight-Ahead Jazz",
+      "bio": "Phoenix East Valley jazz and swing quintet led by Chandler pianist Aiden Oh, performing live swing dance sets for the local Lindy Hop community.",
+      "members": [
+        "Aiden Oh (piano)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "hepkats-monday-swing-mesa",
+          "venueName": "Guild of the Vale (Hepkats Monday Night Swing)",
+          "city": "Mesa",
+          "frequency": "select_dates",
+          "dayOfWeek": "Monday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Featured live band for Hepkats Holiday Swing Dance at Guild of the Vale on Mon Dec 21, 2026 (lesson 7:15 PM, live music social 8:00–11:00 PM).",
+          "cover": "$20",
+          "notes": "Special live-music Monday night at Hepkats."
+        }
+      ],
+      "sourceUrl": "https://happeningnext.com/event/hepkats-holiday-swing-dance-with-the-aiden-oh-quintet-dress-to-impress-eid3a0eed7adq",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "the-sugar-thieves-phoenix",
+      "name": "The Sugar Thieves",
+      "city": "Phoenix",
+      "metro": "Phoenix",
+      "state": "AZ",
+      "styles": [
+        "Blues",
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "subgenre": "American Roots, Blues & Swing",
+      "bio": "High-energy Phoenix roots, blues, and jazz-swing band active since 2006, blending vintage blues, swing, and New Orleans-flavored grooves at Arizona dance clubs and festivals.",
+      "members": [],
+      "website": "https://sugarthieves.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "The Rhythm Room",
+          "city": "Phoenix",
+          "frequency": "monthly",
+          "dayOfWeek": null,
+          "startTime": "8:00 PM",
+          "endTime": null,
+          "scheduleText": "Regular live club dates at The Rhythm Room in Phoenix (confirmed 2027 dates: Jan 16, Feb 19, Mar 27, 2027 at 8:00 PM) plus Chandler Mardi Gras Fest (Feb 6, 2027).",
+          "cover": null,
+          "notes": "1019 E Indian School Rd, Phoenix, AZ 85014."
+        }
+      ],
+      "sourceUrl": "https://sugarthieves.com/shows/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "the-nash-big-band-phoenix",
+      "name": "The Nash Big Band",
+      "city": "Phoenix",
+      "metro": "Phoenix",
+      "state": "AZ",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Classic Ellington & Big Band Swing",
+      "bio": "Downtown Phoenix's house big band at The Nash Jazz Club, featuring top Valley jazz musicians performing Duke Ellington and classic big-band swing repertoire under the direction of Rachel Eckroth.",
+      "members": [
+        "Rachel Eckroth (director)"
+      ],
+      "website": "https://thenash.org/events",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "The Nash Jazz Club",
+          "city": "Phoenix",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "3:00 PM",
+          "endTime": null,
+          "scheduleText": "Select seasonal big-band performances at The Nash (e.g., Duke Ellington's Nutcracker Suite matinee on Sun Dec 20, 2026 at 3:00 PM).",
+          "cover": null,
+          "notes": "110 E Roosevelt St, Phoenix, AZ 85004; half-price student tickets available."
+        }
+      ],
+      "sourceUrl": "https://thenash.org/events/the-ellington-nutcracker-suite-performed-by-the-nash-big-band-matinee/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "hot-house-west-swing-orchestra",
+      "name": "Hot House West Swing Orchestra",
+      "city": "Salt Lake City",
+      "metro": "Salt Lake City",
+      "state": "UT",
+      "styles": [
+        "Lindy Hop",
+        "Swing",
+        "Western Swing"
+      ],
+      "subgenre": "14-piece Swing Orchestra / Big Band",
+      "bio": "Utah nonprofit Hot House West's professional 14-piece swing orchestra, bringing the swing-era sound to life with vocals, guitar, violin, horns and rhythm section. Utah Best of State Vocal/Instrumental Band in 2025 and 2026. Presents summer 'Joy in Rhythm' swing dance concerts and is the featured live band for Salt City Stomp.",
+      "members": [],
+      "website": "https://www.hothousewest.org/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Salt City Stomp (Pioneer Building, Utah State Fairpark)",
+          "city": "Salt Lake City",
+          "frequency": "annual",
+          "dayOfWeek": "Saturday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Featured live band at Salt City Stomp 2027, Saturday, February 20, 2027",
+          "cover": null,
+          "notes": "Annual Lindy Hop exchange weekend, Feb 19–21, 2027."
+        },
+        {
+          "venueId": "gallivan-center-dance-nights-summer",
+          "venueName": "Gallivan Center (Joy in Rhythm summer swing dance concerts)",
+          "city": "Salt Lake City",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Summer 2026 Joy in Rhythm free outdoor swing dance concerts at the Gallivan Center (June 11, June 24, July 10, July 23, Aug 28, 2026)",
+          "cover": "Free",
+          "notes": "Seasonal summer series; 2027 dates not yet announced."
+        }
+      ],
+      "sourceUrl": "https://hothousewest.org/events",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "state-street-stompers",
+      "name": "The State Street Stompers",
+      "city": "Salt Lake City",
+      "metro": "Salt Lake City",
+      "state": "UT",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Swing"
+      ],
+      "subgenre": "Traditional 1920s–30s Jazz / Hot Jazz Dance Band",
+      "bio": "Utah traditional jazz band playing 1920s and 1930s 'old school jazz' inspired by Fats Waller, Eddie Lang and the Boswell Sisters, music made for dance halls. Listed as a live band for Salt City Stomp and opened Hot House West's June 24, 2026 Joy in Rhythm dance concert.",
+      "members": [],
+      "website": null,
+      "instagram": "https://www.instagram.com/state_street_stompers/",
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Salt City Stomp",
+          "city": "Salt Lake City",
+          "frequency": "annual",
+          "dayOfWeek": null,
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Listed live band for Salt City Stomp (Feb 19–21, 2027)",
+          "cover": null,
+          "notes": null
+        },
+        {
+          "venueId": "gallivan-center-dance-nights-summer",
+          "venueName": "Gallivan Center (Joy in Rhythm II)",
+          "city": "Salt Lake City",
+          "frequency": "select_dates",
+          "dayOfWeek": "Wednesday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Opening set at Joy in Rhythm II swing dance concert, Wednesday, June 24, 2026",
+          "cover": "Free",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.saltcitystomp.com/music",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "phoenix-jazz-and-swing-big-band",
+      "name": "Phoenix Jazz & Swing Big Band",
+      "city": "Salt Lake City",
+      "metro": "Salt Lake City",
+      "state": "UT",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "subgenre": "Big Band / Swing",
+      "bio": "Salt Lake City big band 'serving up happy Big Band music since 1992', a 501(c)(3) led by president Cy Schmidt. Played swing dance nights at the Gallivan Center's 2026 Dance Nights on June 23 and September 1.",
+      "members": [],
+      "website": "https://phoenixjazzband.org/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "gallivan-center-dance-nights-summer",
+          "venueName": "Gallivan Center Dance Nights",
+          "city": "Salt Lake City",
+          "frequency": "select_dates",
+          "dayOfWeek": "Tuesday",
+          "startTime": "19:30",
+          "endTime": "21:15",
+          "scheduleText": "Swing dancing with Phoenix Jazz Band at Gallivan Center Dance Nights, Tue June 23 and Tue Sept 1, 2026",
+          "cover": "Free",
+          "notes": "Seasonal summer series."
+        }
+      ],
+      "sourceUrl": "https://thegallivancenter.com/event/dance-nights-4/2026-06-02/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "the-coffee-note-swing-quartet-las-vegas",
+      "name": "The Coffee Note Swing Quartet",
+      "city": "Las Vegas",
+      "metro": "Las Vegas",
+      "state": "NV",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa"
+      ],
+      "subgenre": "Small-Group Swing & Traditional Jazz",
+      "bio": "House swing jazz quartet featured at The Coffee Note's Thursday Night Swing Dance Social with Swing Dance Vegas in Las Vegas.",
+      "members": [],
+      "website": "https://www.thecoffeenotelv.com/",
+      "instagram": "https://www.instagram.com/thecoffeenotelv/",
+      "gigs": [
+        {
+          "venueId": "swing-dance-vegas-coffee-note-thursday",
+          "venueName": "Swing Dance Vegas Thursday Night Social at The Coffee Note",
+          "city": "Las Vegas",
+          "frequency": "monthly",
+          "dayOfWeek": "Thursday",
+          "startTime": "7:30 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Select 1st & 3rd Thursdays · 7:30–10:00 PM at The Coffee Note (with Swing Dance Vegas)",
+          "cover": "$22 (includes 1 drink & beginner lesson)",
+          "notes": "Part of Swing Dance Vegas's live-band rotation on 1st and 3rd Thursdays at The Coffee Note (verified December 2026)."
+        }
+      ],
+      "sourceUrl": "https://www.thecoffeenotelv.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "jazz-vegas-orchestra-las-vegas",
+      "name": "Jazz Vegas Orchestra",
+      "city": "Las Vegas",
+      "metro": "Las Vegas",
+      "state": "NV",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "18-Piece Big Band Swing & Jazz",
+      "bio": "Professional 18-piece big band of the Jazz Outreach Initiative (JOI), founded in 2020 and composed of Southern Nevada's top jazz musicians, composers, and arrangers, regularly headlining big band swing and jazz concerts at Myron's at The Smith Center.",
+      "members": [],
+      "website": "https://www.jazzoutreachinitiative.org/jvo",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Myron's at The Smith Center",
+          "city": "Las Vegas",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": "7:00 PM",
+          "endTime": "8:30 PM",
+          "scheduleText": "Select concert dates at Myron's at The Smith Center (check Smith Center / JOI calendar)",
+          "cover": "$33–$56 (ticketed)",
+          "notes": "Seated cabaret concert hall featuring classic big band swing programs throughout the 2026–2027 season."
+        }
+      ],
+      "sourceUrl": "https://www.jazzoutreachinitiative.org/jvo",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "reno-jazz-orchestra-reno",
+      "name": "Reno Jazz Orchestra",
+      "city": "Reno",
+      "metro": "Reno",
+      "state": "NV",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "17-Piece Big Band Jazz & Swing",
+      "bio": "Northern Nevada's premier big band jazz orchestra since 1996, led by Music Director Dr. Greg Johnson, presenting classic big band swing and jazz concerts across Reno and Lake Tahoe.",
+      "members": [
+        "Dr. Greg Johnson (Music Director)"
+      ],
+      "website": "https://www.renojazzorchestra.org/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Nightingale Concert Hall (UNR)",
+          "city": "Reno",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Select seasonal concerts at UNR Nightingale Concert Hall and Northern Nevada venues (2026–2027 season)",
+          "cover": "Ticketed",
+          "notes": "Verified active 2026–2027 season including December 2026 holiday concerts and March/May 2027 Quintessence Series dates."
+        }
+      ],
+      "sourceUrl": "https://www.renojazzorchestra.org/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "mile-high-jazz-band-carson-city",
+      "name": "Mile High Jazz Band",
+      "city": "Carson City",
+      "metro": "Carson City",
+      "state": "NV",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "Big Band Swing & Classic Jazz",
+      "bio": "Carson City's resident nonprofit big band (supported by the Mile High Jazz Band Association since 2001), featuring vocalist Jakki Ford and hosting Carson City's annual Jazz & Beyond Music Festival alongside monthly big-band shows.",
+      "members": [
+        "Jakki Ford (vocals)",
+        "David Bugli (bandleader/president)"
+      ],
+      "website": "https://milehighjazz.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Gina's Good Life Music & Lounge (Carson Nugget)",
+          "city": "Carson City",
+          "frequency": "monthly",
+          "dayOfWeek": "Tuesday",
+          "startTime": "7:00 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "Select monthly Tuesday evenings · 7:00–9:00 PM at Gina's Good Life Music & Lounge (507 N Carson St, Carson City)",
+          "cover": null,
+          "notes": "Verified active December 2026 ('Following Stars' big-band jazz evening on Dec 8, 2026); check milehighjazz.com for upcoming monthly dates."
+        }
+      ],
+      "sourceUrl": "https://milehighjazz.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "burque-jazz-bandits",
+      "name": "Burque Jazz Bandits",
+      "city": "Albuquerque",
+      "metro": "Albuquerque",
+      "state": "NM",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Charleston",
+        "East Coast Swing"
+      ],
+      "subgenre": "1920s–40s Hot Jazz & Swing",
+      "bio": "Albuquerque hot jazz and swing band formed out of the local swing dance community, performing danceable 1920s–1940s jazz standards with sizzling violin, guitar, bass, vocals, and guest horns across Albuquerque and Santa Fe.",
+      "members": [
+        "Racquelita Torres (vocals, kazoo)",
+        "Arthur Knouse (violin)",
+        "Amado Peña (rhythm guitar)",
+        "Matthew (bass)"
+      ],
+      "website": "https://www.burquejazzbandits.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "duke-city-swing-tuesday-albuquerque",
+          "venueName": "Duke City Swing (In Motion Dance Studio)",
+          "city": "Albuquerque",
+          "frequency": "select_dates",
+          "dayOfWeek": "Tuesday",
+          "startTime": "8:00 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Special live-band Tuesday nights at Duke City Swing (e.g., Dec 15, 2026 Sleigh Bell Swing / Winter Dance)",
+          "cover": "$7–$14",
+          "notes": "222 Truman St NE, Albuquerque"
+        },
+        {
+          "venueId": "tractor-brewing-wells-park-gin-and-jazz-abq",
+          "venueName": "Gin & Jazz at Tractor Brewing – Wells Park",
+          "city": "Albuquerque",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:00 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Select Friday Gin & Jazz nights (upcoming Fri Jan 22, 2027, 8:00–10:00 PM)",
+          "cover": null,
+          "notes": "1800 4th St NW, Albuquerque"
+        },
+        {
+          "venueId": null,
+          "venueName": "Santa Fe Swing / Balboa Events (The Hutt & Paradiso)",
+          "city": "Santa Fe",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "7:30 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "Regularly headlines Santa Fe swing & Balboa dances (Breaking Bal Oct 16, 2026; Balboa Workshop at The Hutt Feb 6, 2027; Paradiso Feb 19, 2027)",
+          "cover": null,
+          "notes": "Also booked at Babydoll's House of Jazz & Blues in Albuquerque on Thu Jan 28, 2027 (6:30–9:00 PM)."
+        }
+      ],
+      "sourceUrl": "https://www.burquejazzbandits.com/schedule",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "the-band-of-enchantment",
+      "name": "The Band of Enchantment",
+      "city": "Albuquerque",
+      "metro": "Albuquerque",
+      "state": "NM",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "East Coast Swing"
+      ],
+      "subgenre": "14-Piece Swing Big Band & Jazz Orchestra",
+      "bio": "Albuquerque and Santa Fe's 14-piece swing big band led by trumpeter, composer, and arranger Robert \"Robby\" Beasley, performing original big-band arrangements for swing dances, festivals like Breaking Bal, and jazz clubs.",
+      "members": [
+        "Robert \"Robby\" Beasley (bandleader, trumpet, arranger)"
+      ],
+      "website": "https://robertbeasleymusic.com/about/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Paradiso Santa Fe",
+          "city": "Santa Fe",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "7:30 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Select weekend swing dances and holiday big-band shows (e.g., Fri Dec 18, 2026 & Breaking Bal Saturday Night Swing Dances)",
+          "cover": null,
+          "notes": "903 Early St, Santa Fe, NM"
+        },
+        {
+          "venueId": null,
+          "venueName": "Babydoll's House of Jazz & Blues",
+          "city": "Albuquerque",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "6:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Select weekend engagements (e.g., Sat Dec 19 & Sun Dec 20, 2026)",
+          "cover": null,
+          "notes": "6501 Americas Pkwy NE Ste 110, Albuquerque, NM"
+        }
+      ],
+      "sourceUrl": "https://www.paradisosantafe.com/events/a-very-jazzy-christmas-albuquerques-14-piece-band-the-band-of-enchantment-3",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "los-alamos-big-band",
+      "name": "Los Alamos Big Band",
+      "city": "Los Alamos",
+      "metro": "Los Alamos",
+      "state": "NM",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "1940s Glenn Miller-Style 16-Piece Swing Big Band",
+      "bio": "Northern New Mexico's 16-instrument 1940s swing big band carrying on Los Alamos's WWII-era dance band tradition since 1984 under director Jan McDonald, playing community swing dances at Fuller Lodge and across Northern NM.",
+      "members": [
+        "Jan McDonald (band director)"
+      ],
+      "website": "https://www.losalamosbigband.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Fuller Lodge Community Swing Dance",
+          "city": "Los Alamos",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Seasonal Community Swing Dances at Fuller Lodge (2026 dates included Feb 14 & Oct 16, 2026; plus May 1, 2026 at Betty Ehart Senior Center)",
+          "cover": null,
+          "notes": "2132 Central Ave, Los Alamos, NM"
+        }
+      ],
+      "sourceUrl": "http://www.losalamosbigband.com/news--events.html",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "border-jazz-orchestra",
+      "name": "Border Jazz Orchestra",
+      "city": "Las Cruces",
+      "metro": "Las Cruces",
+      "state": "NM",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Classic Swing Big Band (20-Piece Jazz Orchestra)",
+      "bio": "Founded in 1991 by Dr. Frank \"Pancho\" Romero and affiliated with the Mesilla Valley Jazz & Blues Society, this 20-piece Las Cruces / El Paso swing big band performs classic big-band swing concerts and seasonal dances across Southern New Mexico.",
+      "members": [
+        "Dr. Frank \"Pancho\" Romero (founder, director, trumpet)",
+        "Daniel \"Danny\" Garcia Jr. (lead alto saxophone)",
+        "Roman Cipriani",
+        "Jessika Brust (vocals)"
+      ],
+      "website": "https://www.mvjazzblues.net/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "NMSU Atkinson Recital Hall",
+          "city": "Las Cruces",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "7:00 PM",
+          "endTime": null,
+          "scheduleText": "Seasonal Mesilla Valley Jazz & Blues Society concerts (e.g., Valentine's Day Concert Feb 14, 2026 & \"Swingin' in the Holidays\" Dec 12, 2026 at 7:00 PM)",
+          "cover": "Free",
+          "notes": "1075 N Horseshoe St, Las Cruces, NM"
+        }
+      ],
+      "sourceUrl": "https://www.lascrucesbulletin.com/stories/inside-the-border-jazz-orchestra,192298",
+      "lastVerified": "2026-12-20"
+    }
+  ]
+}
