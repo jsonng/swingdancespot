@@ -1,0 +1,598 @@
+{
+  "wave": "us-kentucky-statewide",
+  "researchedAt": "2026-12-21",
+  "states": [
+    "KY"
+  ],
+  "coverage": "statewide",
+  "venues": [
+    {
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "ageLimit": "21+ (per Do502 listing)",
+      "parkingNotes": "Moose Lodge parking lot",
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-21",
+      "id": "derby-city-bop-tuesday-moose-lodge-5-louisville",
+      "name": "Derby City Bop Tuesday Night Dance",
+      "organizer": "Derby City Bop (Derby City Boogie Dancers Inc.)",
+      "city": "Louisville",
+      "metro": "Louisville",
+      "state": "KY",
+      "address": "Moose Lodge #5, 4615 Fegenbush Ln, Louisville, KY 40228",
+      "lat": 38.1820079,
+      "lng": -85.636966,
+      "venueType": "lodge_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing",
+        "East Coast Swing",
+        "Bop / Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd by club DJs Brook \"Miss DJ\" Jenkins, Mike Hall and Jerry \"Sixty Minute Man\" Cole. Music focuses on blues dance music, beach/Carolina shag and contemporary West Coast Swing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:00 PM – 6:45 PM (free dance lesson; one club page says lessons start around 7:00 PM)",
+        "socialTime": "6:45 PM – 10:00 PM",
+        "scheduleSummary": "Every Tuesday · Doors 5:00–6:00 PM · Dance lesson 6:00–6:45 PM · Open dancing 6:45–10:00 PM. Monthly themes: 1st Tuesday Bop Birthday, 2nd Club Shirt Night, 3rd Taco Tuesday, 4th Old School Tuesday."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free weekly dance lesson each Tuesday (rotating East Coast Swing, West Coast Swing, Cha Cha, Night Club Two-Step, Hustle, partner and line dances). No partner needed.",
+      "coverCharge": "$5 general admission; free for Derby City Bop members, Moose members and American Bop Association club members",
+      "website": "https://www.derbycitybop.com/",
+      "sourcePlatform": "official_website",
+      "description": "Nonprofit club founded in 1989 to preserve Bop, Shag and swing dances (West Coast Swing is its primary swing style). Weekly Tuesday dance in the Moose Lodge #5 ballroom on a ~2,600 sq ft floating dance floor, with food and cash bar. Also listed on the Moose Lodge #5 monthly events page (\"Bop Club Tuesdays\")."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "ageLimit": "21+ (lodge)",
+      "parkingNotes": "Moose Lodge parking lot",
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-21",
+      "id": "derby-city-bop-2nd-saturday-theme-dance-louisville",
+      "name": "Derby City Bop 2nd Saturday Theme Dance",
+      "organizer": "Derby City Bop (Derby City Boogie Dancers Inc.)",
+      "city": "Louisville",
+      "metro": "Louisville",
+      "state": "KY",
+      "address": "Moose Lodge #5, 4615 Fegenbush Ln, Louisville, KY 40228",
+      "lat": 38.1820079,
+      "lng": -85.636966,
+      "venueType": "lodge_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing",
+        "East Coast Swing",
+        "Bop / Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd by Derby City Bop club DJs; themed nights (e.g. luau, Great Gatsby, Western, holiday ball).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "6:00 PM – 11:00 PM (typical; varies by theme)",
+        "scheduleSummary": "Normally the 2nd Saturday of each month (club says there are exceptions; no Saturday dances in January & November, and the December dance is the first Saturday Holiday Ball). Check the club calendar/hotline (502) 438-8408."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$5 Derby City Bop members · $10 non-members (special events like the Holiday Ball priced separately)",
+      "website": "https://www.derbycitybop.com/dancing",
+      "sourcePlatform": "official_website",
+      "description": "Monthly themed Saturday dance by Derby City Bop at Moose Lodge #5, separate from the weekly Tuesday night. Singles welcome."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-21",
+      "id": "lets-dance-louisville-wcs-party",
+      "name": "Let's Dance! West Coast Swing Party",
+      "organizer": "Let's Dance! (Louisville) – Louisville's West Coast Swing Hub",
+      "city": "Louisville",
+      "metro": "Louisville",
+      "state": "KY",
+      "address": "St. Matthew's Episcopal Church, 330 N Hubbards Ln, Louisville, KY 40207",
+      "lat": 38.2625886,
+      "lng": -85.6445189,
+      "venueType": "community_hall",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          5,
+          6
+        ],
+        "lessonTime": "6:30 PM – 7:15 PM (Beginner or Level 2)",
+        "socialTime": "7:15 PM – 11:30 PM",
+        "scheduleSummary": "Roughly twice a month on a Friday or Saturday evening · Lessons 6:30 PM · Social dance 7:15–11:30 PM. 2026 dates found: Fri Oct 16 (Highland Community Ministries), Fri Oct 30 (Halloween Costume Party), Fri Nov 13 and Sat Nov 28 (St. Matthew's Episcopal). Venue and dates vary — check the Let's Dance! (Louisville) Facebook group."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Choice of Beginner or Level 2 lesson at 6:30 PM, included in admission; no partner needed.",
+      "coverCharge": "$15 per person (includes lesson and social dance)",
+      "website": "https://www.facebook.com/groups/130647078999391/",
+      "sourcePlatform": "event_listing",
+      "description": "Louisville's community West Coast Swing social group, which calls itself \"Louisville's West Coast Swing Hub\". Evening parties with a lesson followed by social dancing until 11:30 PM, usually at St. Matthew's Episcopal Church in St. Matthews (some dates at Highland Community Ministries or St. Andrew's Episcopal)."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://louisvillejazz.org/events/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-21",
+      "id": "tea-dance-louisville-american-legion-post-180",
+      "name": "Tea Dance Louisville (Thursday Afternoon Live-Band Dance)",
+      "organizer": "Tea Dance Louisville",
+      "city": "Louisville",
+      "metro": "Louisville",
+      "state": "KY",
+      "address": "Zachary Taylor American Legion Post 180, 4610 Shelbyville Rd, Louisville, KY 40207",
+      "lat": 38.2507557,
+      "lng": -85.6297671,
+      "venueType": "lodge_hall",
+      "sizeTier": "small",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live music by Gary Hicks and the NewTones; dancers cha-cha, waltz, tango, rumba, swing and line dance.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "1:30 PM – 3:30 PM",
+        "scheduleSummary": "Every Thursday afternoon, rain or shine, 1:30–3:30 PM (occasional weeks off, e.g. Christmas week). Listed on the Louisville Jazz Society calendar for Thu Dec 3, 10 and 17, 2026."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": null,
+      "website": "https://www.facebook.com/p/Tea-Dance-Louisville-100075455307131/",
+      "sourcePlatform": "event_calendar",
+      "description": "Weekly afternoon social dance at the Zachary Taylor American Legion Post, with live music from the NewTones; swing is one of the dances played alongside ballroom and Latin styles. Drinks and snacks available. Mixed-style dance rather than a dedicated swing night."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Plenty of parking",
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-21",
+      "id": "usa-dance-louisville-monthly-social",
+      "name": "USA Dance Louisville Monthly Social Dance",
+      "organizer": "USA Dance of Greater Louisville, Chapter #2021",
+      "city": "Louisville",
+      "metro": "Louisville",
+      "state": "KY",
+      "address": "St. Andrew's Episcopal Church, 2233 Woodbourne Ave, Louisville, KY 40205",
+      "lat": 38.2276111,
+      "lng": -85.6854921,
+      "venueType": "community_hall",
+      "sizeTier": "small",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ Alex Ioukhnel spins ballroom, Latin, swing, salsa and country.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Monthly Saturday evening · Lesson 7:00–7:30 PM · Open dancing until 9:30 PM. Proposed 2027 dates: Jan 16, Feb 20, Mar 13, Apr 17, May 15, Jun 19, Jul 17, Aug 21, Sep 18, Oct 16, Nov 13, Dec 11."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Included 30-minute lesson (e.g. with Ann Marie of Bravo Dance Studio); no partner needed.",
+      "coverCharge": "$10 USA Dance members · $15 non-members · $5 ages 11–18 · free ages 10 and under (cash or check)",
+      "website": "https://usadancelouisville.org/",
+      "sourcePlatform": "official_website",
+      "description": "Monthly Saturday social dance by USA Dance of Greater Louisville with a lesson and open dancing to a mix that includes swing. Mixed ballroom/Latin/swing social, not a dedicated swing night. Last 2026 dance was the Dec 12 holiday party."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "All ages / family friendly",
+      "parkingNotes": "Small lot immediately behind the studio plus limited adjacent street parking; carpooling recommended.",
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-21",
+      "id": "lexswing-3rd-saturday-barbara-anns-lexington",
+      "name": "LexSwing 3rd Saturday Swing Dance",
+      "organizer": "LexSwing Dance",
+      "city": "Lexington",
+      "metro": "Lexington",
+      "state": "KY",
+      "address": "Barbara Ann's School of Dance, 898 E High St, Lexington, KY 40502",
+      "lat": 38.0277721,
+      "lng": -84.490776,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "West Coast Swing",
+        "Charleston",
+        "Balboa",
+        "Blues"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd monthly dances; LexSwing occasionally hosts live-music dances (e.g. Walnut Street Ramblers played a LexSwing dance on June 21, 2025).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (beginner and intermediate lessons)",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "3rd Saturday of each month · Doors 6:30 PM · Beginner & intermediate lessons 7:00–8:00 PM · Social dancing 8:00–10:30 PM. Listed dates: Jan 16, Feb 20, Mar 20, Apr 17, 2027 …; October is the HallowSwing costume dance; no dance in December."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner lesson (upstairs) and intermediate lesson (downstairs) 7–8 PM, included; no partner or experience needed for the beginner lesson.",
+      "coverCharge": "$10 per person at the door (cash, check or Venmo); children under 12 free with a paying adult",
+      "website": "https://www.lexswing.com/",
+      "sourcePlatform": "official_website",
+      "description": "Community swing dance club established in 2014 that teaches and promotes Lindy Hop, East Coast Swing, West Coast Swing, Charleston, Blues, Shag and Balboa. Its monthly third-Saturday dance at Barbara Ann's School of Dance is Lexington's main recurring swing social; dates are posted through 2027."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Hartland shopping center; studio door is around the side of the center from Kroger Wine & Spirits (look for the Jazzercise door).",
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-21",
+      "id": "bluegrass-ballroom-monday-wcs-party-lexington",
+      "name": "Bluegrass Ballroom West Coast Swing Party",
+      "organizer": "Bluegrass Ballroom",
+      "city": "Lexington",
+      "metro": "Lexington",
+      "state": "KY",
+      "address": "Bluegrass Ballroom (inside Jazzercise), 4750 Hartland Pkwy, Suite 190, Lexington, KY 40515",
+      "lat": 37.9616922,
+      "lng": -84.4786801,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing class and open dancing.",
+      "schedule": {
+        "frequency": "biweekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:15 PM – 8:15 PM (all-level class)",
+        "socialTime": "8:15 PM – 9:30 PM (open dancing)",
+        "scheduleSummary": "Roughly every other Monday evening · All-level class 7:15 PM · Open dancing 8:15–9:30 PM. Recent dates: Mon Oct 12, Oct 26, Nov 23 (extended party), Dec 7 and Dec 21, 2026. Check the studio calendar for the next date."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-level West Coast Swing class 7:15 PM; beginners welcome, no partner needed, partners rotate.",
+      "coverCharge": "$12 for one activity · $18 for class + open dancing (members covered by monthly membership)",
+      "website": "https://www.bluegrassballroom.com/",
+      "sourcePlatform": "event_listing",
+      "description": "Lexington ballroom/Latin/WCS/country studio (est. 2022, voted Best of Lexington #1 in 2026) that runs a recurring Monday West Coast Swing Party with an all-level class and open dancing. The studio also holds occasional Country Swing & line dancing nights."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Gardenside Shopping Center lot, across from Kroger",
+      "calendarUrl": "https://luv2swingdance.com/calendar/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-21",
+      "id": "hepcats-swing-practice-session-lexington",
+      "name": "Hepcats Swing Dance Practice Session",
+      "organizer": "Hepcats! (Mike & Mary Richardson)",
+      "city": "Lexington",
+      "metro": "Lexington",
+      "state": "KY",
+      "address": "Arthur Murray Dance Studio, 1801 Alexandria Dr, Suite 132, Lexington, KY 40504",
+      "lat": 38.0371219,
+      "lng": -84.5533062,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "Balboa"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Swing music DJ'd by Mike Richardson of the Hepcats; dancers can request songs or bring their own music.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "6:30 PM – 8:30 PM",
+        "scheduleSummary": "Occasional Sunday practice sessions · Doors 6:15 PM · 6:30–8:30 PM. Upcoming: Sun Jan 10, 2027 and Sun Feb 28, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Practice session rather than a lesson; Hepcats class series start Sunday March 7, 2027.",
+      "coverCharge": "$5 at the door (cash or check)",
+      "website": "https://luv2swingdance.com/dances/",
+      "sourcePlatform": "official_website",
+      "description": "Mike & Mary Richardson's Hepcats promote 1930s/40s Lindy Hop and Balboa in central Kentucky. Their Sunday practice sessions offer DJ'd swing dancing on what they call the best dance floor in Lexington. The Hepcats also co-present the annual outdoor Swingin' Under the Stars / Moon Dance swing dance (Sun Sept 12, 2027 listed) with Lexington Parks & Recreation."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "On-site lot and street parking",
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-21",
+      "id": "swing-n-cincy-tuesday-wcs-newport",
+      "name": "Swing N' Cincy Tuesday West Coast Swing Classes & Social",
+      "organizer": "Swing N' Cincy",
+      "city": "Newport",
+      "metro": "Northern Kentucky",
+      "state": "KY",
+      "address": "Wooden Cask Brewing Co., 2nd Floor, 629 York St, Newport, KY 41071",
+      "lat": 39.090119,
+      "lng": -84.494123,
+      "venueType": "brewery_bar",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social and practice.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:30 PM – 7:15 PM Intermediate · 7:15 PM – 8:00 PM Newcomer & Novice",
+        "socialTime": "8:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Tuesday · Intermediate class 6:30–7:15 PM · Newcomer & Novice classes 7:15–8:00 PM · Social dance & practice 8:00–9:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly Newcomer class; no partner or experience required, partners rotate.",
+      "coverCharge": "$15 per lesson · $10 social dance only · $50 memberships",
+      "website": "https://www.swingncincy.com/classes",
+      "sourcePlatform": "official_website",
+      "description": "West Coast Swing studio and community serving Greater Cincinnati and Northern Kentucky, located on the 2nd floor of Wooden Cask Brewing Co. in Newport, KY. Weekly Tuesday classes end with a social dance and practice."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "On-site lot and street parking",
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-21",
+      "id": "swing-n-cincy-monthly-saturday-theme-night-newport",
+      "name": "Swing N' Cincy Monthly Saturday WCS Theme Night",
+      "organizer": "Swing N' Cincy",
+      "city": "Newport",
+      "metro": "Northern Kentucky",
+      "state": "KY",
+      "address": "Wooden Cask Brewing Co., 2nd Floor, 629 York St, Newport, KY 41071",
+      "lat": 39.090119,
+      "lng": -84.494123,
+      "venueType": "brewery_bar",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd themed West Coast Swing social.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "6:30 PM – 7:15 PM Intermediate · 7:15 PM – 8:00 PM Beginner",
+        "socialTime": "8:00 PM – 11:30 PM",
+        "scheduleSummary": "Themed West Coast Swing night almost every month, usually the 3rd Saturday · Intermediate lesson 6:30–7:15 PM · Beginner lesson 7:15–8:00 PM · Themed social dancing until 11:30 PM. A few Saturdays a year are guest-instructor Intensives (back Feb 2027)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner lesson 7:15–8:00 PM before the social.",
+      "coverCharge": "$20 lessons + social · $15 social only",
+      "website": "https://www.swingncincy.com/events",
+      "sourcePlatform": "official_website",
+      "description": "Swing N' Cincy's monthly themed Saturday West Coast Swing night in Newport, KY, with lessons followed by social dancing until 11:30 PM."
+    }
+  ],
+  "bands": [
+    {
+      "id": "walnut-street-ramblers-lexington",
+      "name": "Walnut Street Ramblers",
+      "city": "Lexington",
+      "metro": "Lexington",
+      "state": "KY",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "East Coast Swing"
+      ],
+      "subgenre": "Traditional jazz / hot jazz & ragtime",
+      "bio": "Lexington traditional jazz band formed in 2006, playing ragtime (Scott Joplin), New Orleans jazz (Jelly Roll Morton, Louis Armstrong) and hot 1920s music (Bix Beiderbecke, Hoagy Carmichael). Has toured Spain and performed for Lexington swing dance groups the Hepcats and LexSwing.",
+      "members": [
+        "David Anderson (clarinet, flute)",
+        "Dennis Davis (banjo, vocals)",
+        "David Hummel (trumpet)",
+        "David Ashley (trombone)",
+        "Dick Domek (piano)",
+        "Bob Hackett (tuba, bass)",
+        "Paul Deatherage (drums)"
+      ],
+      "website": "https://walnutstreetramblers.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "lexswing-3rd-saturday-barbara-anns-lexington",
+          "venueName": "LexSwing Dance (Barbara Ann's School of Dance)",
+          "city": "Lexington",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Live swing dance for LexSwing, Sat June 21, 2025, 8–10 PM",
+          "cover": null,
+          "notes": "From the band's Current Appearances page."
+        },
+        {
+          "venueId": null,
+          "venueName": "Moondance Amphitheater – Swingin' Under the Stars (Hepcats / Lexington Parks & Rec)",
+          "city": "Lexington",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "5:00 PM",
+          "endTime": "8:00 PM",
+          "scheduleText": "Outdoor swing dance for the Hepcats Dance Assn, Sat June 7, 2025, 5–8 PM (City of Lexington lists 6–9:30 PM)",
+          "cover": "Free",
+          "notes": "Annual event."
+        }
+      ],
+      "sourceUrl": "https://walnutstreetramblers.com/current-appearances/",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "kentucky-jazz-repertory-orchestra-lexington",
+      "name": "Kentucky Jazz Repertory Orchestra (KJRO)",
+      "city": "Lexington",
+      "metro": "Lexington",
+      "state": "KY",
+      "styles": [
+        "Lindy Hop",
+        "Balboa"
+      ],
+      "subgenre": "17-piece swing-era big band",
+      "bio": "17-piece Lexington big band co-directed by UK School of Music professors Miles Osland and Dick Domek, made up of faculty, alumni and musicians from Kentucky colleges. Specializes in authentic 1930s/40s swing-era arrangements (Ellington, Basie, Goodman, Lunceford). The Hepcats call it their favorite band and have collaborated with KJRO on Big Band Swing Dance events since 2005.",
+      "members": [
+        "Miles Osland (co-director)",
+        "Dick Domek (co-director)"
+      ],
+      "website": "https://luv2swingdance.com/kjro-2/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Hepcats / KJRO Big Band Swing Dance collaborations (Lexington area)",
+          "city": "Lexington",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Occasional big band swing dance collaborations with the Hepcats since 2005; no upcoming 2026–27 date found on the Hepcats calendar (updated Dec 18, 2026).",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://luv2swingdance.com/kjro-2/",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "gary-hicks-and-the-newtones-louisville",
+      "name": "Gary Hicks and the NewTones",
+      "city": "Louisville",
+      "metro": "Louisville",
+      "state": "KY",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing"
+      ],
+      "subgenre": "Live dance band (swing, ballroom & Latin)",
+      "bio": "Louisville live band led by Gary Hicks that provides the music for Tea Dance Louisville's weekly Thursday afternoon dance at the Zachary Taylor American Legion Post 180, where dancers swing, cha-cha, waltz, tango, rumba and line dance.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "tea-dance-louisville-american-legion-post-180",
+          "venueName": "Tea Dance Louisville – Zachary Taylor American Legion Post 180",
+          "city": "Louisville",
+          "frequency": "weekly",
+          "dayOfWeek": "Thursday",
+          "startTime": "1:30 PM",
+          "endTime": "3:30 PM",
+          "scheduleText": "Every Thursday 1:30–3:30 PM (Louisville Jazz Society listings Dec 3, 10, 17, 2026)",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://louisvillejazz.org/event/tea-dance-louisville-with-gary-hicks-and-the-newtones-3/",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "derby-city-dandies-louisville",
+      "name": "Derby City Dandies",
+      "city": "Louisville",
+      "metro": "Louisville",
+      "state": "KY",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Ukulele-driven hot jazz / jump swing",
+      "bio": "Louisville ukulele-driven hot jazz combo playing jump swing, blues and Latin grooves described as great for dancing. Regulars on the Belle of Louisville (including Sunday jazz brunches) and at Louisville venues such as Whiskey Thief Tasting Room.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Belle of Louisville",
+          "city": "Louisville",
+          "frequency": "weekly",
+          "dayOfWeek": null,
+          "startTime": "7:00 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "Regular Belle of Louisville sets, e.g. Fri Dec 4, 2026 7–9 PM and Sunday brunches in December 2026 (Louisville Jazz Society calendar)",
+          "cover": null,
+          "notes": "Riverboat venue; ticketed cruises."
+        },
+        {
+          "venueId": null,
+          "venueName": "Whiskey Thief Tasting Room (NuLu)",
+          "city": "Louisville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Tuesday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Bourbon trivia with the Derby City Dandies, Tue Aug 25, 2026",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://louisvillejazz.org/event/derby-city-dandies-15/",
+      "lastVerified": "2026-12-21"
+    }
+  ]
+}
