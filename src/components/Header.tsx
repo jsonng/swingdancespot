@@ -1,4 +1,4 @@
-import { BarChart3, Mail, Plus, Search, SlidersHorizontal, Star, X } from "lucide-react";
+import { BarChart3, Mail, Plus, Search, SlidersHorizontal, X } from "lucide-react";
 import type { MouseEvent as ReactMouseEvent, ReactNode } from "react";
 import { BrandLogo } from "./BrandLogo";
 
@@ -70,9 +70,6 @@ interface HeaderProps {
   filterBar: ReactNode;
   onSubmitDance: () => void;
   onContact: () => void;
-  eventCount?: number;
-  eventsActive?: boolean;
-  onOpenEvents?: () => void;
   /** Mobile (< lg) Filters button: active filter count + open handler. */
   filterCount?: number;
   onOpenFilters?: () => void;
@@ -104,7 +101,7 @@ export function MobileFiltersButton({ count, onClick }: { count: number; onClick
   );
 }
 
-export function Header({ query, onQuery, dateControls, filterBar, onSubmitDance, onContact, eventCount = 0, eventsActive = false, onOpenEvents, filterCount = 0, onOpenFilters }: HeaderProps) {
+export function Header({ query, onQuery, dateControls, filterBar, onSubmitDance, onContact, filterCount = 0, onOpenFilters }: HeaderProps) {
   return (
     <header className="relative z-30 shrink-0 border-b border-line bg-paper">
       <div className="flex flex-wrap items-center gap-x-2 gap-y-2 px-4 py-2 lg:gap-x-3 lg:px-4 lg:pb-2.5 lg:pt-3">
@@ -119,29 +116,6 @@ export function Header({ query, onQuery, dateControls, filterBar, onSubmitDance,
           onChange={onQuery}
           className="order-3 hidden w-full lg:order-2 lg:ml-auto lg:flex lg:w-auto lg:max-w-sm lg:flex-1 xl:order-3"
         />
-        {onOpenEvents && eventCount > 0 && (
-          <button
-            type="button"
-            onClick={onOpenEvents}
-            data-testid="header-events-pill"
-            aria-pressed={eventsActive}
-            className={`order-2 inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border px-3 text-sm font-semibold transition lg:h-10 lg:px-3.5 md:order-3 xl:order-4 ${
-              eventsActive
-                ? "border-[#A66E08] bg-[#C4820E] text-white shadow-xs"
-                : "border-mustard/70 bg-mustard-soft text-[#7A4F01] hover:border-[#C4820E] hover:bg-[#f7e3b2]"
-            }`}
-          >
-            <Star className={`size-3.5 ${eventsActive ? "fill-white text-white" : "fill-[#C4820E] text-[#C4820E]"}`} />
-            <span>Events</span>
-            <span
-              className={`grid h-5 min-w-5 place-items-center rounded-full px-1.5 text-[11px] font-bold leading-none ${
-                eventsActive ? "bg-white/25 text-white" : "bg-[#C4820E] text-white"
-              }`}
-            >
-              {eventCount}
-            </span>
-          </button>
-        )}
         <a
           href="/stats"
           data-testid="open-stats"

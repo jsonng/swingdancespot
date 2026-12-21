@@ -1,8 +1,9 @@
 import { CalendarDays, Clock, ExternalLink, MapPin, Music, Sparkles, Star, Ticket, Users, X } from "lucide-react";
 import { useMemo, useState } from "react";
 import type { SpecialEvent } from "../../shared/types";
+import type { CentralNow } from "../../shared/schedule";
 import { stateName } from "../../shared/states";
-import type { FilterState } from "../lib/filters";
+import { activeWindow, type FilterState } from "../lib/filters";
 import { StyleTags } from "./Badges";
 import { normalizeText } from "./BandList";
 
@@ -55,12 +56,33 @@ export function filterSpecialEvents(
   filters: FilterState,
   tagFilter: string,
   stateOverride: string | null,
+  now?: CentralNow,
 ): SpecialEvent[] {
   const activeState = stateOverride ?? filters.state;
+  // Date window (Tonight / Weekend / specific date / range) applies to events by their own dates.
+  const window = now ? activeWindow(filters, now) : null;
+  const bounds = filters.bounds;
   const terms = normalizeText(filters.query).split(/\s+/).filter(Boolean);
   return events.filter((e) => {
     const st = (e.state || "TX").toUpperCase();
     if (activeState && st !== activeState) return false;
+    if (
+      filters.metro &&
+      (e.metro !== filters.metro || (filters.metroState && st !== filters.metroState.toUpperCase()))
+    )
+      return false;
+    if (bounds && !(e.lat >= bounds.south && e.lat <= bounds.north && e.lng >= bounds.west && e.lng <= bounds.east))
+      return false;
+    if (window) {
+      const end = e.endDate && e.endDate >= e.date ? e.endDate : e.date;
+      // Overlap between the event's [date, endDate] and the selected window.
+      if (end < window.from || e.date > window.to) return false;
+    }
+    if (filters.music.length) {
+      const m = e.musicType;
+      const ok = filters.music.some((f) => f === m || (f !== "both" && m === "both") || (f === "both" && m === "both"));
+      if (!ok) return false;
+    }
     if (tagFilter !== "all") {
       if (tagFilter === "live-band") {
         const hasLive =
@@ -98,6 +120,8 @@ export function filterSpecialEvents(
 interface SpecialEventsListProps {
   events: SpecialEvent[];
   filters: FilterState;
+  /** Current clock, used to apply the date filter (Tonight / Weekend / date / range) to events. */
+  now?: CentralNow;
   status: "loading" | "ready" | "error";
   selectedEventId: string | null;
   onFocusEvent: (event: SpecialEvent) => void;
@@ -109,6 +133,7 @@ interface SpecialEventsListProps {
 export function SpecialEventsList({
   events,
   filters,
+  now,
   status,
   selectedEventId,
   onFocusEvent,
@@ -131,8 +156,8 @@ export function SpecialEventsList({
   }, [events]);
 
   const filtered = useMemo(
-    () => filterSpecialEvents(events, filters, tagFilter, localState),
-    [events, filters, tagFilter, localState],
+    () => filterSpecialEvents(events, filters, tagFilter, localState, now),
+    [events, filters, tagFilter, localState, now],
   );
 
   const groupedByDate = useMemo(() => {

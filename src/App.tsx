@@ -17,7 +17,7 @@ import { useToast } from "./components/Toasts";
 import { VenueDetail, type MissingField } from "./components/VenueDetail";
 import { VenueList } from "./components/VenueList";
 import { BandList, ViewToggle, type BrowseView } from "./components/BandList";
-import { SpecialEventsList } from "./components/SpecialEventsList";
+import { filterSpecialEvents, SpecialEventsList } from "./components/SpecialEventsList";
 import { Music, X } from "lucide-react";
 import { ApiError } from "./lib/api";
 import { activeFilterCount, computeResults, DEFAULT_FILTERS, windowLabel, type BoundsBox, type FilterState } from "./lib/filters";
@@ -49,6 +49,8 @@ function filtersFromUrl(): FilterState {
 function shortName(venue: Venue): string {
   return venue.name.split(/\s[—(]/)[0];
 }
+
+const NO_SPECIAL_EVENTS: SpecialEvent[] = [];
 
 export function App() {
   const centralClock = useCentralNow();
@@ -429,6 +431,36 @@ export function App() {
     setNearMe((s) => (s === "active" ? "idle" : s));
     setUserLocation(null);
   }, []);
+  /**
+   * Switch browse view. Tapping the already-active Special Events pill/tab turns events OFF
+   * (back to Venues), matching the toggle behaviour of the Tonight/Weekend filter pills.
+   */
+  const changeView = useCallback((next: BrowseView) => {
+    setView((current) => (next === "events" && current === "events" ? "venues" : next));
+    setMobileTab("list");
+    // next === "events" while already in events toggles back to venues, so clear either way.
+    setSelectedEventId(null);
+  }, []);
+
+  // Keep ?view=events / ?view=bands in sync with the browse view so leaving Events clears it
+  // (otherwise a reload or shared link would snap back to the Events view).
+  useEffect(() => {
+    try {
+      const url = new URL(window.location.href);
+      const param = url.searchParams.get("view");
+      if (view === "events" || view === "bands") {
+        if (param === view) return;
+        url.searchParams.set("view", view);
+      } else {
+        if (param !== "events" && param !== "bands") return;
+        url.searchParams.delete("view");
+      }
+      window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
+    } catch {
+      // ignore
+    }
+  }, [view]);
+
   const specialEventsByVenue = useMemo(() => {
     const map = new Map<string, SpecialEvent[]>();
     for (const ev of data.specialEvents) {
@@ -440,10 +472,11 @@ export function App() {
     return map;
   }, [data.specialEvents]);
 
-  const mapSpecialEvents = useMemo(() => {
-    if (!filters.state) return data.specialEvents;
-    return data.specialEvents.filter((e) => (e.state || "TX").toUpperCase() === filters.state);
-  }, [data.specialEvents, filters.state]);
+  // Map pins use the same global filters as the events list (state, metro, map area, date, style, search).
+  const mapSpecialEvents = useMemo(
+    () => filterSpecialEvents(data.specialEvents, filters, "all", null, now),
+    [data.specialEvents, filters, now],
+  );
 
   const focusSpecialEvent = useCallback((ev: SpecialEvent) => {
     setSelectedEventId(ev.id);
@@ -469,13 +502,6 @@ export function App() {
         onQuery={(query) => patchFilters({ query })}
         onSubmitDance={() => setSubmitOpen(true)}
         onContact={() => setContactOpen(true)}
-        eventCount={data.specialEvents.length}
-        eventsActive={view === "events"}
-        onOpenEvents={() => {
-          setView("events");
-          setSelectedId(null);
-          setMobileTab("list");
-        }}
         filterCount={mobileFilterCount}
         onOpenFilters={() => setFiltersOpen(true)}
         dateControls={<DateControls filters={filters} now={now} onChange={patchFilters} />}
@@ -494,10 +520,7 @@ export function App() {
             venueCount={results.listed.length}
             bandCount={data.bands.length}
             eventCount={data.specialEvents.length}
-            onView={(next) => {
-              setView(next);
-              setMobileTab("list");
-            }}
+            onView={changeView}
             drawerSummary={drawerSummary}
             onClearDrawerFilters={clearDrawerFilters}
           />
@@ -527,15 +550,13 @@ export function App() {
             venueCount={results.listed.length}
             bandCount={data.bands.length}
             eventCount={data.specialEvents.length}
-            onChange={(next) => {
-              setView(next);
-              setMobileTab("list");
-            }}
+            onChange={changeView}
           />
           {view === "events" ? (
             <SpecialEventsList
               events={data.specialEvents}
               filters={filters}
+              now={now}
               status={data.status}
               selectedEventId={selectedEventId}
               onFocusEvent={focusSpecialEvent}
@@ -637,7 +658,7 @@ export function App() {
             onSearchArea={onSearchArea}
             areaActive={Boolean(filters.bounds)}
             onClearArea={clearArea}
-            specialEvents={mapSpecialEvents}
+            specialEvents={view === "events" ? mapSpecialEvents : NO_SPECIAL_EVENTS}
             selectedEventId={selectedEventId}
             hoverEventId={hoverEventId}
             onSelectEvent={(ev) => setSelectedEventId(ev.id)}
