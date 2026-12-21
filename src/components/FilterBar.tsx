@@ -4,7 +4,6 @@ import { DANCE_STYLES, MUSIC_TYPES, SIZE_TIERS } from "../../shared/constants";
 import type { MusicType, SizeTier } from "../../shared/types";
 import { activeFilterCount, type FilterState } from "../lib/filters";
 import type { RegionsResponse } from "../../shared/types";
-import { metroOptions, metroShortName } from "../lib/regions";
 import { MusicDot } from "./Badges";
 import { CitySelect } from "./CitySelect";
 import { Popover } from "./Popover";
@@ -14,7 +13,6 @@ interface FilterBarProps {
   onChange: (patch: Partial<FilterState>) => void;
   regions: RegionsResponse;
   onState: (state: string | null) => void;
-  onMetro: (metro: { name: string; state: string } | null) => void;
   onCity: (city: { name: string; state: string } | null) => void;
   onNearMe: () => void;
   nearMeStatus: "idle" | "locating" | "active";
@@ -129,9 +127,8 @@ function MultiSelectChip<T extends string>({
   );
 }
 
-export function FilterBar({ filters, onChange, regions, onState, onMetro, onCity, onNearMe, nearMeStatus, onClear }: FilterBarProps) {
+export function FilterBar({ filters, onChange, regions, onState, onCity, onNearMe, nearMeStatus, onClear }: FilterBarProps) {
   const count = activeFilterCount(filters);
-  const metros = metroOptions(regions, filters.state);
   const total = regions.totalVenues;
   const areaActive = Boolean(filters.bounds);
   return (
@@ -177,35 +174,6 @@ export function FilterBar({ filters, onChange, regions, onState, onMetro, onCity
         {nearMeStatus === "locating" ? <Loader2 className="size-3.5 animate-spin" /> : <LocateFixed className="size-3.5" />}
         Near me
       </button>
-      {metros.length > 0 && (
-        <div
-          className="scrollbar-none flex w-full min-w-0 items-center gap-1.5 overflow-x-auto pr-6 [mask-image:linear-gradient(to_right,black_calc(100%-2rem),transparent)] sm:w-auto sm:flex-1"
-          role="group"
-          aria-label="Jump to a metro"
-        >
-          {!filters.state && <span className="shrink-0 pl-1 text-[11px] font-semibold uppercase tracking-wide text-ink-3">Top metros</span>}
-          {metros.map((m) => {
-            const active =
-              filters.metro === m.name && (filters.metroState ?? filters.state) === m.state && !areaActive;
-            return (
-              <button
-                key={`${m.state}|${m.name}`}
-                type="button"
-                data-testid={`metro-${m.state}-${m.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
-                aria-pressed={active}
-                onClick={() => onMetro(active ? null : { name: m.name, state: m.state })}
-                className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-[13px] font-semibold transition ${
-                  active ? "bg-ember text-white shadow-sm" : "text-ink-2 hover:bg-paper-2 hover:text-ink"
-                }`}
-              >
-                {metroShortName(m.name)}
-                {!filters.state && regions.states.length > 1 ? <span className="opacity-70">, {m.state}</span> : null}
-                <span className={`ml-1 text-[11px] ${active ? "text-white/80" : "text-ink-3"}`}>{m.count}</span>
-              </button>
-            );
-          })}
-        </div>
-      )}
       </div>
       <div className="flex flex-wrap items-center gap-2" data-testid="filter-bar-controls">
       <MultiSelectChip

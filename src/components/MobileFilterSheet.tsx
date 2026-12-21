@@ -14,7 +14,6 @@ import {
 } from "../../shared/schedule";
 import type { RegionsResponse } from "../../shared/types";
 import type { FilterState } from "../lib/filters";
-import { metroOptions, metroShortName } from "../lib/regions";
 import { MusicDot } from "./Badges";
 
 interface MobileFilterSheetProps {
@@ -25,7 +24,6 @@ interface MobileFilterSheetProps {
   onChange: (patch: Partial<FilterState>) => void;
   regions: RegionsResponse;
   onState: (state: string | null) => void;
-  onMetro: (metro: { name: string; state: string } | null) => void;
   onNearMe: () => void;
   nearMeStatus: "idle" | "locating" | "active";
   onClearAll: () => void;
@@ -52,7 +50,7 @@ const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 
 /** Slide-up bottom sheet with every filter, used on screens < 1024px. */
 export function MobileFilterSheet(props: MobileFilterSheetProps) {
-  const { open, onClose, filters, now, onChange, regions, onState, onMetro, onNearMe, nearMeStatus } = props;
+  const { open, onClose, filters, now, onChange, regions, onState, onNearMe, nearMeStatus } = props;
   const [showCalendar, setShowCalendar] = useState(false);
   const closeRef = useRef<HTMLButtonElement>(null);
 
@@ -75,7 +73,6 @@ export function MobileFilterSheet(props: MobileFilterSheetProps) {
 
   if (!open || typeof document === "undefined") return null;
 
-  const metros = metroOptions(regions, filters.state);
   const today = civilToLocalDate(now.date);
   const areaActive = Boolean(filters.bounds);
   const toggle = <T,>(list: T[], v: T) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
@@ -211,32 +208,6 @@ export function MobileFilterSheet(props: MobileFilterSheetProps) {
                 Near me
               </button>
             </div>
-            {metros.length > 0 && (
-              <div className="mt-3">
-                <p className="mb-1.5 text-[11px] font-semibold uppercase tracking-wide text-ink-3">
-                  {filters.state ? "Metros" : "Top metros"}
-                </p>
-                <div className="flex flex-wrap gap-2" role="group" aria-label="Jump to a metro">
-                  {metros.map((m) => {
-                    const active = filters.metro === m.name && (filters.metroState ?? filters.state) === m.state && !areaActive;
-                    return (
-                      <button
-                        key={`${m.state}|${m.name}`}
-                        type="button"
-                        data-testid={`sheet-metro-${m.state}-${slug(m.name)}`}
-                        aria-pressed={active}
-                        onClick={() => onMetro(active ? null : { name: m.name, state: m.state })}
-                        className={pill(active)}
-                      >
-                        {metroShortName(m.name)}
-                        {!filters.state && regions.states.length > 1 ? <span className="opacity-70">, {m.state}</span> : null}
-                        <span className={`text-[11px] ${active ? "text-white/80" : "text-ink-3"}`}>{m.count}</span>
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-            )}
           </Section>
 
           <Section title="Dance style">

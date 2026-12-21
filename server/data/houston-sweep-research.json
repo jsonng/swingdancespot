@@ -1,0 +1,566 @@
+{
+  "wave": "houston-sweep-tx",
+  "researchedAt": "2026-12-20",
+  "states": [
+    "TX"
+  ],
+  "metro": "Houston",
+  "coverage": "metro-expansion",
+  "venues": [
+    {
+      "id": "damico-3rd-saturday-swing-social-marcones-houston",
+      "name": "D'Amico Dance — 3rd Saturday Swing Social (Marcone's Speakeasy)",
+      "organizer": "D'Amico Dance",
+      "city": "Houston",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "Marcone's Speakeasy, 708 E Tidwell Rd, Houston, TX 77022",
+      "lat": 29.845448,
+      "lng": -95.388939,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social; the Nov 21, 2026 edition (moved to FireHorse Saloon in Stafford) played about 80% WCS and 20% country two-step",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "6:45 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "3rd Saturday of each month · Doors 6:30 PM · Beginner Crash Course & Intermediate WCS class 6:45–7:30 PM · Social dancing from 7:30 PM (to about 10:00 PM)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner WCS crash course and intermediate class 6:45–7:30 PM before the social; no partner needed",
+      "coverCharge": "$20 classes + social · $15 social only (Nov 21, 2026 FireHorse edition was $15 for class + social)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.damicodance.com/",
+      "calendarUrl": null,
+      "sourcePlatform": "facebook",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "D'Amico Dance's monthly third-Saturday West Coast Swing social, usually held at Marcone's Speakeasy on E Tidwell Rd (Marcone's advertises 'Every 3rd Saturday... a lesson with Damon D'Amico followed by social dancing'). On Nov 21, 2026 the social moved at short notice to FireHorse Saloon, 501 Murphy Rd, Stafford. Separate from D'Amico's weekly Monday/Thursday classes at Soundbox Studio."
+    },
+    {
+      "id": "mustache-dance-monthly-wcs-social-one-dance-studio-houston",
+      "name": "Mustache Dance — Monthly West Coast Swing Social (The One Dance Studio)",
+      "organizer": "Mustache Dance",
+      "city": "Houston",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "The One Dance Studio, 6515 Corporate Dr, Suite C/M2, Houston, TX 77036",
+      "lat": 29.708196,
+      "lng": -95.55143,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:45 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 11:30 PM",
+        "scheduleSummary": "Monthly Saturday WCS social · All-levels lesson 7:45–8:30 PM · Social dancing 8:30–11:30 PM. Recent/upcoming: Sat Nov 28, 2026 (Friendsgiving); Sat Dec 19, 2026 (Christmas party); Sat Jan 30, 2027; Sat Feb 13, 2027 (Valentine's weekend)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-levels West Coast Swing lesson by Sean and Allyson, 7:45–8:30 PM",
+      "coverCharge": "$10 lesson only · $15 social only",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://allevents.in/alief/west-coast-swing-social-december-christmas-party/200031078068657",
+      "calendarUrl": null,
+      "sourcePlatform": "allevents",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly Saturday-night West Coast Swing social organized by Mustache Dance at The One Dance Studio in the Alief/Chinatown area of southwest Houston, with an all-levels lesson followed by three hours of social dancing and themed holiday parties."
+    },
+    {
+      "id": "studio-45-first-friday-wcs-social-spring",
+      "name": "First Friday @ 45 — West Coast Swing Guided Practice & Social (Social Dance Studio 45)",
+      "organizer": "Social Dance Studio 45",
+      "city": "Spring",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "Social Dance Studio 45, 25323 Interstate 45, Spring, TX 77380",
+      "lat": 30.129625,
+      "lng": -95.444316,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "All West Coast Swing music, all night",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:00 PM (guided practice)",
+        "socialTime": "8:00 PM",
+        "scheduleSummary": "1st Friday of each month · Guided practice with Trace Scrivner 7:00 PM · WCS social 8:00 PM. Listed dates include Fri Aug 7, Nov 6, 2026 and Fri Jan 1, 2027"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Guided practice (not a formal lesson) led by Trace Scrivner; newer dancers welcome",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": "Ample parking at the studio",
+      "website": "https://sdstudio45.com/",
+      "calendarUrl": "https://allevents.in/org/social-dance-studio-45/22093067",
+      "sourcePlatform": "allevents",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly first-Friday West Coast Swing night at Social Dance Studio 45 in Spring (Woodlands area), starting with a guided practice led by Trace Scrivner and followed by an all-WCS social. The studio also runs weekly Tuesday swing/WCS/country classes with instructor Michael Stephens."
+    },
+    {
+      "id": "souk-dance-studio-wcs-workshops-social-woodlands",
+      "name": "Souk Dance Studio — West Coast Swing Workshops & Social",
+      "organizer": "Souk Dance Studio",
+      "city": "The Woodlands",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "Souk Dance Studio, 1644 Research Forest Dr, Suite 140, The Woodlands, TX 77381",
+      "lat": 30.177082,
+      "lng": -95.461255,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd WCS social party after guest-champion workshops",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "6:00 PM – 8:00 PM (workshops)",
+        "socialTime": "8:00 PM – 12:00 AM",
+        "scheduleSummary": "Periodic Saturday WCS Workshops & Social with guest champions · Workshops 6–8 PM · Social party 8 PM–midnight. Held/scheduled: Sat Dec 12, 2026 (Debbie Figueroa); Apr 10–11, 2027 weekend (Thibault & Nicole Ramirez); Sat May 8, 2027 (Keerigan Rudd & Mia Primavera); Sat Sep 25, 2027 (Heejung Jung)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Two one-hour WCS workshops with visiting champions before the social",
+      "coverCharge": "$15 social only · $65 workshops + social (Dec 12, 2026)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://soukdancestudio.com/events/",
+      "calendarUrl": "https://soukdancestudio.com/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "The Woodlands dance studio that periodically hosts Saturday-night West Coast Swing workshops and socials with visiting WCS champions, drawing dancers from across north Houston."
+    },
+    {
+      "id": "dan-electros-boomtown-hot-jazz-dance-party-houston",
+      "name": "Boomtown Brass Band Hot Jazz Dance Party (Dan Electro's)",
+      "organizer": "Boomtown Brass Band / Dan Electro's",
+      "city": "Houston",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "Dan Electro's, 1031 E 24th St, Houston, TX 77009",
+      "lat": 29.808269,
+      "lng": -95.385965,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Collegiate Shag",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live 1920s hot jazz by Boomtown Brass Band",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          1
+        ],
+        "weekOfMonth": [
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 9:00 PM",
+        "scheduleSummary": "4th Monday of each month · Free hot jazz dance party 7:00–9:00 PM. Listed: Mon Dec 28, 2026; Jan 25 & Feb 22, 2027 (also held Aug 31 and Nov 30, 2026)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Dance-community members on hand to help newcomers (per event listing)",
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://danelectros.com/upcomingevents",
+      "calendarUrl": "https://danelectros.com/upcomingevents",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Free monthly hot jazz dance party in the Heights where Boomtown Brass Band plays 1920s jazz for Lindy Hop, Charleston and Shag dancers at Dan Electro's, a live-music club with an open dance floor in front of the stage."
+    },
+    {
+      "id": "hsds-saturday-monthly-daytime-dance-everton-hall",
+      "name": "Houston Swing Dance Society — Saturday Monthly Daytime Dance (Everton Hall)",
+      "organizer": "Houston Swing Dance Society (HSDS)",
+      "city": "Houston",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "Everton Hall, 110 Milby St, Suite A1, Houston, TX 77003",
+      "lat": 29.749452,
+      "lng": -95.336149,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Groovy social dancing to swing, Motown, blues and more; jam session beforehand",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "3:00 PM – 4:00 PM",
+        "scheduleSummary": "Monthly Saturday daytime social (3rd Saturday) · 1:30–3:00 PM socializing, board games or jam session · 3:00–4:00 PM social dancing. Listed: Sat Nov 21 & Sat Dec 19, 2026"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Sliding scale $5–$15, or included in the $100 monthly unlimited pass",
+      "ageLimit": "All ages",
+      "parkingNotes": "Enter on Everton Street at Everton Hall (East End)",
+      "website": "https://www.hsds.org/",
+      "calendarUrl": "https://hsds.punchpass.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "HSDS's monthly Saturday afternoon community dance at Everton Hall (formerly 'Groove and Glue' / 'Third Space Saturday'), with socializing, board games or a jam session followed by relaxed social dancing to swing, Motown and blues."
+    },
+    {
+      "id": "continental-club-big-top-django-tango-pew-houston",
+      "name": "Django & Tango with The Pew — Swingin' Dance Party (Shoeshine Charley's Big Top Lounge)",
+      "organizer": "Continental Club Houston / Shoeshine Charley's Big Top Lounge",
+      "city": "Houston",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "Shoeshine Charley's Big Top Lounge (Continental Club), 3714 Main St, Houston, TX 77002",
+      "lat": 29.738403,
+      "lng": -95.379691,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live gypsy jazz / swing with Gulf Coast, tango and Latin flavors by The Pew (early show, band at 8 PM)",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM",
+        "scheduleSummary": "Monthly Wednesday early show (usually 3rd Wednesday; 5th Wednesday on Sep 30, 2026) · Doors 7 PM · The Pew 8 PM. Confirmed on Continental Club listings for Wed Dec 17, 2026"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$5 cover or suggested donation; tips for the band appreciated",
+      "ageLimit": "21+ unless accompanied by a parent",
+      "parkingNotes": null,
+      "website": "https://continental-club-houston.square.site/",
+      "calendarUrl": null,
+      "sourcePlatform": "facebook",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Monthly Django Reinhardt-inspired gypsy swing night at Shoeshine Charley's Big Top Lounge, the back room of the Continental Club in Midtown, billed on the Houston swing community calendar as a 'Swingin' Dance Party' and now featuring an expanded dance floor."
+    },
+    {
+      "id": "neon-boots-dancehall-tuesday-wcs-houston",
+      "name": "Neon Boots Dancehall & Saloon — Tuesday West Coast Swing & Country Lessons",
+      "organizer": "Neon Boots Dancehall & Saloon (lessons by John Lindo)",
+      "city": "Houston",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "11410 Hempstead Rd, Houston, TX 77092",
+      "lat": 29.814665,
+      "lng": -95.478092,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country and Western dance floor in the historic Esquire Ballroom",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM (free 15-minute beginner class)",
+        "socialTime": null,
+        "scheduleSummary": "Every Tuesday (open 5 PM–midnight) · Free 15-min beginner class 7:00 PM · 1st Tuesday two-step lessons, remaining Tuesdays West Coast Swing lessons. Zach & Rachel Dance also host periodic 'Swingin' Sunday' lesson/social nights (e.g. Sun Dec 13, 2026, 5:00 PM)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free 15-minute beginner class at 7:00 PM on Tuesdays, per instructor John Lindo",
+      "coverCharge": null,
+      "ageLimit": "21+",
+      "parkingNotes": null,
+      "website": "https://neonbootsclub.com/",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Large Spring Branch country and Western dancehall in the historic Esquire Ballroom with weekly Tuesday partner-dance lessons (two-step on the 1st Tuesday, West Coast Swing the other Tuesdays). Note: the official website is currently 'under construction'; the Tuesday lesson format is from the venue's July 2026 lesson page (archived), instructor posts from March 2026, and October 2026 listings."
+    },
+    {
+      "id": "whiskey-river-west-richmond",
+      "name": "Whiskey River West — Richmond Country Dancehall",
+      "organizer": "Whiskey River West",
+      "city": "Richmond",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "6535 S Peek Rd, Richmond, TX 77407",
+      "lat": 29.699523,
+      "lng": -95.760226,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Live DJs, line dancing and country partner dancing",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4,
+          5,
+          6
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": null,
+        "scheduleSummary": "Open Thu–Sat · Free Latin dance lessons Thu 8:30–9:30 PM · Free beginner country dance lessons Fri 7–8 PM · Free line dance lessons Sat 8:30–9:15 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner country dance lessons Fridays 7–8 PM; no partner needed",
+      "coverCharge": "Guest list free entry until 10 PM (sign-up required); varies otherwise",
+      "ageLimit": "21+",
+      "parkingNotes": null,
+      "website": "https://www.wrwest.com/",
+      "calendarUrl": "https://www.wrwest.com/dancelessons",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Fort Bend County country dancehall off the Westpark Tollway in Richmond, open Thursday through Saturday with DJs, line dancing and free dance lessons all three nights, including beginner country partner-dance lessons on Fridays."
+    },
+    {
+      "id": "whiskey-river-south-webster",
+      "name": "Whiskey River South — Webster Country Dancehall",
+      "organizer": "Whiskey River South",
+      "city": "Webster",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "1030 W NASA Pkwy, Webster, TX 77598",
+      "lat": 29.530913,
+      "lng": -95.127538,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Two rooms of DJs (main room and patio), line dancing and country partner dancing",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4,
+          5,
+          6,
+          0
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": null,
+        "scheduleSummary": "Open Thu–Sun · Free line dance lessons Thu 8:30–9:15 PM · Free dance lessons Fri 7–8 PM · Free dance lessons Sun 8–9 PM. Zach & Rachel Dance teach WCS lessons some Fridays"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free dance lessons Fridays 7–8 PM and Sundays 8–9 PM",
+      "coverCharge": "Guest list free entry until 10 PM Fri/Sat (until 11 PM Thu); varies otherwise",
+      "ageLimit": "21+",
+      "parkingNotes": null,
+      "website": "https://www.wrsouth.com/",
+      "calendarUrl": "https://www.wrsouth.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Clear Lake-area country dancehall on NASA Parkway in Webster, open Thursday through Sunday with DJs, line dancing and free dance lessons on Thursdays, Fridays and Sundays."
+    },
+    {
+      "id": "firehorse-saloon-stafford",
+      "name": "FireHorse Saloon — Stafford Country Dance Hall",
+      "organizer": "FireHorse Saloon",
+      "city": "Stafford",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "501 Murphy Rd, Suite 400, Stafford, TX 77477",
+      "lat": 29.612456,
+      "lng": -95.564499,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Country Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJs nightly; scheduled live music; venue describes Saturday as 'west coast swing / two-step'",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": null,
+        "scheduleSummary": "Open Wed–Sat · Wed free line dance lesson 7:30 PM · Thu Latin dance lesson 8:30–9:30 PM · Fri free country dance lesson 8:30 PM · Sat free country dance lesson 7:30 PM (Saturday billed as west coast swing / two-step)"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Nightly free country dance lessons; Friday lesson with Isaac at 8:30 PM, Saturday 7:30 PM",
+      "coverCharge": "Varies by night (reported $5–$10 entry includes lessons); Thursday no cover",
+      "ageLimit": "18+ (21+ for some promotions)",
+      "parkingNotes": null,
+      "website": "https://firehorsesaloon.com/events-calendar/",
+      "calendarUrl": "https://firehorsesaloon.com/events-calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-20",
+      "youtubeVideos": [],
+      "description": "Fort Bend County country dance hall and saloon in Stafford near Sugar Land, open Wednesday through Saturday with nightly free dance lessons, a large wood dance floor, and Saturday nights promoted for West Coast Swing and two-step. Hosted D'Amico Dance's 3rd Saturday Swing Social on Nov 21, 2026."
+    }
+  ],
+  "bands": [
+    {
+      "id": "swing-rendezvous",
+      "name": "Swing Rendezvous",
+      "city": "Houston",
+      "metro": "Houston",
+      "state": "TX",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Gypsy Jazz / Jazz Manouche",
+      "bio": "Houston-based gypsy jazz (jazz manouche) band fronted by vocalist Danielle Reich, playing the music of Django Reinhardt and Stéphane Grappelli. Regulars at MKT Bar's Sunday jazz brunch in downtown Houston, where the band invites guests to 'put on your dancing shoes', and noted by the Houston Lindy Hop community as a Sunday brunch band dancers go see.",
+      "members": [
+        "Danielle Reich (vocals)",
+        "Mark Seale (violin)",
+        "Michael Viteri (guitar)",
+        "Morris Moon (guitar)",
+        "Thomas Helton (bass)"
+      ],
+      "website": "https://www.daniellereich.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "MKT Bar (inside Phoenicia Specialty Foods)",
+          "city": "Houston",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "12:00",
+          "endTime": "15:00",
+          "scheduleText": "Sunday gypsy jazz brunch, 12:00–3:00 PM, on select Sundays (e.g. Mar 1, 2026; Dec 6, 2026, billed as their last MKT Bar brunch of the year)",
+          "cover": null,
+          "notes": "1001 Austin St, Houston 77010. Brunch venue with live jazz; not a dedicated dance venue."
+        },
+        {
+          "venueId": null,
+          "venueName": "Doc's Jazz Club",
+          "city": "Houston",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "11:30",
+          "endTime": "15:30",
+          "scheduleText": "Sunday brunch sets (e.g. Feb 22, Mar 15 and Apr 5, 2026)",
+          "cover": "$35 brunch",
+          "notes": "1201 Westheimer Rd. Ticketed brunch sets."
+        }
+      ],
+      "sourceUrl": "https://www.facebook.com/swingrendezvous",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "the-pew-houston",
+      "name": "The Pew",
+      "city": "Houston",
+      "metro": "Houston",
+      "state": "TX",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Gypsy Jazz / Django Swing with Gulf Coast, Tango & Latin influences",
+      "bio": "Houston band led by guitarist Juan Rangel playing Django Reinhardt-influenced gypsy swing alongside Louisiana jazz and swamp pop, Texas polka, tango and Latin styles. Holds a monthly 'Django & Tango' Wednesday residency at Shoeshine Charley's Big Top Lounge, billed on the Houston swing community calendar as a swingin' dance party, and hosts the annual Django Reinhardt & Stéphane Grappelli birthday celebration there.",
+      "members": [
+        "Juan Rangel (guitar)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "continental-club-big-top-django-tango-pew-houston",
+          "venueName": "Shoeshine Charley's Big Top Lounge (Continental Club)",
+          "city": "Houston",
+          "frequency": "monthly",
+          "dayOfWeek": "Wednesday",
+          "startTime": "20:00",
+          "endTime": null,
+          "scheduleText": "Monthly Wednesday early show 'Django & Tango with The Pew', usually 3rd Wednesday, band at 8 PM (Continental Club listing for Wed Dec 17, 2026)",
+          "cover": "$5",
+          "notes": "Expanded dance floor per venue listings."
+        }
+      ],
+      "sourceUrl": "https://do713.com/events/2026/9/30/django-tango-w-the-pew-early-show-every-5th-wednesday-at-the-big-top-tickets",
+      "lastVerified": "2026-12-20"
+    }
+  ]
+}

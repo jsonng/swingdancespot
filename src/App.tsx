@@ -458,7 +458,6 @@ export function App() {
             onChange={patchFilters}
             regions={regions}
             onState={goToState}
-            onMetro={goToMetro}
             onCity={goToCity}
             onNearMe={locateNearMe}
             nearMeStatus={nearMe}
@@ -613,7 +612,6 @@ export function App() {
         onChange={patchFilters}
         regions={regions}
         onState={goToState}
-        onMetro={goToMetro}
         onNearMe={locateNearMe}
         nearMeStatus={nearMe}
         onClearAll={clearAllMobile}

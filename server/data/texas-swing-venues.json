@@ -902,58 +902,6 @@
       "description": "Houston's core Lindy Hop organization (also hosts of Lindyfest), running weekly Sunday classes and social dances at their dedicated East End space, Everton Hall."
     },
     {
-      "id": "hsds-monthly-saturday-everton-hall",
-      "name": "Houston Swing Dance Society — Monthly Saturday Dance (Everton Hall)",
-      "organizer": "Houston Swing Dance Society (HSDS)",
-      "city": "Houston",
-      "metro": "Houston",
-      "state": "TX",
-      "address": "110 Milby St, Suite A1, Houston, TX 77003",
-      "lat": 29.749452,
-      "lng": -95.336149,
-      "venueType": "hall",
-      "sizeTier": "large",
-      "crowdSizeLabel": null,
-      "floorType": null,
-      "styles": [
-        "Lindy Hop",
-        "East Coast Swing",
-        "Balboa",
-        "Blues"
-      ],
-      "musicType": "both",
-      "musicNotes": "Monthly Saturday swing dance with DJs or occasional live music; check Punchpass calendar for exact date",
-      "schedule": {
-        "frequency": "monthly",
-        "daysOfWeek": [
-          6
-        ],
-        "weekOfMonth": [
-          1
-        ],
-        "lessonTime": null,
-        "socialTime": "7:00 PM – 10:30 PM",
-        "scheduleSummary": "Monthly on Saturdays (typically 1st Saturday; check hsds.punchpass.com) · 7:00–10:30 PM"
-      },
-      "beginnerLesson": true,
-      "lessonNotes": "Drop-in lesson or themed event depending on the month; check Punchpass calendar",
-      "coverCharge": "$15 (included in $100/mo unlimited pass)",
-      "ageLimit": "All ages",
-      "parkingNotes": "Enter on Everton Street at Everton Hall",
-      "website": "https://www.hsds.org/faq",
-      "calendarUrl": "https://hsds.punchpass.com/",
-      "sourcePlatform": "official_website",
-      "lastVerified": "2026-12-20",
-      "youtubeVideos": [
-        {
-          "videoId": "T0YwyHmLG4c",
-          "title": "Lindyfest - Jerry & Robin (HSDS Houston)",
-          "url": "https://www.youtube.com/watch?v=T0YwyHmLG4c"
-        }
-      ],
-      "description": "HSDS's monthly Saturday evening swing social at Everton Hall, complementing their weekly Sunday socials and Thursday classes."
-    },
-    {
       "id": "swing-haven-wcs-everton-hall",
       "name": "Swing Haven West Coast Swing Social (Everton Hall)",
       "organizer": "Swing Haven",
