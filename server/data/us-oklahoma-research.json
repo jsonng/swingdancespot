@@ -1,0 +1,529 @@
+{
+  "wave": "us-oklahoma-statewide",
+  "researchedAt": "2026-12-20",
+  "states": [
+    "OK"
+  ],
+  "coverage": "statewide",
+  "venues": [
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "All ages welcome",
+      "parkingNotes": null,
+      "calendarUrl": "https://www.swingoutokc.com/calendar",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "swingout-okc-monday-sailor-and-the-dock",
+      "name": "Swingout OKC Monday Lindy Hop Lesson & Social",
+      "organizer": "Swingout OKC",
+      "city": "Oklahoma City",
+      "metro": "Oklahoma City",
+      "state": "OK",
+      "address": "Sailor and The Dock, 617 W Sheridan Ave, Oklahoma City, OK 73102",
+      "lat": 35.4665831,
+      "lng": -97.5230528,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "East Coast Swing",
+        "Balboa",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing social. Occasional Monday nights move to Roughtail Brewing Co. (320 W Memorial Rd, OKC; e.g. Nov 9, 2026), and roughly twice a year Swingout OKC partners with the Rose State Community Jazz Band for a live-band night in Midwest City.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (beginner-friendly Intro to Swing lesson); optional Intermediate lesson 6:15 PM on some Mondays",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Weekly Monday night · (Some Mondays) Intermediate lesson 6:15 PM · Beginner-friendly lesson 7:00–8:00 PM · DJ'd social dance 8:00–10:00 PM. Usually at Sailor and The Dock; check the calendar for occasional alternate venues (e.g. Roughtail Brewing Co.) or weather cancellations."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in beginner-friendly Intro to Swing lesson 7–8 PM; no partner or experience required. Intermediate lesson at 6:15 PM on some Mondays (for dancers comfortable with the beginner content).",
+      "coverCharge": "$5 entry (student/military discount with ID)",
+      "website": "https://www.swingoutokc.com/lessons",
+      "sourcePlatform": "official_website",
+      "description": "Swingout OKC is a volunteer-run 501(c)(3) devoted to vintage swing (Lindy Hop, Charleston, Blues, Balboa). Its Monday night lesson and DJ'd social in OKC's West Village/Film Row area has run since 2016 and is the core of the OKC Lindy Hop scene; confirmed on the public calendar for Mon Dec 21, 2026 and into January 2027."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.swingdanceokc.com/calendar",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "okc-swing-dance-club-west-coast-swing",
+      "name": "Oklahoma City Swing Dance Club – West Coast Swing Dances",
+      "organizer": "The Oklahoma City Swing Dance Club",
+      "city": "Oklahoma City",
+      "metro": "Oklahoma City",
+      "state": "OK",
+      "address": "4361 NW 50th St, Suite 400, Oklahoma City, OK 73112",
+      "lat": 35.5224024,
+      "lng": -97.5981591,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing dance parties; the club also hosts guest-pro workshop weekends (e.g. Benjamin Clemons, Nov 7, 2026) and holiday party dances.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1,
+          5
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "Mondays: 7:00 PM (Levels 2 & 4) and 8:00 PM (Levels 1 & 3) WCS classes",
+        "socialTime": "Mondays: 9:00 PM dance after classes · 2nd & 4th Fridays: dance begins 8:00 PM",
+        "scheduleSummary": "Mondays · WCS classes 7:00 & 8:00 PM · Dance at 9:00 PM (free for class attendees, $5 otherwise). 2nd & 4th Fridays · West Coast Swing dance from 8:00 PM. Plus occasional Saturday party dances (e.g. Christmas party Sat Dec 19, 2026)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Monday night WCS classes at four levels (beginner classes start the 1st Monday of each month); partner rotation, no partner needed. $15 per class, monthly rate available.",
+      "coverCharge": "Monday dance: free for Monday class attendees, $5 for others · Dance parties: $10",
+      "website": "https://www.swingdanceokc.com/west-coast-swing",
+      "sourcePlatform": "official_website",
+      "description": "Nonprofit Oklahoma City Swing Dance Club hall offering weekly West Coast Swing classes and dances, plus country & western, ballroom and square dancing. Monday classes are followed by a 9 PM dance, and a WCS dance is held every 2nd and 4th Friday from 8 PM (listed for Fri Dec 25, 2026 and Mondays Dec 21 & 28, 2026)."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.meetup.com/okc-metro-country-dancing-meetup/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "idance-international-dance-studio-monday-wcs-social-okc",
+      "name": "Monday Night Line Dance & West Coast Swing Workshop + Social (International Dance Studio)",
+      "organizer": "Country Dancing in Oklahoma City (Meetup) at International Dance Studio",
+      "city": "Oklahoma City",
+      "metro": "Oklahoma City",
+      "state": "OK",
+      "address": "International Dance Studio, 3001 NW 73rd St, Oklahoma City, OK 73116",
+      "lat": 35.545324,
+      "lng": -97.567849,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Social dance mixes West Coast Swing, two-step/country and line dance music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM (line dance / two-step workshop) · 8:00 PM (West Coast Swing workshop)",
+        "socialTime": "9:00 PM (social dance)",
+        "scheduleSummary": "Every Monday · 7:00 PM Line Dance/Two-Step workshop · 8:00 PM West Coast Swing workshop · 9:00 PM Social Dance. Listed for Mon Dec 21 & 28, 2026 and Mon Jan 4, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All levels welcome, no partner required; workshops precede the social.",
+      "coverCharge": "$20 two classes + social · $15 one class + social · $10 one class only · $5 social only",
+      "website": "https://www.idancestudio.com/calendar",
+      "sourcePlatform": "meetup",
+      "description": "Weekly Monday country and West Coast Swing night at International Dance Studio in north OKC, run through the Country Dancing in Oklahoma City Meetup group: a line dance/two-step workshop, a WCS workshop, then a social dance from 9 PM."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Free parking.",
+      "calendarUrl": "https://www.swingoutokc.com/calendar",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "rose-state-live-band-night-swingout-okc-midwest-city",
+      "name": "Live Band Night at Rose State College (Swingout OKC + Rose State Community Jazz Band)",
+      "organizer": "Swingout OKC & Rose State Community Jazz Band",
+      "city": "Midwest City",
+      "metro": "Oklahoma City",
+      "state": "OK",
+      "address": "Rose State College Student Union (Atrium), 1910 Hudiburg Dr, Midwest City, OK 73110",
+      "lat": 35.4445166,
+      "lng": -97.4163008,
+      "venueType": "university_hall",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing by the Rose State Community Jazz Band.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (Intro-to-Swing lesson by Swingout OKC)",
+        "socialTime": "8:00 PM – 10:00 PM (live music & social dance)",
+        "scheduleSummary": "Roughly twice a year on a Monday evening (recent: Mon Sep 29, 2025; Mon Dec 15, 2025; Mon Mar 30, 2026; Mon Dec 7, 2026) · Intro lesson 7:00–8:00 PM · Live swing band social 8:00–10:00 PM. Some editions were held in the LEAD Center (6500 SE 15th St)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Intro-to-Swing lesson led by Swingout OKC; no partner necessary.",
+      "coverCharge": "Free admission",
+      "website": "https://www.swingoutokc.com/calendar",
+      "sourcePlatform": "event_calendar",
+      "description": "Swingout OKC and the Rose State Community Jazz Band team up about twice a year for a free live-band swing dance on the Rose State College campus in Midwest City, with an intro lesson followed by live swing for Lindy Hop and Charleston."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "All ages welcome (minors 13 and under need written parent/guardian consent; under 18 need signed minor consent form)",
+      "parkingNotes": "Entrance is 1/2 block west of Peoria on 35th Place.",
+      "calendarUrl": "https://www.theoklahomaswingsyndicate.org/event-list",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "toss-oklahoma-swing-syndicate-southminster-tulsa",
+      "name": "TOSS Swing Night – The Oklahoma Swing Syndicate",
+      "organizer": "The Oklahoma Swing Syndicate (TOSS)",
+      "city": "Tulsa",
+      "metro": "Tulsa",
+      "state": "OK",
+      "address": "Southminster Presbyterian Church Community Center, 1123 E 35th Pl, Tulsa, OK 74105",
+      "lat": 36.1136602,
+      "lng": -95.9770647,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "Mostly DJ'd swing-era jazz (Count Basie, Duke Ellington, Ella Fitzgerald); live swing bands on select band nights (e.g. Max Holm Sextet at TOSS on May 2, 2026 and the Dec 6, 2025 Christmas dance; live-band nights listed for Feb 6 and Apr 3, 2027).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "6:45 PM – 7:30 PM (intermediate lesson) · 7:00 PM – 7:30 PM (beginner lesson)",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "Almost every 1st and 3rd Saturday (some dates shift, e.g. Sat Jan 30 and Feb 27, 2027) · Beginner lesson 7:00–7:30 PM · Social dance 7:30–10:00 PM. Upcoming: Sat Jan 16, Jan 30, Feb 6, Feb 27, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner East Coast Swing/Lindy Hop lesson at almost every dance; intermediate lesson 6:45–7:30 PM. No partner or experience needed.",
+      "coverCharge": "$7 non-members · $5 members · students $5 / $3 members · Band nights $15 non-members / $10 members · Children 12 & under free",
+      "website": "https://www.theoklahomaswingsyndicate.org/",
+      "sourcePlatform": "official_website",
+      "description": "The Oklahoma Swing Syndicate is Tulsa's volunteer-run Lindy Hop nonprofit, holding swing nights about twice a month in the Southminster Presbyterian Community Center gym in Brookside, with beginner and intermediate lessons, themed dances and occasional live bands."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "918-dance-hub-wcs-practice-social-tulsa",
+      "name": "918 Dance Hub – West Coast Swing Practice Dances & Monthly WCS Social",
+      "organizer": "918 Dance Hub & Events",
+      "city": "Tulsa",
+      "metro": "Tulsa",
+      "state": "OK",
+      "address": "918 Dance Hub & Events, 2735 S Memorial Dr, Tulsa, OK 74129",
+      "lat": 36.1241078,
+      "lng": -95.8865278,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "WCS practice dances follow the Monday and Thursday WCS classes; monthly 'WCS Social with Jeanne' on the 4th Saturday.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1,
+          4
+        ],
+        "lessonTime": "Mondays & Thursdays: 7:00 PM – 8:00 PM (WCS Beginner) · 8:00 PM – 9:00 PM (WCS Open Level)",
+        "socialTime": "Mondays & Thursdays: 9:00 PM – 10:00 PM (Practice Dance) · 4th Saturday: WCS Social with Jeanne",
+        "scheduleSummary": "Mondays & Thursdays · WCS classes 7:00–9:00 PM · Practice Dance 9:00–10:00 PM. Plus every 4th Saturday of the month · WCS Social with Jeanne (time not posted)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and open-level West Coast Swing classes before each practice dance; no partner required.",
+      "coverCharge": "Practice dance $5 on its own (free if you take both classes); classes $15 each or $22 for both",
+      "website": "https://www.918dancehubandevents.com/",
+      "sourcePlatform": "official_website",
+      "description": "Tulsa West Coast Swing studio on South Memorial Drive with WCS classes and an all-levels practice dance on Monday and Thursday nights, plus a monthly 4th-Saturday West Coast Swing social hosted by Jeanne."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-20",
+      "id": "oklahoma-swing-western-swing-dance-guthrie-depot",
+      "name": "Oklahoma Swing Western Swing Dance at The Guthrie Depot",
+      "organizer": "Oklahoma Swing (band)",
+      "city": "Guthrie",
+      "metro": "Oklahoma City",
+      "state": "OK",
+      "address": "The Guthrie Depot, 409 W Oklahoma Ave, Guthrie, OK 73044",
+      "lat": 35.8774137,
+      "lng": -97.4297856,
+      "venueType": "dance_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live Western swing by the eight-piece Oklahoma Swing, which calls the Guthrie Depot its home ballroom.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          5,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "Doors 7:30 PM · Dance starts 8:00 PM",
+        "scheduleSummary": "Roughly monthly Friday or Saturday night live Western swing dances (recent: Sat Jan 24, Sat Feb 7, Sat Mar 14, Fri Apr 17, Fri May 15, 2026; next listed: Sat Jan 16, 2027) · Doors 7:30 PM · Dance 8:00 PM."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$20 at the door (Jan 16, 2027 dance)",
+      "website": "https://allevents.in/org/oklahoma-swing/22876335",
+      "sourcePlatform": "event_listing",
+      "description": "Live Western swing dances by Oklahoma Swing, an Edmond-based eight-piece with several Western Swing Hall of Fame members, held in the historic Guthrie Depot ballroom. Family-friendly dances where under-15s get in free (per Oklahoma Magazine, 2024)."
+    }
+  ],
+  "bands": [
+    {
+      "id": "the-savoy-trio-okc",
+      "name": "The Savoy Trio",
+      "city": "Oklahoma City",
+      "metro": "Oklahoma City",
+      "state": "OK",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Traditional jazz & swing trio",
+      "bio": "Oklahoma City traditional jazz and swing trio formed in 2012 by Jason Combs (guitar), Jerry Scott (trumpet) and Jake Erwin (upright bass & vocals) to bring swing music culture back to OKC. A favorite of the Swingout OKC Lindy Hop community, which lists their shows as danceable live swing and kicked off its 'SOKC Goes' nights out with the trio.",
+      "members": [
+        "Jason Combs (guitar)",
+        "Jerry Scott (trumpet)",
+        "Jake Erwin (upright bass, vocals)"
+      ],
+      "website": "https://www.facebook.com/TheSavoyTrio",
+      "instagram": "https://www.instagram.com/thesavoytrio/",
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "O Bar (Ambassador Hotel rooftop) – Music Over Midtown",
+          "city": "Oklahoma City",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "7:00 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "The Savoy Trio at O Bar's Music Over Midtown, Thu Dec 10, 2026 (Swingout OKC 'SOKC Goes' outing); also OKC Jazz Life listing Thu Dec 10, 7:00 PM",
+          "cover": null,
+          "notes": "Swingout OKC encouraged dancers to come dance or listen; happy hour until 9."
+        },
+        {
+          "venueId": null,
+          "venueName": "Tellers OKC (First National Center) – Sunday Jazz Brunch",
+          "city": "Oklahoma City",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "10:00 AM",
+          "endTime": "1:00 PM",
+          "scheduleText": "The Savoy Trio live at Tellers Sunday Jazz Brunch, Sun Dec 27, 2026, 10 AM–1 PM",
+          "cover": null,
+          "notes": "Brunch concert set."
+        },
+        {
+          "venueId": null,
+          "venueName": "The Study – Wine Down /w Jazz",
+          "city": "Oklahoma City",
+          "frequency": "select_dates",
+          "dayOfWeek": "Wednesday",
+          "startTime": "6:30 PM",
+          "endTime": "8:30 PM",
+          "scheduleText": "The Savoy Trio at The Study (701 W Sheridan Ave), Wed Dec 10, 2025, listed by Swingout OKC as 'Wild Jazz' live swing",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.swingoutokc.com/calendar",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "rose-state-community-jazz-band",
+      "name": "Rose State Community Jazz Band",
+      "city": "Midwest City",
+      "metro": "Oklahoma City",
+      "state": "OK",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Community big band swing",
+      "bio": "Community jazz band at Rose State College in Midwest City that partners with Swingout OKC for free 'Live Band Night' swing dances, playing swing for Lindy Hop and Charleston after an intro lesson.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "rose-state-live-band-night-swingout-okc-midwest-city",
+          "venueName": "Rose State College Student Union (Swingout OKC Live Band Night)",
+          "city": "Midwest City",
+          "frequency": "select_dates",
+          "dayOfWeek": "Monday",
+          "startTime": "8:00 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Live Band Night with Swingout OKC · Intro lesson 7–8 PM · Live music & social dance 8–10 PM · recent dates Mon Dec 15, 2025; Mon Mar 30, 2026; Mon Dec 7, 2026",
+          "cover": "Free",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.swingoutokc.com/calendar",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "oklahoma-swing-western-swing-band",
+      "name": "Oklahoma Swing",
+      "city": "Edmond",
+      "metro": "Oklahoma City",
+      "state": "OK",
+      "styles": [
+        "Country Swing"
+      ],
+      "subgenre": "Western swing",
+      "bio": "Edmond-based eight-piece Western swing band led by fiddler/guitarist Greg Burgess (former Byron Berline band member and Western Swing Hall of Fame member), formed after a tribute to Bob Wills vocalist Ramona Reed. Billed as 'the finest Western Swing dance band in Oklahoma' with five Western Swing Hall of Fame members; plays regular dances at the Guthrie Depot and festivals such as the Pawhuska Western Swing Festival.",
+      "members": [
+        "Greg Burgess (fiddle, guitar, bandleader)",
+        "John Blair (vocals, fiddle)",
+        "Bo Posey (vocals, fiddle)",
+        "Joe Settlemires (guitar)",
+        "Bobby Baker (steel guitar)",
+        "Richard Sharp (bass)",
+        "Steve Short (drums)",
+        "Henry Byron Burgess (mandolin)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "oklahoma-swing-western-swing-dance-guthrie-depot",
+          "venueName": "The Guthrie Depot",
+          "city": "Guthrie",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": "8:00 PM",
+          "endTime": null,
+          "scheduleText": "Oklahoma Swing Western Swing Dance at The Guthrie Depot · Doors 7:30 PM, dance 8:00 PM · recent: Jan 24, Feb 7, Mar 14, Apr 17, May 15, 2026; next listed Sat Jan 16, 2027",
+          "cover": "$20 at the door",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://allevents.in/org/oklahoma-swing/22876335",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "max-holm-sextet",
+      "name": "Max Holm Sextet",
+      "city": "Oklahoma City",
+      "metro": "Oklahoma City",
+      "state": "OK",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Swing-era jazz sextet",
+      "bio": "Sextet led by Oklahoma jazz pianist, composer and educator Max Holm, featuring Oklahoma jazz players and performing swing-era hits for dance nights, including TOSS dances in Tulsa and a Roaring 20s swing dance night at LowDown in Tulsa.",
+      "members": [
+        "Max Holm (piano)",
+        "Bishop Kanopka-Marsh",
+        "David Bowen",
+        "Edwin \"Canito\" Garcia",
+        "Mike Cameron",
+        "Sam Vaughn"
+      ],
+      "website": "https://maxholm.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "toss-oklahoma-swing-syndicate-southminster-tulsa",
+          "venueName": "Southminster Community Center (TOSS)",
+          "city": "Tulsa",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "The Max Holm Sextet at The Oklahoma Swing Syndicate, Sat May 2, 2026 (per maxholm.com); also TOSS Christmas Dance live band night, Sat Dec 6, 2025",
+          "cover": null,
+          "notes": null
+        },
+        {
+          "venueId": null,
+          "venueName": "LowDown",
+          "city": "Tulsa",
+          "frequency": "one-off",
+          "dayOfWeek": "Friday",
+          "startTime": "6:30 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "Roaring 20s Swing Dance Night featuring Max Holm Sextet, Fri Jun 13, 2025",
+          "cover": null,
+          "notes": "21+ dance night."
+        }
+      ],
+      "sourceUrl": "https://maxholm.com/",
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "the-zuits-tulsa",
+      "name": "The Zuits",
+      "city": "Tulsa",
+      "metro": "Tulsa",
+      "state": "OK",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Big band swing",
+      "bio": "Tulsa big band swing group that plays swing dance nights, including 'Big Band Swing' shows at LowDown in downtown Tulsa and TOSS events such as the Swingin' New Year's Eve dance.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "LowDown",
+          "city": "Tulsa",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "6:30 PM",
+          "endTime": "8:00 PM",
+          "scheduleText": "The Zuits – Big Band Swing at LowDown (108 N Detroit Ave), Sat Jul 11, 2026, 6:30 PM",
+          "cover": "$25",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://www.visittulsa.com/event/the-zuits-big-band-swing-(6%3a30-p-m-)/12128/",
+      "lastVerified": "2026-12-20"
+    }
+  ]
+}

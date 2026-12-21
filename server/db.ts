@@ -14,6 +14,7 @@ import wave6File from "./data/us-wave6-research.json";
 import wave7File from "./data/us-wave7-research.json";
 import wave8File from "./data/us-wave8-research.json";
 import wave9File from "./data/us-wave9-research.json";
+import oklahomaFile from "./data/us-oklahoma-research.json";
 import type { VenueRecord } from "../shared/types";
 import { migrateBands, seedBands } from "./bands";
 
@@ -26,9 +27,10 @@ export const TEXAS_SEED_VENUES = (seedFile as unknown as { venues: VenueRecord[]
  * and Wave 6 statewide (Arizona, Utah, Nevada, New Mexico),
  * and Wave 7 statewide (Pennsylvania, Michigan, Ohio, Missouri),
  * and Wave 8 statewide upgrades (New York, Illinois, Washington, Colorado),
- * and Wave 9 statewide upgrades (Virginia, Maryland, Georgia, Oregon, Massachusetts, Louisiana).
+ * and Wave 9 statewide upgrades (Virginia, Maryland, Georgia, Oregon, Massachusetts, Louisiana),
+ * and Oklahoma statewide.
  */
-export const US_WAVE_VENUES: VenueRecord[][] = [wave1File, wave2File, caRegionalFile, txRegionalFile, denverFile, wave4File, ocFile, wave5File, wave6File, wave7File, wave8File, wave9File].map(
+export const US_WAVE_VENUES: VenueRecord[][] = [wave1File, wave2File, caRegionalFile, txRegionalFile, denverFile, wave4File, ocFile, wave5File, wave6File, wave7File, wave8File, wave9File, oklahomaFile].map(
   (f) => (f as unknown as { venues: VenueRecord[] }).venues,
 );
 /** All seed venues nationwide (Texas first, then US waves), de-duplicated by id. */
