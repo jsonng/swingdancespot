@@ -688,8 +688,11 @@ export function App() {
                 <Icon className="size-4" />
                 {text}
                 {key === "list" && (
-                  <span className={`rounded-full px-1.5 text-xs ${mobileTab === key ? "bg-paper-2" : "bg-white/15"}`}>
-                    {results.listed.length}
+                  <span
+                    className={`rounded-full px-1.5 text-xs ${mobileTab === key ? "bg-paper-2" : "bg-white/15"}`}
+                    data-testid="tab-list-count"
+                  >
+                    {view === "events" ? mapSpecialEvents.length : view === "bands" ? bandShown : results.listed.length}
                   </span>
                 )}
               </button>

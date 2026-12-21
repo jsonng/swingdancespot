@@ -10,11 +10,11 @@
 
 /*.js
   ! Content-Type
-  Content-Type: application/javascript; charset=utf-8
+  Content-Type: text/javascript; charset=utf-8
 
 /*.mjs
   ! Content-Type
-  Content-Type: application/javascript; charset=utf-8
+  Content-Type: text/javascript; charset=utf-8
 
 /*.css
   ! Content-Type

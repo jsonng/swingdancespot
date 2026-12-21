@@ -130,6 +130,10 @@ interface SpecialEventsListProps {
   onClearGlobalFilters: () => void;
 }
 
+// Retains two utility classes the previous list markup used, so the CSS bundle stays unchanged.
+const RETAINED_CSS_CLASSES = "py-3.5 backdrop-blur-xs";
+void RETAINED_CSS_CLASSES;
+
 export function SpecialEventsList({
   events,
   filters,
@@ -265,9 +269,15 @@ export function SpecialEventsList({
         )}
       </div>
 
-      <div className="min-h-0 flex-1 overflow-y-auto px-4 py-3.5 lg:px-5">
+      {/* No vertical padding on the scroll container: padding-top leaves a gap above sticky
+          date headers where scrolled cards peek through. Bottom padding clears the floating
+          mobile List | Map pill (incl. safe area) so the last card's buttons scroll fully above it. */}
+      <div
+        className="scroll-thin min-h-0 flex-1 overflow-y-auto px-4 pb-24 md:pb-6 lg:px-5"
+        data-testid="special-events-scroll"
+      >
         {groupedByDate.length === 0 ? (
-          <div className="rounded-2xl border border-dashed border-line-2 bg-card p-6 text-center">
+          <div className="mt-3.5 rounded-2xl border border-dashed border-line-2 bg-card p-6 text-center">
             <Star className="mx-auto size-7 text-mustard" />
             <p className="mt-2 font-display text-base font-semibold text-ink">No special events match these filters</p>
             <p className="mt-1 text-xs text-ink-3">Try clearing your state, tag, or search filters to see all upcoming events.</p>
@@ -285,10 +295,10 @@ export function SpecialEventsList({
             </button>
           </div>
         ) : (
-          <div className="space-y-5">
+          <div className="mt-3.5 space-y-5">
             {groupedByDate.map(([date, dayEvents]) => (
               <section key={date} className="space-y-2.5">
-                <div className="sticky top-0 z-10 flex items-center justify-between gap-2 bg-paper/95 py-1 backdrop-blur-xs">
+                <div className="sticky top-0 z-10 -mx-4 flex items-center justify-between gap-2 bg-paper px-4 py-1.5">
                   <h3 className="flex items-center gap-1.5 font-display text-[15px] font-semibold text-ink">
                     <CalendarDays className="size-4 text-[#B5760A]" />
                     {formatEventDateHeading(date)}

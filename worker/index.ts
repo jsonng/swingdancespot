@@ -253,8 +253,8 @@ export interface WorkerAppOptions {
 const ASSET_CONTENT_TYPES: Record<string, string> = {
   html: "text/html; charset=utf-8",
   htm: "text/html; charset=utf-8",
-  js: "application/javascript; charset=utf-8",
-  mjs: "application/javascript; charset=utf-8",
+  js: "text/javascript; charset=utf-8",
+  mjs: "text/javascript; charset=utf-8",
   css: "text/css; charset=utf-8",
   json: "application/json",
   map: "application/json",
@@ -276,7 +276,11 @@ const ASSET_CONTENT_TYPES: Record<string, string> = {
 
 export function withAssetContentType(response: Response, pathname: string): Response {
   const existing = response.headers.get("Content-Type");
-  if (existing && !/^text\/plain\b/i.test(existing)) return response;
+  const lastForExt = pathname.split("/").pop() ?? "";
+  const extForJs = lastForExt.includes(".") ? lastForExt.slice(lastForExt.lastIndexOf(".") + 1).toLowerCase() : "";
+  const isScript = extForJs === "js" || extForJs === "mjs";
+  // Workers Assets serves scripts as application/javascript; normalise them to text/javascript.
+  if (existing && !/^text\/plain\b/i.test(existing) && !(isScript && /^application\/(javascript|x-javascript)\b/i.test(existing))) return response;
   if (response.status === 304 || response.status === 101) return response;
   const last = pathname.split("/").pop() ?? "";
   const dot = last.lastIndexOf(".");
