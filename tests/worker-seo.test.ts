@@ -1,0 +1,267 @@
+import fs from "node:fs";
+import path from "node:path";
+import { DatabaseSync, type SQLInputValue } from "node:sqlite";
+import type { D1Database, D1PreparedStatement, D1Result } from "@cloudflare/workers-types";
+import { beforeAll, describe, expect, it } from "vitest";
+import { createWorkerApp, type WorkerEnv } from "../worker/index";
+
+/**
+ * Minimal D1Database adapter backed by Node's built-in SQLite (DatabaseSync),
+ * allowing Worker routes to be tested end-to-end against migrations/0001_schema.sql
+ * and migrations/0002_seed.sql.
+ */
+function createSqliteD1Adapter(db: DatabaseSync): D1Database {
+  function makeStatement(sql: string, params: SQLInputValue[] = []): D1PreparedStatement {
+    const stmt = {
+      bind(...values: unknown[]) {
+        return makeStatement(sql, values as SQLInputValue[]);
+      },
+      async first<T = unknown>(colName?: string): Promise<T | null> {
+        const row = db.prepare(sql).get(...params) as Record<string, unknown> | undefined;
+        if (!row) return null;
+        if (colName) return (row[colName] as T) ?? null;
+        return row as T;
+      },
+      async all<T = Record<string, unknown>>(): Promise<D1Result<T>> {
+        const results = db.prepare(sql).all(...params) as T[];
+        return {
+          results,
+          success: true,
+          meta: {
+            duration: 0,
+            size_after: 0,
+            rows_read: results.length,
+            rows_written: 0,
+            last_row_id: 0,
+            changed_db: false,
+            changes: 0,
+          },
+        };
+      },
+      async run<T = Record<string, unknown>>(): Promise<D1Result<T>> {
+        const info = db.prepare(sql).run(...params);
+        return {
+          results: [],
+          success: true,
+          meta: {
+            duration: 0,
+            size_after: 0,
+            rows_read: 0,
+            rows_written: Number(info.changes),
+            last_row_id: Number(info.lastInsertRowid ?? 0),
+            changed_db: Number(info.changes) > 0,
+            changes: Number(info.changes),
+          },
+        };
+      },
+      async raw<T = unknown[]>(): Promise<T[]> {
+        const rows = db.prepare(sql).all(...params) as Record<string, unknown>[];
+        return rows.map((r) => Object.values(r) as unknown as T);
+      },
+    };
+    return stmt as unknown as D1PreparedStatement;
+  }
+
+  return {
+    prepare: (query: string) => makeStatement(query),
+    async dump(): Promise<ArrayBuffer> {
+      return new ArrayBuffer(0);
+    },
+    async batch<T = unknown>(statements: D1PreparedStatement[]): Promise<D1Result<T>[]> {
+      const out: D1Result<T>[] = [];
+      for (const s of statements) out.push(await s.all<T>());
+      return out;
+    },
+    async exec(query: string) {
+      db.exec(query);
+      return { count: 1, duration: 0 };
+    },
+  } as unknown as D1Database;
+}
+
+const ROOT = path.resolve(import.meta.dirname, "..");
+
+let sqlite: DatabaseSync;
+let env: WorkerEnv;
+const app = createWorkerApp({ geocoder: null });
+
+beforeAll(() => {
+  sqlite = new DatabaseSync(":memory:");
+  const schemaSql = fs.readFileSync(path.join(ROOT, "migrations", "0001_schema.sql"), "utf8");
+  const seedSql = fs.readFileSync(path.join(ROOT, "migrations", "0002_seed.sql"), "utf8");
+  sqlite.exec(schemaSql);
+  sqlite.exec(seedSql);
+  env = {
+    DB: createSqliteD1Adapter(sqlite),
+    REQUIRE_ADMIN_PASSCODE: "false",
+    SWINGMAP_DISABLE_GEOCODE: "1",
+  };
+});
+
+async function req(urlPath: string, init?: RequestInit, origin = "https://swingdancespot.com") {
+  const request = new Request(`${origin}${urlPath}`, init);
+  return app.fetch(request, env);
+}
+
+function extractJsonLdBlocks(html: string): unknown[] {
+  const matches = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+  return matches.map((m) => JSON.parse(m[1]));
+}
+
+describe("Cloudflare Worker API (D1)", () => {
+  it("GET /api/health returns approved venue count (489)", async () => {
+    const res = await req("/api/health");
+    expect(res.status).toBe(200);
+    const body = (await res.json()) as { ok: boolean; venues: number; pendingSubmissions: number };
+    expect(body.ok).toBe(true);
+    expect(body.venues).toBe(489);
+    expect(body.pendingSubmissions).toBe(0);
+  });
+
+  it("GET /api/venues returns all 489 venues and supports state filtering", async () => {
+    const allRes = await req("/api/venues");
+    expect(allRes.status).toBe(200);
+    expect(allRes.headers.get("cache-control")).toContain("public");
+    const allBody = (await allRes.json()) as { venues: { id: string; state: string; bands: unknown[] }[] };
+    expect(allBody.venues.length).toBe(489);
+
+    const txRes = await req("/api/venues?state=TX");
+    expect(txRes.status).toBe(200);
+    const txBody = (await txRes.json()) as { venues: { state: string }[] };
+    expect(txBody.venues.length).toBe(50);
+    expect(txBody.venues.every((v) => v.state === "TX")).toBe(true);
+  });
+
+  it("GET /api/bands returns all 171 bands and 257 gigs", async () => {
+    const res = await req("/api/bands");
+    expect(res.status).toBe(200);
+    const body = (await res.json()) as { bands: { id: string; gigs: unknown[] }[] };
+    expect(body.bands.length).toBe(171);
+    const totalGigs = body.bands.reduce((sum, b) => sum + b.gigs.length, 0);
+    expect(totalGigs).toBe(257);
+  });
+
+  it("GET /api/stats returns nationwide stats with all 25 states + DC", async () => {
+    const res = await req("/api/stats");
+    expect(res.status).toBe(200);
+    const body = (await res.json()) as {
+      summary: { venues: number; bands: number; states: number };
+      states: { key: string }[];
+    };
+    expect(body.summary.venues).toBe(489);
+    expect(body.summary.bands).toBe(171);
+    expect(body.summary.states).toBe(25);
+    expect(body.states.length).toBe(25);
+  });
+
+  it("GET /api/regions returns 25 jurisdictions and 489 totalVenues", async () => {
+    const res = await req("/api/regions");
+    expect(res.status).toBe(200);
+    const body = (await res.json()) as { totalVenues: number; states: { code: string }[] };
+    expect(body.totalVenues).toBe(489);
+    expect(body.states.length).toBe(25);
+  });
+});
+
+describe("Cloudflare Worker SEO, Sitemap, Robots & Redirects", () => {
+  it("301-redirects www.swingdancespot.com to https://swingdancespot.com", async () => {
+    const res = await req("/states/texas?ref=share", undefined, "https://www.swingdancespot.com");
+    expect(res.status).toBe(301);
+    expect(res.headers.get("location")).toBe("https://swingdancespot.com/states/texas?ref=share");
+  });
+
+  it("GET /robots.txt allows public pages, disallows /admin and /api/, and links sitemap", async () => {
+    const res = await req("/robots.txt");
+    expect(res.status).toBe(200);
+    expect(res.headers.get("content-type")).toContain("text/plain");
+    const text = await res.text();
+    expect(text).toContain("User-agent: *");
+    expect(text).toContain("Allow: /states/");
+    expect(text).toContain("Allow: /cities/");
+    expect(text).toContain("Disallow: /admin");
+    expect(text).toContain("Disallow: /api/");
+    expect(text).toContain("Sitemap: https://swingdancespot.com/sitemap.xml");
+  });
+
+  it("GET /sitemap.xml returns valid XML with root, stats, states, all 25 states+DC, and cities", async () => {
+    const res = await req("/sitemap.xml");
+    expect(res.status).toBe(200);
+    expect(res.headers.get("content-type")).toContain("application/xml");
+    expect(res.headers.get("cache-control")).toContain("max-age=3600");
+    const xml = await res.text();
+    expect(xml).toContain('<?xml version="1.0" encoding="UTF-8"?>');
+    expect(xml).toContain("<loc>https://swingdancespot.com/</loc>");
+    expect(xml).toContain("<loc>https://swingdancespot.com/stats</loc>");
+    expect(xml).toContain("<loc>https://swingdancespot.com/states</loc>");
+    expect(xml).toContain("<loc>https://swingdancespot.com/states/texas</loc>");
+    expect(xml).toContain("<loc>https://swingdancespot.com/states/district-of-columbia</loc>");
+    expect(xml).toContain("<loc>https://swingdancespot.com/cities/austin-tx</loc>");
+    expect(xml).toContain("<loc>https://swingdancespot.com/cities/chicago-il</loc>");
+    expect(xml).toContain("<loc>https://swingdancespot.com/cities/new-york-ny</loc>");
+
+    const stateLocs = xml.match(/<loc>https:\/\/swingdancespot\.com\/states\/[^<]+<\/loc>/g) ?? [];
+    const cityLocs = xml.match(/<loc>https:\/\/swingdancespot\.com\/cities\/[^<]+<\/loc>/g) ?? [];
+    expect(stateLocs.length).toBe(25);
+    expect(cityLocs.length).toBeGreaterThanOrEqual(250);
+  });
+
+  it("GET /states renders the states directory with canonical tag and valid JSON-LD", async () => {
+    const res = await req("/states");
+    expect(res.status).toBe(200);
+    const html = await res.text();
+    expect(html).toContain('<link rel="canonical" href="https://swingdancespot.com/states" />');
+    expect(html).toContain("Swing Dancing Across the USA");
+    expect(html).toContain("/states/texas");
+    expect(html).toContain("/states/district-of-columbia");
+    const ld = extractJsonLdBlocks(html);
+    expect(ld.length).toBeGreaterThanOrEqual(1);
+    expect((ld[0] as { "@type": string; numberOfItems: number })["@type"]).toBe("ItemList");
+    expect((ld[0] as { numberOfItems: number }).numberOfItems).toBe(25);
+  });
+
+  it("GET /states/tx 301-redirects to /states/texas", async () => {
+    const res = await req("/states/tx");
+    expect(res.status).toBe(301);
+    expect(res.headers.get("location")).toBe("/states/texas");
+  });
+
+  it("GET /states/texas renders SEO metadata, canonical URL, venues, bands, and valid JSON-LD", async () => {
+    const res = await req("/states/texas");
+    expect(res.status).toBe(200);
+    const html = await res.text();
+    expect(html).toContain("<title>Swing Dancing in Texas — 50 Venues, Live Bands &amp; Weekly Dances | SwingDanceSpot</title>");
+    expect(html).toContain('<link rel="canonical" href="https://swingdancespot.com/states/texas" />');
+    expect(html).toContain('property="og:url" content="https://swingdancespot.com/states/texas"');
+    expect(html).toContain('href="/?state=TX"');
+    expect(html).toContain("/cities/austin-tx");
+    const ld = extractJsonLdBlocks(html);
+    expect(ld.length).toBeGreaterThanOrEqual(2);
+    const types = ld.map((b) => (b as { "@type": string })["@type"]);
+    expect(types).toContain("BreadcrumbList");
+    expect(types).toContain("ItemList");
+  });
+
+  it("GET /cities/austin-tx renders SEO metadata, canonical URL, breadcrumb, and valid JSON-LD", async () => {
+    const res = await req("/cities/austin-tx");
+    expect(res.status).toBe(200);
+    const html = await res.text();
+    expect(html).toContain('<link rel="canonical" href="https://swingdancespot.com/cities/austin-tx" />');
+    expect(html).toContain("Swing Dancing in Austin, TX");
+    expect(html).toContain('href="/states/texas"');
+    const ld = extractJsonLdBlocks(html);
+    expect(ld.length).toBeGreaterThanOrEqual(2);
+    const venueList = ld.find((b) => (b as { name?: string }).name?.includes("Swing Dancing Venues in Austin, TX")) as {
+      "@type": string;
+      numberOfItems: number;
+    };
+    expect(venueList).toBeDefined();
+    expect(venueList["@type"]).toBe("ItemList");
+    expect(venueList.numberOfItems).toBeGreaterThan(0);
+  });
+
+  it("GET /states/unknown-state returns 404 HTML", async () => {
+    const res = await req("/states/atlantis");
+    expect(res.status).toBe(404);
+    expect(res.headers.get("content-type")).toContain("text/html");
+  });
+});

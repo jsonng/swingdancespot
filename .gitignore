@@ -8,3 +8,4 @@ dist/
 cloudflared
 .env
 .env.*
+.wrangler/

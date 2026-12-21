@@ -1,0 +1,35 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "swingdancespot",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "./dist/client",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": [
+      "/",
+      "/api/*",
+      "/states",
+      "/states/*",
+      "/cities",
+      "/cities/*",
+      "/sitemap.xml",
+      "/robots.txt"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "swingdancespot-db",
+      "database_id": "2443339d-c93d-4f29-8acd-265d06995bf6"
+    }
+  ],
+  "vars": {
+    "REQUIRE_ADMIN_PASSCODE": "false"
+  },
+  "routes": [
+    { "pattern": "swingdancespot.com", "custom_domain": true },
+    { "pattern": "www.swingdancespot.com", "custom_domain": true }
+  ]
+}
