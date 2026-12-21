@@ -264,4 +264,55 @@ describe("Cloudflare Worker SEO, Sitemap, Robots & Redirects", () => {
     expect(res.status).toBe(404);
     expect(res.headers.get("content-type")).toContain("text/html");
   });
+
+  it("redirects http://swingdancespot.com to https://swingdancespot.com with 301", async () => {
+    const res = await req("/states/texas?ref=http", undefined, "http://swingdancespot.com");
+    expect(res.status).toBe(301);
+    expect(res.headers.get("location")).toBe("https://swingdancespot.com/states/texas?ref=http");
+  });
+
+  it("301-redirects trailing slashes on /states/:slug/, /cities/:slug/, and /stats/", async () => {
+    const r1 = await req("/states/texas/");
+    expect(r1.status).toBe(301);
+    expect(r1.headers.get("location")).toBe("/states/texas");
+
+    const r2 = await req("/cities/austin-tx/");
+    expect(r2.status).toBe(301);
+    expect(r2.headers.get("location")).toBe("/cities/austin-tx");
+
+    const r3 = await req("/stats/");
+    expect(r3.status).toBe(301);
+    expect(r3.headers.get("location")).toBe("/stats");
+  });
+
+  it("injects distinct SSR canonical, OpenGraph, and JSON-LD tags on / and /stats", async () => {
+    const baseHtml = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
+    const mockEnv: WorkerEnv = {
+      ...env,
+      ASSETS: {
+        async fetch() {
+          return new Response(baseHtml, { status: 200, headers: { "Content-Type": "text/html; charset=utf-8" } });
+        },
+      },
+    };
+
+    const homeRes = await app.fetch(new Request("https://swingdancespot.com/"), mockEnv);
+    expect(homeRes.status).toBe(200);
+    const homeHtml = await homeRes.text();
+    expect(homeHtml).toContain('<link rel="canonical" href="https://swingdancespot.com/" />');
+    expect(homeHtml).toContain('property="og:url" content="https://swingdancespot.com/"');
+    const homeLd = extractJsonLdBlocks(homeHtml);
+    expect(homeLd.length).toBe(1);
+    expect((homeLd[0] as { "@type": string })["@type"]).toBe("WebSite");
+
+    const statsRes = await app.fetch(new Request("https://swingdancespot.com/stats"), mockEnv);
+    expect(statsRes.status).toBe(200);
+    const statsHtml = await statsRes.text();
+    expect(statsHtml).toContain('<link rel="canonical" href="https://swingdancespot.com/stats" />');
+    expect(statsHtml).toContain('property="og:url" content="https://swingdancespot.com/stats"');
+    expect(statsHtml).toContain("Swing Dance Scene Rankings");
+    const statsLd = extractJsonLdBlocks(statsHtml);
+    expect(statsLd.length).toBe(1);
+    expect((statsLd[0] as { "@type": string })["@type"]).toBe("WebPage");
+  });
 });

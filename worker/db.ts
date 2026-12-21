@@ -243,22 +243,62 @@ export function createD1Store(db: D1Database) {
     return toVenue(row, await communityFor(venueId, clientId));
   }
 
-  async function listVenues(clientId: string | null): Promise<Venue[]> {
+  async function listVenuesByStateLight(state: string): Promise<Venue[]> {
+    const code = state.trim().toUpperCase();
+    const res = await db
+      .prepare(
+        `SELECT ${VENUE_COLUMNS} FROM venues WHERE moderation_status = 'approved' AND state = ? ORDER BY origin DESC, rowid ASC`,
+      )
+      .bind(code)
+      .all<VenueRow>();
+    return res.results.map((row) => toVenue(row, emptyCommunity()));
+  }
+
+  async function listVenues(clientId: string | null, state?: string | null): Promise<Venue[]> {
+    const stateCode = state ? state.trim().toUpperCase() : null;
     const [venuesRes, confirmsRes, tagsRes, reportsRes, myConfirmsRes, myTagsRes] = await Promise.all([
-      db
-        .prepare(`SELECT ${VENUE_COLUMNS} FROM venues WHERE moderation_status = 'approved' ORDER BY origin DESC, rowid ASC`)
-        .all<VenueRow>(),
-      db
-        .prepare("SELECT venue_id, COUNT(*) AS n, MAX(created_at) AS last FROM confirmations GROUP BY venue_id")
-        .all<{ venue_id: string; n: number; last: string }>(),
-      db
-        .prepare("SELECT venue_id, kind, value, COUNT(*) AS n FROM tag_votes GROUP BY venue_id, kind, value")
-        .all<{ venue_id: string; kind: TagKind; value: string; n: number }>(),
-      db
-        .prepare(
-          "SELECT id, venue_id, kind, details, field, effective_date, reporter_name, created_at FROM reports ORDER BY created_at DESC, id DESC",
-        )
-        .all<Record<string, unknown>>(),
+      stateCode
+        ? db
+            .prepare(
+              `SELECT ${VENUE_COLUMNS} FROM venues WHERE moderation_status = 'approved' AND state = ? ORDER BY origin DESC, rowid ASC`,
+            )
+            .bind(stateCode)
+            .all<VenueRow>()
+        : db
+            .prepare(`SELECT ${VENUE_COLUMNS} FROM venues WHERE moderation_status = 'approved' ORDER BY origin DESC, rowid ASC`)
+            .all<VenueRow>(),
+      stateCode
+        ? db
+            .prepare(
+              "SELECT c.venue_id, COUNT(*) AS n, MAX(c.created_at) AS last FROM confirmations c JOIN venues v ON v.id = c.venue_id WHERE v.moderation_status = 'approved' AND v.state = ? GROUP BY c.venue_id",
+            )
+            .bind(stateCode)
+            .all<{ venue_id: string; n: number; last: string }>()
+        : db
+            .prepare("SELECT venue_id, COUNT(*) AS n, MAX(created_at) AS last FROM confirmations GROUP BY venue_id")
+            .all<{ venue_id: string; n: number; last: string }>(),
+      stateCode
+        ? db
+            .prepare(
+              "SELECT t.venue_id, t.kind, t.value, COUNT(*) AS n FROM tag_votes t JOIN venues v ON v.id = t.venue_id WHERE v.moderation_status = 'approved' AND v.state = ? GROUP BY t.venue_id, t.kind, t.value",
+            )
+            .bind(stateCode)
+            .all<{ venue_id: string; kind: TagKind; value: string; n: number }>()
+        : db
+            .prepare("SELECT venue_id, kind, value, COUNT(*) AS n FROM tag_votes GROUP BY venue_id, kind, value")
+            .all<{ venue_id: string; kind: TagKind; value: string; n: number }>(),
+      stateCode
+        ? db
+            .prepare(
+              "SELECT r.id, r.venue_id, r.kind, r.details, r.field, r.effective_date, r.reporter_name, r.created_at FROM reports r JOIN venues v ON v.id = r.venue_id WHERE v.moderation_status = 'approved' AND v.state = ? ORDER BY r.created_at DESC, r.id DESC",
+            )
+            .bind(stateCode)
+            .all<Record<string, unknown>>()
+        : db
+            .prepare(
+              "SELECT id, venue_id, kind, details, field, effective_date, reporter_name, created_at FROM reports ORDER BY created_at DESC, id DESC",
+            )
+            .all<Record<string, unknown>>(),
       clientId
         ? db
             .prepare("SELECT venue_id, MAX(created_at) AS last FROM confirmations WHERE client_id = ? GROUP BY venue_id")
@@ -565,17 +605,25 @@ export function createD1Store(db: D1Database) {
 
   async function listRegions(): Promise<RegionsResponse> {
     const res = await db
-      .prepare("SELECT data, state FROM venues WHERE moderation_status = 'approved'")
-      .all<{ data: string; state: string | null }>();
+      .prepare(
+        `SELECT
+           UPPER(COALESCE(NULLIF(TRIM(json_extract(data, '$.state')), ''), state, 'TX')) AS code,
+           COALESCE(NULLIF(TRIM(json_extract(data, '$.metro')), ''), NULLIF(TRIM(json_extract(data, '$.city')), ''), 'Other') AS metro,
+           COUNT(*) AS n
+         FROM venues
+         WHERE moderation_status = 'approved'
+         GROUP BY 1, 2`,
+      )
+      .all<{ code: string; metro: string; n: number }>();
     const states = new Map<string, { count: number; metros: Map<string, number> }>();
+    let totalVenues = 0;
     for (const row of res.results) {
-      const record = JSON.parse(row.data) as VenueRecord;
-      const code = (record.state || row.state || "TX").toUpperCase();
-      const metro = (record.metro || record.city || "Other").trim();
-      const entry = states.get(code) ?? { count: 0, metros: new Map<string, number>() };
-      entry.count += 1;
-      entry.metros.set(metro, (entry.metros.get(metro) ?? 0) + 1);
-      states.set(code, entry);
+      const n = Number(row.n);
+      totalVenues += n;
+      const entry = states.get(row.code) ?? { count: 0, metros: new Map<string, number>() };
+      entry.count += n;
+      entry.metros.set(row.metro, (entry.metros.get(row.metro) ?? 0) + n);
+      states.set(row.code, entry);
     }
     const list = [...states]
       .map(([code, entry]) => ({
@@ -587,7 +635,113 @@ export function createD1Store(db: D1Database) {
           .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)),
       }))
       .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
-    return { states: list, totalVenues: res.results.length };
+    return { states: list, totalVenues };
+  }
+
+  async function listSitemapLocations(): Promise<{ state: string; city: string; venueCount: number }[]> {
+    const res = await db
+      .prepare(
+        `SELECT
+           UPPER(COALESCE(NULLIF(TRIM(json_extract(data, '$.state')), ''), state, 'TX')) AS state,
+           TRIM(json_extract(data, '$.city')) AS city,
+           COUNT(*) AS venue_count
+         FROM venues
+         WHERE moderation_status = 'approved'
+         GROUP BY 1, 2`,
+      )
+      .all<{ state: string; city: string; venue_count: number }>();
+    return res.results.map((r) => ({ state: r.state, city: r.city, venueCount: Number(r.venue_count) }));
+  }
+
+  async function listStatesDirectoryCounts() {
+    const [venueCitiesRes, bandCountsRes, gigCountsRes] = await Promise.all([
+      db
+        .prepare(
+          `SELECT
+             UPPER(COALESCE(NULLIF(TRIM(json_extract(data, '$.state')), ''), state, 'TX')) AS state,
+             TRIM(json_extract(data, '$.city')) AS city,
+             COUNT(*) AS n
+           FROM venues
+           WHERE moderation_status = 'approved'
+           GROUP BY 1, 2`,
+        )
+        .all<{ state: string; city: string; n: number }>(),
+      db
+        .prepare("SELECT UPPER(COALESCE(state, 'TX')) AS state, COUNT(*) AS n FROM bands GROUP BY 1")
+        .all<{ state: string; n: number }>(),
+      db
+        .prepare(
+          "SELECT UPPER(COALESCE(b.state, 'TX')) AS state, COUNT(*) AS n FROM band_gigs g JOIN bands b ON b.id = g.band_id GROUP BY 1",
+        )
+        .all<{ state: string; n: number }>(),
+    ]);
+    return {
+      venueCities: venueCitiesRes.results.map((r) => ({ state: r.state, city: r.city, count: Number(r.n) })),
+      bandCounts: new Map(bandCountsRes.results.map((r) => [r.state, Number(r.n)])),
+      gigCounts: new Map(gigCountsRes.results.map((r) => [r.state, Number(r.n)])),
+    };
+  }
+
+  async function listStatsInputs() {
+    const [venuesRes, bandsRes] = await Promise.all([
+      db
+        .prepare(
+          `SELECT
+             id,
+             UPPER(COALESCE(NULLIF(TRIM(json_extract(data, '$.state')), ''), state, 'TX')) AS state,
+             json_extract(data, '$.metro') AS metro,
+             json_extract(data, '$.city') AS city,
+             json_extract(data, '$.styles') AS styles,
+             json_extract(data, '$.musicType') AS music_type,
+             json_extract(data, '$.sizeTier') AS size_tier,
+             json_extract(data, '$.schedule') AS schedule,
+             json_extract(data, '$.beginnerLesson') AS beginner_lesson
+           FROM venues
+           WHERE moderation_status = 'approved'`,
+        )
+        .all<{
+          id: string;
+          state: string;
+          metro: string;
+          city: string;
+          styles: string;
+          music_type: VenueRecord["musicType"];
+          size_tier: VenueRecord["sizeTier"];
+          schedule: string;
+          beginner_lesson: number | boolean;
+        }>(),
+      db
+        .prepare(
+          `SELECT
+             id,
+             UPPER(COALESCE(state, 'TX')) AS state,
+             json_extract(data, '$.metro') AS metro,
+             json_extract(data, '$.city') AS city
+           FROM bands`,
+        )
+        .all<{ id: string; state: string; metro: string; city: string }>(),
+    ]);
+
+    const venues = venuesRes.results.map((r) => ({
+      id: r.id,
+      state: r.state,
+      metro: r.metro || r.city || "",
+      city: r.city || "",
+      styles: r.styles ? (JSON.parse(r.styles) as string[]) : [],
+      musicType: r.music_type,
+      sizeTier: r.size_tier,
+      schedule: JSON.parse(r.schedule) as VenueRecord["schedule"],
+      beginnerLesson: Boolean(r.beginner_lesson),
+    }));
+
+    const bands = bandsRes.results.map((r) => ({
+      id: r.id,
+      state: r.state,
+      metro: r.metro || r.city || "",
+      city: r.city || "",
+    }));
+
+    return { venues, bands };
   }
 
   // ---- Bands -----------------------------------------------------------------
@@ -607,9 +761,22 @@ export function createD1Store(db: D1Database) {
   }
 
   async function listBands(query: BandQuery = {}): Promise<Band[]> {
+    const stateCode = query.state ? query.state.trim().toUpperCase() : null;
     const [bandsRes, gigsRes] = await Promise.all([
-      db.prepare("SELECT id, data, state FROM bands ORDER BY sort_order ASC, rowid ASC").all<BandRow>(),
-      db.prepare("SELECT band_id, data FROM band_gigs ORDER BY sort_order ASC, id ASC").all<{ band_id: string; data: string }>(),
+      stateCode
+        ? db
+            .prepare("SELECT id, data, state FROM bands WHERE state = ? ORDER BY sort_order ASC, rowid ASC")
+            .bind(stateCode)
+            .all<BandRow>()
+        : db.prepare("SELECT id, data, state FROM bands ORDER BY sort_order ASC, rowid ASC").all<BandRow>(),
+      stateCode
+        ? db
+            .prepare(
+              "SELECT g.band_id, g.data FROM band_gigs g JOIN bands b ON b.id = g.band_id WHERE b.state = ? ORDER BY g.sort_order ASC, g.id ASC",
+            )
+            .bind(stateCode)
+            .all<{ band_id: string; data: string }>()
+        : db.prepare("SELECT band_id, data FROM band_gigs ORDER BY sort_order ASC, id ASC").all<{ band_id: string; data: string }>(),
     ]);
 
     const gigsByBand = new Map<string, BandGig[]>();
@@ -663,26 +830,52 @@ export function createD1Store(db: D1Database) {
     return bands;
   }
 
-  async function bandsByVenue(): Promise<Map<string, VenueBandSummary[]>> {
+  async function bandsByVenue(state?: string | null): Promise<Map<string, VenueBandSummary[]>> {
     const map = new Map<string, VenueBandSummary[]>();
-    const res = await db
-      .prepare(
-        `SELECT g.band_id, g.venue_id, g.data, b.data AS band_data
-         FROM band_gigs g JOIN bands b ON b.id = g.band_id
-         WHERE g.venue_id IS NOT NULL
-         ORDER BY b.sort_order ASC, g.sort_order ASC, g.id ASC`,
-      )
-      .all<{ band_id: string; venue_id: string; data: string; band_data: string }>();
+    const stateCode = state ? state.trim().toUpperCase() : null;
+    const res = stateCode
+      ? await db
+          .prepare(
+            `SELECT
+               g.band_id,
+               g.venue_id,
+               json_extract(g.data, '$.scheduleText') AS schedule_text,
+               json_extract(b.data, '$.name') AS band_name,
+               json_extract(b.data, '$.subgenre') AS subgenre
+             FROM band_gigs g JOIN bands b ON b.id = g.band_id
+             WHERE g.venue_id IS NOT NULL AND b.state = ?
+             ORDER BY b.sort_order ASC, g.sort_order ASC, g.id ASC`,
+          )
+          .bind(stateCode)
+          .all<{ band_id: string; venue_id: string; schedule_text: string; band_name: string; subgenre: string }>()
+      : await db
+          .prepare(
+            `SELECT
+               g.band_id,
+               g.venue_id,
+               json_extract(g.data, '$.scheduleText') AS schedule_text,
+               json_extract(b.data, '$.name') AS band_name,
+               json_extract(b.data, '$.subgenre') AS subgenre
+             FROM band_gigs g JOIN bands b ON b.id = g.band_id
+             WHERE g.venue_id IS NOT NULL
+             ORDER BY b.sort_order ASC, g.sort_order ASC, g.id ASC`,
+          )
+          .all<{ band_id: string; venue_id: string; schedule_text: string; band_name: string; subgenre: string }>();
 
     for (const row of res.results) {
-      const gig = JSON.parse(row.data) as BandGig;
-      const meta = JSON.parse(row.band_data) as Omit<Band, "gigs">;
       const list = map.get(row.venue_id) ?? [];
       const existing = list.find((b) => b.id === row.band_id);
       if (existing) {
-        if (!existing.scheduleText.includes(gig.scheduleText)) existing.scheduleText += `; ${gig.scheduleText}`;
+        if (row.schedule_text && !existing.scheduleText.includes(row.schedule_text)) {
+          existing.scheduleText += `; ${row.schedule_text}`;
+        }
       } else {
-        list.push({ id: meta.id, name: meta.name, scheduleText: gig.scheduleText, subgenre: meta.subgenre });
+        list.push({
+          id: row.band_id,
+          name: row.band_name,
+          scheduleText: row.schedule_text || "",
+          subgenre: row.subgenre || "",
+        });
       }
       map.set(row.venue_id, list);
     }
@@ -752,7 +945,11 @@ export function createD1Store(db: D1Database) {
 
   return {
     listVenues,
+    listVenuesByStateLight,
     listRegions,
+    listSitemapLocations,
+    listStatesDirectoryCounts,
+    listStatsInputs,
     getVenue,
     listBands,
     getBand,

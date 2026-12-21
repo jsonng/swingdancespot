@@ -23,13 +23,15 @@ import {
 } from "./db";
 import {
   groupDirectory,
+  injectSpaSeoHtml,
   renderCityPageHtml,
   renderNotFoundHtml,
   renderRobotsTxt,
-  renderSitemapXml,
+  renderSitemapXmlFromLocations,
   renderStatePageHtml,
-  renderStatesIndexHtml,
+  renderStatesIndexFromCounts,
   SITE_ORIGIN,
+  stateCodeFromCitySlug,
   stateCodeFromSlug,
   stateSlugFromCode,
 } from "./seo";
@@ -42,9 +44,56 @@ export interface WorkerEnv {
   SWINGMAP_DISABLE_GEOCODE?: string;
 }
 
-const PUBLIC_CACHE = "public, max-age=60, stale-while-revalidate=300";
-const SEO_CACHE = "public, max-age=300, stale-while-revalidate=3600";
-const SITEMAP_CACHE = "public, max-age=3600";
+const PUBLIC_CACHE = "public, max-age=60, s-maxage=300, stale-while-revalidate=300";
+const SEO_CACHE = "public, max-age=300, s-maxage=600, stale-while-revalidate=3600";
+const SITEMAP_CACHE = "public, max-age=3600, s-maxage=3600";
+
+function getEdgeCache(): Cache | null {
+  try {
+    if (typeof caches !== "undefined" && "default" in caches) {
+      return (caches as unknown as { default: Cache }).default;
+    }
+  } catch {
+    // Not in Cloudflare Workers runtime (e.g., Vitest)
+  }
+  return null;
+}
+
+async function withEdgeCache(
+  c: Context<{ Bindings: WorkerEnv }>,
+  cacheControl: string,
+  compute: () => Promise<Response>,
+): Promise<Response> {
+  const edgeCache = getEdgeCache();
+  const cacheKey = edgeCache ? new Request(c.req.url, { method: "GET" }) : null;
+
+  if (edgeCache && cacheKey) {
+    const cached = await edgeCache.match(cacheKey);
+    if (cached) return cached;
+  }
+
+  const res = await compute();
+  if (res.status === 200) {
+    const headers = new Headers(res.headers);
+    headers.set("Cache-Control", cacheControl);
+    headers.set("X-Content-Type-Options", "nosniff");
+    headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+    const cacheable = new Response(res.body, {
+      status: res.status,
+      statusText: res.statusText,
+      headers,
+    });
+    if (edgeCache && cacheKey) {
+      try {
+        c.executionCtx.waitUntil(edgeCache.put(cacheKey, cacheable.clone()));
+      } catch {
+        // executionCtx unavailable in unit tests
+      }
+    }
+    return cacheable;
+  }
+  return res;
+}
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const SUBMISSION_FILTERS: SubmissionFilter[] = ["pending", "approved", "rejected", "all"];
 const rejectSchema = z.object({ note: z.string().trim().max(500).optional().nullable() }).strict();
@@ -257,12 +306,22 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
   const contactLimiter = createWindowLimiter(5, 15 * 60_000);
   const adminLimiter = createWindowLimiter(20, 60_000);
 
-  // 301 redirect www.swingdancespot.com -> https://swingdancespot.com + security headers
+  // 301 redirect www.swingdancespot.com & http://swingdancespot.com -> https://swingdancespot.com + trailing slashes + security headers
   app.use("*", async (c, next) => {
     const url = new URL(c.req.url);
-    if (url.hostname.toLowerCase() === "www.swingdancespot.com") {
+    const host = url.hostname.toLowerCase();
+    if (host === "www.swingdancespot.com" || (host === "swingdancespot.com" && url.protocol === "http:")) {
       const target = `${SITE_ORIGIN}${url.pathname}${url.search}`;
       return c.redirect(target, 301);
+    }
+    if (
+      url.pathname === "/states/" ||
+      url.pathname === "/stats/" ||
+      /^\/states\/[^/]+\/$/.test(url.pathname) ||
+      /^\/cities\/[^/]+\/$/.test(url.pathname)
+    ) {
+      const cleanPath = url.pathname.replace(/\/+$/, "");
+      return c.redirect(`${cleanPath}${url.search}`, 301);
     }
     await next();
     c.header("X-Content-Type-Options", "nosniff");
@@ -272,24 +331,27 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
   // ---- SEO: robots.txt, sitemap.xml, /states, /states/:slug, /cities/:slug ----
 
   app.get("/robots.txt", (c) => {
-    c.header("Cache-Control", SITEMAP_CACHE);
-    return c.text(renderRobotsTxt(), 200, { "Content-Type": "text/plain; charset=utf-8" });
+    return withEdgeCache(c, SITEMAP_CACHE, async () =>
+      c.text(renderRobotsTxt(), 200, { "Content-Type": "text/plain; charset=utf-8" }),
+    );
   });
 
   app.get("/sitemap.xml", async (c) => {
-    const store = createD1Store(c.env.DB);
-    const [venues, bands] = await Promise.all([store.listVenues(null), store.listBands()]);
-    c.header("Cache-Control", SITEMAP_CACHE);
-    return c.body(renderSitemapXml(venues, bands), 200, {
-      "Content-Type": "application/xml; charset=utf-8",
+    return withEdgeCache(c, SITEMAP_CACHE, async () => {
+      const store = createD1Store(c.env.DB);
+      const locations = await store.listSitemapLocations();
+      return c.body(renderSitemapXmlFromLocations(locations), 200, {
+        "Content-Type": "application/xml; charset=utf-8",
+      });
     });
   });
 
   app.get("/states", async (c) => {
-    const store = createD1Store(c.env.DB);
-    const [venues, bands] = await Promise.all([store.listVenues(null), store.listBands()]);
-    c.header("Cache-Control", SEO_CACHE);
-    return c.html(renderStatesIndexHtml(venues, bands), 200);
+    return withEdgeCache(c, SEO_CACHE, async () => {
+      const store = createD1Store(c.env.DB);
+      const counts = await store.listStatesDirectoryCounts();
+      return c.html(renderStatesIndexFromCounts(counts), 200);
+    });
   });
 
   app.get("/states/", (c) => c.redirect("/states", 301));
@@ -314,21 +376,25 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
       return c.redirect(`/states/${canonicalSlug}`, 301);
     }
 
-    const store = createD1Store(c.env.DB);
-    const [venues, bands] = await Promise.all([store.listVenues(null), store.listBands()]);
-    const { stateMap } = groupDirectory(venues, bands);
-    const state = stateMap.get(code);
-    if (!state) {
-      return c.html(
-        renderNotFoundHtml(
-          "No Verified Venues Yet",
-          "We haven't added verified swing dancing venues for this state yet. Explore our active states below.",
-        ),
-        404,
-      );
-    }
-    c.header("Cache-Control", SEO_CACHE);
-    return c.html(renderStatePageHtml(state), 200);
+    return withEdgeCache(c, SEO_CACHE, async () => {
+      const store = createD1Store(c.env.DB);
+      const [venues, bands] = await Promise.all([
+        store.listVenuesByStateLight(code),
+        store.listBands({ state: code }),
+      ]);
+      const { stateMap } = groupDirectory(venues, bands);
+      const state = stateMap.get(code);
+      if (!state) {
+        return c.html(
+          renderNotFoundHtml(
+            "No Verified Venues Yet",
+            "We haven't added verified swing dancing venues for this state yet. Explore our active states below.",
+          ),
+          404,
+        );
+      }
+      return c.html(renderStatePageHtml(state), 200);
+    });
   });
 
   app.get("/cities", (c) => c.redirect("/states", 301));
@@ -339,19 +405,31 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
     if (c.req.param("citySlug") !== rawSlug) {
       return c.redirect(`/cities/${rawSlug}`, 301);
     }
-    const store = createD1Store(c.env.DB);
-    const [venues, bands] = await Promise.all([store.listVenues(null), store.listBands()]);
-    const { cityMap, stateMap } = groupDirectory(venues, bands);
-    const city = cityMap.get(rawSlug);
-    if (!city) {
+    const stateCode = stateCodeFromCitySlug(rawSlug);
+    if (!stateCode) {
       return c.html(
         renderNotFoundHtml("City Not Found", "We couldn't find verified swing dancing venues for that city yet."),
         404,
       );
     }
-    const state = stateMap.get(city.state)!;
-    c.header("Cache-Control", SEO_CACHE);
-    return c.html(renderCityPageHtml(city, state), 200);
+
+    return withEdgeCache(c, SEO_CACHE, async () => {
+      const store = createD1Store(c.env.DB);
+      const [venues, bands] = await Promise.all([
+        store.listVenuesByStateLight(stateCode),
+        store.listBands({ state: stateCode }),
+      ]);
+      const { cityMap, stateMap } = groupDirectory(venues, bands);
+      const city = cityMap.get(rawSlug);
+      if (!city) {
+        return c.html(
+          renderNotFoundHtml("City Not Found", "We couldn't find verified swing dancing venues for that city yet."),
+          404,
+        );
+      }
+      const state = stateMap.get(city.state)!;
+      return c.html(renderCityPageHtml(city, state), 200);
+    });
   });
 
   // ---- API: Public reads -----------------------------------------------------
@@ -374,30 +452,46 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
     const query = parseVenueQuery(c);
     if ("error" in query) return c.json({ error: query.error }, 400);
     const hasClientId = Boolean(c.req.header("x-client-id"));
-    c.header("Cache-Control", hasClientId ? "no-store" : PUBLIC_CACHE);
-    c.header("Vary", "x-client-id");
+    if (hasClientId) {
+      c.header("Cache-Control", "no-store");
+      c.header("Vary", "x-client-id");
+      const store = createD1Store(c.env.DB);
+      const [rawVenues, byVenue] = await Promise.all([
+        store.listVenues(readClientId(c), query.state),
+        store.bandsByVenue(query.state),
+      ]);
+      let venues = rawVenues.map((venue) => ({ ...venue, bands: byVenue.get(venue.id) ?? [] }));
+      venues = filterVenues(venues, query);
+      return c.json({ venues });
+    }
 
-    const store = createD1Store(c.env.DB);
-    const [rawVenues, byVenue] = await Promise.all([store.listVenues(readClientId(c)), store.bandsByVenue()]);
-    let venues = rawVenues.map((venue) => ({ ...venue, bands: byVenue.get(venue.id) ?? [] }));
-    venues = filterVenues(venues, query);
-    return c.json({ venues });
+    return withEdgeCache(c, PUBLIC_CACHE, async () => {
+      const store = createD1Store(c.env.DB);
+      const [rawVenues, byVenue] = await Promise.all([
+        store.listVenues(null, query.state),
+        store.bandsByVenue(query.state),
+      ]);
+      let venues = rawVenues.map((venue) => ({ ...venue, bands: byVenue.get(venue.id) ?? [] }));
+      venues = filterVenues(venues, query);
+      const res = c.json({ venues });
+      res.headers.set("Vary", "x-client-id");
+      return res;
+    });
   });
 
   app.get("/api/regions", async (c) => {
-    c.header("Cache-Control", PUBLIC_CACHE);
-    const store = createD1Store(c.env.DB);
-    return c.json(await store.listRegions());
+    return withEdgeCache(c, PUBLIC_CACHE, async () => {
+      const store = createD1Store(c.env.DB);
+      return c.json(await store.listRegions());
+    });
   });
 
   app.get("/api/stats", async (c) => {
-    c.header("Cache-Control", PUBLIC_CACHE);
-    const store = createD1Store(c.env.DB);
-    const [venues, bands] = await Promise.all([
-      store.listVenues(null),
-      store.listBands({ q: null, metro: null, style: null, state: null }),
-    ]);
-    return c.json(computeStats(venues, bands));
+    return withEdgeCache(c, PUBLIC_CACHE, async () => {
+      const store = createD1Store(c.env.DB);
+      const { venues, bands } = await store.listStatsInputs();
+      return c.json(computeStats(venues, bands));
+    });
   });
 
   app.get("/api/venues/:id", async (c) => {
@@ -409,15 +503,16 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
   });
 
   app.get("/api/bands", async (c) => {
-    c.header("Cache-Control", PUBLIC_CACHE);
-    const store = createD1Store(c.env.DB);
-    const bands = await store.listBands({
-      q: qs(c.req.query("q")),
-      metro: qs(c.req.query("metro")),
-      style: qs(c.req.query("style")),
-      state: qs(c.req.query("state")),
+    return withEdgeCache(c, PUBLIC_CACHE, async () => {
+      const store = createD1Store(c.env.DB);
+      const bands = await store.listBands({
+        q: qs(c.req.query("q")),
+        metro: qs(c.req.query("metro")),
+        style: qs(c.req.query("style")),
+        state: qs(c.req.query("state")),
+      });
+      return c.json({ bands });
     });
-    return c.json({ bands });
   });
 
   app.get("/api/bands/:id", async (c) => {
@@ -663,8 +758,23 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
   // Fallback to Cloudflare Workers static ASSETS binding (SPA + static files)
   app.all("*", async (c) => {
     if (c.env.ASSETS) {
+      const pathname = new URL(c.req.url).pathname;
       const assetResponse = await c.env.ASSETS.fetch(c.req.raw);
-      return withAssetContentType(assetResponse, new URL(c.req.url).pathname);
+      const typed = withAssetContentType(assetResponse, pathname);
+      if (
+        c.req.method === "GET" &&
+        (pathname === "/" || pathname === "/stats") &&
+        typed.ok &&
+        (typed.headers.get("Content-Type") ?? "").toLowerCase().includes("text/html")
+      ) {
+        const html = await typed.text();
+        const enriched = injectSpaSeoHtml(html, pathname);
+        const headers = new Headers(typed.headers);
+        headers.delete("Content-Length");
+        headers.set("Content-Type", "text/html; charset=utf-8");
+        return new Response(enriched, { status: typed.status, statusText: typed.statusText, headers });
+      }
+      return typed;
     }
     return c.text("Not found", 404);
   });

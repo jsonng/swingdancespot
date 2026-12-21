@@ -156,23 +156,19 @@ const CAPS = {
 type VenueLike = Pick<VenueRecord, "id" | "state" | "metro" | "city" | "styles" | "musicType" | "sizeTier" | "schedule" | "beginnerLesson">;
 type BandLike = Pick<Band, "id" | "state" | "metro" | "city">;
 
-function coreStylesOf(venues: VenueLike[]): string[] {
-  const found = new Set<string>();
-  for (const v of venues) {
-    for (const s of v.styles ?? []) {
-      const hit = CORE_STYLES.find((c) => c.toLowerCase() === s.trim().toLowerCase());
-      if (hit) found.add(hit);
-    }
-  }
-  return CORE_STYLES.filter((c) => found.has(c));
-}
+const CORE_STYLE_BY_LOWER = new Map<string, string>(CORE_STYLES.map((c) => [c.toLowerCase(), c]));
 
 export function sceneNightsOfWeek(venues: Pick<VenueRecord, "schedule">[]): NightCount[] {
-  return DAY_LABELS.map((label, day) => ({
-    day,
-    label,
-    count: venues.filter((v) => (v.schedule.daysOfWeek ?? []).includes(day)).length,
-  }));
+  const counts = [0, 0, 0, 0, 0, 0, 0];
+  for (const v of venues) {
+    const days = v.schedule.daysOfWeek;
+    if (!days) continue;
+    for (let i = 0; i < days.length; i++) {
+      const d = days[i];
+      if (d >= 0 && d < 7) counts[d] += 1;
+    }
+  }
+  return DAY_LABELS.map((label, day) => ({ day, label, count: counts[day] }));
 }
 
 export function sceneMusicSplit(venues: Pick<VenueRecord, "musicType">[]): MusicSplit {
@@ -192,15 +188,16 @@ export function sceneTopStyles(venues: Pick<VenueRecord, "styles">[], limit = 6)
     for (const raw of v.styles ?? []) {
       const t = raw.trim();
       if (!t) continue;
-      const style = CORE_STYLES.find((c) => c.toLowerCase() === t.toLowerCase()) ?? t;
-      if (seen.has(style.toLowerCase())) continue;
-      seen.add(style.toLowerCase());
+      const lower = t.toLowerCase();
+      const style = CORE_STYLE_BY_LOWER.get(lower) ?? t;
+      if (seen.has(lower)) continue;
+      seen.add(lower);
       counts.set(style, (counts.get(style) ?? 0) + 1);
     }
   }
   return [...counts]
     .map(([style, count]) => ({ style, venues: count }))
-    .sort((a, b) => b.venues - a.venues || a.style.localeCompare(b.style))
+    .sort((a, b) => b.venues - a.venues || (a.style < b.style ? -1 : a.style > b.style ? 1 : 0))
     .slice(0, limit);
 }
 
@@ -214,45 +211,116 @@ function computeScene(
 ): Omit<SceneStats, "rank"> {
   const caps = CAPS[kind];
   const venueCount = venues.length;
-  const monthlyNights = venues.reduce((sum, v) => sum + venueMonthlyNights(v), 0);
+  let monthlyNights = 0;
+  let liveWeightSum = 0;
+  let weeklyVenueCount = 0;
+  let beginnerCount = 0;
+  let weightedVenues = 0;
+  let weeklyDaysMask = 0;
+  let monthlyDaysMask = 0;
+  const nightCounts = [0, 0, 0, 0, 0, 0, 0];
+  const musicSplit: MusicSplit = { live_band: 0, both: 0, dj: 0 };
+  const foundCore = new Set<string>();
+  const styleCounts = new Map<string, number>();
+
+  for (let i = 0; i < venueCount; i++) {
+    const v = venues[i];
+    const s = v.schedule;
+    const freq = s.frequency;
+    const days = s.daysOfWeek;
+
+    if (freq === "weekly") {
+      weeklyVenueCount += 1;
+      monthlyNights += 4.33 * Math.max(1, days?.length || 1);
+    } else if (freq === "monthly") {
+      monthlyNights += Math.max(1, s.weekOfMonth?.length || 1);
+    } else {
+      monthlyNights += 0.5;
+    }
+
+    if (days && days.length > 0) {
+      let seenDays = 0;
+      for (let j = 0; j < days.length; j++) {
+        const d = days[j];
+        if (d >= 0 && d < 7) {
+          const bit = 1 << d;
+          if (!(seenDays & bit)) {
+            seenDays |= bit;
+            nightCounts[d] += 1;
+          }
+          if (freq === "weekly") weeklyDaysMask |= bit;
+          else if (freq === "monthly") monthlyDaysMask |= bit;
+        }
+      }
+    }
+
+    if (v.musicType === "live_band") {
+      liveWeightSum += 1;
+      musicSplit.live_band += 1;
+    } else if (v.musicType === "both") {
+      liveWeightSum += 0.6;
+      musicSplit.both += 1;
+    } else {
+      musicSplit.dj += 1;
+    }
+
+    if (v.beginnerLesson) beginnerCount += 1;
+    weightedVenues += sizeWeight(v.sizeTier);
+
+    const styles = v.styles;
+    if (styles && styles.length > 0) {
+      const seen = new Set<string>();
+      for (let j = 0; j < styles.length; j++) {
+        const t = styles[j].trim();
+        if (!t) continue;
+        const lower = t.toLowerCase();
+        const canonical = CORE_STYLE_BY_LOWER.get(lower);
+        if (canonical) foundCore.add(canonical);
+        if (seen.has(lower)) continue;
+        seen.add(lower);
+        const style = canonical ?? t;
+        styleCounts.set(style, (styleCounts.get(style) ?? 0) + 1);
+      }
+    }
+  }
 
   let dayScore = 0;
   let daysCovered = 0;
   for (let d = 0; d < 7; d++) {
-    const weekly = venues.some((v) => v.schedule.frequency === "weekly" && (v.schedule.daysOfWeek ?? []).includes(d));
-    const monthly = venues.some((v) => v.schedule.frequency === "monthly" && (v.schedule.daysOfWeek ?? []).includes(d));
-    if (weekly) {
+    const bit = 1 << d;
+    if (weeklyDaysMask & bit) {
       dayScore += 1;
       daysCovered += 1;
-    } else if (monthly) {
+    } else if (monthlyDaysMask & bit) {
       dayScore += 0.5;
       daysCovered += 1;
     }
   }
 
-  const liveShare = venueCount ? venues.reduce((s, v) => s + liveMusicWeight(v.musicType), 0) / venueCount : 0;
-  const weeklyShare = venueCount ? venues.filter((v) => v.schedule.frequency === "weekly").length / venueCount : 0;
-  const beginnerShare = venueCount ? venues.filter((v) => v.beginnerLesson).length / venueCount : 0;
-  const coreStyles = coreStylesOf(venues);
+  const liveShare = venueCount ? liveWeightSum / venueCount : 0;
+  const weeklyShare = venueCount ? weeklyVenueCount / venueCount : 0;
+  const beginnerShare = venueCount ? beginnerCount / venueCount : 0;
+  const coreStyles = CORE_STYLES.filter((c) => foundCore.has(c));
   const styleBreadth = coreStyles.length / CORE_STYLES.length;
-  const weightedVenues = venues.reduce((s, v) => s + sizeWeight(v.sizeTier), 0);
 
   const liveMusicVenueShare = liveShare * 10;
   const liveMusicBands = logScale(bandCount, caps.bands, 10);
-  const pillars: PillarScores = {
-    rhythm: logScale(monthlyNights, caps.nights, PILLAR_MAX.rhythm),
-    liveMusic: liveMusicVenueShare + liveMusicBands,
-    liveMusicVenueShare,
-    liveMusicBands,
-    days: (dayScore / 7) * PILLAR_MAX.days,
-    styles: PILLAR_MAX.styles * styleBreadth,
-    scale: logScale(weightedVenues, caps.scale, PILLAR_MAX.scale),
-    beginner: beginnerShare * PILLAR_MAX.beginner,
-  };
-  const score = pillars.rhythm + pillars.liveMusic + pillars.days + pillars.styles + pillars.scale + pillars.beginner;
+  const rhythm = logScale(monthlyNights, caps.nights, PILLAR_MAX.rhythm);
+  const liveMusic = liveMusicVenueShare + liveMusicBands;
+  const daysPillar = (dayScore / 7) * PILLAR_MAX.days;
+  const stylesPillar = PILLAR_MAX.styles * styleBreadth;
+  const scalePillar = logScale(weightedVenues, caps.scale, PILLAR_MAX.scale);
+  const beginnerPillar = beginnerShare * PILLAR_MAX.beginner;
+
+  const score = rhythm + liveMusic + daysPillar + stylesPillar + scalePillar + beginnerPillar;
   const smallSceneScore = ((weeklyShare + liveShare + styleBreadth + beginnerShare) / 4) * 100;
 
   const distinctStates = [...new Set(states)];
+  const topStyles = [...styleCounts]
+    .map(([style, count]) => ({ style, venues: count }))
+    .sort((a, b) => b.venues - a.venues || (a.style < b.style ? -1 : a.style > b.style ? 1 : 0))
+    .slice(0, 6);
+
   return {
     kind,
     key,
@@ -268,14 +336,23 @@ function computeScene(
     daysCovered,
     liveShare: Math.round(liveShare * 1000) / 1000,
     weeklyShare: Math.round(weeklyShare * 1000) / 1000,
-    weeklyVenueCount: venues.filter((v) => v.schedule.frequency === "weekly").length,
-    nightsOfWeek: sceneNightsOfWeek(venues),
-    musicSplit: sceneMusicSplit(venues),
-    topStyles: sceneTopStyles(venues),
+    weeklyVenueCount,
+    nightsOfWeek: DAY_LABELS.map((label, day) => ({ day, label, count: nightCounts[day] })),
+    musicSplit,
+    topStyles,
     beginnerShare: Math.round(beginnerShare * 1000) / 1000,
     coreStyles,
     weightedVenues,
-    pillars: Object.fromEntries(Object.entries(pillars).map(([k, v]) => [k, round1(v)])) as unknown as PillarScores,
+    pillars: {
+      rhythm: round1(rhythm),
+      liveMusic: round1(liveMusic),
+      liveMusicVenueShare: round1(liveMusicVenueShare),
+      liveMusicBands: round1(liveMusicBands),
+      days: round1(daysPillar),
+      styles: round1(stylesPillar),
+      scale: round1(scalePillar),
+      beginner: round1(beginnerPillar),
+    },
     score: round1(score),
     smallSceneScore: round1(smallSceneScore),
   };
@@ -318,7 +395,12 @@ export function computeStats(venues: VenueLike[], bands: BandLike[]): StatsRespo
   const stateVenues = new Map<string, VenueLike[]>();
   for (const v of venues) {
     const code = stateOf(v);
-    stateVenues.set(code, [...(stateVenues.get(code) ?? []), v]);
+    let list = stateVenues.get(code);
+    if (!list) {
+      list = [];
+      stateVenues.set(code, list);
+    }
+    list.push(v);
   }
   const stateBands = new Map<string, number>();
   for (const b of bands) {

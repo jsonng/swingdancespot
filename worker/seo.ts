@@ -33,6 +33,13 @@ export function citySlug(city: string, stateCode: string): string {
   return `${slugify(city)}-${stateCode.toLowerCase()}`;
 }
 
+export function stateCodeFromCitySlug(slug: string): string | null {
+  const match = slug.toLowerCase().match(/-([a-z]{2})$/);
+  if (!match) return null;
+  const code = match[1].toUpperCase();
+  return Object.prototype.hasOwnProperty.call(US_STATES, code) ? code : null;
+}
+
 function escapeHtml(value: string | null | undefined): string {
   if (!value) return "";
   return value
@@ -910,4 +917,233 @@ export function renderRobotsTxt(): string {
     `Sitemap: ${SITE_ORIGIN}/sitemap.xml`,
     "",
   ].join("\n");
+}
+
+export interface StatesDirectoryCounts {
+  venueCities: { state: string; city: string; count: number }[];
+  bandCounts: Map<string, number>;
+  gigCounts: Map<string, number>;
+}
+
+export function renderStatesIndexFromCounts(data: StatesDirectoryCounts): string {
+  const byState = new Map<
+    string,
+    { venueCount: number; cities: Map<string, { city: string; slug: string; count: number }> }
+  >();
+  let totalVenues = 0;
+
+  for (const row of data.venueCities) {
+    const code = row.state.toUpperCase();
+    totalVenues += row.count;
+    let entry = byState.get(code);
+    if (!entry) {
+      entry = { venueCount: 0, cities: new Map() };
+      byState.set(code, entry);
+    }
+    entry.venueCount += row.count;
+    const cSlug = citySlug(row.city, code);
+    const existing = entry.cities.get(cSlug);
+    if (existing) existing.count += row.count;
+    else entry.cities.set(cSlug, { city: row.city, slug: cSlug, count: row.count });
+  }
+
+  let totalBands = 0;
+  for (const n of data.bandCounts.values()) totalBands += n;
+  let totalGigs = 0;
+  for (const n of data.gigCounts.values()) totalGigs += n;
+
+  const states = [...byState.entries()]
+    .map(([code, entry]) => {
+      const name = stateName(code);
+      const slug = stateSlugFromCode(code);
+      const cities = [...entry.cities.values()].sort((a, b) => b.count - a.count || a.city.localeCompare(b.city));
+      return {
+        code,
+        name,
+        slug,
+        statewide: STATEWIDE_STATES.has(code),
+        venueCount: entry.venueCount,
+        bandCount: data.bandCounts.get(code) ?? 0,
+        gigCount: data.gigCounts.get(code) ?? 0,
+        cities,
+      };
+    })
+    .sort((a, b) => b.venueCount - a.venueCount || a.name.localeCompare(b.name));
+
+  const totalCities = states.reduce((acc, s) => acc + s.cities.length, 0);
+  const title = `Swing Dancing by State — ${totalVenues} Venues & ${totalBands} Live Bands Across the USA | SwingDanceSpot`;
+  const description = `Browse ${totalVenues} verified swing dancing venues, ${totalBands} live swing bands, and ${totalGigs} recurring gigs across ${states.length} US states & DC and ${totalCities} cities.`;
+
+  const cards = states
+    .map((s) => {
+      const topCities = s.cities
+        .slice(0, 4)
+        .map((c) => `<a href="/cities/${escapeHtml(c.slug)}">${escapeHtml(c.city)}</a>`)
+        .join(", ");
+      return `      <article class="card">
+        <div class="card-head">
+          <div>
+            <h2 class="card-title" style="margin:0;font-family:inherit;font-size:1.12rem;"><a href="/states/${escapeHtml(s.slug)}">${escapeHtml(s.name)}</a></h2>
+            <p class="card-sub">${s.cities.length} ${s.cities.length === 1 ? "city" : "cities"}</p>
+          </div>
+          ${s.statewide ? '<span class="badge badge-statewide">Statewide Verified</span>' : '<span class="badge">Major Metro</span>'}
+        </div>
+        <p class="meta"><strong>${s.venueCount}</strong> venues · <strong>${s.bandCount}</strong> live bands · <strong>${s.gigCount}</strong> gigs</p>
+        ${topCities ? `<p class="meta"><strong>Top cities:</strong> ${topCities}</p>` : ""}
+        <div class="card-foot">
+          <a href="/states/${escapeHtml(s.slug)}">Explore ${escapeHtml(s.name)} &rarr;</a>
+          <a href="/?state=${encodeURIComponent(s.code)}">Open Map</a>
+        </div>
+      </article>`;
+    })
+    .join("\n");
+
+  const itemListLd = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Swing Dancing Venues by US State",
+    numberOfItems: states.length,
+    itemListElement: states.map((s, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      name: `Swing Dancing in ${s.name}`,
+      url: `${SITE_ORIGIN}/states/${s.slug}`,
+    })),
+  };
+
+  const body = `    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a> <span>/</span> <span>States</span>
+    </nav>
+    <h1>Swing Dancing Across the USA</h1>
+    <p class="lead">Explore verified Lindy Hop, East Coast Swing, West Coast Swing, Balboa, Blues, and Shag social dances, weekly lessons, and live swing bands by state.</p>
+    <div class="hero-actions">
+      <a class="btn" href="/">Open Interactive Map</a>
+      <a class="btn btn-secondary" href="/stats">View Scene Rankings</a>
+    </div>
+    <section class="stats-bar" aria-label="Nationwide totals">
+      <div class="stat-card"><div class="stat-num">${totalVenues}</div><div class="stat-label">Verified Venues</div></div>
+      <div class="stat-card"><div class="stat-num">${states.length}</div><div class="stat-label">States &amp; DC</div></div>
+      <div class="stat-card"><div class="stat-num">${totalCities}</div><div class="stat-label">Cities Covered</div></div>
+      <div class="stat-card"><div class="stat-num">${totalBands}</div><div class="stat-label">Live Swing Bands</div></div>
+      <div class="stat-card"><div class="stat-num">${totalGigs}</div><div class="stat-label">Live Band Gigs</div></div>
+    </section>
+    <section class="grid" aria-label="States directory">
+${cards}
+    </section>`;
+
+  return renderPageShell({
+    title,
+    description,
+    canonicalPath: "/states",
+    jsonLd: [itemListLd],
+    currentNav: "states",
+    body,
+  });
+}
+
+export function renderSitemapXmlFromLocations(
+  locations: { state: string; city: string; venueCount: number }[],
+): string {
+  const stateTotals = new Map<string, number>();
+  const cityTotals = new Map<string, number>();
+
+  for (const row of locations) {
+    const code = row.state.toUpperCase();
+    stateTotals.set(code, (stateTotals.get(code) ?? 0) + row.venueCount);
+    const cSlug = citySlug(row.city, code);
+    cityTotals.set(cSlug, (cityTotals.get(cSlug) ?? 0) + row.venueCount);
+  }
+
+  const states = [...stateTotals.entries()]
+    .map(([code, count]) => ({ code, name: stateName(code), slug: stateSlugFromCode(code), count }))
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+
+  const cities = [...cityTotals.entries()]
+    .map(([slug, count]) => ({ slug, count }))
+    .sort((a, b) => b.count - a.count || a.slug.localeCompare(b.slug));
+
+  const urls: { loc: string; priority: string; changefreq: string }[] = [
+    { loc: `${SITE_ORIGIN}/`, priority: "1.0", changefreq: "daily" },
+    { loc: `${SITE_ORIGIN}/stats`, priority: "0.8", changefreq: "weekly" },
+    { loc: `${SITE_ORIGIN}/states`, priority: "0.9", changefreq: "weekly" },
+    ...states.map((s) => ({
+      loc: `${SITE_ORIGIN}/states/${s.slug}`,
+      priority: "0.8",
+      changefreq: "weekly",
+    })),
+    ...cities.map((c) => ({
+      loc: `${SITE_ORIGIN}/cities/${c.slug}`,
+      priority: "0.7",
+      changefreq: "weekly",
+    })),
+  ];
+
+  const entries = urls
+    .map(
+      (u) =>
+        `  <url>\n    <loc>${escapeXml(u.loc)}</loc>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`,
+    )
+    .join("\n");
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${entries}
+</urlset>
+`;
+}
+
+export function injectSpaSeoHtml(html: string, route: "/" | "/stats"): string {
+  const isStats = route === "/stats";
+  const canonical = isStats ? `${SITE_ORIGIN}/stats` : `${SITE_ORIGIN}/`;
+  const title = isStats
+    ? "Swing Dance Scene Rankings & Stats Across the USA | SwingDanceSpot"
+    : "SwingDanceSpot — Swing Dancing Venues & Live Bands Across the USA";
+  const description = isStats
+    ? "Compare swing dancing scenes across US metros and states with our 100-point Scene Vitality Score — weekly dances, live swing bands, style diversity, and beginner-friendly nights."
+    : "Find verified Lindy Hop, East Coast Swing, West Coast Swing, Balboa, Blues, and Shag social dances, weekly lessons, and live swing bands across the USA.";
+
+  const jsonLd = isStats
+    ? {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        name: title,
+        description,
+        url: canonical,
+        isPartOf: { "@type": "WebSite", name: "SwingDanceSpot", url: `${SITE_ORIGIN}/` },
+      }
+    : {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        name: "SwingDanceSpot",
+        url: canonical,
+        description,
+        potentialAction: {
+          "@type": "SearchAction",
+          target: `${SITE_ORIGIN}/?q={search_term_string}`,
+          "query-input": "required name=search_term_string",
+        },
+      };
+
+  const seoHeadBlock = [
+    `    <link rel="canonical" href="${escapeHtml(canonical)}" />`,
+    `    <meta property="og:site_name" content="SwingDanceSpot" />`,
+    `    <meta property="og:type" content="website" />`,
+    `    <meta property="og:title" content="${escapeHtml(title)}" />`,
+    `    <meta property="og:description" content="${escapeHtml(description)}" />`,
+    `    <meta property="og:url" content="${escapeHtml(canonical)}" />`,
+    `    <meta name="twitter:card" content="summary" />`,
+    `    <meta name="twitter:title" content="${escapeHtml(title)}" />`,
+    `    <meta name="twitter:description" content="${escapeHtml(description)}" />`,
+    `    <script type="application/ld+json">${safeJsonLd(jsonLd)}</script>`,
+  ].join("\n");
+
+  let out = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(title)}</title>`);
+  out = out.replace(
+    /<meta\s+name=["']description["'][\s\S]*?\/?>/i,
+    `<meta name="description" content="${escapeHtml(description)}" />`,
+  );
+  if (/<\/head>/i.test(out)) {
+    out = out.replace(/<\/head>/i, `${seoHeadBlock}\n  </head>`);
+  }
+  return out;
 }

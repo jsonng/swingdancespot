@@ -73,6 +73,8 @@ export function getStateTimeZone(stateCode?: string | null): string {
   return STATE_TIME_ZONES[stateCode.trim().toUpperCase()] ?? "America/Chicago";
 }
 
+const tzLabelFormatters = new Map<string, Intl.DateTimeFormat>();
+
 /** Friendly zone name, e.g. "America/Los_Angeles" → "Pacific Time". */
 export function timeZoneLabel(timeZone: string, at: Date = new Date()): string {
   const known: Record<string, string> = {
@@ -89,7 +91,12 @@ export function timeZoneLabel(timeZone: string, at: Date = new Date()): string {
   };
   if (known[timeZone]) return known[timeZone];
   try {
-    const part = new Intl.DateTimeFormat("en-US", { timeZone, timeZoneName: "long" })
+    let fmt = tzLabelFormatters.get(timeZone);
+    if (!fmt) {
+      fmt = new Intl.DateTimeFormat("en-US", { timeZone, timeZoneName: "long" });
+      tzLabelFormatters.set(timeZone, fmt);
+    }
+    const part = fmt
       .formatToParts(at)
       .find((p) => p.type === "timeZoneName")?.value;
     return part ? part.replace(/ (Standard|Daylight) Time$/, " Time") : timeZone;
