@@ -27,7 +27,7 @@ interface MobileFilterSheetProps {
   onNearMe: () => void;
   nearMeStatus: "idle" | "locating" | "active";
   onClearAll: () => void;
-  view: "venues" | "bands";
+  view: "venues" | "bands" | "events";
   resultCount: number;
 }
 

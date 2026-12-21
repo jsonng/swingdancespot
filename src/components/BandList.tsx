@@ -1,4 +1,4 @@
-import { CalendarDays, ExternalLink, MapPin, Music, Ticket, Users, X } from "lucide-react";
+import { CalendarDays, ExternalLink, MapPin, Music, Star, Ticket, Users, X } from "lucide-react";
 import { useMemo } from "react";
 import type { Band, BandGig, Venue } from "../../shared/types";
 import type { FilterState } from "../lib/filters";
@@ -55,41 +55,63 @@ export function filterBands(bands: Band[], filters: FilterState, venues: Venue[]
   });
 }
 
+export type BrowseView = "venues" | "bands" | "events";
+
 export function ViewToggle({
   view,
   venueCount,
   bandCount,
+  eventCount = 0,
   onChange,
 }: {
-  view: "venues" | "bands";
+  view: BrowseView;
   venueCount: number;
   bandCount: number;
-  onChange: (view: "venues" | "bands") => void;
+  eventCount?: number;
+  onChange: (view: BrowseView) => void;
 }) {
   return (
-    <div className="hidden shrink-0 items-center gap-2 border-b border-line bg-paper px-4 py-2 lg:flex lg:px-5" role="tablist" aria-label="Browse venues or bands">
+    <div className="hidden shrink-0 items-center gap-2 border-b border-line bg-paper px-4 py-2 lg:flex lg:px-5" role="tablist" aria-label="Browse venues, bands, or special events">
       {(
         [
           ["venues", "Venues", venueCount],
           ["bands", "Bands", bandCount],
+          ["events", "Special Events", eventCount],
         ] as const
-      ).map(([key, label, count]) => (
-        <button
-          key={key}
-          type="button"
-          role="tab"
-          aria-selected={view === key}
-          data-testid={`view-${key}`}
-          onClick={() => onChange(key)}
-          className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-[13px] font-semibold transition ${
-            view === key ? "border-ink bg-ink text-white" : "border-line-2 bg-card text-ink-2 hover:border-ink-3 hover:text-ink"
-          }`}
-        >
-          {key === "bands" && <Music className="size-3.5" />}
-          {label}
-          <span className={`rounded-full px-1.5 text-[11px] ${view === key ? "bg-white/20" : "bg-paper-2"}`}>{count}</span>
-        </button>
-      ))}
+      ).map(([key, label, count]) => {
+        const isEvents = key === "events";
+        const active = view === key;
+        const btnClass = isEvents
+          ? active
+            ? "border-[#A66E08] bg-[#C4820E] text-white shadow-xs"
+            : "border-mustard/60 bg-mustard-soft/85 text-[#7A4F01] hover:border-[#C4820E] hover:bg-mustard-soft"
+          : active
+            ? "border-ink bg-ink text-white"
+            : "border-line-2 bg-card text-ink-2 hover:border-ink-3 hover:text-ink";
+        const badgeClass = isEvents
+          ? active
+            ? "bg-white/25 text-white"
+            : "bg-[#C4820E]/15 text-[#7A4F01]"
+          : active
+            ? "bg-white/20"
+            : "bg-paper-2";
+        return (
+          <button
+            key={key}
+            type="button"
+            role="tab"
+            aria-selected={active}
+            data-testid={`view-${key}`}
+            onClick={() => onChange(key)}
+            className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-[13px] font-semibold transition ${btnClass}`}
+          >
+            {key === "bands" && <Music className="size-3.5" />}
+            {isEvents && <Star className={`size-3.5 ${active ? "fill-white text-white" : "fill-[#C4820E] text-[#C4820E]"}`} />}
+            {label}
+            <span className={`rounded-full px-1.5 text-[11px] font-bold ${badgeClass}`}>{count}</span>
+          </button>
+        );
+      })}
     </div>
   );
 }

@@ -3,6 +3,7 @@ import { formatLongDate, formatRange, formatShortDate, type CentralNow } from ".
 import { activeFilterCount, type FilterState, type Results } from "../lib/filters";
 import { distanceMiles, regionByKey } from "../lib/regions";
 import { stateName } from "../../shared/states";
+import type { SpecialEvent } from "../../shared/types";
 import type { CommunityActions } from "./Community";
 import { VenueCard } from "./VenueCard";
 
@@ -27,6 +28,8 @@ interface VenueListProps {
   onSubmitDance: () => void;
   /** When set ("Near me"), venues are sorted by distance from this point. */
   nearLocation?: { lat: number; lng: number } | null;
+  specialEventsByVenue?: Map<string, SpecialEvent[]>;
+  onOpenSpecialEvent?: (event: SpecialEvent) => void;
 }
 
 function regionLabel(filters: FilterState): string {
@@ -89,6 +92,8 @@ export function VenueList(props: VenueListProps) {
       onSelect={props.onSelect}
       onHover={props.onHover}
       actions={props.actions}
+      specialEvents={props.specialEventsByVenue?.get(r.venue.id)}
+      onOpenSpecialEvent={props.onOpenSpecialEvent}
     />
   );
 

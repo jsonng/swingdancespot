@@ -93,6 +93,18 @@ CREATE TABLE IF NOT EXISTS band_gigs (
 );
 CREATE INDEX IF NOT EXISTS band_gigs_band ON band_gigs(band_id, sort_order);
 CREATE INDEX IF NOT EXISTS band_gigs_venue ON band_gigs(venue_id);
+
+CREATE TABLE IF NOT EXISTS special_events (
+  id TEXT PRIMARY KEY,
+  data TEXT NOT NULL,
+  date TEXT NOT NULL,
+  end_date TEXT,
+  state TEXT NOT NULL,
+  venue_id TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_special_events_date ON special_events(date);
+CREATE INDEX IF NOT EXISTS idx_special_events_state_date ON special_events(state, date);
+CREATE INDEX IF NOT EXISTS idx_special_events_venue ON special_events(venue_id);
 `;
 
 function sqlVal(v) {
@@ -129,6 +141,9 @@ const reports = db
   .all();
 const contacts = db
   .prepare("SELECT id, name, email, topic, message, status, created_at, read_at FROM contact_messages ORDER BY rowid ASC")
+  .all();
+const specialEvents = db
+  .prepare("SELECT id, data, date, end_date, state, venue_id FROM special_events ORDER BY date ASC, state ASC, id ASC")
   .all();
 
 const seedLines = [
@@ -171,6 +186,12 @@ if (reports.length) {
     seedLines.push(insertStmt("reports", ["id", "venue_id", "kind", "details", "field", "effective_date", "reporter_name", "client_id", "created_at"], r));
   }
 }
+if (specialEvents.length) {
+  seedLines.push("", "-- Special Events (" + specialEvents.length + ")");
+  for (const r of specialEvents) {
+    seedLines.push(insertStmt("special_events", ["id", "data", "date", "end_date", "state", "venue_id"], r));
+  }
+}
 if (contacts.length) {
   seedLines.push("", "-- Contact Messages (" + contacts.length + ")");
   for (const r of contacts) {
@@ -188,4 +209,4 @@ fs.writeFileSync(seedPath, seedLines.join("\n"), "utf8");
 
 console.log(`Wrote ${schemaPath} (${fs.statSync(schemaPath).size} bytes)`);
 console.log(`Wrote ${seedPath} (${fs.statSync(seedPath).size} bytes)`);
-console.log(`Counts: venues=${venues.length}, bands=${bands.length}, band_gigs=${gigs.length}, confirmations=${confirmations.length}, tag_votes=${tagVotes.length}, reports=${reports.length}, contact_messages=${contacts.length}`);
+console.log(`Counts: venues=${venues.length}, bands=${bands.length}, band_gigs=${gigs.length}, confirmations=${confirmations.length}, tag_votes=${tagVotes.length}, reports=${reports.length}, contact_messages=${contacts.length}, special_events=${specialEvents.length}`);

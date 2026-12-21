@@ -1,6 +1,6 @@
 import { List, Map as MapIcon } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import type { ReportInput, SubmitDanceInput, TagKind, Venue } from "../shared/types";
+import type { ReportInput, SpecialEvent, SubmitDanceInput, TagKind, Venue } from "../shared/types";
 import type { CommunityActions } from "./components/Community";
 import { ContactModal } from "./components/ContactModal";
 import { DateControls } from "./components/DateControls";
@@ -16,7 +16,8 @@ import { SubmitDanceModal } from "./components/SubmitDanceModal";
 import { useToast } from "./components/Toasts";
 import { VenueDetail, type MissingField } from "./components/VenueDetail";
 import { VenueList } from "./components/VenueList";
-import { BandList, ViewToggle } from "./components/BandList";
+import { BandList, ViewToggle, type BrowseView } from "./components/BandList";
+import { SpecialEventsList } from "./components/SpecialEventsList";
 import { Music, X } from "lucide-react";
 import { ApiError } from "./lib/api";
 import { activeFilterCount, computeResults, DEFAULT_FILTERS, windowLabel, type BoundsBox, type FilterState } from "./lib/filters";
@@ -75,7 +76,17 @@ export function App() {
   const [contactOpen, setContactOpen] = useState(false);
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [reportTarget, setReportTarget] = useState<{ venueId: string; field?: MissingField } | null>(null);
-  const [view, setView] = useState<"venues" | "bands">("venues");
+  const [view, setView] = useState<BrowseView>(() => {
+    try {
+      const v = new URLSearchParams(window.location.search).get("view");
+      if (v === "events" || v === "bands") return v;
+    } catch {
+      // ignore
+    }
+    return "venues";
+  });
+  const [selectedEventId, setSelectedEventId] = useState<string | null>(null);
+  const [hoverEventId, setHoverEventId] = useState<string | null>(null);
   /** True while a history entry we pushed for the open venue sheet is on the stack. */
   const detailHistoryRef = useRef(false);
   const [nearMe, setNearMe] = useState<"idle" | "locating" | "active">("idle");
@@ -418,6 +429,35 @@ export function App() {
     setNearMe((s) => (s === "active" ? "idle" : s));
     setUserLocation(null);
   }, []);
+  const specialEventsByVenue = useMemo(() => {
+    const map = new Map<string, SpecialEvent[]>();
+    for (const ev of data.specialEvents) {
+      if (!ev.venueId) continue;
+      const list = map.get(ev.venueId) ?? [];
+      list.push(ev);
+      map.set(ev.venueId, list);
+    }
+    return map;
+  }, [data.specialEvents]);
+
+  const mapSpecialEvents = useMemo(() => {
+    if (!filters.state) return data.specialEvents;
+    return data.specialEvents.filter((e) => (e.state || "TX").toUpperCase() === filters.state);
+  }, [data.specialEvents, filters.state]);
+
+  const focusSpecialEvent = useCallback((ev: SpecialEvent) => {
+    setSelectedEventId(ev.id);
+    setViewRequest({ id: Date.now(), center: [ev.lat, ev.lng], zoom: 13 });
+  }, []);
+
+  const openSpecialEventFromVenue = useCallback((ev: SpecialEvent) => {
+    setView("events");
+    setSelectedId(null);
+    setSelectedEventId(ev.id);
+    setMobileTab("list");
+    setViewRequest({ id: Date.now(), center: [ev.lat, ev.lng], zoom: 13 });
+  }, []);
+
   const bandShown = useMemo(() => filterBands(data.bands, filters, data.venues).length, [data.bands, filters, data.venues]);
 
   if (statsPage) return <StatsPage />;
@@ -429,6 +469,13 @@ export function App() {
         onQuery={(query) => patchFilters({ query })}
         onSubmitDance={() => setSubmitOpen(true)}
         onContact={() => setContactOpen(true)}
+        eventCount={data.specialEvents.length}
+        eventsActive={view === "events"}
+        onOpenEvents={() => {
+          setView("events");
+          setSelectedId(null);
+          setMobileTab("list");
+        }}
         filterCount={mobileFilterCount}
         onOpenFilters={() => setFiltersOpen(true)}
         dateControls={<DateControls filters={filters} now={now} onChange={patchFilters} />}
@@ -446,6 +493,7 @@ export function App() {
             view={view}
             venueCount={results.listed.length}
             bandCount={data.bands.length}
+            eventCount={data.specialEvents.length}
             onView={(next) => {
               setView(next);
               setMobileTab("list");
@@ -478,12 +526,30 @@ export function App() {
             view={view}
             venueCount={results.listed.length}
             bandCount={data.bands.length}
+            eventCount={data.specialEvents.length}
             onChange={(next) => {
               setView(next);
               setMobileTab("list");
             }}
           />
-          {view === "bands" ? (
+          {view === "events" ? (
+            <SpecialEventsList
+              events={data.specialEvents}
+              filters={filters}
+              status={data.status}
+              selectedEventId={selectedEventId}
+              onFocusEvent={focusSpecialEvent}
+              onHoverEvent={setHoverEventId}
+              onOpenVenue={(venueId) => {
+                setView("venues");
+                onSelectFromList(venueId);
+              }}
+              onClearGlobalFilters={() => {
+                clearAttributeFilters();
+                patchFilters({ query: "", region: "all", state: null, metro: null, metroState: null });
+              }}
+            />
+          ) : view === "bands" ? (
             <BandList
               bands={data.bands}
               venues={data.venues}
@@ -535,6 +601,8 @@ export function App() {
             onRetry={data.reload}
             onSubmitDance={() => setSubmitOpen(true)}
             nearLocation={nearMe === "active" ? userLocation : null}
+            specialEventsByVenue={specialEventsByVenue}
+            onOpenSpecialEvent={openSpecialEventFromVenue}
           />
           </div>
           </>
@@ -569,6 +637,11 @@ export function App() {
             onSearchArea={onSearchArea}
             areaActive={Boolean(filters.bounds)}
             onClearArea={clearArea}
+            specialEvents={mapSpecialEvents}
+            selectedEventId={selectedEventId}
+            hoverEventId={hoverEventId}
+            onSelectEvent={(ev) => setSelectedEventId(ev.id)}
+            eventsMode={view === "events"}
           />
         </section>
 
@@ -616,7 +689,7 @@ export function App() {
         nearMeStatus={nearMe}
         onClearAll={clearAllMobile}
         view={view}
-        resultCount={view === "bands" ? bandShown : results.listed.length}
+        resultCount={view === "events" ? mapSpecialEvents.length : view === "bands" ? bandShown : results.listed.length}
       />
 
       <ContactModal open={contactOpen} onClose={() => setContactOpen(false)} />

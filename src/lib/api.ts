@@ -1,5 +1,5 @@
 import type { ContactInput } from "../../shared/contact";
-import type { Band, CommunityInfo, RegionsResponse, ReportInput, SubmitDanceInput, TagKind, Venue } from "../../shared/types";
+import type { Band, CommunityInfo, RegionsResponse, ReportInput, SpecialEvent, SubmitDanceInput, TagKind, Venue } from "../../shared/types";
 
 const CLIENT_KEY = "swingmap.clientId";
 
@@ -56,6 +56,7 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
 export const api = {
   venues: () => request<{ venues: Venue[] }>("/api/venues"),
   bands: () => request<{ bands: Band[] }>("/api/bands"),
+  events: () => request<{ events: SpecialEvent[] }>("/api/events"),
   regions: () => request<RegionsResponse>("/api/regions"),
   confirm: (id: string) =>
     request<{ alreadyConfirmed: boolean; community: CommunityInfo }>(`/api/venues/${encodeURIComponent(id)}/confirm`, {

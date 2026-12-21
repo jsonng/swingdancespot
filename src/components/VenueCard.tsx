@@ -1,4 +1,4 @@
-import { CalendarClock, CirclePlay, Music, GraduationCap, MapPin, Ticket } from "lucide-react";
+import { CalendarClock, CirclePlay, Music, GraduationCap, MapPin, Star, Ticket } from "lucide-react";
 import { memo } from "react";
 import { WEEKDAY_SHORT } from "../../shared/constants";
 import {
@@ -10,7 +10,9 @@ import {
   type CentralNow,
 } from "../../shared/schedule";
 import { isCollegeClub } from "../../shared/venue-utils";
+import type { SpecialEvent } from "../../shared/types";
 import type { VenueResult } from "../lib/filters";
+import { eventBadgeLabel } from "./SpecialEventsList";
 import { cityState } from "../lib/regions";
 import { BeginnerBadge, CommunityBadge, MusicBadge, SizeBadge, StyleTags } from "./Badges";
 import { ConfirmButton, TagChip, type CommunityActions } from "./Community";
@@ -25,6 +27,8 @@ interface VenueCardProps {
   onSelect: (id: string) => void;
   onHover: (id: string | null) => void;
   actions: CommunityActions;
+  specialEvents?: SpecialEvent[];
+  onOpenSpecialEvent?: (event: SpecialEvent) => void;
 }
 
 export function DateChip({ result, now, dateActive }: { result: VenueResult; now: CentralNow; dateActive: boolean }) {
@@ -68,7 +72,7 @@ export function DateChip({ result, now, dateActive }: { result: VenueResult; now
   );
 }
 
-function VenueCardInner({ result, now, selected, dateActive, distanceMiles, onSelect, onHover, actions }: VenueCardProps) {
+function VenueCardInner({ result, now, selected, dateActive, distanceMiles, onSelect, onHover, actions, specialEvents, onOpenSpecialEvent }: VenueCardProps) {
   const { venue, occurrence } = result;
   const report = headlineReport(venue);
   const holiday = occurrence ? holidayName(occurrence.date) : null;
@@ -152,6 +156,26 @@ function VenueCardInner({ result, now, selected, dateActive, distanceMiles, onSe
       <div className="mt-2.5 hidden lg:block">
         <StyleTags styles={venue.styles} />
       </div>
+
+      {specialEvents && specialEvents.length > 0 && (
+        <div className="mt-2 flex flex-wrap gap-1.5" data-testid="card-special-events">
+          {specialEvents.map((ev) => (
+            <button
+              key={ev.id}
+              type="button"
+              title={`${ev.title} (${ev.date})`}
+              onClick={(e) => {
+                e.stopPropagation();
+                onOpenSpecialEvent?.(ev);
+              }}
+              className="inline-flex max-w-full items-center gap-1 rounded-full border border-mustard/70 bg-mustard-soft px-2.5 py-0.5 text-[11px] font-bold text-[#7A4F01] transition hover:border-[#C4820E] hover:bg-[#f7e3b2]"
+            >
+              <Star className="size-3 shrink-0 fill-[#C4820E] text-[#C4820E]" />
+              <span className="truncate">Special Event · {eventBadgeLabel(ev)}</span>
+            </button>
+          ))}
+        </div>
+      )}
 
       {venue.bands && venue.bands.length > 0 && (
         <div className="mt-2 flex flex-wrap gap-1.5" data-testid="card-bands">

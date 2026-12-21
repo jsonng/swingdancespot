@@ -233,7 +233,9 @@ export function createApp({
   // Scene rankings for /stats (approved venues + verified bands).
   app.get("/api/stats", (_req, res) => {
     res.setHeader("Cache-Control", PUBLIC_CACHE);
-    res.json(computeStats(store.listVenues(null), store.listBands({ q: null, metro: null, style: null, state: null })));
+    const stats = computeStats(store.listVenues(null), store.listBands({ q: null, metro: null, style: null, state: null }));
+    const specialEventCount = store.listSpecialEvents().length;
+    res.json({ ...stats, specialEventCount });
   });
 
   app.get("/api/venues/:id", (req, res) => {
@@ -256,6 +258,16 @@ export function createApp({
         state: queryString(req.query.state),
       }),
     });
+  });
+
+  app.get("/api/events", (req, res) => {
+    res.setHeader("Cache-Control", PUBLIC_CACHE);
+    const rawState = queryString(req.query.state);
+    const state = rawState ? normalizeState(rawState) ?? rawState.toUpperCase() : null;
+    const tag = queryString(req.query.tag);
+    const rawPast = queryString(req.query.includePast);
+    const includePast = rawPast === "1" || rawPast === "true";
+    res.json({ events: store.listSpecialEvents({ state, tag, includePast }) });
   });
 
   app.get("/api/bands/:id", (req, res) => {

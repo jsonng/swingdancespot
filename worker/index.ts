@@ -25,6 +25,7 @@ import {
   groupDirectory,
   injectSpaSeoHtml,
   renderCityPageHtml,
+  renderEventsPageHtml,
   renderNotFoundHtml,
   renderRobotsTxt,
   renderSitemapXmlFromLocations,
@@ -317,6 +318,7 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
     if (
       url.pathname === "/states/" ||
       url.pathname === "/stats/" ||
+      url.pathname === "/events/" ||
       /^\/states\/[^/]+\/$/.test(url.pathname) ||
       /^\/cities\/[^/]+\/$/.test(url.pathname)
     ) {
@@ -345,6 +347,16 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
       });
     });
   });
+
+  app.get("/events", async (c) => {
+    return withEdgeCache(c, SEO_CACHE, async () => {
+      const store = createD1Store(c.env.DB);
+      const events = await store.listSpecialEvents();
+      return c.html(renderEventsPageHtml(events), 200);
+    });
+  });
+
+  app.get("/events/", (c) => c.redirect("/events", 301));
 
   app.get("/states", async (c) => {
     return withEdgeCache(c, SEO_CACHE, async () => {
@@ -489,8 +501,11 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
   app.get("/api/stats", async (c) => {
     return withEdgeCache(c, PUBLIC_CACHE, async () => {
       const store = createD1Store(c.env.DB);
-      const { venues, bands } = await store.listStatsInputs();
-      return c.json(computeStats(venues, bands));
+      const [{ venues, bands }, events] = await Promise.all([
+        store.listStatsInputs(),
+        store.listSpecialEvents(),
+      ]);
+      return c.json({ ...computeStats(venues, bands), specialEventCount: events.length });
     });
   });
 
@@ -512,6 +527,19 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
         state: qs(c.req.query("state")),
       });
       return c.json({ bands });
+    });
+  });
+
+  app.get("/api/events", async (c) => {
+    return withEdgeCache(c, PUBLIC_CACHE, async () => {
+      const store = createD1Store(c.env.DB);
+      const rawState = qs(c.req.query("state"));
+      const state = rawState ? normalizeState(rawState) ?? rawState.toUpperCase() : null;
+      const tag = qs(c.req.query("tag"));
+      const rawPast = qs(c.req.query("includePast"));
+      const includePast = rawPast === "1" || rawPast === "true";
+      const events = await store.listSpecialEvents({ state, tag, includePast });
+      return c.json({ events });
     });
   });
 

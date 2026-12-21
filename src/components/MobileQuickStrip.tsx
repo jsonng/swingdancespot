@@ -1,4 +1,4 @@
-import { ChevronDown, Loader2, LocateFixed, Music, X } from "lucide-react";
+import { ChevronDown, Loader2, LocateFixed, Music, Star, X } from "lucide-react";
 import type { RegionsResponse } from "../../shared/types";
 import type { FilterState } from "../lib/filters";
 import { metroShortName } from "../lib/regions";
@@ -13,10 +13,11 @@ interface MobileQuickStripProps {
   onCity: (city: { name: string; state: string } | null) => void;
   onNearMe: () => void;
   nearMeStatus: "idle" | "locating" | "active";
-  view: "venues" | "bands";
+  view: "venues" | "bands" | "events";
   venueCount: number;
   bandCount: number;
-  onView: (view: "venues" | "bands") => void;
+  eventCount?: number;
+  onView: (view: "venues" | "bands" | "events") => void;
   /** Clears the filters that live only in the drawer (metro, style, music, size, specific date, map area). */
   onClearDrawerFilters: () => void;
   drawerSummary: string | null;
@@ -74,30 +75,41 @@ export function MobileQuickStrip(p: MobileQuickStripProps) {
       <div
         className="inline-flex h-8 shrink-0 items-center rounded-full border border-line-2 bg-paper-2 p-0.5"
         role="tablist"
-        aria-label="Browse venues or bands"
+        aria-label="Browse venues, bands, or special events"
       >
         {(
           [
             ["venues", "Venues", p.venueCount],
             ["bands", "Bands", p.bandCount],
+            ["events", "Events", p.eventCount ?? 0],
           ] as const
-        ).map(([key, label, count]) => (
-          <button
-            key={key}
-            type="button"
-            role="tab"
-            aria-selected={p.view === key}
-            data-testid={`mobile-view-${key}`}
-            onClick={() => p.onView(key)}
-            className={`inline-flex h-full items-center gap-1 rounded-full px-2.5 text-[12.5px] font-semibold transition ${
-              p.view === key ? "bg-ink text-white shadow-sm" : "text-ink-2"
-            }`}
-          >
-            {key === "bands" && <Music className="size-3" />}
-            {label}
-            <span className={`text-[11px] ${p.view === key ? "text-white/75" : "text-ink-3"}`}>{count}</span>
-          </button>
-        ))}
+        ).map(([key, label, count]) => {
+          const isEvents = key === "events";
+          const active = p.view === key;
+          const cls = isEvents
+            ? active
+              ? "bg-[#C4820E] text-white shadow-sm"
+              : "bg-mustard-soft/90 text-[#7A4F01]"
+            : active
+              ? "bg-ink text-white shadow-sm"
+              : "text-ink-2";
+          return (
+            <button
+              key={key}
+              type="button"
+              role="tab"
+              aria-selected={active}
+              data-testid={`mobile-view-${key}`}
+              onClick={() => p.onView(key)}
+              className={`inline-flex h-full items-center gap-1 rounded-full px-2.5 text-[12.5px] font-semibold transition ${cls}`}
+            >
+              {key === "bands" && <Music className="size-3" />}
+              {isEvents && <Star className={`size-3 ${active ? "fill-white text-white" : "fill-[#C4820E] text-[#C4820E]"}`} />}
+              {label}
+              <span className={`text-[11px] ${active ? "text-white/85" : isEvents ? "text-[#7A4F01]" : "text-ink-3"}`}>{count}</span>
+            </button>
+          );
+        })}
       </div>
 
       <button

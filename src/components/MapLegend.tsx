@@ -62,6 +62,10 @@ export function MapLegend({ dateActive, inactiveMode, onInactiveModeChange }: Ma
             </div>
           </div>
           <div className="space-y-1 text-ink-2">
+            <div className="flex items-center gap-2 font-medium text-[#7A4F01]">
+              <span className="grid size-4 place-items-center rounded-full border border-white bg-[#C4820E] text-[9px] text-white shadow-xs">★</span>
+              Special event (NYE / holiday)
+            </div>
             <div className="flex items-center gap-2">
               <span className="inline-block size-3 rounded-full border-2 border-dashed border-mustard bg-ink-3" />
               Select dates — check calendar

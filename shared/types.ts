@@ -220,3 +220,45 @@ export interface RegionsResponse {
   states: RegionState[];
   totalVenues: number;
 }
+
+export type SpecialEventType =
+  | "holiday_dance"
+  | "festival"
+  | "exchange"
+  | "workshop"
+  | "special_social";
+
+/** A standalone one-off or holiday swing dance event (e.g. NYE party, weekend festival). */
+export interface SpecialEvent {
+  id: string;
+  title: string;
+  eventType: SpecialEventType;
+  organizer: string;
+  venueName: string;
+  venueId: string | null;
+  city: string;
+  metro: string;
+  /** 2-letter US state code, e.g. 'TX', 'CA'. */
+  state: string;
+  address: string;
+  lat: number;
+  lng: number;
+  /** ISO YYYY-MM-DD start date */
+  date: string;
+  /** ISO YYYY-MM-DD end date for multi-day events, or null for single-day */
+  endDate: string | null;
+  lessonTime: string | null;
+  startTime: string | null;
+  endTime: string | null;
+  timezone: string;
+  styles: string[];
+  musicType: MusicType;
+  liveBand: string | null;
+  coverCharge: string | null;
+  ageLimit: string | null;
+  ticketUrl: string | null;
+  website: string | null;
+  description: string | null;
+  tags: string[];
+  lastVerified: string;
+}

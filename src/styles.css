@@ -453,3 +453,49 @@
 .leaflet-cluster-anim .leaflet-marker-shadow {
   transition: transform 0.3s ease-out, opacity 0.3s ease-in;
 }
+
+/* Special Events gold star map pin */
+.sm-pin--event {
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  background: linear-gradient(145deg, #f0b93a 0%, #c4820e 100%);
+  border: 2.5px solid #fffdf9;
+  box-shadow: 0 3px 10px rgb(196 130 14 / 0.45), 0 0 0 2px rgb(224 161 39 / 0.25);
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+.sm-pin--event svg {
+  width: 60%;
+  height: 60%;
+  fill: #ffffff;
+  stroke: none;
+}
+.sm-pin--event.sm-pin--hover,
+.sm-pin--event:hover {
+  transform: scale(1.16);
+  box-shadow: 0 5px 14px rgb(196 130 14 / 0.58), 0 0 0 4px rgb(224 161 39 / 0.35);
+}
+.sm-pin--event.sm-pin--selected {
+  transform: scale(1.22);
+  border-color: #1e1a16;
+  box-shadow: 0 6px 18px rgb(196 130 14 / 0.65), 0 0 0 5px rgb(224 161 39 / 0.45);
+}
+.sds-event-popup .leaflet-popup-content-wrapper {
+  background: #fffdf9;
+  border: 1.5px solid #e0a127;
+  border-radius: 14px;
+  box-shadow: var(--shadow-pop);
+  color: #1e1a16;
+}
+.sds-event-popup .leaflet-popup-tip {
+  background: #fffdf9;
+  border: 1px solid #e0a127;
+}
+.sds-event-popup .leaflet-popup-content {
+  margin: 12px 14px;
+  font-family: var(--font-sans);
+  line-height: 1.4;
+}

@@ -17,7 +17,8 @@ import wave9File from "./data/us-wave9-research.json";
 import oklahomaFile from "./data/us-oklahoma-research.json";
 import houstonSweepFile from "./data/houston-sweep-research.json";
 import kentuckyFile from "./data/us-kentucky-research.json";
-import type { VenueRecord } from "../shared/types";
+import nye2026EventsFile from "./data/special-events-nye-2026.json";
+import type { SpecialEvent, VenueRecord } from "../shared/types";
 import { migrateBands, seedBands } from "./bands";
 
 export const TEXAS_SEED_VENUES = (seedFile as unknown as { venues: VenueRecord[] }).venues;
@@ -39,6 +40,31 @@ export const US_WAVE_VENUES: VenueRecord[][] = [wave1File, wave2File, caRegional
 );
 /** All seed venues nationwide (Texas first, then US waves), de-duplicated by id. */
 export const SEED_VENUES: VenueRecord[] = dedupeById([...TEXAS_SEED_VENUES, ...US_WAVE_VENUES.flat()]);
+
+function loadSpecialEventFiles(): SpecialEvent[] {
+  const bundled = ((nye2026EventsFile as unknown as { events?: SpecialEvent[] }).events ?? []);
+  const discovered: SpecialEvent[] = [];
+  const candidateDirs = [
+    path.resolve(import.meta.dirname, "data"),
+    path.resolve(process.cwd(), "server", "data"),
+  ];
+  for (const dir of candidateDirs) {
+    if (!fs.existsSync(dir)) continue;
+    const files = fs.readdirSync(dir).filter((f) => /^special-events-.*\.json$/.test(f)).sort();
+    for (const file of files) {
+      try {
+        const raw = JSON.parse(fs.readFileSync(path.join(dir, file), "utf8")) as { events?: SpecialEvent[] };
+        if (Array.isArray(raw.events)) discovered.push(...raw.events);
+      } catch {
+        // Ignore unreadable files; bundled import remains intact.
+      }
+    }
+    if (discovered.length > 0) break;
+  }
+  return dedupeById([...discovered, ...bundled]);
+}
+
+export const SEED_SPECIAL_EVENTS: SpecialEvent[] = loadSpecialEventFiles();
 
 function dedupeById<T extends { id: string }>(items: T[]): T[] {
   const seen = new Set<string>();
@@ -97,6 +123,18 @@ const SCHEMA = `
     read_at TEXT
   );
   CREATE INDEX IF NOT EXISTS contact_messages_status ON contact_messages(status, created_at);
+
+  CREATE TABLE IF NOT EXISTS special_events (
+    id TEXT PRIMARY KEY,
+    data TEXT NOT NULL,
+    date TEXT NOT NULL,
+    end_date TEXT,
+    state TEXT NOT NULL,
+    venue_id TEXT
+  );
+  CREATE INDEX IF NOT EXISTS idx_special_events_date ON special_events(date);
+  CREATE INDEX IF NOT EXISTS idx_special_events_state_date ON special_events(state, date);
+  CREATE INDEX IF NOT EXISTS idx_special_events_venue ON special_events(venue_id);
 `;
 
 export function openDatabase(file: string): DatabaseSync {
@@ -108,6 +146,7 @@ export function openDatabase(file: string): DatabaseSync {
   migrateBands(db);
   seedBands(db);
   migrateStates(db);
+  seedSpecialEvents(db);
   return db;
 }
 
@@ -179,4 +218,31 @@ export function migrateStates(db: DatabaseSync): void {
   );
   db.exec("CREATE INDEX IF NOT EXISTS venues_state ON venues(state)");
   db.exec("CREATE INDEX IF NOT EXISTS bands_state ON bands(state)");
+}
+
+/**
+ * Seeds standalone special events (holiday dances, festivals, exchanges) from
+ * server/data/special-events-*.json, keeping existing rows refreshed on change.
+ */
+export function seedSpecialEvents(db: DatabaseSync, events: SpecialEvent[] = SEED_SPECIAL_EVENTS): void {
+  const upsert = db.prepare(
+    "INSERT OR REPLACE INTO special_events (id, data, date, end_date, state, venue_id) VALUES (?, ?, ?, ?, ?, ?)",
+  );
+  db.exec("BEGIN");
+  try {
+    for (const event of events) {
+      upsert.run(
+        event.id,
+        JSON.stringify(event),
+        event.date,
+        event.endDate ?? null,
+        (event.state || "TX").toUpperCase(),
+        event.venueId ?? null,
+      );
+    }
+    db.exec("COMMIT");
+  } catch (error) {
+    db.exec("ROLLBACK");
+    throw error;
+  }
 }

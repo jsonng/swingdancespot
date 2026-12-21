@@ -4,7 +4,7 @@
  */
 import { US_STATES, stateName } from "../shared/states";
 import { STATEWIDE_STATES } from "../shared/stats";
-import type { Band, BandGig, Venue } from "../shared/types";
+import type { Band, BandGig, SpecialEvent, Venue } from "../shared/types";
 
 export const SITE_ORIGIN = "https://swingdancespot.com";
 
@@ -186,6 +186,27 @@ const SHARED_CSS = `
   --accent-soft: #FDF0EB;
   --badge-green-bg: #E7F4EC;
   --badge-green-ink: #1A6338;
+  --badge-gold-bg: #FBEFD1;
+  --badge-gold-ink: #7A4F01;
+  --badge-gold-border: #E5C16C;
+}
+.badge-event {
+  background: var(--badge-gold-bg) !important;
+  color: var(--badge-gold-ink) !important;
+  border: 1px solid var(--badge-gold-border);
+}
+.event-date-heading {
+  margin: 28px 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  font-family: Georgia, "Fraunces", serif;
+  font-size: 1.35rem;
+  color: var(--ink);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 * { box-sizing: border-box; }
 body {
@@ -360,7 +381,7 @@ interface PageShellOptions {
   description: string;
   canonicalPath: string;
   jsonLd: unknown[];
-  currentNav?: "states" | "stats" | "map";
+  currentNav?: "states" | "stats" | "map" | "events";
   body: string;
 }
 
@@ -398,6 +419,7 @@ ${ldScripts}
       <a class="brand" href="/">SwingDanceSpot</a>
       <nav class="nav" aria-label="Primary">
         <a href="/">Interactive Map</a>
+        <a href="/events"${opts.currentNav === "events" ? ' aria-current="page"' : ""}>Special Events</a>
         <a href="/states"${opts.currentNav === "states" ? ' aria-current="page"' : ""}>States Directory</a>
         <a href="/stats">Scene Stats</a>
         <a class="btn" href="/">Open Map</a>
@@ -410,7 +432,7 @@ ${opts.body}
   <footer class="footer">
     <div class="footer-inner">
       <span>SwingDanceSpot — Verified swing dancing venues, weekly socials &amp; live bands across the USA.</span>
-      <span><a href="/">Map</a> · <a href="/states">States</a> · <a href="/stats">Stats</a> · <a href="/sitemap.xml">Sitemap</a></span>
+      <span><a href="/">Map</a> · <a href="/events">Special Events</a> · <a href="/states">States</a> · <a href="/stats">Stats</a> · <a href="/sitemap.xml">Sitemap</a></span>
     </div>
   </footer>
 </body>
@@ -876,6 +898,7 @@ export function renderSitemapXml(venues: Venue[], bands: Band[]): string {
   const { states, cities } = groupDirectory(venues, bands);
   const urls: { loc: string; priority: string; changefreq: string }[] = [
     { loc: `${SITE_ORIGIN}/`, priority: "1.0", changefreq: "daily" },
+    { loc: `${SITE_ORIGIN}/events`, priority: "0.9", changefreq: "daily" },
     { loc: `${SITE_ORIGIN}/stats`, priority: "0.8", changefreq: "weekly" },
     { loc: `${SITE_ORIGIN}/states`, priority: "0.9", changefreq: "weekly" },
     ...states.map((s) => ({
@@ -910,6 +933,7 @@ export function renderRobotsTxt(): string {
     "Allow: /",
     "Allow: /states/",
     "Allow: /cities/",
+    "Allow: /events",
     "Allow: /stats",
     "Disallow: /admin",
     "Disallow: /api/",
@@ -1064,6 +1088,7 @@ export function renderSitemapXmlFromLocations(
 
   const urls: { loc: string; priority: string; changefreq: string }[] = [
     { loc: `${SITE_ORIGIN}/`, priority: "1.0", changefreq: "daily" },
+    { loc: `${SITE_ORIGIN}/events`, priority: "0.9", changefreq: "daily" },
     { loc: `${SITE_ORIGIN}/stats`, priority: "0.8", changefreq: "weekly" },
     { loc: `${SITE_ORIGIN}/states`, priority: "0.9", changefreq: "weekly" },
     ...states.map((s) => ({
@@ -1146,4 +1171,211 @@ export function injectSpaSeoHtml(html: string, route: "/" | "/stats"): string {
     out = out.replace(/<\/head>/i, `${seoHeadBlock}\n  </head>`);
   }
   return out;
+}
+
+const EVENT_TYPE_LABELS: Record<string, string> = {
+  holiday_dance: "Holiday Dance",
+  festival: "Festival",
+  exchange: "Exchange",
+  workshop: "Workshop",
+  special_social: "Special Social",
+};
+
+function formatIsoDateLong(iso: string): string {
+  const parts = iso.split("-").map(Number);
+  if (parts.length !== 3 || parts.some((n) => !Number.isFinite(n))) return iso;
+  const d = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2]));
+  const base = d.toLocaleDateString("en-US", {
+    weekday: "long",
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+  if (iso.endsWith("-12-31")) return `${base} — New Year's Eve`;
+  return base;
+}
+
+function formatIsoDateShort(iso: string): string {
+  const parts = iso.split("-").map(Number);
+  if (parts.length !== 3 || parts.some((n) => !Number.isFinite(n))) return iso;
+  const d = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2]));
+  return d.toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    timeZone: "UTC",
+  });
+}
+
+function renderSpecialEventCard(e: SpecialEvent): string {
+  const cSlug = citySlug(e.city, e.state);
+  const sSlug = stateSlugFromCode(e.state);
+  const ticket = safeHref(e.ticketUrl);
+  const website = safeHref(e.website);
+  const typeLabel = EVENT_TYPE_LABELS[e.eventType] ?? "Special Event";
+  const datePill = e.tags?.includes("nye-2026")
+    ? `NYE · ${formatIsoDateShort(e.date)}`
+    : `${typeLabel} · ${formatIsoDateShort(e.date)}`;
+  const styleBadges = (e.styles ?? [])
+    .map((s) => `<span class="badge badge-style">${escapeHtml(s)}</span>`)
+    .join("");
+  const musicLabel =
+    e.liveBand
+      ? `Live Band: ${e.liveBand}`
+      : e.musicType === "live_band"
+        ? "Live Band"
+        : e.musicType === "both"
+          ? "Live Band & DJ"
+          : "DJ";
+  const timeParts = [
+    e.lessonTime ? `Lesson ${e.lessonTime}` : null,
+    e.startTime ? (e.endTime ? `Dance ${e.startTime}–${e.endTime}` : `Starts ${e.startTime}`) : null,
+  ].filter(Boolean);
+
+  return `      <article class="card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-title">${escapeHtml(e.title)}</h3>
+            <p class="card-sub">${escapeHtml(e.venueName)} · <a href="/cities/${escapeHtml(cSlug)}">${escapeHtml(e.city)}, ${escapeHtml(e.state)}</a> · <a href="/states/${escapeHtml(sSlug)}">${escapeHtml(stateName(e.state))}</a></p>
+          </div>
+          <span class="badge badge-event">★ ${escapeHtml(datePill)}</span>
+        </div>
+        ${styleBadges ? `<div class="tags">${styleBadges}</div>` : ""}
+        ${timeParts.length ? `<p class="meta"><strong>Schedule:</strong> ${escapeHtml(timeParts.join(" · "))}</p>` : ""}
+        <p class="meta"><strong>Music:</strong> ${escapeHtml(musicLabel)}${e.coverCharge ? ` · Cover: ${escapeHtml(e.coverCharge)}` : ""}${e.ageLimit ? ` · ${escapeHtml(e.ageLimit)}` : ""}</p>
+        <p class="meta"><strong>Organizer:</strong> ${escapeHtml(e.organizer)} · <strong>Address:</strong> ${escapeHtml(e.address)}</p>
+        ${e.description ? `<p class="meta">${escapeHtml(e.description)}</p>` : ""}
+        <div class="card-foot">
+          ${ticket ? `<a href="${escapeHtml(ticket)}" target="_blank" rel="noopener noreferrer">Tickets / RSVP ↗</a>` : ""}
+          ${website && website !== ticket ? `<a href="${escapeHtml(website)}" target="_blank" rel="noopener noreferrer">Event Website ↗</a>` : ""}
+          <a href="/?view=events&amp;state=${escapeHtml(e.state)}">View on Map</a>
+        </div>
+      </article>`;
+}
+
+export function renderEventsPageHtml(events: SpecialEvent[]): string {
+  const statesSet = new Set(events.map((e) => (e.state || "TX").toUpperCase()));
+  const byDate = new Map<string, SpecialEvent[]>();
+  for (const e of events) {
+    const list = byDate.get(e.date) ?? [];
+    list.push(e);
+    byDate.set(e.date, list);
+  }
+  const sortedDates = [...byDate.keys()].sort((a, b) => a.localeCompare(b));
+  const stateLinks = [...statesSet]
+    .sort((a, b) => stateName(a).localeCompare(stateName(b)))
+    .map((code) => `<a class="badge" href="/states/${escapeHtml(stateSlugFromCode(code))}">${escapeHtml(stateName(code))}</a>`)
+    .join(" ");
+
+  const sectionsHtml = sortedDates.length
+    ? sortedDates
+        .map((date) => {
+          const dayEvents = byDate.get(date) ?? [];
+          return `  <section>
+    <h2 class="event-date-heading">
+      <span>${escapeHtml(formatIsoDateLong(date))}</span>
+      <span class="badge badge-event">${dayEvents.length} ${dayEvents.length === 1 ? "event" : "events"}</span>
+    </h2>
+    <div class="grid">
+${dayEvents.map(renderSpecialEventCard).join("\n")}
+    </div>
+  </section>`;
+        })
+        .join("\n")
+    : `  <section class="card"><p class="meta">No upcoming special swing dance events listed right now. <a href="/">Explore recurring weekly &amp; monthly dances on the map</a>.</p></section>`;
+
+  const title = "Special Swing Dance Events & NYE 2026 Parties Across the USA | SwingDanceSpot";
+  const description = `Browse ${events.length} verified upcoming special swing dance events, New Year's Eve 2026 swing parties, holiday balls, and festivals across ${statesSet.size} states.`;
+
+  const eventJsonLdItems = events.map((e, i) => {
+    const item: Record<string, unknown> = {
+      "@type": "DanceEvent",
+      name: e.title,
+      startDate: e.date,
+      ...(e.endDate ? { endDate: e.endDate } : {}),
+      eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+      eventStatus: "https://schema.org/EventScheduled",
+      location: {
+        "@type": "Place",
+        name: e.venueName,
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: e.address,
+          addressLocality: e.city,
+          addressRegion: e.state,
+          addressCountry: "US",
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: e.lat,
+          longitude: e.lng,
+        },
+      },
+      organizer: {
+        "@type": "Organization",
+        name: e.organizer,
+        ...(e.website ? { url: e.website } : {}),
+      },
+      ...(e.liveBand ? { performer: { "@type": "MusicGroup", name: e.liveBand } } : {}),
+      ...(e.description ? { description: e.description } : {}),
+      ...(e.ticketUrl || e.website ? { url: e.ticketUrl ?? e.website } : {}),
+    };
+    return {
+      "@type": "ListItem",
+      position: i + 1,
+      item,
+    };
+  });
+
+  const jsonLd: Record<string, unknown>[] = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "SwingDanceSpot", item: `${SITE_ORIGIN}/` },
+        { "@type": "ListItem", position: 2, name: "Special Events", item: `${SITE_ORIGIN}/events` },
+      ],
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      name: title,
+      description,
+      url: `${SITE_ORIGIN}/events`,
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: events.length,
+        itemListElement: eventJsonLdItems,
+      },
+    },
+  ];
+
+  const body = `  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>/</span> <span>Special Events</span>
+  </nav>
+  <section class="hero">
+    <span class="badge badge-event">★ Special Events &amp; Holiday Dances</span>
+    <h1>Upcoming Special Swing Dance Events</h1>
+    <p class="lead">Verified one-off holiday swing dances, New Year's Eve 2026 balls, live-band parties, and weekend exchanges across the USA.</p>
+    <div class="stat-row">
+      <div class="stat"><strong>${events.length}</strong><span>Upcoming events</span></div>
+      <div class="stat"><strong>${statesSet.size}</strong><span>States represented</span></div>
+      <div class="stat"><strong>${events.filter((e) => e.musicType === "live_band" || e.musicType === "both" || Boolean(e.liveBand)).length}</strong><span>Live band nights</span></div>
+    </div>
+    <div class="hero-actions" style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
+      <a class="btn" href="/?view=events">Explore Events on the Interactive Map</a>
+      <a class="btn btn-secondary" href="/states">Browse Recurring Venues by State</a>
+    </div>
+    ${stateLinks ? `<div class="tags" style="margin-top:14px;">${stateLinks}</div>` : ""}
+  </section>
+${sectionsHtml}`;
+
+  return renderPageShell({
+    title,
+    description,
+    canonicalPath: "/events",
+    jsonLd,
+    currentNav: "events",
+    body,
+  });
 }

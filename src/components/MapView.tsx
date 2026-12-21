@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import { CircleMarker, MapContainer, ZoomControl, useMap, useMapEvents } from "react-leaflet";
 import "leaflet.markercluster";
 import "leaflet.markercluster/dist/MarkerCluster.css";
-import type { SizeTier, Venue } from "../../shared/types";
+import type { SizeTier, SpecialEvent, Venue } from "../../shared/types";
 import { occurrenceLabel, type CentralNow } from "../../shared/schedule";
 import { musicLabel } from "../../shared/venue-utils";
 import type { BoundsBox, VenueResult } from "../lib/filters";
@@ -36,6 +36,12 @@ interface MapViewProps {
   onClearArea: () => void;
   /** "Near me" location, shown as a blue dot. */
   userLocation?: { lat: number; lng: number } | null;
+  /** Upcoming special events rendered as distinct gold star pins. */
+  specialEvents?: SpecialEvent[];
+  selectedEventId?: string | null;
+  hoverEventId?: string | null;
+  onSelectEvent?: (event: SpecialEvent) => void;
+  eventsMode?: boolean;
 }
 
 /** Distinguishes map moves the app started from ones the user made. */
@@ -49,6 +55,8 @@ const FLY_SECONDS = 0.8;
 
 const ICON_LIVE =
   '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>';
+const ICON_STAR =
+  '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.4l2.9 6 6.6.9-4.8 4.6 1.2 6.6L12 17.3 6.1 20.5l1.2-6.6-4.8-4.6 6.6-.9L12 2.4z"/></svg>';
 const ICON_DJ =
   '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M6.6 9.6a6 6 0 0 1 3-3"/><path d="M17.4 14.4a6 6 0 0 1-3 3"/></svg>';
 
@@ -310,6 +318,148 @@ function VenueLayer({
   );
 }
 
+
+function eventPinIcon(selected: boolean, hover: boolean, prominent: boolean): L.DivIcon {
+  const size = prominent ? 36 : 30;
+  const classes = [
+    "sm-pin--event",
+    selected && "sm-pin--selected",
+    hover && !selected && "sm-pin--hover",
+  ]
+    .filter(Boolean)
+    .join(" ");
+  const key = `event|${classes}|${size}`;
+  return cachedIcon(key, () =>
+    L.divIcon({
+      className: "sm-marker",
+      html: `<div class="${classes}">${ICON_STAR}</div>`,
+      iconSize: [size, size],
+      iconAnchor: [size / 2, size / 2],
+      popupAnchor: [0, -size / 2 - 4],
+      tooltipAnchor: [0, -size / 2 - 4],
+    }),
+  );
+}
+
+function eventPopupHtml(ev: SpecialEvent): string {
+  const parts = ev.date.split("-").map(Number);
+  const shortDate =
+    parts.length === 3
+      ? new Date(Date.UTC(parts[0], parts[1] - 1, parts[2])).toLocaleDateString("en-US", {
+          month: "short",
+          day: "numeric",
+          timeZone: "UTC",
+        })
+      : ev.date;
+  const badge = ev.tags?.includes("nye-2026") ? `★ NYE · ${shortDate}` : `★ Special Event · ${shortDate}`;
+  const timeStr = [
+    ev.lessonTime ? `Lesson ${ev.lessonTime}` : null,
+    ev.startTime ? (ev.endTime ? `${ev.startTime}–${ev.endTime}` : ev.startTime) : null,
+  ]
+    .filter(Boolean)
+    .join(" · ");
+  const musicStr = ev.liveBand
+    ? `Live Band: ${ev.liveBand}`
+    : ev.musicType === "live_band"
+      ? "Live Band"
+      : ev.musicType === "both"
+        ? "Live Band & DJ"
+        : "DJ";
+  const link = ev.ticketUrl || ev.website;
+  const safeLink = link && /^https?:\/\//i.test(link) ? link : null;
+
+  return (
+    '<div style="min-width:210px;max-width:270px">' +
+    '<div style="display:inline-block;padding:2px 8px;border-radius:999px;background:#fbefd1;border:1px solid #e0a127;color:#7a4f01;font-size:11px;font-weight:700;margin-bottom:6px">' +
+    escapeHtml(badge) +
+    "</div>" +
+    '<div style="font-weight:700;font-size:14px;color:#1e1a16;margin-bottom:3px">' +
+    escapeHtml(ev.title) +
+    "</div>" +
+    '<div style="font-size:12px;color:#4b433b;margin-bottom:4px">' +
+    escapeHtml(ev.venueName + " · " + ev.city + ", " + ev.state) +
+    "</div>" +
+    (timeStr ? '<div style="font-size:12px;color:#4b433b"><strong>Time:</strong> ' + escapeHtml(timeStr) + "</div>" : "") +
+    '<div style="font-size:12px;color:#4b433b"><strong>Music:</strong> ' +
+    escapeHtml(musicStr) +
+    (ev.coverCharge ? " · " + escapeHtml(ev.coverCharge) : "") +
+    "</div>" +
+    (safeLink
+      ? '<div style="margin-top:8px"><a href="' +
+        escapeHtml(safeLink) +
+        '" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:4px 10px;border-radius:999px;background:#c4820e;color:#fff;font-size:12px;font-weight:600;text-decoration:none">Tickets / Info ↗</a></div>'
+      : "") +
+    "</div>"
+  );
+}
+
+function SpecialEventLayer({
+  events,
+  selectedEventId,
+  hoverEventId,
+  onSelectEvent,
+  prominent,
+}: {
+  events: SpecialEvent[];
+  selectedEventId: string | null;
+  hoverEventId: string | null;
+  onSelectEvent?: (event: SpecialEvent) => void;
+  prominent: boolean;
+}) {
+  const map = useMap();
+  const layerRef = useRef<L.LayerGroup | null>(null);
+  const markersRef = useRef<Map<string, L.Marker>>(new Map());
+  const onSelectRef = useRef(onSelectEvent);
+  onSelectRef.current = onSelectEvent;
+
+  useEffect(() => {
+    const group = L.layerGroup();
+    layerRef.current = group;
+    map.addLayer(group);
+    return () => {
+      map.removeLayer(group);
+      layerRef.current = null;
+      markersRef.current.clear();
+    };
+  }, [map]);
+
+  useEffect(() => {
+    const group = layerRef.current;
+    if (!group) return;
+    group.clearLayers();
+    markersRef.current.clear();
+    for (const ev of events) {
+      if (!Number.isFinite(ev.lat) || !Number.isFinite(ev.lng)) continue;
+      const selected = ev.id === selectedEventId;
+      const hover = ev.id === hoverEventId;
+      const marker = L.marker([ev.lat, ev.lng], {
+        title: ev.title,
+        alt: `Special Event: ${ev.title}`,
+        icon: eventPinIcon(selected, hover, prominent),
+        zIndexOffset: selected ? 3500 : hover ? 3000 : prominent ? 2500 : 1200,
+        keyboard: true,
+      });
+      marker.bindPopup(eventPopupHtml(ev), { className: "sds-event-popup", maxWidth: 290 });
+      marker.bindTooltip(
+        "<strong>★ " +
+          escapeHtml(ev.title) +
+          "</strong><br />" +
+          escapeHtml(ev.date + " · " + ev.city + ", " + ev.state),
+        { direction: "top", className: "swing-tooltip", opacity: 1 },
+      );
+      marker.on("click", () => onSelectRef.current?.(ev));
+      group.addLayer(marker);
+      markersRef.current.set(ev.id, marker);
+    }
+    if (selectedEventId) {
+      const m = markersRef.current.get(selectedEventId);
+      if (m) m.openPopup();
+    }
+  }, [events, selectedEventId, hoverEventId, prominent]);
+
+  return null;
+}
+
 export function MapView(props: MapViewProps) {
   const { viewRequest, onSearchArea, areaActive, onClearArea, dateActive, inactiveMode, onInactiveModeChange } = props;
   const mapRef = useRef<L.Map | null>(null);
@@ -356,6 +506,15 @@ export function MapView(props: MapViewProps) {
           userLocation={props.userLocation ?? null}
           guard={guard}
         />
+        {props.specialEvents && props.specialEvents.length > 0 && (
+          <SpecialEventLayer
+            events={props.specialEvents}
+            selectedEventId={props.selectedEventId ?? null}
+            hoverEventId={props.hoverEventId ?? null}
+            onSelectEvent={props.onSelectEvent}
+            prominent={Boolean(props.eventsMode)}
+          />
+        )}
       </MapContainer>
 
       <div className="pointer-events-none absolute inset-x-0 top-3 z-[1000] flex justify-center px-3">

@@ -11,6 +11,7 @@ import type {
   CommunityReport,
   ModerationStatus,
   ReportKind,
+  SpecialEvent,
   SubmissionFilter,
   TagKind,
   Venue,
@@ -429,6 +430,35 @@ export function createStore(db: DatabaseSync) {
     return { states: list, totalVenues: rows.length };
   }
 
+  function listSpecialEvents(query: { state?: string | null; tag?: string | null; includePast?: boolean } = {}): SpecialEvent[] {
+    const clauses: string[] = [];
+    const params: string[] = [];
+    if (!query.includePast) {
+      clauses.push("COALESCE(end_date, date) >= date('now', '-1 day')");
+    }
+    if (query.state && query.state.trim()) {
+      clauses.push("state = ?");
+      params.push(query.state.trim().toUpperCase());
+    }
+    const where = clauses.length ? `WHERE ${clauses.join(" AND ")}` : "";
+    const rows = db
+      .prepare(`SELECT data FROM special_events ${where} ORDER BY date ASC, state ASC, id ASC`)
+      .all(...params) as { data: string }[];
+    let events = rows.map((r) => JSON.parse(r.data) as SpecialEvent);
+    if (query.tag && query.tag.trim()) {
+      const needle = query.tag.trim().toLowerCase();
+      events = events.filter((e) => Array.isArray(e.tags) && e.tags.some((t) => t.toLowerCase() === needle));
+    }
+    events.sort(
+      (a, b) =>
+        a.date.localeCompare(b.date) ||
+        (a.state || "").localeCompare(b.state || "") ||
+        (a.city || "").localeCompare(b.city || "") ||
+        a.title.localeCompare(b.title),
+    );
+    return events;
+  }
+
   const bands = createBandStore(db);
   const contact = createContactStore(db);
 
@@ -437,6 +467,7 @@ export function createStore(db: DatabaseSync) {
     listRegions,
     getVenue,
     listBands: bands.listBands,
+    listSpecialEvents,
     getBand: bands.getBand,
     bandsByVenue: bands.bandsByVenue,
     confirm,
