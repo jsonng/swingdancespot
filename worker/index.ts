@@ -193,6 +193,62 @@ export interface WorkerAppOptions {
   geocoder?: Geocoder | null;
 }
 
+
+/**
+ * The static assets were uploaded without a Content-Type, so Workers Assets serves
+ * them with no Content-Type header (browsers then show HTML source as plain text).
+ * Restore the correct type from the file extension; extension-less SPA routes
+ * (/, /stats, /admin, ...) are served index.html.
+ */
+const ASSET_CONTENT_TYPES: Record<string, string> = {
+  html: "text/html; charset=utf-8",
+  htm: "text/html; charset=utf-8",
+  js: "application/javascript; charset=utf-8",
+  mjs: "application/javascript; charset=utf-8",
+  css: "text/css; charset=utf-8",
+  json: "application/json",
+  map: "application/json",
+  webmanifest: "application/manifest+json",
+  txt: "text/plain; charset=utf-8",
+  xml: "application/xml; charset=utf-8",
+  png: "image/png",
+  jpg: "image/jpeg",
+  jpeg: "image/jpeg",
+  gif: "image/gif",
+  webp: "image/webp",
+  svg: "image/svg+xml",
+  ico: "image/x-icon",
+  woff: "font/woff",
+  woff2: "font/woff2",
+  ttf: "font/ttf",
+  wasm: "application/wasm",
+};
+
+export function withAssetContentType(response: Response, pathname: string): Response {
+  const existing = response.headers.get("Content-Type");
+  if (existing && !/^text\/plain\b/i.test(existing)) return response;
+  if (response.status === 304 || response.status === 101) return response;
+  const last = pathname.split("/").pop() ?? "";
+  const dot = last.lastIndexOf(".");
+  const ext = dot > 0 ? last.slice(dot + 1).toLowerCase() : "";
+  let type: string | undefined;
+  if (ext) {
+    type = ASSET_CONTENT_TYPES[ext];
+    // Unknown extension: leave untouched.
+    if (!type) return response;
+  } else if (response.ok) {
+    type = "text/html; charset=utf-8";
+  }
+  if (!type) return response;
+  const headers = new Headers(response.headers);
+  headers.set("Content-Type", type);
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  });
+}
+
 export function createWorkerApp(options: WorkerAppOptions = {}) {
   const app = new Hono<{ Bindings: WorkerEnv }>();
 
@@ -607,7 +663,8 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
   // Fallback to Cloudflare Workers static ASSETS binding (SPA + static files)
   app.all("*", async (c) => {
     if (c.env.ASSETS) {
-      return c.env.ASSETS.fetch(c.req.raw);
+      const assetResponse = await c.env.ASSETS.fetch(c.req.raw);
+      return withAssetContentType(assetResponse, new URL(c.req.url).pathname);
     }
     return c.text("Not found", 404);
   });
