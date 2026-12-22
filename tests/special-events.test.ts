@@ -91,3 +91,113 @@ describe("special events API & SEO", () => {
     }
   });
 });
+
+import type { SpecialEvent } from "../shared/types";
+import { eventBadgeLabel, eventMatchesQuickTag, visibleQuickTags } from "../src/components/SpecialEventsList";
+
+function makeEvent(overrides: Partial<SpecialEvent> & { id: string }): SpecialEvent {
+  return {
+    title: "Test Event",
+    eventType: "holiday_dance",
+    organizer: "Org",
+    venueName: "Hall",
+    venueId: null,
+    city: "Austin",
+    metro: "Austin",
+    state: "TX",
+    address: "1 Main St",
+    lat: 30.27,
+    lng: -97.74,
+    date: "2026-12-31",
+    endDate: null,
+    lessonTime: null,
+    startTime: "8:00 PM",
+    endTime: null,
+    timezone: "America/Chicago",
+    styles: ["Lindy Hop"],
+    musicType: "dj",
+    liveBand: null,
+    coverCharge: null,
+    ageLimit: null,
+    ticketUrl: null,
+    website: null,
+    description: null,
+    tags: [],
+    lastVerified: "2026-12-21",
+    ...overrides,
+  };
+}
+
+describe("data-driven, year-agnostic NYE quick tags & SEO", () => {
+  it("eventMatchesQuickTag handles all, live-band, and plain tags", () => {
+    const dj = makeEvent({ id: "a", tags: ["community-center"] });
+    const bandByMusic = makeEvent({ id: "b", musicType: "live_band" });
+    const bandByName = makeEvent({ id: "c", liveBand: "Some Orchestra" });
+    expect(eventMatchesQuickTag(dj, "all")).toBe(true);
+    expect(eventMatchesQuickTag(dj, "community-center")).toBe(true);
+    expect(eventMatchesQuickTag(dj, "live-band")).toBe(false);
+    expect(eventMatchesQuickTag(bandByMusic, "live-band")).toBe(true);
+    expect(eventMatchesQuickTag(bandByName, "live-band")).toBe(true);
+  });
+
+  it("visibleQuickTags shows nye-2026 and nye-eve when matching events exist", () => {
+    const events = [
+      makeEvent({ id: "1", tags: ["nye-2026", "live-band"], musicType: "live_band" }),
+      makeEvent({ id: "2", tags: ["nye-2026", "nye-eve", "community-center"], date: "2026-12-30" }),
+    ];
+    const keys = visibleQuickTags(events).map((t) => t.key);
+    expect(keys).toEqual(["all", "nye-2026", "live-band", "community-center", "nye-eve"]);
+    expect(visibleQuickTags(events)[1]).toEqual({ key: "nye-2026", label: "NYE 2026" });
+  });
+
+  it("visibleQuickTags omits seasonal and category tags when no event matches", () => {
+    const events = [makeEvent({ id: "1", tags: ["workshop"], eventType: "workshop", date: "2027-03-06" })];
+    const keys = visibleQuickTags(events).map((t) => t.key);
+    expect(keys).toEqual(["all"]);
+    expect(keys).not.toContain("nye-2026");
+    expect(keys).not.toContain("nye-eve");
+    expect(keys).not.toContain("community-center");
+    expect(keys).not.toContain("live-band");
+    expect(visibleQuickTags([]).map((t) => t.key)).toEqual(["all"]);
+  });
+
+  it("a future nye-2027 event produces the NYE 2027 chip and badge", () => {
+    const e2027 = makeEvent({ id: "n27", tags: ["nye-2027"], date: "2027-12-31" });
+    const e2028 = makeEvent({ id: "n28", tags: ["nye-2028"], date: "2028-12-31" });
+    const tags = visibleQuickTags([e2028, e2027]);
+    expect(tags).toContainEqual({ key: "nye-2027", label: "NYE 2027" });
+    expect(tags.map((t) => t.key)).toEqual(["all", "nye-2027", "nye-2028"]);
+    expect(eventBadgeLabel(e2027)).toBe("NYE · Dec 31");
+    expect(eventBadgeLabel(makeEvent({ id: "x", tags: [], eventType: "festival" }))).toBe("Festival · Dec 31");
+  });
+
+  it("renderEventsPageHtml uses the active NYE year, or evergreen copy when none", () => {
+    const html2026 = renderEventsPageHtml([makeEvent({ id: "a", tags: ["nye-2026"] })]);
+    expect(html2026).toContain("<title>Special Swing Dance Events &amp; NYE 2026 Parties Across the USA | SwingDanceSpot</title>");
+    expect(html2026).toContain("NYE 2026");
+    expect(html2026).toContain("NYE · Dec 31");
+
+    const html2027 = renderEventsPageHtml([
+      makeEvent({ id: "b", tags: ["nye-2027"], date: "2027-12-31" }),
+    ]);
+    expect(html2027).toContain("NYE 2027");
+    expect(html2027).toContain("New Year's Eve 2027 swing parties");
+    expect(html2027).toContain("New Year's Eve 2027 balls");
+    expect(html2027).toContain("NYE · Dec 31");
+    expect(html2027).not.toContain("NYE 2026");
+
+    const htmlNone = renderEventsPageHtml([
+      makeEvent({ id: "c", tags: ["festival"], eventType: "festival", date: "2027-04-10" }),
+    ]);
+    const title = htmlNone.match(/<title>([^<]*)<\/title>/)?.[1] ?? "";
+    const desc = htmlNone.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? "";
+    const lead = htmlNone.match(/<p class="lead">([^<]*)<\/p>/)?.[1] ?? "";
+    expect(title).toBe("Special Swing Dance Events, Festivals &amp; Holiday Balls Across the USA | SwingDanceSpot");
+    for (const part of [title, desc, lead]) {
+      expect(part.length).toBeGreaterThan(0);
+      expect(part).not.toContain("NYE");
+      expect(part).not.toContain("New Year");
+    }
+    expect(htmlNone).toContain("Festival · Apr 10");
+  });
+});

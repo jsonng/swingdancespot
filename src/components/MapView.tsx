@@ -351,7 +351,7 @@ function eventPopupHtml(ev: SpecialEvent): string {
           timeZone: "UTC",
         })
       : ev.date;
-  const badge = ev.tags?.includes("nye-2026") ? `★ NYE · ${shortDate}` : `★ Special Event · ${shortDate}`;
+  const badge = ev.tags?.some((t) => /^nye-\d{4}$/.test(t)) ? `★ NYE · ${shortDate}` : `★ Special Event · ${shortDate}`;
   const timeStr = [
     ev.lessonTime ? `Lesson ${ev.lessonTime}` : null,
     ev.startTime ? (ev.endTime ? `${ev.startTime}–${ev.endTime}` : ev.startTime) : null,

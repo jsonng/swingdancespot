@@ -1213,7 +1213,7 @@ function renderSpecialEventCard(e: SpecialEvent): string {
   const ticket = safeHref(e.ticketUrl);
   const website = safeHref(e.website);
   const typeLabel = EVENT_TYPE_LABELS[e.eventType] ?? "Special Event";
-  const datePill = e.tags?.includes("nye-2026")
+  const datePill = e.tags?.some((t) => /^nye-\d{4}$/.test(t))
     ? `NYE · ${formatIsoDateShort(e.date)}`
     : `${typeLabel} · ${formatIsoDateShort(e.date)}`;
   const styleBadges = (e.styles ?? [])
@@ -1284,8 +1284,25 @@ ${dayEvents.map(renderSpecialEventCard).join("\n")}
         .join("\n")
     : `  <section class="card"><p class="meta">No upcoming special swing dance events listed right now. <a href="/">Explore recurring weekly &amp; monthly dances on the map</a>.</p></section>`;
 
-  const title = "Special Swing Dance Events & NYE 2026 Parties Across the USA | SwingDanceSpot";
-  const description = `Browse ${events.length} verified upcoming special swing dance events, New Year's Eve 2026 swing parties, holiday balls, and festivals across ${statesSet.size} states.`;
+  // Earliest upcoming NYE season present in the data (tags like `nye-2026`, `nye-2027`, ...).
+  const nyeYears = new Set<string>();
+  for (const e of events) {
+    for (const t of e.tags ?? []) {
+      const m = /^nye-(\d{4})$/.exec(t);
+      if (m) nyeYears.add(m[1]);
+    }
+  }
+  const nyeYear = [...nyeYears].sort()[0];
+
+  const title = nyeYear
+    ? `Special Swing Dance Events & NYE ${nyeYear} Parties Across the USA | SwingDanceSpot`
+    : "Special Swing Dance Events, Festivals & Holiday Balls Across the USA | SwingDanceSpot";
+  const description = nyeYear
+    ? `Browse ${events.length} verified upcoming special swing dance events, New Year's Eve ${nyeYear} swing parties, holiday balls, and festivals across ${statesSet.size} states.`
+    : `Browse ${events.length} verified upcoming special swing dance events, holiday balls, festivals, and weekend exchanges across ${statesSet.size} states.`;
+  const lead = nyeYear
+    ? `Verified one-off holiday swing dances, New Year's Eve ${nyeYear} balls, live-band parties, and weekend exchanges across the USA.`
+    : "Verified one-off holiday swing dances, holiday balls, live-band parties, and weekend exchanges across the USA.";
 
   const eventJsonLdItems = events.map((e, i) => {
     const item: Record<string, unknown> = {
@@ -1356,7 +1373,7 @@ ${dayEvents.map(renderSpecialEventCard).join("\n")}
   <section class="hero">
     <span class="badge badge-event">★ Special Events &amp; Holiday Dances</span>
     <h1>Upcoming Special Swing Dance Events</h1>
-    <p class="lead">Verified one-off holiday swing dances, New Year's Eve 2026 balls, live-band parties, and weekend exchanges across the USA.</p>
+    <p class="lead">${lead}</p>
     <div class="stat-row">
       <div class="stat"><strong>${events.length}</strong><span>Upcoming events</span></div>
       <div class="stat"><strong>${statesSet.size}</strong><span>States represented</span></div>

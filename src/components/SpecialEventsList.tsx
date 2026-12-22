@@ -17,11 +17,48 @@ const EVENT_TYPE_LABELS: Record<string, string> = {
 
 const QUICK_TAGS: { key: string; label: string }[] = [
   { key: "all", label: "All Events" },
-  { key: "nye-2026", label: "NYE 2026" },
   { key: "live-band", label: "Live Band" },
   { key: "community-center", label: "Community & Halls" },
   { key: "nye-eve", label: "Dec 30 Warm-Ups" },
 ];
+
+const NYE_TAG_RE = /^nye-(\d{4})$/;
+
+/** Whether a special event belongs to a quick-tag filter key. */
+export function eventMatchesQuickTag(event: SpecialEvent, key: string): boolean {
+  if (key === "all") return true;
+  if (key === "live-band") {
+    return (
+      Boolean(event.tags?.includes("live-band")) ||
+      event.musicType === "live_band" ||
+      event.musicType === "both" ||
+      Boolean(event.liveBand)
+    );
+  }
+  return Boolean(event.tags?.includes(key));
+}
+
+/**
+ * Quick-tag chips to show for the given events: "All Events", then any `nye-YYYY` tags present
+ * (sorted by year, so future NYE seasons appear automatically), then the category tags that
+ * match at least one event. Tags with no matching upcoming event are omitted.
+ */
+export function visibleQuickTags(events: SpecialEvent[]): { key: string; label: string }[] {
+  const out: { key: string; label: string }[] = [{ key: "all", label: "All Events" }];
+  const nyeYears = new Set<string>();
+  for (const e of events) {
+    for (const t of e.tags ?? []) {
+      const m = NYE_TAG_RE.exec(t);
+      if (m) nyeYears.add(m[1]);
+    }
+  }
+  for (const year of [...nyeYears].sort()) out.push({ key: `nye-${year}`, label: `NYE ${year}` });
+  for (const t of QUICK_TAGS) {
+    if (t.key === "all") continue;
+    if (events.some((e) => eventMatchesQuickTag(e, t.key))) out.push(t);
+  }
+  return out;
+}
 
 export function formatEventDateShort(iso: string): string {
   const parts = iso.split("-").map(Number);
@@ -46,7 +83,7 @@ export function formatEventDateHeading(iso: string): string {
 
 export function eventBadgeLabel(event: SpecialEvent): string {
   const shortDate = formatEventDateShort(event.date);
-  if (event.tags?.includes("nye-2026")) return `NYE · ${shortDate}`;
+  if (event.tags?.some((t) => /^nye-\d{4}$/.test(t))) return `NYE · ${shortDate}`;
   const typeLabel = EVENT_TYPE_LABELS[event.eventType] ?? "Special Event";
   return `${typeLabel} · ${shortDate}`;
 }
@@ -83,18 +120,7 @@ export function filterSpecialEvents(
       const ok = filters.music.some((f) => f === m || (f !== "both" && m === "both") || (f === "both" && m === "both"));
       if (!ok) return false;
     }
-    if (tagFilter !== "all") {
-      if (tagFilter === "live-band") {
-        const hasLive =
-          e.tags?.includes("live-band") ||
-          e.musicType === "live_band" ||
-          e.musicType === "both" ||
-          Boolean(e.liveBand);
-        if (!hasLive) return false;
-      } else if (!e.tags?.includes(tagFilter)) {
-        return false;
-      }
-    }
+    if (!eventMatchesQuickTag(e, tagFilter)) return false;
     if (filters.styles.length && !filters.styles.some((s) => e.styles.includes(s))) return false;
     if (terms.length) {
       const hay = normalizeText(
@@ -159,9 +185,14 @@ export function SpecialEventsList({
     return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   }, [events]);
 
+  // Only offer quick tags that match at least one event, and fall back to "all" if the
+  // selected tag has disappeared (e.g. a past NYE season), so a stale tag never traps the user.
+  const visibleTags = useMemo(() => visibleQuickTags(events), [events]);
+  const effectiveTagFilter = visibleTags.some((t) => t.key === tagFilter) ? tagFilter : "all";
+
   const filtered = useMemo(
-    () => filterSpecialEvents(events, filters, tagFilter, localState, now),
-    [events, filters, tagFilter, localState, now],
+    () => filterSpecialEvents(events, filters, effectiveTagFilter, localState, now),
+    [events, filters, effectiveTagFilter, localState, now],
   );
 
   const groupedByDate = useMemo(() => {
@@ -210,10 +241,11 @@ export function SpecialEventsList({
           </a>
         </div>
 
-        {/* Quick tag filter */}
+        {/* Quick tag filter (hidden when only "All Events" would be shown) */}
+        {visibleTags.length > 1 && (
         <div className="scrollbar-none -mx-1 flex items-center gap-1.5 overflow-x-auto px-1 pb-0.5">
-          {QUICK_TAGS.map((t) => {
-            const active = tagFilter === t.key;
+          {visibleTags.map((t) => {
+            const active = effectiveTagFilter === t.key;
             return (
               <button
                 key={t.key}
@@ -231,6 +263,7 @@ export function SpecialEventsList({
             );
           })}
         </div>
+        )}
 
         {/* State filter pills */}
         {stateCounts.length > 1 && (
