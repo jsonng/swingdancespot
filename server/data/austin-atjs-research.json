@@ -1,0 +1,68 @@
+{
+  "wave": "austin-atjs-addition",
+  "researchedAt": "2026-12-22",
+  "states": [
+    "TX"
+  ],
+  "venues": [
+    {
+      "id": "austin-traditional-jazz-society-ben-hur-shrine",
+      "name": "Austin Traditional Jazz Society — Sunday Trad Jazz Concerts & Dancing",
+      "organizer": "Austin Traditional Jazz Society (ATJS)",
+      "city": "Austin",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "Ben Hur Shrine Temple, 7811 Rockwood Ln, Austin, TX 78757",
+      "lat": 30.35799,
+      "lng": -97.73858,
+      "venueType": "dance_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "large dance floor",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live traditional/New Orleans jazz & swing bands each concert (2026-27 season: Silver Creek Jazz Band, Violet Crown Serenaders, Swing Shift of Austin, Annual ATJS Jam Session on Jan 17, 2027, The Dirty River Jazz Band on Mar 14, 2027, The Relevators on Apr 11, 2027, and ATJS All-Stars on Jun 6, 2027).",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "2:00 PM – 4:45 PM",
+        "scheduleSummary": "Select Sundays (Sep–Jun season) · 2:00–4:45 PM · Upcoming 2027: Jan 17 (Annual ATJS Jam Session), Mar 14 (The Dirty River Jazz Band), Apr 11 (The Relevators), Jun 6 (ATJS All-Stars)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$12 guests ($5 college students w/ ID & Austin Jazz Society members; free for ATJS members)",
+      "ageLimit": "All ages (family-friendly)",
+      "parkingNotes": "Plenty of free parking at Ben Hur Shrine Temple (off Anderson Ln near MoPac).",
+      "website": "https://atjs.org/concerts/",
+      "calendarUrl": "https://atjs.org/concerts/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-22",
+      "youtubeVideos": [],
+      "description": "50-year-old Austin traditional jazz society hosting Sunday afternoon live trad-jazz and swing concerts (2:00–4:45 PM) on a large dance floor at Ben Hur Shrine Temple. Family-friendly with free parking, snacks/beer/wine/sodas available, and BYO food allowed."
+    }
+  ],
+  "bandGigUpdates": [
+    {
+      "bandId": "dirty-river-jazz-band",
+      "gig": {
+        "venueId": "austin-traditional-jazz-society-ben-hur-shrine",
+        "venueName": "Ben Hur Shrine Temple (Austin Traditional Jazz Society)",
+        "city": "Austin",
+        "frequency": "one-off",
+        "dayOfWeek": "Sunday",
+        "startTime": "14:00",
+        "endTime": "16:45",
+        "scheduleText": "Sun, Mar 14, 2027, 2:00–4:45 PM (ATJS 2026-27 Concert Season)",
+        "cover": "$12 guests / $5 students & AJS members / Free ATJS members",
+        "notes": "Large dance floor, family-friendly, free parking. Verified at https://atjs.org/concerts/ on 2026-12-22."
+      }
+    }
+  ]
+}

@@ -15,6 +15,7 @@ import wave9File from "./data/us-wave9-research.json";
 import oklahomaFile from "./data/us-oklahoma-research.json";
 import houstonSweepFile from "./data/houston-sweep-research.json";
 import kentuckyFile from "./data/us-kentucky-research.json";
+import atjsFile from "./data/austin-atjs-research.json";
 import type { Band, BandGig, VenueBandSummary } from "../shared/types";
 
 type SeedBand = Omit<Band, "gigs" | "state"> & { state?: string; gigs: BandGig[] };
@@ -22,12 +23,41 @@ type SeedBand = Omit<Band, "gigs" | "state"> & { state?: string; gigs: BandGig[]
 export const TEXAS_SEED_BANDS = bandsFile as unknown as SeedBand[];
 const US_WAVE_BANDS: SeedBand[][] = [wave1File, wave2File, caRegionalFile, txRegionalFile, denverFile, wave4File, ocFile, wave5File, wave6File, wave7File, wave8File, wave9File, oklahomaFile, houstonSweepFile, kentuckyFile].map((f) => (f as unknown as { bands: SeedBand[] }).bands);
 /** All seed bands nationwide (Texas first, then US waves), de-duplicated by id. */
-export const SEED_BANDS: SeedBand[] = (() => {
+const BASE_SEED_BANDS: SeedBand[] = (() => {
   const seen = new Set<string>();
   return [...TEXAS_SEED_BANDS, ...US_WAVE_BANDS.flat()].filter((b) =>
     seen.has(b.id) ? false : (seen.add(b.id), true),
   );
 })();
+
+type BandGigUpdate = { bandId: string; gig: BandGig };
+
+/**
+ * Appends gig updates from research files (e.g. the Austin Traditional Jazz Society addition)
+ * to existing seed bands. Skips a gig that is already listed for the same venue and schedule,
+ * and ignores updates for unknown band ids.
+ */
+function applyBandGigUpdates(bands: SeedBand[], updates: BandGigUpdate[]): SeedBand[] {
+  if (updates.length === 0) return bands;
+  const result = bands.map((b) => ({ ...b, gigs: [...b.gigs] }));
+  const byId = new Map(result.map((b) => [b.id, b]));
+  for (const { bandId, gig } of updates) {
+    const band = byId.get(bandId);
+    if (!band) continue;
+    const exists = band.gigs.some(
+      (g) => (g.venueId ?? null) === (gig.venueId ?? null) && g.scheduleText === gig.scheduleText,
+    );
+    if (!exists) band.gigs.push(gig);
+  }
+  return result;
+}
+
+const BAND_GIG_UPDATES: BandGigUpdate[] = [atjsFile].flatMap(
+  (f) => (f as unknown as { bandGigUpdates?: BandGigUpdate[] }).bandGigUpdates ?? [],
+);
+
+/** All seed bands nationwide (Texas first, then US waves), de-duplicated by id, with research gig updates applied. */
+export const SEED_BANDS: SeedBand[] = applyBandGigUpdates(BASE_SEED_BANDS, BAND_GIG_UPDATES);
 
 export const BANDS_SCHEMA = `
   CREATE TABLE IF NOT EXISTS bands (
