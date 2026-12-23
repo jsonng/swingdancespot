@@ -975,6 +975,42 @@
         "mixed-ballroom"
       ],
       "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "nye-2026-madonna-inn-san-luis-obispo",
+      "title": "Madonna Inn New Year's Eve All-Inclusive Celebration",
+      "eventType": "holiday_dance",
+      "organizer": "Madonna Inn",
+      "venueName": "Madonna Inn (Alex Madonna's Gold Rush Steak House Ballroom)",
+      "venueId": "slo-rugcutters-madonna-inn-monday",
+      "city": "San Luis Obispo",
+      "metro": "San Luis Obispo",
+      "state": "CA",
+      "address": "100 Madonna Rd, San Luis Obispo, CA 93405",
+      "lat": 35.265886,
+      "lng": -120.673724,
+      "date": "2026-12-31",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": "5:00 PM",
+      "endTime": "12:30 AM",
+      "timezone": "America/Los_Angeles",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "live_band",
+      "liveBand": "The Frank Gary Band",
+      "coverCharge": "$200 first seating (5–6 PM) / $225 second seating (9–10 PM); $150 child (12 & under)",
+      "ageLimit": "All ages",
+      "ticketUrl": "https://www.madonnainn.com/new-years-eve",
+      "website": "https://www.madonnainn.com/new-years-eve",
+      "description": "All-inclusive New Year's Eve dinner and ballroom dancing at Alex Madonna's Gold Rush Steak House in the Madonna Inn with live music by The Frank Gary Band, festive party favors, and a midnight balloon drop. First seating 5:00–6:00 PM ($200 adult, table by 8:00 PM); second seating 9:00–10:00 PM ($225 adult, through midnight); $150 child (12 & under). Reservations: (805) 543-3000.",
+      "tags": [
+        "nye-2026",
+        "live-band"
+      ],
+      "lastVerified": "2026-12-22"
     }
   ]
 }
