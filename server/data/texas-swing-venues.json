@@ -1264,46 +1264,6 @@
       "description": "Swing Junction's Tuesday night Swing & Lindy Hop classes at The Attic Dance Hall, serving New Braunfels, San Marcos, and North San Antonio. Monday nights are West Coast Swing."
     },
     {
-      "id": "swing-junction-thursday-salsa-new-braunfels",
-      "name": "Swing Junction — Thursday Salsa (The Attic Dance Hall)",
-      "organizer": "Swing Junction",
-      "city": "New Braunfels",
-      "metro": "San Antonio",
-      "state": "TX",
-      "address": "134 Rusch Ln, New Braunfels, TX 78132",
-      "lat": 29.657382,
-      "lng": -98.185372,
-      "venueType": "hall",
-      "sizeTier": "medium",
-      "crowdSizeLabel": null,
-      "floorType": null,
-      "styles": [
-        "Salsa"
-      ],
-      "musicType": "dj",
-      "musicNotes": "Salsa classes and practice; easy I-35 access from San Antonio and San Marcos",
-      "schedule": {
-        "frequency": "weekly",
-        "daysOfWeek": [
-          4
-        ],
-        "lessonTime": "7:30 PM – 8:30 PM",
-        "socialTime": "8:30 PM – 8:40 PM",
-        "scheduleSummary": "Thursdays · Salsa · Level 1 Beginner Salsa 7:30–8:30 PM · Salsa Social & Practice 8:30–8:40 PM · Level 2 Intermediate Salsa 8:40–9:30 PM"
-      },
-      "beginnerLesson": true,
-      "lessonNotes": "Beginner-friendly Salsa on Thursdays: Level 1 Beginner Salsa 7:30–8:30 PM, Salsa Social & Practice 8:30–8:40 PM, Level 2 Intermediate Salsa 8:40–9:30 PM. No partner needed.",
-      "coverCharge": null,
-      "ageLimit": "All ages",
-      "parkingNotes": "Free on-site lot off I-35 Solms Exit",
-      "website": "https://www.swingjunction.org/",
-      "calendarUrl": "https://www.swingjunction.org/classes",
-      "sourcePlatform": "official_website",
-      "lastVerified": "2026-12-25",
-      "youtubeVideos": [],
-      "description": "Swing Junction's Thursday night Salsa classes and practice at The Attic Dance Hall in New Braunfels. Swing Junction's swing nights are Monday West Coast Swing and Tuesday Swing & Lindy Hop."
-    },
-    {
       "id": "aggiewesties-college-station",
       "name": "AggieWesties — Wednesday West Coast Swing (Brazos Ballroom Dance)",
       "organizer": "AggieWesties (Texas A&M University)",

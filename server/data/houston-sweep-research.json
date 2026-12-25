@@ -434,7 +434,7 @@
     },
     {
       "id": "firehorse-saloon-stafford",
-      "name": "FireHorse Saloon — Stafford Country Dance Hall",
+      "name": "FireHorse Saloon — Wednesday & Friday Country Dance Nights",
       "organizer": "FireHorse Saloon",
       "city": "Stafford",
       "metro": "Houston",
@@ -447,34 +447,72 @@
       "crowdSizeLabel": null,
       "floorType": "Hardwood",
       "styles": [
-        "Country Swing",
-        "West Coast Swing"
+        "Country Swing"
       ],
       "musicType": "both",
-      "musicNotes": "DJs nightly; scheduled live music; venue describes Saturday as 'west coast swing / two-step'",
+      "musicNotes": "DJs nightly; scheduled live music",
       "schedule": {
         "frequency": "weekly",
         "daysOfWeek": [
           3,
-          4,
-          5,
-          6
+          5
         ],
         "lessonTime": "7:30 PM",
         "socialTime": null,
-        "scheduleSummary": "Open Wed–Sat · Wed free line dance lesson 7:30 PM · Thu Latin dance lesson 8:30–9:30 PM · Fri free country dance lesson 8:30 PM · Sat free country dance lesson 7:30 PM (Saturday billed as west coast swing / two-step)"
+        "scheduleSummary": "Wed & Fri · Wed Wild Wednesday line dance night, free line dance lesson 7:30 PM · Fri Ladies Night, free country dance lesson with Isaac 8:30 PM"
       },
       "beginnerLesson": true,
-      "lessonNotes": "Nightly free country dance lessons; Friday lesson with Isaac at 8:30 PM, Saturday 7:30 PM",
-      "coverCharge": "Varies by night (reported $5–$10 entry includes lessons); Thursday no cover",
+      "lessonNotes": "Free dance lessons: Wednesday line dance lesson for all levels at 7:30 PM; Friday country dance lesson with Isaac at 8:30 PM",
+      "coverCharge": "Varies by night (reported $5–$10 entry includes lessons)",
       "ageLimit": "18+ (21+ for some promotions)",
       "parkingNotes": null,
       "website": "https://firehorsesaloon.com/events-calendar/",
       "calendarUrl": "https://firehorsesaloon.com/events-calendar/",
       "sourcePlatform": "official_website",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-25",
       "youtubeVideos": [],
-      "description": "Fort Bend County country dance hall and saloon in Stafford near Sugar Land, open Wednesday through Saturday with nightly free dance lessons, a large wood dance floor, and Saturday nights promoted for West Coast Swing and two-step. Hosted D'Amico Dance's 3rd Saturday Swing Social on Nov 21, 2026."
+      "description": "Fort Bend County country dance hall and saloon in Stafford near Sugar Land, with Wednesday line dance night and Friday Ladies Night country dancing, free dance lessons, and a large wood dance floor. Saturday nights are billed as West Coast Swing / two-step."
+    },
+    {
+      "id": "firehorse-saloon-saturday-wcs-stafford",
+      "name": "FireHorse Saloon — Saturday West Coast Swing & Two-Step",
+      "organizer": "FireHorse Saloon",
+      "city": "Stafford",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "501 Murphy Rd, Suite 400, Stafford, TX 77477",
+      "lat": 29.612456,
+      "lng": -95.564499,
+      "venueType": "hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "BJ the DJ; venue describes Saturday as 'west coast swing / two-step'",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": null,
+        "scheduleSummary": "Saturdays · Doors 7 PM · Free country dance lesson 7:30 PM · Saturday billed as west coast swing / two-step"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free country dance lesson at 7:30 PM, then West Coast Swing and two-step dancing",
+      "coverCharge": "Varies by night (reported $5–$10 entry includes lessons)",
+      "ageLimit": "18+ (21+ for some promotions)",
+      "parkingNotes": null,
+      "website": "https://firehorsesaloon.com/events-calendar/",
+      "calendarUrl": "https://firehorsesaloon.com/events-calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-25",
+      "youtubeVideos": [],
+      "description": "Saturday night at FireHorse Saloon in Stafford, promoted for West Coast Swing and two-step, with a free country dance lesson at 7:30 PM and a large wood dance floor. Hosted D'Amico Dance's 3rd Saturday Swing Social on Nov 21, 2026."
     }
   ],
   "bands": [

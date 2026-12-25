@@ -138,8 +138,8 @@ describe("occurrences", () => {
       if (match?.certainty === "confirmed") confirmed++;
       else if (match) possible++;
     }
-    // 27 confirmed: Austin Swing Syndicate excludes Thu Dec 24 (per-venue excludedDates).
-    expect({ confirmed, possible }).toEqual({ confirmed: 27, possible: 5 });
+    // 26 confirmed: Austin Swing Syndicate excludes Thu Dec 24 (per-venue excludedDates).
+    expect({ confirmed, possible }).toEqual({ confirmed: 26, possible: 5 });
   });
 
   it("skips tonight's dance once it has ended", () => {
@@ -193,8 +193,8 @@ describe("seed dataset", () => {
   it("has the expected metro breakdown and four college clubs", () => {
     const counts: Record<string, number> = {};
     for (const v of SEED_VENUES) counts[v.metro] = (counts[v.metro] ?? 0) + 1;
-    expect(SEED_VENUES).toHaveLength(45);
-    expect(counts).toMatchObject({ Austin: 16, "Dallas-Fort Worth": 11, Houston: 4, "San Antonio": 10, Fredericksburg: 1 });
+    expect(SEED_VENUES).toHaveLength(44);
+    expect(counts).toMatchObject({ Austin: 16, "Dallas-Fort Worth": 11, Houston: 4, "San Antonio": 9, Fredericksburg: 1 });
     expect(SEED_VENUES.filter(isCollegeClub).map((v) => v.id).sort()).toEqual([
       "aggiewesties-college-station",
       "texas-tech-country-swing-lubbock",

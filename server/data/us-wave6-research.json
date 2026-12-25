@@ -260,7 +260,7 @@
     },
     {
       "id": "scootin-boots-thursday-wcs-country-swing-mesa",
-      "name": "Scootin' Boots Dance Hall – Thursday WCS & Nightly Country Swing",
+      "name": "Scootin' Boots Dance Hall – Thursday West Coast Swing & Country Swing",
       "organizer": "Scootin' Boots Dance Hall",
       "city": "Mesa",
       "metro": "Phoenix",
@@ -274,36 +274,74 @@
       "floorType": "Hardwood",
       "styles": [
         "West Coast Swing",
-        "Country Swing",
-        "East Coast Swing"
+        "Country Swing"
       ],
       "musicType": "dj",
-      "musicNotes": "DJ'd Country Swing, West Coast Swing, and Traditional Country partner music across dual ballrooms.",
+      "musicNotes": "DJ'd West Coast Swing, Country Swing, and Traditional Country partner music across dual ballrooms.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "6:30 PM – 9:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Thursdays · Dedicated WCS lessons 6:30–8:00 PM + combined WCS/Traditional Country social 8:00–10:00 PM, plus Country Swing lessons 8:00–9:00 PM & open dancing 9:00–11:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Thursday: Beginner & Beyond the Basics West Coast Swing 6:30–8:00 PM, plus Beginner and Intermediate Country Swing lessons 8:00–9:00 PM.",
+      "coverCharge": "$10 ($7 students) (cash discount)",
+      "ageLimit": "18+ (minors welcome with an adult; alcohol-free venue)",
+      "parkingNotes": "Free on-site parking lot.",
+      "website": "https://www.scootinboots.com/",
+      "calendarUrl": "https://scootinbootsaz.com/schedule/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-25",
+      "youtubeVideos": [],
+      "description": "Thursday night at Scootin' Boots, a family-owned, alcohol-free Mesa dance hall operating since 2016, with dedicated West Coast Swing lessons and social plus Country Swing lessons and open dancing."
+    },
+    {
+      "id": "scootin-boots-country-swing-mesa",
+      "name": "Scootin' Boots Dance Hall – Country Swing (Mon–Wed, Fri–Sat)",
+      "organizer": "Scootin' Boots Dance Hall",
+      "city": "Mesa",
+      "metro": "Phoenix",
+      "state": "AZ",
+      "address": "Scootin' Boots Dance Hall, 515 N Stapley Dr, Mesa, AZ 85203",
+      "lat": 33.424293,
+      "lng": -111.805215,
+      "venueType": "dance_hall",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd Country Swing and Traditional Country partner music.",
       "schedule": {
         "frequency": "weekly",
         "daysOfWeek": [
           1,
           2,
           3,
-          4,
           5,
           6
         ],
         "lessonTime": "6:30 PM – 9:00 PM",
         "socialTime": "8:00 PM – 11:00 PM",
-        "scheduleSummary": "Mon–Sat weekly · Thursdays feature dedicated WCS lessons 6:30–8:00 PM + combined WCS/Traditional Country social 8:00–10:00 PM, plus Country Swing lessons 8:00–9:00 PM & open dancing 9:00–11:00 PM (until 12:00 AM Fri–Sat)."
+        "scheduleSummary": "Mon–Wed & Fri–Sat weekly · Country Swing lessons & open dancing (until 12:00 AM Fri–Sat). Dedicated West Coast Swing is Thursday only."
       },
       "beginnerLesson": true,
-      "lessonNotes": "Beginner and Intermediate Country Swing lessons nightly Mon–Sat, plus Beginner & Beyond the Basics West Coast Swing every Thursday 6:30–8:00 PM.",
+      "lessonNotes": "Beginner and Intermediate Country Swing lessons. West Coast Swing lessons are on Thursdays only.",
       "coverCharge": "$10 Mon–Thu ($7 students Thu) / $12 Fri–Sat (cash discount)",
       "ageLimit": "18+ (minors welcome with an adult; alcohol-free venue)",
       "parkingNotes": "Free on-site parking lot.",
       "website": "https://www.scootinboots.com/",
       "calendarUrl": "https://scootinbootsaz.com/schedule/",
       "sourcePlatform": "official_website",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-25",
       "youtubeVideos": [],
-      "description": "Family-owned, alcohol-free Mesa dance hall operating since 2016 with nightly Country Swing lessons and open dancing Monday through Saturday plus dedicated Thursday night West Coast Swing."
+      "description": "Family-owned, alcohol-free Mesa dance hall operating since 2016 with Country Swing lessons and open dancing Monday through Wednesday and Friday through Saturday. Dedicated West Coast Swing is on Thursday nights."
     },
     {
       "id": "desert-lights-monday-big-red-barn-queen-creek",
