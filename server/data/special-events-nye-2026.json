@@ -1011,6 +1011,79 @@
         "live-band"
       ],
       "lastVerified": "2026-12-22"
+    },
+    {
+      "id": "nye-2026-rancho-nicasio-spike-sikes",
+      "title": "Spike Sikes and His Awesome Hotcakes \"Faux New Year's Eve\" at Rancho Nicasio",
+      "eventType": "holiday_dance",
+      "organizer": "Rancho Nicasio",
+      "venueName": "Rancho Nicasio",
+      "venueId": null,
+      "city": "Nicasio",
+      "metro": "San Francisco Bay Area",
+      "state": "CA",
+      "address": "1 Old Rancheria Rd, Nicasio, CA 94946",
+      "lat": 38.062208,
+      "lng": -122.698031,
+      "date": "2026-12-30",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": "7:00 PM",
+      "endTime": null,
+      "timezone": "America/Los_Angeles",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "liveBand": "Spike Sikes and His Awesome Hotcakes",
+      "coverCharge": "Online reservations required",
+      "ageLimit": null,
+      "ticketUrl": "https://ranchonicasio.com/",
+      "website": "https://ranchonicasio.com/",
+      "description": "Classic Marin County roadhouse restaurant & bar with a permanent oak dance floor hosting Spike Sikes and His Awesome Hotcakes for a \"Faux New Year's Eve\" dinner show featuring soul, swing, rhythm & blues, and jump blues. Dinner reservations 6:00–8:00 PM (online reservations required); live music starts at 7:00 PM. Party favors, champagne toast, and an East Coast ball drop at 9 PM.",
+      "tags": [
+        "nye-2026",
+        "nye-eve",
+        "live-band"
+      ],
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "id": "nye-2026-lark-theater-marin-jazz-larkspur",
+      "title": "Marin Jazz & The Lark Theater NYE Big Band Swing Black Tie Ball",
+      "eventType": "holiday_dance",
+      "organizer": "Marin Jazz & The Lark Theater",
+      "venueName": "Lark Theater",
+      "venueId": null,
+      "city": "Larkspur",
+      "metro": "San Francisco Bay Area",
+      "state": "CA",
+      "address": "549 Magnolia Ave, Larkspur, CA 94939",
+      "lat": 37.93691,
+      "lng": -122.535055,
+      "date": "2026-12-31",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": "7:30 PM",
+      "endTime": null,
+      "timezone": "America/Los_Angeles",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "liveBand": "Jonathan Poretz and his New Year's Eve Big Band",
+      "coverCharge": "$95 GA / $110 VIP (champagne & hors d'oeuvres included)",
+      "ageLimit": null,
+      "ticketUrl": "https://larktheater.net/movie-category/special-events/new-years-eve-2026/",
+      "website": "https://larktheater.net/movie-category/special-events/new-years-eve-2026/",
+      "description": "Marin Jazz and the Lark Theater present a Black Tie New Year's Eve Big Band Swing Ball featuring vocalist and big band leader Jonathan Poretz, live music and dancing, plus champagne and hors d'oeuvres included ($95 GA / $110 VIP). Live show followed by streaming fireworks from London on the big screen.",
+      "tags": [
+        "nye-2026",
+        "live-band"
+      ],
+      "lastVerified": "2026-12-25"
     }
   ]
 }
