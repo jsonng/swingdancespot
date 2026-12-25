@@ -21,11 +21,11 @@ function makeApp() {
 afterAll(() => fs.rmSync(tmp, { recursive: true, force: true }));
 
 describe("special events API & SEO", () => {
-  it("lists all 31 seeded NYE 2026 events with state and tag filters", async () => {
+  it("lists all 37 seeded NYE 2026 events with state and tag filters", async () => {
     const { db, app } = makeApp();
     try {
       const all = await request(app).get("/api/events").expect(200);
-      expect(all.body.events).toHaveLength(31);
+      expect(all.body.events).toHaveLength(37);
       expect(all.body.events.some((e: { id: string }) => /swing-?46/i.test(e.id))).toBe(false);
 
       const counts: Record<string, number> = {};
@@ -34,8 +34,8 @@ describe("special events API & SEO", () => {
         counts[e.state] = (counts[e.state] || 0) + 1;
         if (e.venueId) linked++;
       }
-      expect(counts).toEqual({ TX: 7, CA: 14, NY: 2, NJ: 1, IL: 5, FL: 2 });
-      expect(linked).toBe(10);
+      expect(counts).toEqual({ CA: 14, TX: 7, IL: 5, MN: 3, TN: 3, FL: 2, NY: 2, NJ: 1 });
+      expect(linked).toBe(12);
 
       const tx = await request(app).get("/api/events?state=tx").expect(200);
       expect(tx.body.events).toHaveLength(7);
@@ -46,7 +46,7 @@ describe("special events API & SEO", () => {
       expect(nyeEve.body.events.every((e: { tags: string[] }) => e.tags.includes("nye-eve"))).toBe(true);
 
       const stats = await request(app).get("/api/stats").expect(200);
-      expect(stats.body.specialEventCount).toBe(31);
+      expect(stats.body.specialEventCount).toBe(37);
     } finally {
       db.close();
     }
