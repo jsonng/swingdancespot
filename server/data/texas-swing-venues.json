@@ -2037,6 +2037,46 @@
       "lastVerified": "2026-12-20",
       "youtubeVideos": [],
       "description": "Free weekly Sunday swing residency featuring Golden Hour Quartet (8–10 PM) on the South Austin outdoor patio at 4204 Menchaca Rd, with food trucks and craft beer/coffee. The Austin Social Swing Dancing to Live Music meetup lists these as \"Golden Hour Sundays,\" with the cozy wood dance floor open for dancing."
+    },
+    {
+      "id": "gravity-check-saloon-kerrville",
+      "name": "Gravity Check Saloon & Arena — Tuesday Country Western Dance Night",
+      "organizer": "Gravity Check Saloon & Arena",
+      "city": "Kerrville",
+      "metro": "Hill Country",
+      "state": "TX",
+      "address": "3979 Bandera Hwy (173), Kerrville, TX 78028",
+      "lat": 29.943724,
+      "lng": -99.109552,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Spacious indoor dance floor",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ spinning country hits, from classic two-step tunes to today's country anthems",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM",
+        "scheduleSummary": "Tuesdays · Country Western Dance Night from 7:00 PM · DJ country, two-step & country swing"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": null,
+      "ageLimit": "All ages; under 21 must be accompanied by a parent or legal guardian after 10 PM",
+      "parkingNotes": null,
+      "website": "https://www.gravitychecksaloonandarena.com/",
+      "calendarUrl": "https://kerrvillecrafted.com/venue/gravity-check-saloon-arena/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-25",
+      "youtubeVideos": [],
+      "description": "Kerrville's country-western saloon and arena on Bandera Highway hosts Country Western Dance Night every Tuesday at 7:00 PM, with a DJ spinning country hits from classic two-step tunes to today's country anthems on a spacious indoor dance floor. Also hosts the New Year's Eve celebration with live band Mish Mash."
     }
   ]
 }

@@ -35,7 +35,7 @@ describe("special events API & SEO", () => {
         if (e.venueId) linked++;
       }
       expect(counts).toEqual({ CA: 14, TX: 9, IL: 5, MN: 3, TN: 3, FL: 2, NY: 2, NJ: 1 });
-      expect(linked).toBe(12);
+      expect(linked).toBe(13);
 
       const tx = await request(app).get("/api/events?state=tx").expect(200);
       expect(tx.body.events).toHaveLength(9);

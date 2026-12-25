@@ -109,26 +109,26 @@ function extractJsonLdBlocks(html: string): unknown[] {
 }
 
 describe("Cloudflare Worker API (D1)", () => {
-  it("GET /api/health returns approved venue count (522)", async () => {
+  it("GET /api/health returns approved venue count (523)", async () => {
     const res = await req("/api/health");
     expect(res.status).toBe(200);
     const body = (await res.json()) as { ok: boolean; venues: number; pendingSubmissions: number };
     expect(body.ok).toBe(true);
-    expect(body.venues).toBe(522);
+    expect(body.venues).toBe(523);
     expect(body.pendingSubmissions).toBe(0);
   });
 
-  it("GET /api/venues returns all 522 venues and supports state filtering", async () => {
+  it("GET /api/venues returns all 523 venues and supports state filtering", async () => {
     const allRes = await req("/api/venues");
     expect(allRes.status).toBe(200);
     expect(allRes.headers.get("cache-control")).toContain("public");
     const allBody = (await allRes.json()) as { venues: { id: string; state: string; bands: unknown[] }[] };
-    expect(allBody.venues.length).toBe(522);
+    expect(allBody.venues.length).toBe(523);
 
     const txRes = await req("/api/venues?state=TX");
     expect(txRes.status).toBe(200);
     const txBody = (await txRes.json()) as { venues: { state: string }[] };
-    expect(txBody.venues.length).toBe(63);
+    expect(txBody.venues.length).toBe(64);
     expect(txBody.venues.every((v) => v.state === "TX")).toBe(true);
   });
 
@@ -148,17 +148,17 @@ describe("Cloudflare Worker API (D1)", () => {
       summary: { venues: number; bands: number; states: number };
       states: { key: string }[];
     };
-    expect(body.summary.venues).toBe(522);
+    expect(body.summary.venues).toBe(523);
     expect(body.summary.bands).toBe(182);
     expect(body.summary.states).toBe(27);
     expect(body.states.length).toBe(27);
   });
 
-  it("GET /api/regions returns 27 jurisdictions and 522 totalVenues", async () => {
+  it("GET /api/regions returns 27 jurisdictions and 523 totalVenues", async () => {
     const res = await req("/api/regions");
     expect(res.status).toBe(200);
     const body = (await res.json()) as { totalVenues: number; states: { code: string }[] };
-    expect(body.totalVenues).toBe(522);
+    expect(body.totalVenues).toBe(523);
     expect(body.states.length).toBe(27);
   });
 });
@@ -229,7 +229,7 @@ describe("Cloudflare Worker SEO, Sitemap, Robots & Redirects", () => {
     const res = await req("/states/texas");
     expect(res.status).toBe(200);
     const html = await res.text();
-    expect(html).toContain("<title>Swing Dancing in Texas — 63 Venues, Live Bands &amp; Weekly Dances | SwingDanceSpot</title>");
+    expect(html).toContain("<title>Swing Dancing in Texas — 64 Venues, Live Bands &amp; Weekly Dances | SwingDanceSpot</title>");
     expect(html).toContain('<link rel="canonical" href="https://swingdancespot.com/states/texas" />');
     expect(html).toContain('property="og:url" content="https://swingdancespot.com/states/texas"');
     expect(html).toContain('href="/?state=TX"');
