@@ -1162,7 +1162,58 @@
     },
     {
       "id": "swing-junction-new-braunfels",
-      "name": "Swing Junction — Weekly Swing & WCS (The Attic Dance Hall)",
+      "name": "Swing Junction — Monday West Coast Swing (The Attic Dance Hall)",
+      "organizer": "Swing Junction",
+      "city": "New Braunfels",
+      "metro": "San Antonio",
+      "state": "TX",
+      "address": "134 Rusch Ln, New Braunfels, TX 78132",
+      "lat": 29.657382,
+      "lng": -98.185372,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed practice and social nights; easy I-35 access from San Antonio and San Marcos",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "6:30 PM – 8:30 PM",
+        "socialTime": null,
+        "scheduleSummary": "Mondays · West Coast Swing · Level 2 Intermediate WCS 6:30–7:30 PM · Level 1 Beginner WCS 7:30–8:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Walk-in friendly West Coast Swing classes on Mondays: Level 2 Intermediate WCS 6:30–7:30 PM and Level 1 Beginner WCS 7:30–8:30 PM. No partner needed.",
+      "coverCharge": null,
+      "ageLimit": "All ages",
+      "parkingNotes": "Free on-site lot off I-35 Solms Exit",
+      "website": "https://www.swingjunction.org/",
+      "calendarUrl": "https://www.swingjunction.org/classes",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-25",
+      "youtubeVideos": [
+        {
+          "videoId": "9RqwMKz8iRo",
+          "title": "Swing Out Class at 'Swing Junction' New Braunfels TX",
+          "url": "https://www.youtube.com/watch?v=9RqwMKz8iRo"
+        },
+        {
+          "videoId": "t64FYXghpgM",
+          "title": "'LET'S SWING DANCE BABY' in New Braunfels (Swing Junction)",
+          "url": "https://www.youtube.com/watch?v=t64FYXghpgM"
+        }
+      ],
+      "description": "Swing Junction's Monday night West Coast Swing classes at The Attic Dance Hall, serving New Braunfels, San Marcos, and North San Antonio. Tuesday nights are Swing & Lindy Hop."
+    },
+    {
+      "id": "swing-junction-tuesday-swing-lindy-new-braunfels",
+      "name": "Swing Junction — Tuesday Swing & Lindy Hop (The Attic Dance Hall)",
       "organizer": "Swing Junction",
       "city": "New Braunfels",
       "metro": "San Antonio",
@@ -1176,31 +1227,28 @@
       "floorType": null,
       "styles": [
         "Lindy Hop",
-        "East Coast Swing",
-        "West Coast Swing"
+        "East Coast Swing"
       ],
       "musicType": "dj",
       "musicNotes": "DJed practice and social nights; easy I-35 access from San Antonio and San Marcos",
       "schedule": {
         "frequency": "weekly",
         "daysOfWeek": [
-          1,
-          2,
-          4
+          2
         ],
         "lessonTime": "6:30 PM – 8:30 PM",
-        "socialTime": "8:30 PM – 9:30 PM",
-        "scheduleSummary": "Mon WCS · Tue Swing & Lindy Hop · Thu Swing & Salsa · Classes 6:30–8:30 PM + Practice/Social"
+        "socialTime": null,
+        "scheduleSummary": "Tuesdays · Swing & Lindy Hop · Level 2 Intermediate Swing/Lindy Hop 6:30–7:30 PM · Level 1 Beginners Swing 7:30–8:30 PM"
       },
       "beginnerLesson": true,
-      "lessonNotes": "Walk-in friendly Level 1 & Level 2 classes in WCS (Mon) and Swing/Lindy Hop (Tue), plus Thursday Swing & Salsa socials",
+      "lessonNotes": "Walk-in friendly Swing/Lindy Hop classes on Tuesdays: Level 2 Intermediate Swing/Lindy Hop 6:30–7:30 PM and Level 1 Beginners Swing 7:30–8:30 PM. No partner needed.",
       "coverCharge": null,
       "ageLimit": "All ages",
       "parkingNotes": "Free on-site lot off I-35 Solms Exit",
       "website": "https://www.swingjunction.org/",
       "calendarUrl": "https://www.swingjunction.org/classes",
       "sourcePlatform": "official_website",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-25",
       "youtubeVideos": [
         {
           "videoId": "9RqwMKz8iRo",
@@ -1213,7 +1261,47 @@
           "url": "https://www.youtube.com/watch?v=t64FYXghpgM"
         }
       ],
-      "description": "Popular I-35 corridor swing dance community serving New Braunfels, San Marcos, and North San Antonio from The Attic Dance Hall with weekly West Coast Swing and Lindy Hop nights."
+      "description": "Swing Junction's Tuesday night Swing & Lindy Hop classes at The Attic Dance Hall, serving New Braunfels, San Marcos, and North San Antonio. Monday nights are West Coast Swing."
+    },
+    {
+      "id": "swing-junction-thursday-salsa-new-braunfels",
+      "name": "Swing Junction — Thursday Salsa (The Attic Dance Hall)",
+      "organizer": "Swing Junction",
+      "city": "New Braunfels",
+      "metro": "San Antonio",
+      "state": "TX",
+      "address": "134 Rusch Ln, New Braunfels, TX 78132",
+      "lat": 29.657382,
+      "lng": -98.185372,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Salsa"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Salsa classes and practice; easy I-35 access from San Antonio and San Marcos",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 8:40 PM",
+        "scheduleSummary": "Thursdays · Salsa · Level 1 Beginner Salsa 7:30–8:30 PM · Salsa Social & Practice 8:30–8:40 PM · Level 2 Intermediate Salsa 8:40–9:30 PM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly Salsa on Thursdays: Level 1 Beginner Salsa 7:30–8:30 PM, Salsa Social & Practice 8:30–8:40 PM, Level 2 Intermediate Salsa 8:40–9:30 PM. No partner needed.",
+      "coverCharge": null,
+      "ageLimit": "All ages",
+      "parkingNotes": "Free on-site lot off I-35 Solms Exit",
+      "website": "https://www.swingjunction.org/",
+      "calendarUrl": "https://www.swingjunction.org/classes",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-25",
+      "youtubeVideos": [],
+      "description": "Swing Junction's Thursday night Salsa classes and practice at The Attic Dance Hall in New Braunfels. Swing Junction's swing nights are Monday West Coast Swing and Tuesday Swing & Lindy Hop."
     },
     {
       "id": "aggiewesties-college-station",
