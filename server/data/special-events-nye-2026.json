@@ -1336,6 +1336,76 @@
         "live-band"
       ],
       "lastVerified": "2026-12-25"
+    },
+    {
+      "id": "nye-2026-gravity-check-saloon-mish-mash-kerrville",
+      "title": "Gravity Check Saloon & Arena New Year's Eve Celebration with Mish Mash",
+      "eventType": "holiday_dance",
+      "organizer": "Gravity Check Saloon & Arena",
+      "venueName": "Gravity Check Saloon & Arena",
+      "venueId": null,
+      "city": "Kerrville",
+      "metro": "Hill Country",
+      "state": "TX",
+      "address": "3979 Bandera Hwy (173), Kerrville, TX 78028",
+      "lat": 29.943724,
+      "lng": -99.109552,
+      "date": "2026-12-31",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": "7:00 PM",
+      "endTime": null,
+      "timezone": "America/Chicago",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "live_band",
+      "liveBand": "Mish Mash",
+      "coverCharge": "Call (830) 634-3075 for tickets",
+      "ageLimit": null,
+      "ticketUrl": "https://www.gravitychecksaloonandarena.com/",
+      "website": "https://www.gravitychecksaloonandarena.com/",
+      "description": "Spacious indoor dance floor and stage at Kerrville's country-western saloon and arena, ringing in 2027 with live Hill Country dance band Mish Mash. Great fit for Country Swing and Two-Step dancers. Listings show Mish Mash from 7:00 PM and the New Year's Celebration from 8:00 PM; call (830) 634-3075 to reserve tickets and confirm exact set times.",
+      "tags": [
+        "nye-2026",
+        "live-band"
+      ],
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "id": "nye-2026-riverhill-country-club-gatsby-kerrville",
+      "title": "The Great Gatsby New Year's Eve Gala at Riverhill Country Club",
+      "eventType": "holiday_dance",
+      "organizer": "Riverhill Country Club",
+      "venueName": "Riverhill Country Club (Cedarcrest Mansion)",
+      "venueId": null,
+      "city": "Kerrville",
+      "metro": "Hill Country",
+      "state": "TX",
+      "address": "100 Riverhill Club Lane, Kerrville, TX 78028",
+      "lat": 30.018755,
+      "lng": -99.132415,
+      "date": "2026-12-31",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": "6:30 PM",
+      "endTime": "9:30 PM",
+      "timezone": "America/Chicago",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "dj",
+      "liveBand": null,
+      "coverCharge": "$70 per person (+ tax & service)",
+      "ageLimit": null,
+      "ticketUrl": "https://riverhillcc.com/events/new-years-eve-2026-12-31",
+      "website": "https://riverhillcc.com/events/new-years-eve-2026-12-31",
+      "description": "Roaring Twenties black-and-gold Great Gatsby NYE Gala at historic Cedarcrest Mansion in Kerrville, featuring passed hors d'oeuvres, a herb-crusted prime rib carving buffet, dessert display, and an early \"Kerrville Midnight\" champagne toast at 9:30 PM. Doors open at 6:30 PM. Note: listed primarily as a themed dinner gala and toast, with no band or dancing announced; call (830) 896-8966 to confirm public availability and music/dancing details.",
+      "tags": [
+        "nye-2026"
+      ],
+      "lastVerified": "2026-12-25"
     }
   ]
 }
