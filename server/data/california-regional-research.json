@@ -60,6 +60,51 @@
     {
       "metro": "San Luis Obispo",
       "state": "CA",
+      "lastVerified": "2026-12-25",
+      "youtubeVideos": [],
+      "id": "madonna-inn-gold-rush-live-music-slo",
+      "name": "Madonna Inn Gold Rush Steak House Ballroom (Live Music & Dancing)",
+      "organizer": "Madonna Inn",
+      "city": "San Luis Obispo",
+      "address": "Madonna Inn, 100 Madonna Rd, San Luis Obispo, CA 93405",
+      "lat": 35.265886,
+      "lng": -120.673724,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Free live music for dancing in the Gold Rush Steak House Ballroom: Jeff Elliott (Sun), Robert Alberts Quintet (Thu), The Frank Gary Band (Fri), Starlight Dream Band or The Frank Gary Band (Sat), and Johns Jazz (1st & 3rd Wed).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": null,
+        "scheduleSummary": "Free live music & ballroom dancing on the hardwood dance floor · Sun: Jeff Elliott · Thu: Robert Alberts Quintet · Fri: The Frank Gary Band · Sat: Starlight Dream Band (1st/4th/5th) & The Frank Gary Band (2nd/3rd) · Also 1st & 3rd Wed: Johns Jazz. No cover charge; dinner optional. (Monday nights are separately listed for SLO Rugcutters DJ swing.)"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.madonnainn.com/musicschedule",
+      "calendarUrl": "https://www.madonnainn.com/musicschedule",
+      "sourcePlatform": "official_website",
+      "description": "The Madonna Inn's Gold Rush Steak House Ballroom hosts free live music and dancing on its hardwood dance floor most nights of the week, with jazz, swing and Great American Standards bands. Sunday features Jeff Elliott, Thursday the Robert Alberts Quintet, Friday The Frank Gary Band, and Saturday the Starlight Dream Band (1st, 4th & 5th) or The Frank Gary Band (2nd & 3rd), plus Johns Jazz on the 1st & 3rd Wednesday. No cover charge; dinner is optional. Monday night swing is hosted separately by the SLO Rugcutters with a DJ."
+    },
+    {
+      "metro": "San Luis Obispo",
+      "state": "CA",
       "lastVerified": "2026-12-20",
       "youtubeVideos": [],
       "id": "beach-break-swing-grover-beach",
@@ -2112,7 +2157,7 @@
       "instagram": null,
       "gigs": [
         {
-          "venueId": null,
+          "venueId": "madonna-inn-gold-rush-live-music-slo",
           "venueName": "Madonna Inn (dance floor by the Gold Rush Steak House)",
           "city": "San Luis Obispo",
           "frequency": "monthly (1st & 3rd Wednesday)",
@@ -2158,7 +2203,7 @@
       "instagram": null,
       "gigs": [
         {
-          "venueId": null,
+          "venueId": "madonna-inn-gold-rush-live-music-slo",
           "venueName": "Madonna Inn (Gold Rush Steak House Ballroom)",
           "city": "San Luis Obispo",
           "frequency": "monthly (1st, 4th & 5th Saturdays)",
