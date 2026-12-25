@@ -1406,6 +1406,75 @@
         "nye-2026"
       ],
       "lastVerified": "2026-12-25"
+    },
+    {
+      "id": "nye-2026-mavericks-dance-hall-buda",
+      "title": "Mavericks Dance Hall Buda New Year's Eve Country Dance",
+      "eventType": "holiday_dance",
+      "organizer": "Mavericks Dance Hall",
+      "venueName": "Mavericks Dance Hall Buda",
+      "venueId": "mavericks-dance-hall-buda",
+      "city": "Buda",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "275 Old San Antonio Rd, Buda, TX 78610",
+      "lat": 30.084251,
+      "lng": -97.826012,
+      "date": "2026-12-31",
+      "endDate": null,
+      "lessonTime": "7:30 PM",
+      "startTime": "7:00 PM",
+      "endTime": "2:00 AM",
+      "timezone": "America/Chicago",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "liveBand": null,
+      "coverCharge": "Cover at door (check venue)",
+      "ageLimit": "21+",
+      "ticketUrl": "https://buda.mavericksdancehall.com/",
+      "website": "https://buda.mavericksdancehall.com/",
+      "description": "New Year's Eve country dance at Mavericks Dance Hall in Buda, open 7:00 PM–2:00 AM on a large wood dance floor built for two-stepping and Country Swing. Buda Tourism lists Country Dance Lessons from 7:30–8:30 PM (no partner necessary). Cover at the door; check with the venue for NYE pricing.",
+      "tags": [
+        "nye-2026"
+      ],
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "id": "nye-2026-cheatham-street-warehouse-san-marcos",
+      "title": "NYE: Occupy Cheatham Street w/ Shaker Hymns & Friends",
+      "eventType": "holiday_dance",
+      "organizer": "Cheatham Street Warehouse",
+      "venueName": "Cheatham Street Warehouse",
+      "venueId": null,
+      "city": "San Marcos",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "119 Cheatham St, San Marcos, TX 78666",
+      "lat": 29.876786,
+      "lng": -97.939723,
+      "date": "2026-12-31",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": "8:00 PM",
+      "endTime": null,
+      "timezone": "America/Chicago",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "live_band",
+      "liveBand": "Shaker Hymns & Friends",
+      "coverCharge": "From $10 (Eventbrite $13.33)",
+      "ageLimit": "18+",
+      "ticketUrl": "https://www.eventbrite.com/e/2nd-annual-occupy-cheatham-street-tickets-2006457171412",
+      "website": "https://cheathamstreet.com/",
+      "description": "2nd Annual Occupy Cheatham Street New Year's Eve show at San Marcos' historic wooden-floored honky-tonk, doors at 8:00 PM, with live Texas country and songwriter sets from Shaker Hymns, Ashton Naylor, Cameron Allbright, Hank Weaver, Ian Kocourek, Bo Moore, and friends. A good fit for two-step and Country Swing dancers; 18+.",
+      "tags": [
+        "nye-2026",
+        "live-band"
+      ],
+      "lastVerified": "2026-12-25"
     }
   ]
 }
