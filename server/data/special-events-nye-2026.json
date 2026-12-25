@@ -691,42 +691,6 @@
       "lastVerified": "2026-12-21"
     },
     {
-      "id": "nye-2026-swing-46-nyc",
-      "title": "Swing 46 New Year's Eve 2026",
-      "eventType": "holiday_dance",
-      "organizer": "Swing 46",
-      "venueName": "Swing 46",
-      "venueId": null,
-      "city": "New York",
-      "metro": "New York City",
-      "state": "NY",
-      "address": "349 W 46th St, New York, NY 10036",
-      "lat": 40.76052,
-      "lng": -73.98949,
-      "date": "2026-12-31",
-      "endDate": null,
-      "lessonTime": "9:00 PM",
-      "startTime": "9:30 PM",
-      "endTime": "2:00 AM",
-      "timezone": "America/New_York",
-      "styles": [
-        "Lindy Hop",
-        "East Coast Swing"
-      ],
-      "musicType": "both",
-      "liveBand": "Live swing band",
-      "coverCharge": "$325 open bar / $450 VIP dinner",
-      "ageLimit": null,
-      "ticketUrl": "https://swing46.nyc/nye/",
-      "website": "https://swing46.nyc/nye/",
-      "description": "Midtown Manhattan jazz and swing supper-club NYE celebration with doors at 7:30 PM, 9 PM dance lesson, and live swing band plus DJ until 2 AM.",
-      "tags": [
-        "nye-2026",
-        "live-band"
-      ],
-      "lastVerified": "2026-12-21"
-    },
-    {
       "id": "nye-2026-thursday-nite-swing-in-rochester",
       "title": "Thursday Nite Swing-In NYE Swing Dance",
       "eventType": "holiday_dance",
