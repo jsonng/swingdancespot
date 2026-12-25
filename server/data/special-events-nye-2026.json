@@ -1084,6 +1084,78 @@
         "live-band"
       ],
       "lastVerified": "2026-12-25"
+    },
+    {
+      "id": "nye-2026-st-regis-bal-harbour-grand-ball",
+      "title": "The Grand Ball: A Jazz Age New Year's Eve at The St. Regis Bal Harbour",
+      "eventType": "holiday_dance",
+      "organizer": "The St. Regis Bal Harbour Resort",
+      "venueName": "The St. Regis Bal Harbour Resort (Astor Ballroom)",
+      "venueId": null,
+      "city": "Bal Harbour",
+      "metro": "South Florida",
+      "state": "FL",
+      "address": "9703 Collins Ave, Bal Harbour, FL 33154",
+      "lat": 25.88891,
+      "lng": -80.12229,
+      "date": "2026-12-31",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": "8:00 PM",
+      "endTime": "12:30 AM",
+      "timezone": "America/New_York",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "liveBand": "Live jazz and swing",
+      "coverCharge": null,
+      "ageLimit": null,
+      "ticketUrl": "https://www.balharbourflorida.com/events/the-grand-ball-a-jazz-age-new-years-eve/",
+      "website": "https://www.balharbourflorida.com/events/the-grand-ball-a-jazz-age-new-years-eve/",
+      "description": "The St. Regis Bal Harbour Resort transforms the Astor Ballroom for a Jazz Age New Year's Eve celebration featuring a lavish festive buffet, live jazz and swing, dancing, and a midnight terrace countdown with live saxophone, DJ, and Bal Harbour fireworks. Reservations: (305) 993-3300.",
+      "tags": [
+        "nye-2026",
+        "live-band"
+      ],
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "id": "nye-2026-jays-fort-lauderdale-gatsby",
+      "title": "A Great Gatsby New Year's Eve at Jay's Fort Lauderdale",
+      "eventType": "holiday_dance",
+      "organizer": "Jay's Fort Lauderdale",
+      "venueName": "Jay's Fort Lauderdale",
+      "venueId": null,
+      "city": "Fort Lauderdale",
+      "metro": "South Florida",
+      "state": "FL",
+      "address": "441 NE 3rd Ave, Fort Lauderdale, FL 33301",
+      "lat": 26.126878,
+      "lng": -80.140768,
+      "date": "2026-12-31",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": "8:00 PM",
+      "endTime": "1:00 AM",
+      "timezone": "America/New_York",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "liveBand": "Goldie Heart & Full Band",
+      "coverCharge": "Online tickets sold out; limited door entry from $100",
+      "ageLimit": "21+",
+      "ticketUrl": "https://www.jaysfortlauderdale.com/new-years-eve-fort-lauderdale",
+      "website": "https://www.jaysfortlauderdale.com/new-years-eve-fort-lauderdale",
+      "description": "Roaring '20s Great Gatsby New Year's Eve celebration in Flagler Village featuring dinner and live music by Goldie Heart & Full Band (8–11 PM) in the Church Room, followed by DJ Negra Fabulosa on the dance floor through 1 AM and a midnight Champagne toast. Online tickets sold out; limited first-come door entry from $100.",
+      "tags": [
+        "nye-2026",
+        "live-band"
+      ],
+      "lastVerified": "2026-12-25"
     }
   ]
 }
