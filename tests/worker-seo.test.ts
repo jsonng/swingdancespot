@@ -109,21 +109,21 @@ function extractJsonLdBlocks(html: string): unknown[] {
 }
 
 describe("Cloudflare Worker API (D1)", () => {
-  it("GET /api/health returns approved venue count (523)", async () => {
+  it("GET /api/health returns approved venue count (524)", async () => {
     const res = await req("/api/health");
     expect(res.status).toBe(200);
     const body = (await res.json()) as { ok: boolean; venues: number; pendingSubmissions: number };
     expect(body.ok).toBe(true);
-    expect(body.venues).toBe(523);
+    expect(body.venues).toBe(524);
     expect(body.pendingSubmissions).toBe(0);
   });
 
-  it("GET /api/venues returns all 523 venues and supports state filtering", async () => {
+  it("GET /api/venues returns all 524 venues and supports state filtering", async () => {
     const allRes = await req("/api/venues");
     expect(allRes.status).toBe(200);
     expect(allRes.headers.get("cache-control")).toContain("public");
     const allBody = (await allRes.json()) as { venues: { id: string; state: string; bands: unknown[] }[] };
-    expect(allBody.venues.length).toBe(523);
+    expect(allBody.venues.length).toBe(524);
 
     const txRes = await req("/api/venues?state=TX");
     expect(txRes.status).toBe(200);
@@ -148,17 +148,17 @@ describe("Cloudflare Worker API (D1)", () => {
       summary: { venues: number; bands: number; states: number };
       states: { key: string }[];
     };
-    expect(body.summary.venues).toBe(523);
+    expect(body.summary.venues).toBe(524);
     expect(body.summary.bands).toBe(182);
     expect(body.summary.states).toBe(27);
     expect(body.states.length).toBe(27);
   });
 
-  it("GET /api/regions returns 27 jurisdictions and 523 totalVenues", async () => {
+  it("GET /api/regions returns 27 jurisdictions and 524 totalVenues", async () => {
     const res = await req("/api/regions");
     expect(res.status).toBe(200);
     const body = (await res.json()) as { totalVenues: number; states: { code: string }[] };
-    expect(body.totalVenues).toBe(523);
+    expect(body.totalVenues).toBe(524);
     expect(body.states.length).toBe(27);
   });
 });

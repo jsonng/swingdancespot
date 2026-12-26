@@ -2544,6 +2544,46 @@
       "lastVerified": "2026-12-20",
       "youtubeVideos": [],
       "description": "Northeast Missouri's active community swing dance in downtown Hannibal, held most Fridays upstairs at Main Street Social House with two pre-dance lessons and a welcoming social floor."
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-26",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.vivadancestudio.com/classes",
+      "lessonNotes": "Level 1 (Fundamentals) and Level 2+ (Beyond the Basics) West Coast Swing group classes run 7:00–8:00 PM; Level 2+ requires completion of Level 1 and instructor approval. No partner needed for Level 1.",
+      "musicNotes": "West Coast Swing social dancing to DJ music across pop, rock, jazz, hip-hop and more",
+      "coverCharge": "$5 social (free for current Level 1 students); group class $25 drop-in / $80 4-week cycle",
+      "description": "Viva Dance Studio, a ballroom and Latin partner dance studio in Cleveland's Arts District, hosts a weekly Monday West Coast Swing night: Level 1 and Level 2+ group classes 7:00–8:00 PM, followed by a Community Social Dance 8:00–9:30 PM.",
+      "id": "viva-dance-studio-monday-wcs-cleveland",
+      "name": "Viva Dance Studio — Monday West Coast Swing",
+      "organizer": "Viva Dance Studio",
+      "city": "Cleveland",
+      "metro": "Cleveland",
+      "address": "1541 E 38th St, Suite 205, Cleveland, OH 44114",
+      "lat": 41.51211,
+      "lng": -81.663909,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:30 PM",
+        "scheduleSummary": "Mondays · Level 1 & Level 2+ West Coast Swing classes 7:00–8:00 PM · Community Social Dance 8:00–9:30 PM ($5)"
+      },
+      "beginnerLesson": true,
+      "website": "https://www.vivadancestudio.com/",
+      "sourcePlatform": "official_website"
     }
   ],
   "bands": [
