@@ -345,6 +345,16 @@ export function withAssetContentType(response: Response, pathname: string): Resp
   });
 }
 
+/** Client-side app routes (React SPA) that are not files in the assets directory. */
+const SPA_ROUTES = new Set(["/admin", "/bands"]);
+
+/** Paths that look like static files (have an extension or live under /assets/). */
+function looksLikeStaticAsset(pathname: string): boolean {
+  if (pathname.startsWith("/assets/")) return true;
+  const last = pathname.split("/").pop() ?? "";
+  return /\.[a-z0-9]{1,8}$/i.test(last);
+}
+
 export function createWorkerApp(options: WorkerAppOptions = {}) {
   const app = new Hono<{ Bindings: WorkerEnv }>();
 
@@ -361,15 +371,11 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
       const target = `${SITE_ORIGIN}${url.pathname}${url.search}`;
       return c.redirect(target, 301);
     }
-    if (
-      url.pathname === "/states/" ||
-      url.pathname === "/stats/" ||
-      url.pathname === "/events/" ||
-      /^\/states\/[^/]+\/$/.test(url.pathname) ||
-      /^\/cities\/[^/]+\/$/.test(url.pathname) ||
-      /^\/events\/[^/]+\/$/.test(url.pathname)
-    ) {
-      const cleanPath = url.pathname.replace(/\/+$/, "");
+    // Any non-root path with trailing slash(es) -> 301 to the slash-free path (query preserved).
+    if (url.pathname.length > 1 && url.pathname.endsWith("/")) {
+      const cleanPath = url.pathname.replace(/\/+$/, "") || "/";
+      // /cities/ historically redirects straight to the states directory.
+      if (cleanPath === "/cities") return c.redirect(`/states${url.search}`, 301);
       return c.redirect(`${cleanPath}${url.search}`, 301);
     }
     await next();
@@ -906,28 +912,42 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
 
   app.all("/api/*", (c) => c.json({ error: "Not found" }, 404));
 
-  // Fallback to Cloudflare Workers static ASSETS binding (SPA + static files)
+  // Fallback to Cloudflare Workers static ASSETS binding.
+  // Known SPA routes get the app shell; everything else unknown is a real 404.
   app.all("*", async (c) => {
-    if (c.env.ASSETS) {
-      const pathname = new URL(c.req.url).pathname;
-      const assetResponse = await c.env.ASSETS.fetch(c.req.raw);
-      const typed = withAssetContentType(assetResponse, pathname);
-      if (
-        c.req.method === "GET" &&
-        (pathname === "/" || pathname === "/stats") &&
-        typed.ok &&
-        (typed.headers.get("Content-Type") ?? "").toLowerCase().includes("text/html")
-      ) {
-        const html = await typed.text();
-        const enriched = injectSpaSeoHtml(html, pathname);
-        const headers = new Headers(typed.headers);
-        headers.delete("Content-Length");
-        headers.set("Content-Type", "text/html; charset=utf-8");
-        return new Response(enriched, { status: typed.status, statusText: typed.statusText, headers });
-      }
-      return typed;
+    if (!c.env.ASSETS) return c.text("Not found", 404);
+    const url = new URL(c.req.url);
+    const pathname = url.pathname;
+    const isRead = c.req.method === "GET" || c.req.method === "HEAD";
+    const seoRoute = pathname === "/" || pathname === "/stats" ? (pathname as "/" | "/stats") : null;
+    const spaRoute = seoRoute !== null || SPA_ROUTES.has(pathname);
+
+    let assetResponse: Response;
+    if (spaRoute && pathname !== "/") {
+      // Serve the SPA shell regardless of the assets not_found_handling setting.
+      const shellUrl = new URL("/", url.origin);
+      assetResponse = await c.env.ASSETS.fetch(new Request(shellUrl.toString(), { method: "GET", headers: c.req.raw.headers }));
+    } else {
+      assetResponse = await c.env.ASSETS.fetch(c.req.raw);
     }
-    return c.text("Not found", 404);
+    const typed = withAssetContentType(assetResponse, spaRoute ? "/" : pathname);
+
+    if (spaRoute && typed.ok) {
+      const headers = new Headers(typed.headers);
+      headers.delete("Content-Length");
+      headers.set("Content-Type", "text/html; charset=utf-8");
+      if (isRead && seoRoute && (typed.headers.get("Content-Type") ?? "text/html").toLowerCase().includes("text/html")) {
+        const html = await typed.text();
+        const enriched = injectSpaSeoHtml(html, seoRoute);
+        return new Response(c.req.method === "HEAD" ? null : enriched, { status: 200, headers });
+      }
+      return new Response(c.req.method === "HEAD" ? null : typed.body, { status: 200, headers });
+    }
+
+    if (typed.status === 404 && isRead && !looksLikeStaticAsset(pathname)) {
+      return c.html(renderNotFoundHtml("Page Not Found", "We couldn't find that page on SwingDanceSpot."), 404);
+    }
+    return typed;
   });
 
   app.onError((error, c) => {

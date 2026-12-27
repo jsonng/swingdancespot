@@ -629,14 +629,124 @@ ${cards}
   });
 }
 
+/** Pick the first title candidate that fits a ~65-character SERP title, else the shortest. */
+function pickTitle(candidates: string[], max = 65): string {
+  return candidates.find((t) => t.length <= max) ?? candidates.reduce((a, b) => (b.length < a.length ? b : a));
+}
+
+function topStyles(venues: Venue[], limit: number): string[] {
+  const counts = new Map<string, number>();
+  for (const v of venues) for (const s of v.styles) counts.set(s, (counts.get(s) ?? 0) + 1);
+  return [...counts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .slice(0, limit)
+    .map(([s]) => s);
+}
+
+function joinStyles(styles: string[]): string {
+  if (styles.length <= 1) return styles.join("");
+  return `${styles.slice(0, -1).join(", ")} & ${styles[styles.length - 1]}`;
+}
+
+/** Trim a description to <= max chars at a sentence/word boundary. */
+function fitDescription(text: string, max = 160): string {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  const stop = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("; "));
+  if (stop > max * 0.6) return cut.slice(0, stop + 1);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:]$/, "")}…`;
+}
+
+export function citySeoTitle(city: CitySummary): string {
+  const place = `${city.city}, ${city.state}`;
+  return pickTitle([
+    `Swing Dancing in ${place} — Weekly Socials, Lessons & Bands`,
+    `Swing Dancing in ${place} — Socials, Lessons & Live Bands`,
+    `Swing Dancing in ${place}: Socials & Lessons`,
+    `Swing Dancing in ${place}`,
+  ]);
+}
+
+/** Append optional sentences while the whole description stays within max chars. */
+function buildDescription(base: string, optional: string[], max = 160): string {
+  let out = base.replace(/\s+/g, " ").trim();
+  for (const part of optional) {
+    if (!part) continue;
+    const next = `${out} ${part}`.trim();
+    if (next.length <= max) out = next;
+  }
+  return fitDescription(out, 160);
+}
+
+export function citySeoDescription(
+  city: CitySummary,
+  stateName: string,
+  weeklyCount: number,
+  bandCount: number,
+): string {
+  const place = `${city.city}, ${city.state}`;
+  const n = city.venues.length;
+  const venues = `${n} ${n === 1 ? "venue" : "venues"}`;
+  const weekly = weeklyCount > 0 ? `, ${weeklyCount} weekly` : "";
+  const bands = bandCount > 0 ? ` & ${bandCount} live swing ${bandCount === 1 ? "band" : "bands"}` : "";
+  const styles = topStyles(city.venues, 3);
+  const base = `Swing dancing in ${place}: weekly socials, beginner & adult swing lessons, live bands. ${venues}${weekly}${bands}.`;
+  const optional: string[] = [];
+  // Prefer keeping at least the top style, then city context, then more styles.
+  if (styles.length) optional.push(`Dance ${styles[0]}.`);
+  if (stateName) optional.push(`See nights, prices & beginner-friendly spots in ${city.city}, ${stateName}.`);
+  if (styles.length > 1) optional.push(`Also ${joinStyles(styles.slice(1))}.`);
+  optional.push(`See nights, prices & beginner-friendly spots in ${city.city}.`);
+  optional.push("See nights, prices & schedules.");
+  optional.push("See schedules & prices.");
+  let out = buildDescription(base, optional);
+  // If the top style did not fit, try a shorter "Styles:" mention.
+  if (styles.length && !/Dance |Also |Styles: /.test(out)) {
+    out = buildDescription(out, [`Styles: ${styles[0]}.`, `${styles[0]}.`]);
+  }
+  return out;
+}
+
+export function stateSeoTitle(state: StateSummary): string {
+  const place = state.name === "District of Columbia" ? "Washington, DC" : state.name;
+  return pickTitle([
+    `Swing Dancing in ${place} — Weekly Socials, Lessons & Bands`,
+    `Swing Dancing in ${place} — Socials, Lessons & Live Bands`,
+    `Swing Dancing in ${place}: Socials & Lessons`,
+    `Swing Dancing in ${place}`,
+  ]);
+}
+
+export function stateSeoDescription(state: StateSummary, weeklyCount: number, topCityNames: string): string {
+  const n = state.venues.length;
+  const weekly = weeklyCount > 0 ? `, ${weeklyCount} weekly` : "";
+  const b = state.bands.length;
+  const bands = b > 0 ? ` & ${b} live swing ${b === 1 ? "band" : "bands"}` : "";
+  const styles = topStyles(state.venues, 3);
+  const statePlace = state.name === "District of Columbia" ? "Washington, DC" : state.name;
+  const base = `Swing dancing in ${statePlace}: weekly socials, beginner & adult swing lessons, live big bands. ${n} ${n === 1 ? "venue" : "venues"}${weekly}${bands}.`;
+  const optional: string[] = [];
+  if (styles.length) optional.push(`Dance ${styles[0]}.`);
+  if (topCityNames) optional.push(`Find socials in ${topCityNames}.`);
+  if (styles.length > 1) optional.push(`Also ${joinStyles(styles.slice(1))}.`);
+  optional.push("See nights, prices & beginner-friendly spots.");
+  optional.push("See schedules & prices.");
+  let out = buildDescription(base, optional);
+  if (styles.length && !/Dance |Also |Styles: /.test(out)) {
+    out = buildDescription(out, [`Styles: ${styles[0]}.`, `${styles[0]}.`]);
+  }
+  return out;
+}
+
 export function renderStatePageHtml(state: StateSummary): string {
   const weeklyCount = state.venues.filter((v) => v.schedule.frequency === "weekly").length;
-  const title = `Swing Dancing in ${state.name} — ${state.venues.length} Venues, Live Bands & Weekly Dances | SwingDanceSpot`;
+  const title = stateSeoTitle(state);
   const topCityNames = state.cities
     .slice(0, 4)
     .map((c) => c.city)
     .join(", ");
-  const description = `Find ${state.venues.length} verified swing dancing venues${weeklyCount ? ` (${weeklyCount} weekly)` : ""} and ${state.bands.length} live swing bands across ${state.name}, including ${topCityNames}. Lindy Hop, West Coast Swing, East Coast Swing, Balboa & Blues.`;
+  const description = stateSeoDescription(state, weeklyCount, topCityNames);
 
   const cityChips = state.cities
     .map(
@@ -760,9 +870,8 @@ export function renderCityPageHtml(city: CitySummary, state: StateSummary): stri
     }
   }
 
-  const title = `Swing Dancing in ${city.city}, ${city.state} — ${city.venues.length} ${city.venues.length === 1 ? "Venue" : "Venues"} & Live Bands | SwingDanceSpot`;
-  const styles = [...new Set(city.venues.flatMap((v) => v.styles))].slice(0, 5).join(", ");
-  const description = `Find ${city.venues.length} verified swing dancing ${city.venues.length === 1 ? "venue" : "venues"} in ${city.city}, ${state.name}${styles ? ` (${styles})` : ""}, plus ${cityBands.length} local live swing bands and weekly dance schedules.`;
+  const title = citySeoTitle(city);
+  const description = citySeoDescription(city, state.name, weeklyCount, cityBands.length);
 
   const venueCards = city.venues.map((v) => renderVenueCard(v, false)).join("\n");
   const bandCards = cityBands.map((b) => renderBandCard(b)).join("\n");
@@ -1159,7 +1268,7 @@ export function injectSpaSeoHtml(html: string, route: "/" | "/stats"): string {
   const jsonLd = isStats
     ? {
         "@context": "https://schema.org",
-        "@type": "WebPage",
+        "@type": "CollectionPage",
         name: title,
         description,
         url: canonical,
@@ -1198,6 +1307,19 @@ export function injectSpaSeoHtml(html: string, route: "/" | "/stats"): string {
   );
   if (/<\/head>/i.test(out)) {
     out = out.replace(/<\/head>/i, `${seoHeadBlock}\n  </head>`);
+  }
+  // Server-rendered <h1> for crawlers, placed just before #root so React (createRoot,
+  // which only replaces #root's children) keeps it after mount. Visually hidden, so no layout change.
+  const h1 = isStats
+    ? "US Swing Scene Rankings — Swing Dance Scenes Across the USA"
+    : "SwingDanceSpot — Swing Dancing Venues & Live Bands Across the USA";
+  const h1Html = `<h1 data-ssr-heading style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">${escapeHtml(h1)}</h1>`;
+  if (!/data-ssr-heading/.test(out)) {
+    if (/<div id="root">/i.test(out)) {
+      out = out.replace(/<div id="root">/i, `${h1Html}\n    <div id="root">`);
+    } else if (/<body[^>]*>/i.test(out)) {
+      out = out.replace(/<body[^>]*>/i, (m) => `${m}\n    ${h1Html}`);
+    }
   }
   return out;
 }
