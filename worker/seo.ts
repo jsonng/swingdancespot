@@ -2,20 +2,14 @@
  * Server-rendered SEO pages, Schema.org JSON-LD structured data, sitemap.xml,
  * and robots.txt for SwingDanceSpot (https://swingdancespot.com).
  */
+import { slugify } from "../shared/slug";
 import { US_STATES, stateName } from "../shared/states";
 import { STATEWIDE_STATES } from "../shared/stats";
 import type { Band, BandGig, SpecialEvent, Venue } from "../shared/types";
 
 export const SITE_ORIGIN = "https://swingdancespot.com";
 
-export function slugify(value: string): string {
-  return value
-    .toLowerCase()
-    .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
-}
+export { slugify };
 
 export function stateSlugFromCode(code: string): string {
   return slugify(stateName(code.toUpperCase()));
@@ -448,7 +442,7 @@ function renderVenueCard(v: Venue, showCityLink: boolean): string {
   const musicLabel = v.musicType === "live_band" ? "Live Band" : v.musicType === "both" ? "Live Band & DJ" : "DJ";
   const freqLabel = v.schedule.frequency === "weekly" ? "Weekly" : v.schedule.frequency === "monthly" ? "Monthly" : "Select Dates";
 
-  return `      <article class="card">
+  return `      <article class="card" id="venue-${escapeHtml(v.id)}">
         <div class="card-head">
           <div>
             <h3 class="card-title">${escapeHtml(v.name)}</h3>
@@ -894,7 +888,7 @@ export function renderNotFoundHtml(heading: string, message: string): string {
   });
 }
 
-export function renderSitemapXml(venues: Venue[], bands: Band[]): string {
+export function renderSitemapXml(venues: Venue[], bands: Band[], eventIds: string[] = []): string {
   const { states, cities } = groupDirectory(venues, bands);
   const urls: { loc: string; priority: string; changefreq: string }[] = [
     { loc: `${SITE_ORIGIN}/`, priority: "1.0", changefreq: "daily" },
@@ -909,6 +903,12 @@ export function renderSitemapXml(venues: Venue[], bands: Band[]): string {
     ...cities.map((c) => ({
       loc: `${SITE_ORIGIN}/cities/${c.slug}`,
       priority: "0.7",
+      changefreq: "weekly",
+    })),
+    // Every special event keeps its own crawlable URL, including events that already took place.
+    ...eventIds.map((id) => ({
+      loc: `${SITE_ORIGIN}/events/${encodeURIComponent(id)}`,
+      priority: "0.6",
       changefreq: "weekly",
     })),
   ];
@@ -927,8 +927,27 @@ ${entries}
 `;
 }
 
+/** Aggressive AI training / scraping crawlers blocked in robots.txt (standard search engines stay allowed). */
+export const BLOCKED_AI_CRAWLERS = [
+  "GPTBot",
+  "ChatGPT-User",
+  "OAI-SearchBot",
+  "ClaudeBot",
+  "Claude-Web",
+  "anthropic-ai",
+  "Bytespider",
+  "CCBot",
+  "Amazonbot",
+  "Google-Extended",
+  "PerplexityBot",
+  "Meta-ExternalAgent",
+  "Diffbot",
+  "Omgilibot",
+  "FacebookBot",
+] as const;
+
 export function renderRobotsTxt(): string {
-  return [
+  const lines: string[] = [
     "User-agent: *",
     "Allow: /",
     "Allow: /states/",
@@ -938,9 +957,12 @@ export function renderRobotsTxt(): string {
     "Disallow: /admin",
     "Disallow: /api/",
     "",
-    `Sitemap: ${SITE_ORIGIN}/sitemap.xml`,
-    "",
-  ].join("\n");
+  ];
+  for (const bot of BLOCKED_AI_CRAWLERS) {
+    lines.push(`User-agent: ${bot}`, "Disallow: /", "");
+  }
+  lines.push(`Sitemap: ${SITE_ORIGIN}/sitemap.xml`, "");
+  return lines.join("\n");
 }
 
 export interface StatesDirectoryCounts {
@@ -1067,6 +1089,7 @@ ${cards}
 
 export function renderSitemapXmlFromLocations(
   locations: { state: string; city: string; venueCount: number }[],
+  eventIds: string[] = [],
 ): string {
   const stateTotals = new Map<string, number>();
   const cityTotals = new Map<string, number>();
@@ -1099,6 +1122,12 @@ export function renderSitemapXmlFromLocations(
     ...cities.map((c) => ({
       loc: `${SITE_ORIGIN}/cities/${c.slug}`,
       priority: "0.7",
+      changefreq: "weekly",
+    })),
+    // Every special event keeps its own crawlable URL, including events that already took place.
+    ...eventIds.map((id) => ({
+      loc: `${SITE_ORIGIN}/events/${encodeURIComponent(id)}`,
+      priority: "0.6",
       changefreq: "weekly",
     })),
   ];
@@ -1235,7 +1264,7 @@ function renderSpecialEventCard(e: SpecialEvent): string {
   return `      <article class="card">
         <div class="card-head">
           <div>
-            <h3 class="card-title">${escapeHtml(e.title)}</h3>
+            <h3 class="card-title"><a href="/events/${escapeHtml(e.id)}">${escapeHtml(e.title)}</a></h3>
             <p class="card-sub">${escapeHtml(e.venueName)} · <a href="/cities/${escapeHtml(cSlug)}">${escapeHtml(e.city)}, ${escapeHtml(e.state)}</a> · <a href="/states/${escapeHtml(sSlug)}">${escapeHtml(stateName(e.state))}</a></p>
           </div>
           <span class="badge badge-event">★ ${escapeHtml(datePill)}</span>
@@ -1391,6 +1420,144 @@ ${sectionsHtml}`;
     title,
     description,
     canonicalPath: "/events",
+    jsonLd,
+    currentNav: "events",
+    body,
+  });
+}
+
+// ---- Individual special event pages (/events/:id), including past events ----
+
+/**
+ * True once a special event is over, using the same cutoff as the upcoming listings
+ * (COALESCE(end_date, date) >= date('now', '-1 day')), so an event leaves the listings
+ * and shows the "took place" banner at the same moment.
+ */
+export function isSpecialEventPast(e: Pick<SpecialEvent, "date" | "endDate">, now: Date = new Date()): boolean {
+  const cutoff = new Date(now.getTime() - 86_400_000).toISOString().slice(0, 10);
+  return (e.endDate || e.date) < cutoff;
+}
+
+export interface EventVenueLink {
+  id: string;
+  name: string;
+  city: string;
+  state: string;
+}
+
+export function renderEventDetailHtml(e: SpecialEvent, opts: { past: boolean; venue: EventVenueLink | null }): string {
+  const stateCode = (e.state || "TX").toUpperCase();
+  const cSlug = citySlug(e.city, stateCode);
+  const sSlug = stateSlugFromCode(stateCode);
+  const sName = stateName(stateCode);
+  const endIso = e.endDate || e.date;
+  const dateText =
+    e.endDate && e.endDate !== e.date
+      ? `${formatIsoDateLong(e.date)} – ${formatIsoDateLong(e.endDate)}`
+      : formatIsoDateLong(e.date);
+  const bannerDate = e.endDate && e.endDate !== e.date ? formatIsoDateLong(endIso) : formatIsoDateLong(e.date);
+  const ticket = safeHref(e.ticketUrl);
+  const website = safeHref(e.website);
+  const typeLabel = EVENT_TYPE_LABELS[e.eventType] ?? "Special Event";
+  const venueHref = opts.venue
+    ? `/cities/${citySlug(opts.venue.city, opts.venue.state)}#venue-${encodeURIComponent(opts.venue.id)}`
+    : null;
+
+  const banner = opts.past
+    ? `  <aside class="past-event-banner" role="status" data-testid="past-event-banner" style="margin:0 0 18px;padding:16px 18px;border:2px solid #B4531F;border-radius:14px;background:#FBE9DC;color:#3B2A1E;">
+    <p style="margin:0 0 8px;font-size:1.15rem;font-weight:700;">This event took place on ${escapeHtml(bannerDate)}.</p>
+    <p style="margin:0 0 10px;">Looking for swing dancing in ${escapeHtml(e.city)}? Find recurring weekly &amp; monthly socials here:</p>
+    <div class="hero-actions" style="display:flex;gap:10px;flex-wrap:wrap;">
+      <a class="btn" href="/cities/${escapeHtml(cSlug)}">${escapeHtml(e.city)} city guide</a>
+      <a class="btn btn-secondary" href="/states/${escapeHtml(sSlug)}">${escapeHtml(sName)} state guide</a>
+      ${venueHref && opts.venue ? `<a class="btn btn-secondary" href="${escapeHtml(venueHref)}">${escapeHtml(opts.venue.name)} (venue)</a>` : ""}
+    </div>
+  </aside>`
+    : "";
+
+  const styleBadges = (e.styles ?? []).map((st) => `<span class="badge badge-style">${escapeHtml(st)}</span>`).join("");
+  const musicLabel = e.liveBand
+    ? `Live Band: ${e.liveBand}`
+    : e.musicType === "live_band"
+      ? "Live Band"
+      : e.musicType === "both"
+        ? "Live Band & DJ"
+        : "DJ";
+  const timeParts = [
+    e.lessonTime ? `Lesson ${e.lessonTime}` : null,
+    e.startTime ? (e.endTime ? `Dance ${e.startTime}–${e.endTime}` : `Starts ${e.startTime}`) : null,
+  ].filter(Boolean);
+
+  const title = opts.past
+    ? `${e.title} (Past Event) — ${e.city}, ${stateCode} | SwingDanceSpot`
+    : `${e.title} — ${e.city}, ${stateCode} Swing Dance Event | SwingDanceSpot`;
+  const description = `${opts.past ? "Past event: " : ""}${e.title} at ${e.venueName}, ${e.city}, ${stateCode} on ${dateText}. ${typeLabel} with ${musicLabel}. Find more swing dancing in ${e.city} and ${sName}.`.slice(0, 300);
+
+  const jsonLd: Record<string, unknown>[] = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "SwingDanceSpot", item: `${SITE_ORIGIN}/` },
+        { "@type": "ListItem", position: 2, name: "Special Events", item: `${SITE_ORIGIN}/events` },
+        { "@type": "ListItem", position: 3, name: e.title, item: `${SITE_ORIGIN}/events/${e.id}` },
+      ],
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "DanceEvent",
+      name: e.title,
+      url: `${SITE_ORIGIN}/events/${e.id}`,
+      startDate: e.date,
+      ...(e.endDate ? { endDate: e.endDate } : {}),
+      eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+      eventStatus: "https://schema.org/EventScheduled",
+      location: {
+        "@type": "Place",
+        name: e.venueName,
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: e.address,
+          addressLocality: e.city,
+          addressRegion: stateCode,
+          addressCountry: "US",
+        },
+      },
+      organizer: { "@type": "Organization", name: e.organizer, ...(safeHref(e.website) ? { url: e.website } : {}) },
+      ...(e.liveBand ? { performer: { "@type": "MusicGroup", name: e.liveBand } } : {}),
+      ...(e.description ? { description: e.description } : {}),
+    },
+  ];
+
+  const body = `  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>/</span> <a href="/events">Special Events</a> <span>/</span> <span>${escapeHtml(e.title)}</span>
+  </nav>
+${banner}
+  <section class="hero">
+    <span class="badge badge-event">★ ${escapeHtml(typeLabel)}${opts.past ? " · Past event" : ""}</span>
+    <h1>${escapeHtml(e.title)}</h1>
+    <p class="lead">${escapeHtml(dateText)} · ${escapeHtml(e.venueName)} · <a href="/cities/${escapeHtml(cSlug)}">${escapeHtml(e.city)}, ${escapeHtml(stateCode)}</a></p>
+  </section>
+  <article class="card">
+    ${styleBadges ? `<div class="tags">${styleBadges}</div>` : ""}
+    ${timeParts.length ? `<p class="meta"><strong>Schedule:</strong> ${escapeHtml(timeParts.join(" · "))}</p>` : ""}
+    <p class="meta"><strong>Music:</strong> ${escapeHtml(musicLabel)}${e.coverCharge ? ` · Cover: ${escapeHtml(e.coverCharge)}` : ""}${e.ageLimit ? ` · ${escapeHtml(e.ageLimit)}` : ""}</p>
+    <p class="meta"><strong>Organizer:</strong> ${escapeHtml(e.organizer)} · <strong>Address:</strong> ${escapeHtml(e.address)}</p>
+    ${e.description ? `<p class="meta">${escapeHtml(e.description)}</p>` : ""}
+    <div class="card-foot">
+      ${!opts.past && ticket ? `<a href="${escapeHtml(ticket)}" target="_blank" rel="noopener noreferrer">Tickets / RSVP ↗</a>` : ""}
+      ${website && website !== ticket ? `<a href="${escapeHtml(website)}" target="_blank" rel="noopener noreferrer">Event Website ↗</a>` : ""}
+      <a href="/cities/${escapeHtml(cSlug)}">${escapeHtml(e.city)} swing dancing</a>
+      <a href="/states/${escapeHtml(sSlug)}">${escapeHtml(sName)} swing dancing</a>
+      ${venueHref && opts.venue ? `<a href="${escapeHtml(venueHref)}">${escapeHtml(opts.venue.name)}</a>` : ""}
+      <a href="/events">All upcoming special events</a>
+    </div>
+  </article>`;
+
+  return renderPageShell({
+    title,
+    description,
+    canonicalPath: `/events/${e.id}`,
     jsonLd,
     currentNav: "events",
     body,

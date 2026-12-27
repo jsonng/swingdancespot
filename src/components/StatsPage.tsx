@@ -984,6 +984,8 @@ export function StatsPage() {
               </section>
             )}
 
+            <SceneViewsSection />
+
             <section className="mt-6 flex flex-col gap-3 rounded-xl border border-ember/30 bg-ember-soft/60 p-4 sm:flex-row sm:items-center sm:justify-between">
               <div>
                 <h2 className="font-display text-lg font-semibold">Missing a dance in your city?</h2>
@@ -1072,5 +1074,82 @@ export function StatsPage() {
 
       <SubmitDanceModal open={submitOpen} onClose={() => setSubmitOpen(false)} onSubmit={submitDance} />
     </div>
+  );
+}
+
+interface SceneViewCount {
+  key: string;
+  label: string;
+  state: string;
+  views: number;
+}
+
+interface SceneViewsData {
+  windowDays: number;
+  states: SceneViewCount[];
+  cities: SceneViewCount[];
+  totalStateViews: number;
+  totalCityViews: number;
+}
+
+function ViewsList({ title, rows, empty }: { title: string; rows: SceneViewCount[]; empty: string }) {
+  return (
+    <div className="min-w-0 flex-1">
+      <h3 className="text-xs font-semibold uppercase tracking-wide text-ink-3">{title}</h3>
+      {rows.length === 0 ? (
+        <p className="mt-2 text-xs text-ink-3">{empty}</p>
+      ) : (
+        <ol className="mt-2 divide-y divide-line">
+          {rows.slice(0, 10).map((r, i) => (
+            <li key={r.key} className="flex items-center justify-between gap-3 py-1.5 text-sm">
+              <span className="min-w-0 truncate text-ink-2">
+                <span className="mr-2 text-xs text-ink-3">{i + 1}.</span>
+                {r.label}
+              </span>
+              <span className="shrink-0 font-semibold tabular-nums text-ink">
+                {r.views.toLocaleString()} {r.views === 1 ? "view" : "views"}
+              </span>
+            </li>
+          ))}
+        </ol>
+      )}
+    </div>
+  );
+}
+
+/**
+ * Rolling 30-day state & city views (state/city guide page hits + main-map filter selections).
+ * Display only — these counts do not affect the Scene Vitality Score.
+ */
+function SceneViewsSection() {
+  const [views, setViews] = useState<SceneViewsData | null>(null);
+  useEffect(() => {
+    let cancelled = false;
+    fetch("/api/stats/views")
+      .then((r) => (r.ok ? (r.json() as Promise<SceneViewsData>) : null))
+      .then((d) => !cancelled && d && setViews(d))
+      .catch(() => undefined);
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+  if (!views) return null;
+  return (
+    <section className="mt-6 rounded-xl border border-line bg-card p-4" data-testid="scene-views-30d" aria-label="State and city views, last 30 days">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 className="font-display text-lg font-semibold">State &amp; City Views · Last 30 Days</h2>
+        <span className="text-xs text-ink-3">
+          {views.totalStateViews.toLocaleString()} state · {views.totalCityViews.toLocaleString()} city views
+        </span>
+      </div>
+      <p className="mt-1 text-xs text-ink-3">
+        Visits to state and city guide pages plus state and city selections on the map, counted once per visitor per hour.
+        Shown for interest only — not part of the ranking score.
+      </p>
+      <div className="mt-3 flex flex-col gap-4 sm:flex-row sm:gap-8">
+        <ViewsList title="States" rows={views.states} empty="No state views recorded in the last 30 days yet." />
+        <ViewsList title="Cities" rows={views.cities} empty="No city views recorded in the last 30 days yet." />
+      </div>
+    </section>
   );
 }

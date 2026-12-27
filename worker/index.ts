@@ -11,6 +11,8 @@ import { isUsStateCode, normalizeState } from "../shared/states";
 import { computeStats } from "../shared/stats";
 import type { SubmissionFilter, Venue } from "../shared/types";
 import { nominatimGeocode, type Geocoder } from "../server/geocode";
+import { getSceneViews, recordSceneView, resolveViewTarget } from "./views";
+import type { SpecialEvent } from "../shared/types";
 import { CLIENT_ID_PATTERN, formatIssues, reportSchema, submitSchema, voteSchema } from "../server/validation";
 import {
   CONTACT_STATUSES,
@@ -28,6 +30,8 @@ import {
   renderEventsPageHtml,
   renderNotFoundHtml,
   renderRobotsTxt,
+  renderEventDetailHtml,
+  isSpecialEventPast,
   renderSitemapXmlFromLocations,
   renderStatePageHtml,
   renderStatesIndexFromCounts,
@@ -239,6 +243,44 @@ async function parseJsonBody(c: Context): Promise<{ ok: true; data: unknown } | 
   }
 }
 
+
+/**
+ * Record a state/city view without adding latency: runs in ctx.waitUntil on Cloudflare.
+ * Never throws into the response path.
+ */
+function scheduleSceneView(
+  c: Context<{ Bindings: WorkerEnv }>,
+  type: "state" | "city",
+  key: string,
+): void | Promise<void> {
+  if (c.req.method !== "GET") return;
+  const task = recordSceneView(
+    c.env.DB,
+    { type, key },
+    { userAgent: c.req.header("user-agent") ?? null, ip: clientIp(c) },
+  ).catch(() => false);
+  try {
+    c.executionCtx.waitUntil(task);
+  } catch {
+    // executionCtx unavailable (unit tests): finish inline so results are deterministic.
+    return task.then(() => undefined);
+  }
+}
+
+async function getSpecialEventById(db: D1Database, id: string): Promise<SpecialEvent | null> {
+  const row = await db.prepare("SELECT data FROM special_events WHERE id = ?").bind(id).first<{ data: string }>();
+  return row ? (JSON.parse(row.data) as SpecialEvent) : null;
+}
+
+async function listAllSpecialEventIds(db: D1Database): Promise<string[]> {
+  try {
+    const res = await db.prepare("SELECT id FROM special_events ORDER BY date ASC, id ASC").all<{ id: string }>();
+    return res.results.map((r) => r.id);
+  } catch {
+    return [];
+  }
+}
+
 export interface WorkerAppOptions {
   geocoder?: Geocoder | null;
 }
@@ -324,7 +366,8 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
       url.pathname === "/stats/" ||
       url.pathname === "/events/" ||
       /^\/states\/[^/]+\/$/.test(url.pathname) ||
-      /^\/cities\/[^/]+\/$/.test(url.pathname)
+      /^\/cities\/[^/]+\/$/.test(url.pathname) ||
+      /^\/events\/[^/]+\/$/.test(url.pathname)
     ) {
       const cleanPath = url.pathname.replace(/\/+$/, "");
       return c.redirect(`${cleanPath}${url.search}`, 301);
@@ -345,8 +388,11 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
   app.get("/sitemap.xml", async (c) => {
     return withEdgeCache(c, SITEMAP_CACHE, async () => {
       const store = createD1Store(c.env.DB);
-      const locations = await store.listSitemapLocations();
-      return c.body(renderSitemapXmlFromLocations(locations), 200, {
+      const [locations, eventIds] = await Promise.all([
+        store.listSitemapLocations(),
+        listAllSpecialEventIds(c.env.DB),
+      ]);
+      return c.body(renderSitemapXmlFromLocations(locations, eventIds), 200, {
         "Content-Type": "application/xml; charset=utf-8",
       });
     });
@@ -361,6 +407,37 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
   });
 
   app.get("/events/", (c) => c.redirect("/events", 301));
+
+  // Individual special event pages. Past events stay live (HTTP 200) with a
+  // "This event took place on [date]" banner linking to the city/state guides and venue.
+  app.get("/events/:eventId", async (c) => {
+    const rawId = c.req.param("eventId").trim();
+    if (c.req.param("eventId").endsWith("/") || rawId !== rawId.toLowerCase()) {
+      return c.redirect(`/events/${encodeURIComponent(rawId.replace(/\/+$/, "").toLowerCase())}`, 301);
+    }
+    if (!/^[a-z0-9][a-z0-9._-]{0,160}$/.test(rawId)) {
+      return c.html(renderNotFoundHtml("Event Not Found", "We couldn't find that special event."), 404);
+    }
+    return withEdgeCache(c, SEO_CACHE, async () => {
+      const event = await getSpecialEventById(c.env.DB, rawId);
+      if (!event) {
+        return c.html(
+          renderNotFoundHtml("Event Not Found", "We couldn't find that special event. See upcoming special events instead."),
+          404,
+        );
+      }
+      let venue: { id: string; name: string; city: string; state: string } | null = null;
+      if (event.venueId) {
+        try {
+          const v = await createD1Store(c.env.DB).getVenue(event.venueId, null);
+          venue = { id: v.id, name: v.name, city: v.city, state: (v.state || event.state || "TX").toUpperCase() };
+        } catch {
+          venue = null;
+        }
+      }
+      return c.html(renderEventDetailHtml(event, { past: isSpecialEventPast(event), venue }), 200);
+    });
+  });
 
   app.get("/states", async (c) => {
     return withEdgeCache(c, SEO_CACHE, async () => {
@@ -410,6 +487,9 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
         );
       }
       return c.html(renderStatePageHtml(state), 200);
+    }).then(async (res) => {
+      if (res.status === 200) await scheduleSceneView(c, "state", code);
+      return res;
     });
   });
 
@@ -445,6 +525,9 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
       }
       const state = stateMap.get(city.state)!;
       return c.html(renderCityPageHtml(city, state), 200);
+    }).then(async (res) => {
+      if (res.status === 200) await scheduleSceneView(c, "city", rawSlug);
+      return res;
     });
   });
 
@@ -511,6 +594,42 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
       ]);
       return c.json({ ...computeStats(venues, bands), specialEventCount: events.length });
     });
+  });
+
+  // 30-day state & city views (display only on /stats; not used in ranking).
+  app.get("/api/stats/views", async (c) => {
+    c.header("Cache-Control", "no-store");
+    try {
+      return c.json(await getSceneViews(c.env.DB));
+    } catch {
+      return c.json({ windowDays: 30, since: "", states: [], cities: [], totalStateViews: 0, totalCityViews: 0 });
+    }
+  });
+
+  // Lightweight beacon from main-map state / city filter selections.
+  app.post("/api/stats/view", async (c) => {
+    c.header("Cache-Control", "no-store");
+    const parsed = await parseJsonBody(c);
+    if (!parsed.ok || !parsed.data || typeof parsed.data !== "object") {
+      return c.json({ error: "Invalid body" }, 400);
+    }
+    const body = parsed.data as { type?: unknown; key?: unknown };
+    let target: { type: "state" | "city"; key: string } | null = null;
+    try {
+      target = await resolveViewTarget(c.env.DB, body.type, body.key);
+    } catch {
+      target = null;
+    }
+    if (!target) return c.json({ error: "Unknown state or city" }, 400);
+    const ua = c.req.header("user-agent") ?? null;
+    const ip = clientIp(c);
+    const task = recordSceneView(c.env.DB, target, { userAgent: ua, ip }).catch(() => false);
+    try {
+      c.executionCtx.waitUntil(task);
+    } catch {
+      await task;
+    }
+    return c.json({ ok: true }, 202);
   });
 
   app.get("/api/venues/:id", async (c) => {

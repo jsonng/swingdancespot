@@ -27,6 +27,7 @@ import { useCentralNow } from "./lib/useCentralNow";
 import { displayClock } from "../shared/schedule";
 import { timeZoneLabel } from "../shared/states";
 import { useVenueData } from "./lib/useVenueData";
+import { cityViewKeyFor, sendSceneView } from "./lib/scene-view-beacon";
 
 const isStatsPath = () => /^\/stats\/?$/.test(window.location.pathname);
 
@@ -167,6 +168,7 @@ export function App() {
 
   const goToState = useCallback(
     (state: string | null) => {
+      if (state) sendSceneView("state", state);
       setFilters((f) => ({ ...f, state, metro: null, metroState: null, bounds: null, region: "all" }));
       setNearMe((s) => (s === "active" ? "idle" : s));
       fitVenues(state ? data.venues.filter((v) => venueState(v) === state) : data.venues, state ? 8 : 6);
@@ -176,6 +178,7 @@ export function App() {
 
   const goToMetro = useCallback(
     (metro: { name: string; state: string } | null) => {
+      if (metro) sendSceneView("city", cityViewKeyFor(metro.name, metro.state || filters.state || ""));
       setFilters((f) => ({
         ...f,
         metro: metro?.name ?? null,
@@ -200,6 +203,13 @@ export function App() {
       if (!city) {
         goToMetro(null);
         return;
+      }
+      {
+        const trackState =
+          city.state === "*"
+            ? (data.venues.find((v) => v.metro === city.name && venueState(v) === "DC") ? "DC" : (data.venues.find((v) => v.metro === city.name) ? venueState(data.venues.find((v) => v.metro === city.name)!) : ""))
+            : city.state || filters.state || "";
+        if (trackState) sendSceneView("city", cityViewKeyFor(city.name, trackState));
       }
       // "*" = a metro spanning several states (Washington, DC across DC/MD/VA): filter by metro only.
       const crossState = city.state === "*";
