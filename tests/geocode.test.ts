@@ -67,6 +67,30 @@ describe("address auto-geocoding", () => {
     }
   });
 
+  it("falls back to Oklahoma city centers for Oklahoma submissions", async () => {
+    const { db, app } = makeApp(async () => null);
+    const res = await request(app)
+      .post("/api/venues")
+      .set("x-client-id", CLIENT)
+      .send({
+        ...submission,
+        name: "Tulsa Swing Social",
+        city: "Tulsa",
+        state: "OK",
+        address: "1123 E 35th Pl, Tulsa, OK 74105",
+      })
+      .expect(201);
+    expect(res.body.venue).toMatchObject({
+      city: "Tulsa",
+      metro: "Tulsa",
+      state: "OK",
+      lat: 36.154,
+      lng: -95.9928,
+      locationApproximate: true,
+    });
+    db.close();
+  });
+
   it("does not geocode when explicit coordinates are supplied", async () => {
     let called = false;
     const { db, app } = makeApp(async () => {

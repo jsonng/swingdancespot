@@ -9,6 +9,13 @@ export interface TexasCity {
   lng: number;
 }
 
+export interface OklahomaCity {
+  name: string;
+  metro: string;
+  lat: number;
+  lng: number;
+}
+
 const AUSTIN = "Austin";
 const DFW = "Dallas-Fort Worth";
 const HOUSTON = "Houston";
@@ -98,8 +105,28 @@ export const TEXAS_CITIES: TexasCity[] = [
   { name: "Stephenville", metro: "Stephenville", lat: 32.2207, lng: -98.2023 },
 ];
 
+export const OKLAHOMA_CITIES: OklahomaCity[] = [
+  { name: "Oklahoma City", metro: "Oklahoma City", lat: 35.4676, lng: -97.5164 },
+  { name: "Edmond", metro: "Oklahoma City", lat: 35.6528, lng: -97.4781 },
+  { name: "Midwest City", metro: "Oklahoma City", lat: 35.4495, lng: -97.3967 },
+  { name: "Norman", metro: "Oklahoma City", lat: 35.2226, lng: -97.4395 },
+  { name: "Moore", metro: "Oklahoma City", lat: 35.3395, lng: -97.4867 },
+  { name: "Yukon", metro: "Oklahoma City", lat: 35.5067, lng: -97.7625 },
+  { name: "Guthrie", metro: "Oklahoma City", lat: 35.8773, lng: -97.4253 },
+  { name: "Tulsa", metro: "Tulsa", lat: 36.1540, lng: -95.9928 },
+  { name: "Broken Arrow", metro: "Tulsa", lat: 36.0526, lng: -95.7908 },
+  { name: "Owasso", metro: "Tulsa", lat: 36.2695, lng: -95.8547 },
+  { name: "Bixby", metro: "Tulsa", lat: 35.9420, lng: -95.8833 },
+  { name: "Stillwater", metro: "Stillwater", lat: 36.1156, lng: -97.0584 },
+  { name: "Lawton", metro: "Lawton", lat: 34.6036, lng: -98.3959 },
+  { name: "Enid", metro: "Enid", lat: 36.3956, lng: -97.8784 },
+  { name: "Bartlesville", metro: "Bartlesville", lat: 36.7473, lng: -95.9808 },
+  { name: "Muskogee", metro: "Muskogee", lat: 35.7479, lng: -95.3697 },
+];
+
 /** Rough bounding box for Texas, used to sanity-check submitted coordinates. */
 export const TEXAS_BOUNDS = { south: 25.8, north: 36.6, west: -106.7, east: -93.5 };
+export const OKLAHOMA_BOUNDS = { south: 33.6, north: 37.1, west: -103.0, east: -94.4 };
 
 export function normalizeCityName(value: string): string {
   return value
@@ -112,6 +139,19 @@ export function normalizeCityName(value: string): string {
 export function findCity(value: string): TexasCity | null {
   const key = normalizeCityName(value);
   return TEXAS_CITIES.find((c) => normalizeCityName(c.name) === key) ?? null;
+}
+
+export function normalizeOklahomaCityName(value: string): string {
+  return value
+    .toLowerCase()
+    .replace(/,?\s*(ok|oklahoma)\.?$/i, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+export function findOklahomaCity(value: string): OklahomaCity | null {
+  const key = normalizeOklahomaCityName(value);
+  return OKLAHOMA_CITIES.find((c) => normalizeOklahomaCityName(c.name) === key) ?? null;
 }
 
 function distanceKm(aLat: number, aLng: number, bLat: number, bLng: number): number {
@@ -139,6 +179,29 @@ export function isInTexas(lat: number, lng: number): boolean {
   return (
     lat >= TEXAS_BOUNDS.south && lat <= TEXAS_BOUNDS.north && lng >= TEXAS_BOUNDS.west && lng <= TEXAS_BOUNDS.east
   );
+}
+
+export function isInOklahoma(lat: number, lng: number): boolean {
+  return (
+    lat >= OKLAHOMA_BOUNDS.south &&
+    lat <= OKLAHOMA_BOUNDS.north &&
+    lng >= OKLAHOMA_BOUNDS.west &&
+    lng <= OKLAHOMA_BOUNDS.east
+  );
+}
+
+export function resolveOklahomaLocation(
+  city: string,
+  lat?: number | null,
+  lng?: number | null,
+): ResolvedLocation | null {
+  const known = findOklahomaCity(city);
+  if (typeof lat === "number" && typeof lng === "number" && Number.isFinite(lat) && Number.isFinite(lng)) {
+    if (!isInOklahoma(lat, lng)) return null;
+    return { lat, lng, metro: known?.metro ?? city.trim(), approximate: false };
+  }
+  if (!known) return null;
+  return { lat: known.lat, lng: known.lng, metro: known.metro, approximate: true };
 }
 
 export interface ResolvedLocation {
