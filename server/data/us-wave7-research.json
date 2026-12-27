@@ -2584,6 +2584,48 @@
       "beginnerLesson": true,
       "website": "https://www.vivadancestudio.com/",
       "sourcePlatform": "official_website"
+    },
+    {
+      "state": "OH",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://ladansecleveland.com/services/dance-parties/",
+      "lessonNotes": null,
+      "musicNotes": "Music for all types of dance, from waltzes to swings, rumbas and club dances",
+      "coverCharge": "$15 per person for first-time admission, $20 per person thereafter",
+      "description": "La Danse Cleveland, a spacious ballroom and Latin dance studio in Beachwood, holds an open-to-the-public Saturday evening social and practice party every week from 8:00 to 10:00 PM, with West Coast Swing danced alongside ballroom and Latin styles. Teachers are on hand to help, and dancers can practice with their own partner or rotate partners.",
+      "id": "la-danse-cleveland-beachwood",
+      "name": "La Danse Cleveland — Saturday Dance Party",
+      "organizer": "La Danse Cleveland",
+      "city": "Beachwood",
+      "metro": "Cleveland",
+      "address": "23366 Commerce Park, Suite 111, Beachwood, OH 44122",
+      "lat": 41.460975,
+      "lng": -81.513903,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "musicType": "dj",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Saturday · Open studio dance party / practice party 8:00–10:00 PM ($15 first visit, $20 thereafter)"
+      },
+      "beginnerLesson": false,
+      "website": "https://ladansecleveland.com/",
+      "sourcePlatform": "official_website"
     }
   ],
   "bands": [
