@@ -16,12 +16,14 @@ import oklahomaFile from "./data/us-oklahoma-research.json";
 import houstonSweepFile from "./data/houston-sweep-research.json";
 import kentuckyFile from "./data/us-kentucky-research.json";
 import atjsFile from "./data/austin-atjs-research.json";
+import newJerseyFile from "./data/us-new-jersey-research.json";
+import southCarolinaFile from "./data/us-south-carolina-research.json";
 import type { Band, BandGig, VenueBandSummary } from "../shared/types";
 
 type SeedBand = Omit<Band, "gigs" | "state"> & { state?: string; gigs: BandGig[] };
 
 export const TEXAS_SEED_BANDS = bandsFile as unknown as SeedBand[];
-const US_WAVE_BANDS: SeedBand[][] = [wave1File, wave2File, caRegionalFile, txRegionalFile, denverFile, wave4File, ocFile, wave5File, wave6File, wave7File, wave8File, wave9File, oklahomaFile, houstonSweepFile, kentuckyFile].map((f) => (f as unknown as { bands: SeedBand[] }).bands);
+const US_WAVE_BANDS: SeedBand[][] = [wave1File, wave2File, caRegionalFile, txRegionalFile, denverFile, wave4File, ocFile, wave5File, wave6File, wave7File, wave8File, wave9File, oklahomaFile, houstonSweepFile, kentuckyFile, newJerseyFile, southCarolinaFile].map((f) => (f as unknown as { bands: SeedBand[] }).bands);
 /** All seed bands nationwide (Texas first, then US waves), de-duplicated by id. */
 const BASE_SEED_BANDS: SeedBand[] = (() => {
   const seen = new Set<string>();

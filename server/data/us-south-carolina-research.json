@@ -1,0 +1,1056 @@
+{
+  "wave": "us-south-carolina-statewide",
+  "researchedAt": "2026-12-27",
+  "states": [
+    "SC"
+  ],
+  "coverage": "statewide",
+  "notes": "South Carolina statewide, including Carolina Shag clubs: Wave 10 SC records (8 venues, 1 band) folded in with the dedicated SC sweep (16 venues, 1 band). Greenville Westies corrected to every Tuesday per their Meetup.",
+  "venues": [
+    {
+      "id": "holy-city-swing-radiant-church-north-charleston",
+      "name": "Holy City Swing – Weekly Friday Night Swing",
+      "organizer": "Holy City Swing",
+      "city": "North Charleston",
+      "metro": "Charleston",
+      "state": "SC",
+      "address": "Radiant Church North Charleston, 4870 Piedmont Ave, North Charleston, SC 29406",
+      "lat": 32.881158,
+      "lng": -80.004136,
+      "venueType": "church_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing music for weekly Friday social dancing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM (Intermediate) · 7:30 PM – 8:00 PM (Beginner I)",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Weekly Fridays · 7:00–7:30 PM Intermediate · 7:30–8:00 PM Beginner I · 8:00–10:00 PM Social Dancing. Verified active Dec 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in Beginner I lesson 7:30–8:00 PM (no pre-registration or partner needed; partners rotate in class).",
+      "coverCharge": "$10 (includes lessons and social dance)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.holycityswing.com",
+      "calendarUrl": "https://www.holycityswing.com",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Charleston's weekly Friday night Lindy Hop and swing drop-in classes and social dance hosted by Holy City Swing at Radiant Church North Charleston."
+    },
+    {
+      "id": "charleston-westies-caliente-ballroom-mt-pleasant",
+      "name": "Sunday Funday West Coast Swing – Charleston Westies",
+      "organizer": "Charleston Westies / Dancing Davis",
+      "city": "Mount Pleasant",
+      "metro": "Charleston",
+      "state": "SC",
+      "address": "Caliente Ballroom, 1116 Graddick Rd, Suite 102, Mount Pleasant, SC 29464",
+      "lat": 32.817429,
+      "lng": -79.843407,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing music by Dancing Davis.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "3:00 PM – 3:30 PM (Beyond Basics) · 3:30 PM – 4:00 PM (Beginner 'Zero 2 Dance')",
+        "socialTime": "4:00 PM – 6:00 PM",
+        "scheduleSummary": "Weekly Sundays (since Oct 18, 2026) · 3:00–3:30 PM Beyond Basics · 3:30–4:00 PM Beginner · 4:00–6:00 PM Social Dancing. Verified Dec 27, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner 'Zero 2 Dance' class 3:30–4:00 PM; no partner or experience required. BYOB.",
+      "coverCharge": "$20 at the door",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://dancecharleston.com/events/2026-12-27-sunday-funday-west-coast-swing-charleston-westies-cc27f9bb/",
+      "calendarUrl": "https://dancecharleston.com/",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Weekly Sunday afternoon West Coast Swing classes and social dancing hosted by Charleston Westies and Dancing Davis at Caliente Ballroom in Mount Pleasant."
+    },
+    {
+      "id": "palmetto-swing-heyward-st-umc-columbia",
+      "name": "Palmetto Swing Dance Association – Weekly Monday Dance",
+      "organizer": "Palmetto Swing Dance Association (PSDA)",
+      "city": "Columbia",
+      "metro": "Columbia",
+      "state": "SC",
+      "address": "Heyward Street United Methodist Church, 2501 Heyward St, Columbia, SC 29205",
+      "lat": 33.991201,
+      "lng": -81.009997,
+      "venueType": "church_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing music every Monday night.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (Beginner & Intermediate lessons; no entry after 7:15 PM)",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "Weekly Mondays · 7:00–8:00 PM Beginner & Intermediate lessons (doors close 7:15 PM) · 8:00–10:30 PM Social Dancing. Verified active Nov/Dec 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and intermediate lessons 7:00–8:00 PM; late arrivals after 7:15 PM may observe and join social dancing at 8:00 PM.",
+      "coverCharge": "$6 members / $10 non-members ($20 annual membership)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.palmettoswing.org/",
+      "calendarUrl": "https://www.palmettoswing.org/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Columbia's longtime weekly Monday swing dance hosted by Palmetto Swing Dance Association at Heyward Street UMC."
+    },
+    {
+      "id": "psda-blues-at-the-hoot-columbia",
+      "name": "Blues at The Hoot – Palmetto Swing Dance Association",
+      "organizer": "Palmetto Swing Dance Association (PSDA)",
+      "city": "Columbia",
+      "metro": "Columbia",
+      "state": "SC",
+      "address": "The Hoot, 2910 Rosewood Dr, Columbia, SC 29205",
+      "lat": 33.988007,
+      "lng": -81.001791,
+      "venueType": "club",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Live DJ spinning blues dance music.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "8:00 PM – 8:30 PM (Beginner Blues lesson)",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "3rd Thursday monthly · 8:00–8:30 PM Beginner Blues lesson · 8:30–11:00 PM DJ'd blues social dancing. Verified active Dec 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner Blues lesson 8:00–8:30 PM; welcoming to newcomers and regulars alike.",
+      "coverCharge": "$5–$10 sliding scale",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.palmettoswing.org/",
+      "calendarUrl": "https://www.palmettoswing.org/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Monthly 3rd-Thursday blues dance and beginner lesson hosted by Palmetto Swing Dance Association at The Hoot on Rosewood Drive."
+    },
+    {
+      "id": "upstate-swing-landmark-hall-taylors",
+      "name": "Upstate Swing – Tuesday Night Swing",
+      "organizer": "Upstate Swing",
+      "city": "Taylors",
+      "metro": "Greenville-Spartanburg",
+      "state": "SC",
+      "address": "Landmark Hall, 156 Landmark Dr, Taylors, SC 29687",
+      "lat": 34.912011,
+      "lng": -82.320943,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing dancing with regular weekly dances and periodic theme nights.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM (swing lessons)",
+        "socialTime": "7:00 PM – 11:00 PM (includes bonus hour 10:00–11:00 PM)",
+        "scheduleSummary": "Weekly Tuesdays · 7:00–11:00 PM (lessons + social dancing including 10–11 PM bonus hour). Verified active 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly swing lessons included; no partner needed.",
+      "coverCharge": "$10 regular weekly dances / $15 theme dances",
+      "ageLimit": "All ages (non-smoking)",
+      "parkingNotes": null,
+      "website": "https://upstateswing.com/",
+      "calendarUrl": "https://upstateswing.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Greenville-area weekly Tuesday night all-ages, non-smoking swing dance hosted by Upstate Swing (est. 2000) at Landmark Hall in Taylors."
+    },
+    {
+      "id": "carolina-shag-club-spare-time-greenville",
+      "name": "Carolina Shag Club – Weekly Wednesday Shag",
+      "organizer": "Carolina Shag Club",
+      "city": "Greenville",
+      "metro": "Greenville-Spartanburg",
+      "state": "SC",
+      "address": "Spare Time Entertainment, 822 Congaree Rd, Greenville, SC 29607",
+      "lat": 34.838276,
+      "lng": -82.315687,
+      "venueType": "bowling_lounge",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Renowned Carolina Shag DJs spinning classic beach music, 1950s–1970s R&B, soul, and rock 'n' roll.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "6:00 PM (Beginner) · 6:45 PM (Intermediate)",
+        "socialTime": "7:15 PM – 10:00 PM (Free Social Dance)",
+        "scheduleSummary": "Weekly Wednesdays · 6:00 PM Beginner & 6:45 PM Intermediate lessons ($10) · 7:15–10:00 PM FREE social dance; plus monthly Friday Line & Shag nights. Verified 2026 calendar through Dec 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "New beginner series restarts the first Wednesday of each month at 6:00 PM; no partner required.",
+      "coverCharge": "Free social dance ($10 for Wednesday classes)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.carolinashagclub.org",
+      "calendarUrl": "https://www.carolinashagclub.org",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "ACSC-affiliated nonprofit club preserving South Carolina's official state dance with weekly Wednesday Carolina Shag lessons and a free social dance at Spare Time Entertainment in Greenville."
+    },
+    {
+      "id": "greenville-westies-robin-smith-spare-time-greenville",
+      "name": "Greenville Westies / Robin Smith – Weekly Tuesday West Coast Swing",
+      "organizer": "Robin Smith Swing / Greenville Westies",
+      "city": "Greenville",
+      "metro": "Greenville-Spartanburg",
+      "state": "SC",
+      "address": "Spare Time Entertainment, 822 Congaree Rd, Greenville, SC 29607",
+      "lat": 34.838276,
+      "lng": -82.315687,
+      "venueType": "bowling_lounge",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social following Robin Smith's group classes.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM (WCS group classes)",
+        "socialTime": "Following lessons until 10:30 PM",
+        "scheduleSummary": "Every Tuesday · 7:00–10:30 PM West Coast Swing group classes and social dance at Spare Time Entertainment. Next dance: Tue Dec 29, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Weekly Tuesday WCS group classes with pro instructor Robin Smith; private lessons also available.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.robinsmithswing.com/calendar-of-events",
+      "calendarUrl": "https://www.robinsmithswing.com/calendar-of-events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Weekly Tuesday West Coast Swing group class and social dance in Greenville led by pro instructor Robin Smith at Spare Time Entertainment."
+    },
+    {
+      "id": "fat-harolds-beach-club-north-myrtle-beach",
+      "name": "Fat Harold's Beach Club – Home of the Shag",
+      "organizer": "Fat Harold's Beach Club",
+      "city": "North Myrtle Beach",
+      "metro": "Myrtle Beach",
+      "state": "SC",
+      "address": "Fat Harold's Beach Club, 212 Main St, North Myrtle Beach, SC 29582",
+      "lat": 33.81909,
+      "lng": -78.672453,
+      "venueType": "club",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "both",
+      "musicNotes": "Beach music & Carolina Shag DJs nightly at 7:00 PM in front and back rooms, plus live beach music bands (Jim Quick & Coastline, Too Much Sylvia, Steve Owens & Summertime, Cat5) during SOS, CBMA Weekend, and New Year's Eve.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "lessonTime": "Mondays (Charlie & Jackie) · Tuesdays (FREE shag lessons with Mandy & River)",
+        "socialTime": "Nightly from 7:00 PM (club opens 4:00 PM Sun–Thu, 11:00 AM Fri–Sat)",
+        "scheduleSummary": "Open 7 days a week · DJs nightly at 7:00 PM · Monday shag lessons (Charlie & Jackie) & Tuesday FREE shag lessons (Mandy & River). Verified active Dec 2026 / NYE 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Monday shag lessons with Charlie and Jackie; Tuesday night FREE Carolina Shag lessons with Mandy and River.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.fatharolds.com/",
+      "calendarUrl": "https://www.fatharolds.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Iconic Ocean Drive 'Home of the Shag' inducted into the Carolina Beach Music Awards Hall of Fame (1996), with nightly DJs, weekly shag lessons, Shag City Grill, and live beach music bands on major weekends."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.beaufort.com/events/event/beaufort-shag-club/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "beaufort-shag-club-wednesday-amvets-post-70-port-royal",
+      "name": "Beaufort Shag Club – Wednesday Night Shag",
+      "organizer": "Beaufort Shag Club",
+      "city": "Port Royal",
+      "metro": "Beaufort / Hilton Head",
+      "state": "SC",
+      "address": "AMVETS Post 70, 1831 Ribaut Rd, Port Royal, SC 29935",
+      "lat": 32.3838518,
+      "lng": -80.7000387,
+      "venueType": "lodge_hall",
+      "sizeTier": "small",
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd beach music / Carolina Shag.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "Lessons offered on dance nights (beginner and intermediate classes)",
+        "socialTime": "6:30 PM – 9:00 PM",
+        "scheduleSummary": "Every Wednesday · 6:30–9:00 PM at AMVETS Post 70. The Beaufort Regional Chamber also lists a 2nd Saturday dance each month, 7:00–10:00 PM. Visit Beaufort's calendar lists the Wednesday dance weekly through Dec 29, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and intermediate Carolina Shag classes; lessons free to members. Visitors welcome.",
+      "coverCharge": null,
+      "website": "https://www.beaufortshagclub.com",
+      "sourcePlatform": "official_website",
+      "description": "ACSC member club dedicated to preserving South Carolina's state dance. Weekly Wednesday shag dance and lessons at AMVETS Post 70 on Ribaut Road, verified on the Visit Beaufort tourism calendar (weekly Wednesdays listed through December 2027) and the Beaufort Regional Chamber member listing."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "lowcountry-shaggers-monday-holiday-inn-beaufort",
+      "name": "Lowcountry Shaggers – Monday Night Shag",
+      "organizer": "Lowcountry Shaggers",
+      "city": "Beaufort",
+      "metro": "Beaufort / Hilton Head",
+      "state": "SC",
+      "address": "Holiday Inn, 2225 Boundary St, Beaufort, SC 29902",
+      "lat": 32.4414977,
+      "lng": -80.6965006,
+      "venueType": "hotel",
+      "sizeTier": "small",
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Beach music / Carolina Shag with lessons, special steps and occasional line dancing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "Basic and intermediate classes during the Monday night dance (members)",
+        "socialTime": "6:00 PM – 9:00 PM",
+        "scheduleSummary": "Every Monday · 6:00–9:00 PM at the Holiday Inn, 2225 Boundary St, Beaufort. Club site lists a 2026 board."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Basic and intermediate shag classes ongoing every Monday night (membership required for lessons).",
+      "coverCharge": null,
+      "website": "https://lowcountryshaggers.com/about",
+      "sourcePlatform": "official_website",
+      "description": "Friendly Beaufort shag dance club (listed by SC tourism among SC shag organizations). Meets every Monday night 6–9 PM at the Holiday Inn on Boundary Street for shag dancing and lessons."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "hilton-head-island-carolina-shag-club-friday-heinrichs-hall",
+      "name": "Hilton Head Island Carolina Shag Club – Friday Night Shag",
+      "organizer": "Hilton Head Island Carolina Shag Club (HHICSC)",
+      "city": "Hilton Head Island",
+      "metro": "Beaufort / Hilton Head",
+      "state": "SC",
+      "address": "Christ Lutheran Church, Heinrichs Hall, 829 William Hilton Pkwy (US 278), Hilton Head Island, SC 29928",
+      "lat": 32.175266,
+      "lng": -80.7311557,
+      "venueType": "church_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Club DJs (e.g., DJ The Don per Sept 2026 newsletter).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "Shag lessons 5:30–6:00 PM (Sept–April); line dance lesson 5:00–5:30 PM on the 1st Friday",
+        "socialTime": "6:00 PM – 9:00 PM",
+        "scheduleSummary": "Most Friday nights · 6:00–9:00 PM at Heinrichs Hall. Lessons September–April. Club hosts the Winter Classic at the Sonesta Resort Jan 21–23, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Basic 1, Basic 2 and Special Step shag lessons on Fridays September through April; free to members.",
+      "coverCharge": "$8 (or prepaid social dance card, $80 for 12 admissions)",
+      "website": "https://hiltonheadshagclub.com/",
+      "sourcePlatform": "official_website",
+      "description": "ACSC member club meeting most Friday nights at Christ Lutheran Church's Heinrichs Hall, which the club describes as having an especially nice dance floor with room for shagging and some line dancing. BYOB and BYOF. Verified via club website and the Aug 31, 2026 club newsletter."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "capital-city-shag-club-thursday-vfw-post-8738-lexington",
+      "name": "Capital City Shag Club – Thursday Shag Night",
+      "organizer": "Capital City Shag Club",
+      "city": "Lexington",
+      "metro": "Columbia",
+      "state": "SC",
+      "address": "VFW Post 8738, 424 Cedarcrest Dr, Lexington, SC 29073",
+      "lat": 33.9656591,
+      "lng": -81.2051112,
+      "venueType": "vfw_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Club and guest shag DJs (e.g., DJ Barney Mims, DJ Dan Spivey, DJ Mark Swygert listed on the club calendar).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "Free 30-minute Carolina Shag workshop at 6:00 PM on some nights",
+        "socialTime": "6:30 PM (start)",
+        "scheduleSummary": "Normally Thursdays · starts 6:30 PM at VFW Post 8738, Lexington (ACSC listing: every Thursday except the 3rd Thursday). Club calendar lists 2026 Thursday shag nights through December 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free 30-minute Carolina Shag workshop before some Thursday shag nights.",
+      "coverCharge": null,
+      "website": "https://capitalcityshagclubsc.org/",
+      "sourcePlatform": "official_website",
+      "description": "Columbia-area ACSC member club established in 2008. Normally dances Thursday nights at Lexington VFW Post 8738 and hosts the Shag Extravaganza, DJ Rumble and charity parties. Verified from the club's 2026 event calendar."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "columbia-shag-club-friday-vfw-lexington",
+      "name": "Columbia Shag Club – Friday Night Shag",
+      "organizer": "Columbia Shag Club",
+      "city": "Lexington",
+      "metro": "Columbia",
+      "state": "SC",
+      "address": "The VFW (Post 8738), 424 Cedarcrest Dr, Lexington, SC 29073",
+      "lat": 33.9656591,
+      "lng": -81.2051112,
+      "venueType": "vfw_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd beach music / Carolina Shag.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM (start)",
+        "scheduleSummary": "Every Friday except the 3rd Friday of the month · starts 7:00 PM at the VFW, 424 Cedarcrest Dr, Lexington."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$5.00",
+      "website": "https://www.columbiashagclub.net",
+      "sourcePlatform": "official_website",
+      "description": "Columbia's first shag club (formed 1982) and one of the founders of the Association of Carolina Shag Clubs. Weekly Friday shag dance at the VFW in Lexington, per the club's official website."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "electric-city-shag-club-tuesday-raines-on-main-anderson",
+      "name": "Electric City Shag Club – Tuesday Night Shag",
+      "organizer": "Electric City Shag Club",
+      "city": "Anderson",
+      "metro": "Anderson / Clemson",
+      "state": "SC",
+      "address": "Raines on Main, 312 S Main St, Anderson, SC 29624",
+      "lat": 34.5020131,
+      "lng": -82.6499759,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd beach music / Carolina Shag.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "6:00 PM – 9:00 PM",
+        "scheduleSummary": "Every Tuesday · 6:00–9:00 PM at Raines on Main, downtown Anderson."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": null,
+      "website": "https://electriccityshag.com/",
+      "sourcePlatform": "official_website",
+      "description": "Anderson ACSC member shag club. Weekly Tuesday evening dance at Raines on Main in downtown Anderson, per the club's official website (also listed by ACSC)."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.rbshagclub.org/events.html",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "rb-shag-club-monthly-saturday-spartanburg-shrine-club",
+      "name": "R&B Shag Club – Monthly Saturday Shag Dance",
+      "organizer": "R & B Shag Club of Spartanburg",
+      "city": "Spartanburg",
+      "metro": "Greenville-Spartanburg",
+      "state": "SC",
+      "address": "Spartanburg Shrine Club, 1450 Fernwood-Glendale Rd, Spartanburg, SC 29307",
+      "lat": 34.962586,
+      "lng": -81.8817156,
+      "venueType": "lodge_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "both",
+      "musicNotes": "Guest shag DJs most months (e.g., Bobby Vaughn, Buck Crumpton, Johnny B, Becky Wilson); live beach music band Too Much Sylvia for the December 19, 2026 dance.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 11:00 PM",
+        "scheduleSummary": "Monthly Saturday dance (usually 4th Saturday; no April party) · 7:00–11:00 PM at the Spartanburg Shrine Club. Posted dates include Dec 19, 2026 and Jan 23, Feb 27, Mar 20, May 22, Jun 26, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "December 19, 2026 dance: members free, guests $30; other months not posted",
+      "website": "https://www.rbshagclub.org/events.html",
+      "sourcePlatform": "official_website",
+      "description": "Spartanburg ACSC member club organized in 1981 to preserve rhythm & blues beach music and the Carolina Shag. Monthly Saturday dances at the Spartanburg Shrine Club, with the 2026 and 2027 calendars posted on the club site."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.shagdance.com/clubparties.htm",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "rock-hill-shag-club-monthly-saturday-moose-lodge",
+      "name": "Rock Hill Shag Club – Monthly Saturday Party & Friday Meet & Greet",
+      "organizer": "Rock Hill Shag Club",
+      "city": "Rock Hill",
+      "metro": "Rock Hill / York County",
+      "state": "SC",
+      "address": "Rock Hill Moose Lodge, 1025 Ebinport Rd, Rock Hill, SC 29732",
+      "lat": 34.9598565,
+      "lng": -81.0074211,
+      "venueType": "lodge_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Club and guest shag DJs (e.g., Norman Mills, Chuck Weaver, Frank Price, Ron Blaney).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6,
+          5
+        ],
+        "lessonTime": null,
+        "socialTime": "Saturday party: doors 6:30 PM – 11:00 PM",
+        "scheduleSummary": "Monthly Saturday night party at the Rock Hill Moose Lodge (2026 parties Jan 24, Feb 21, Mar 21, Apr 18, Oct 24, Nov 21, Dec 19) plus Friday night Meet & Greet dances (December 2026: Dec 4 and Dec 11). Club newsletter December 2026 looks ahead to 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Club runs multi-week adult/junior shag class series (beginner through intermediate) taught by its shag instructor team.",
+      "coverCharge": "Saturday parties: members $5, guests $7 (Christmas party $10)",
+      "website": "https://www.rockhillshagclub.com",
+      "sourcePlatform": "official_website",
+      "description": "Rock Hill ACSC member club (244 members in 2026) holding monthly Saturday shag parties and Friday Meet & Greet dances at the Rock Hill Moose Lodge. Verified from the club's December 2026 newsletter and ACSC party listings."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "lake-wylie-shag-club-tuesday-fort-mill-moose-lodge",
+      "name": "Lake Wylie Shag Club – Tuesday Night Shag",
+      "organizer": "Lake Wylie Shag Club",
+      "city": "Fort Mill",
+      "metro": "Rock Hill / York County",
+      "state": "SC",
+      "address": "Fort Mill Moose Lodge, 1676 Harris Rd, Fort Mill, SC 29715",
+      "lat": 35.0081032,
+      "lng": -80.9765651,
+      "venueType": "lodge_hall",
+      "sizeTier": "small",
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Club DJs (Rock Hill Shag Club's December 2026 newsletter lists DJ Ron Blaney for LWSC Tuesday Shag on Dec 8, 15 and 29, 2026).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "Line dancing ~6:00 PM; shag lessons before the dance (club posts, e.g., Basic Plus 5:45–6:30 PM)",
+        "socialTime": "From ~7:15 PM",
+        "scheduleSummary": "Every Tuesday · dance night at the Fort Mill Moose Lodge (ACSC listing: Tuesday 6:00 PM and 1st Saturday of the month). December 2026 Tuesday shag dates confirmed in the Rock Hill Shag Club December 2026 newsletter."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Shag lessons on Tuesday nights before open dancing.",
+      "coverCharge": null,
+      "website": "https://shagdance.com/clubwhere.htm",
+      "sourcePlatform": "association_listing",
+      "description": "Fort Mill / Lake Wylie ACSC member club. Tuesday night shag dancing at the Fort Mill Moose Lodge; December 2026 Tuesday shag dates are listed in the Rock Hill Shag Club's December 2026 newsletter DJ play dates, and the venue is listed by ACSC."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "sumter-shag-club-tuesday-second-mill-lounge",
+      "name": "Sumter Shag Club – Tuesday Night Shag",
+      "organizer": "Sumter Shag Club",
+      "city": "Sumter",
+      "metro": "Sumter",
+      "state": "SC",
+      "address": "Restaurant at Second Mill's Lounge, 2390 Broad St, Sumter, SC 29150",
+      "lat": 33.9572528,
+      "lng": -80.3931698,
+      "venueType": "restaurant",
+      "sizeTier": "small",
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Beach music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:30 PM – 7:00 PM free basic shag lesson (new line dance lesson every 3rd Tuesday)",
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Tuesday · free basic shag lesson 6:30–7:00 PM · dancing 7:00–10:00 PM at Second Mill's Lounge."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free basic shag lessons every Tuesday 6:30–7:00 PM; new line dance lesson every third Tuesday.",
+      "coverCharge": "No cover charge",
+      "website": "https://www.sumtershagclub.com",
+      "sourcePlatform": "news_article",
+      "description": "Sumter ACSC member club founded in 1985. Meets every Tuesday at the Restaurant at Second Mill's Lounge for beach music and shag dancing, confirmed by The Sumter Item (Nov 11, 2026)."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "rhinestone-monday-country-swing-spare-time-greenville",
+      "name": "Rhinestone Monday – Country Swing & Line Dancing",
+      "organizer": "Rhinestone Dance Co.",
+      "city": "Greenville",
+      "metro": "Greenville-Spartanburg",
+      "state": "SC",
+      "address": "Spare Time Greenville, 822 Congaree Rd, Greenville, SC 29607",
+      "lat": 34.8382756,
+      "lng": -82.3156869,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd country and country swing music; song requests welcome.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM (three lessons mixed in)",
+        "socialTime": "6:30 PM – 10:30 PM",
+        "scheduleSummary": "Every Monday · 6:30–10:30 PM · three lessons 7:00–8:30 PM plus social dancing. Rhinestone Dance Fest Feb 12–14, 2027 at Spare Time Greenville."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Three lessons during the night, beginner friendly.",
+      "coverCharge": "$5 per person for the whole night",
+      "website": "https://rhinestone.dance/",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Monday country swing and line dancing night from Rhinestone Dance Co. at Spare Time Greenville, with lessons and social dancing."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "No age restrictions",
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "rhinestone-wild-wing-wednesday-country-swing-greenville",
+      "name": "Rhinestone Wild Wing Wednesday – Country Swing & Line Dancing",
+      "organizer": "Rhinestone Dance Co.",
+      "city": "Greenville",
+      "metro": "Greenville-Spartanburg",
+      "state": "SC",
+      "address": "Wild Wing Cafe, 1025 Woodruff Rd, Greenville, SC 29607",
+      "lat": 34.8351407,
+      "lng": -82.3115101,
+      "venueType": "restaurant",
+      "sizeTier": "small",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd country and country swing music; song requests welcome.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "Three lessons starting 7:30 PM",
+        "socialTime": "7:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Wednesday · 7:00–11:00 PM · three lessons starting 7:30 PM plus social dancing."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Three lessons starting at 7:30 PM.",
+      "coverCharge": "Free all night",
+      "website": "https://rhinestone.dance/",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Wednesday country swing and line dancing night from Rhinestone Dance Co. at Wild Wing Cafe on Woodruff Road, Greenville. Free admission."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "16+",
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "rhinestone-skateland-thursday-country-swing-greenville",
+      "name": "Rhinestone Skateland Thursday – Country Swing & Line Dancing",
+      "organizer": "Rhinestone Dance Co.",
+      "city": "Greenville",
+      "metro": "Greenville-Spartanburg",
+      "state": "SC",
+      "address": "Skateland USA, 7514 White Horse Rd, Greenville, SC 29611",
+      "lat": 34.8820728,
+      "lng": -82.4687053,
+      "venueType": "skating_rink",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd country and country swing music; song requests welcome. A new food truck each week.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "8:00 PM (one lesson)",
+        "socialTime": "8:00 PM – 12:00 AM",
+        "scheduleSummary": "Every Thursday · 8:00 PM–midnight · one lesson at 8:00 PM plus social dancing."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "One lesson at 8:00 PM.",
+      "coverCharge": "$6",
+      "website": "https://rhinestone.dance/",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Thursday country swing and line dancing night from Rhinestone Dance Co. at Skateland USA on White Horse Road, Greenville."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "swing-social-gvl-red-dutch-barn-greer",
+      "name": "Swing Social – 1st & 3rd Tuesday Country Swing & Line Dance",
+      "organizer": "Swing Social (Greenville SC)",
+      "city": "Greer",
+      "metro": "Greenville-Spartanburg",
+      "state": "SC",
+      "address": "The Red Dutch Barn, 902 W Gap Creek Rd, Greer, SC 29651",
+      "lat": 35.0020151,
+      "lng": -82.2776095,
+      "venueType": "event_venue",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country dance music.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "7:00 PM beginner lesson",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "1st & 3rd Tuesdays · beginner lesson 7:00 PM · open dancing 8:00–11:00 PM at The Red Dutch Barn."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner lesson at 7:00 PM.",
+      "coverCharge": "$10 admission",
+      "website": "https://www.swingsocialgvl.com/",
+      "sourcePlatform": "official_website",
+      "description": "Country swing and line dance event based out of Greenville SC, held on the 1st and 3rd Tuesday of the month at The Red Dutch Barn in Greer."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "florence-area-big-band-second-tuesday-seminar-brewing",
+      "name": "Florence Area Big Band – 2nd Tuesday Jazz Band Night",
+      "organizer": "Florence Area Big Band / Seminar Brewing & Elliott's BBQ",
+      "city": "Florence",
+      "metro": "Florence",
+      "state": "SC",
+      "address": "Seminar Brewing & Elliott's BBQ, 551 W Lucas St, Florence, SC 29501",
+      "lat": 34.2205718,
+      "lng": -79.7878896,
+      "venueType": "brewery_bar",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live big band jazz by the Florence Area Big Band.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "6:00 PM – 9:00 PM",
+        "scheduleSummary": "2nd Tuesday of every month · 6:00–9:00 PM · live Florence Area Big Band with dancing, BBQ and local brews. Florence CVB lists dates Jan 12 – Dec 14 (2027 cycle)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": null,
+      "website": "https://visitflo.com/events/e/jazz-band-night-featuring-the-florence-area-big-band-69f6165b7bbd625836c9c543/",
+      "sourcePlatform": "tourism_listing",
+      "description": "Monthly live big band night at Seminar Brewing & Elliott's BBQ in Florence featuring the Florence Area Big Band, promoted by the Florence CVB as an evening of great music and dancing."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "spanish-galleon-night-club-od-resort-north-myrtle-beach",
+      "name": "Spanish Galleon Night Club (OD Beach & Golf Resort) – Beach Music Bands",
+      "organizer": "Spanish Galleon Night Club / Ocean Drive Beach & Golf Resort",
+      "city": "North Myrtle Beach",
+      "metro": "Myrtle Beach",
+      "state": "SC",
+      "address": "Ocean Drive Beach & Golf Resort, 100 N Ocean Blvd, North Myrtle Beach, SC 29582",
+      "lat": 33.8191849,
+      "lng": -78.6711545,
+      "venueType": "hotel",
+      "sizeTier": "large",
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live beach music bands. Verified upcoming: Too Much Sylvia Wed Dec 30, 2026 8 PM; The Embers ft. Craig Woolard NYE Thu Dec 31, 2026 9 PM; Band of Oz Jan 1 and Jan 14, 2027.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [],
+        "lessonTime": null,
+        "socialTime": null,
+        "scheduleSummary": "Select dates · live beach music band nights and shag festival events (SOS, National Shag Dance Championships finals Mar 11–13, 2027 are held here). Check band schedules for dates."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": null,
+      "website": "https://www.spanishgalleonnightclub.com/",
+      "sourcePlatform": "official_website",
+      "description": "Nightclub inside the oceanfront Ocean Drive Beach & Golf Resort, a longtime Ocean Drive shag venue whose club page touts the largest dance floor and top beach music bands from the Carolinas. Hosts the National Shag Dance Championships finals and live beach music band dates into January 2027."
+    }
+  ],
+  "bands": [
+    {
+      "id": "charleston-jazz-orchestra",
+      "name": "Charleston Jazz Orchestra",
+      "city": "Charleston",
+      "metro": "Charleston",
+      "state": "SC",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "subgenre": "Resident big band jazz orchestra",
+      "bio": "Charleston's resident professional big band jazz orchestra presenting swing, holiday big-band classics, and jazz-era repertoire throughout the Lowcountry.",
+      "members": [],
+      "website": "https://charlestonjazz.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Charleston Jazz (Charleston Music Hall / Lowcountry venues)",
+          "city": "Charleston",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "9:30 PM",
+          "scheduleText": "2026 Holiday Swing with Tommy Brown Jr. — Sat Dec 5, 2026 (concert series)",
+          "cover": "$10 – $72",
+          "notes": "Primarily seated concert performances of classic swing-era big band repertoire."
+        }
+      ],
+      "sourceUrl": "https://charlestonjazz.com/event/2026-holiday-swing-8pm/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "florence-area-big-band",
+      "name": "Florence Area Big Band",
+      "city": "Florence",
+      "metro": "Florence",
+      "state": "SC",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Big band swing / jazz",
+      "bio": "Florence, SC community big band that plays a monthly live Jazz Band Night at Seminar Brewing & Elliott's BBQ, promoted as an evening of big band music and dancing.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "florence-area-big-band-second-tuesday-seminar-brewing",
+          "venueName": "Seminar Brewing & Elliott's BBQ",
+          "city": "Florence",
+          "frequency": "monthly",
+          "dayOfWeek": "Tuesday",
+          "startTime": "6:00 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "2nd Tuesday of every month, 6–9 PM (Florence CVB listing, Jan 12 – Dec 14)",
+          "cover": null,
+          "notes": "Live music and dancing."
+        }
+      ],
+      "sourceUrl": "https://visitflo.com/events/e/jazz-band-night-featuring-the-florence-area-big-band-69f6165b7bbd625836c9c543/",
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}

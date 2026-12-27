@@ -1,0 +1,691 @@
+{
+  "wave": "us-new-jersey-statewide",
+  "researchedAt": "2026-12-27",
+  "states": [
+    "NJ"
+  ],
+  "coverage": "statewide",
+  "notes": "New Jersey statewide: Wave 10 NJ records (6 venues, 3 bands) folded in with the dedicated NJ deep sweep (4 venues, 3 bands).",
+  "venues": [
+    {
+      "id": "lets-swing-nj-madison-community-house-madison",
+      "name": "Let's Swing NJ – Live Band Swing Dance",
+      "organizer": "Let's Swing NJ",
+      "city": "Madison",
+      "metro": "Northern New Jersey",
+      "state": "NJ",
+      "address": "Madison Community House, 25 Cook Ave, Madison, NJ 07940",
+      "lat": 40.760892,
+      "lng": -74.415876,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live swing bands 8:00–11:00 PM with DJ'd band breaks and late-night DJ set 11:00–11:30 PM. Verified 2027 lineup: Crescent City Maulers (Jan 9), Swingadelic (Jan 23), Blue Sphere (Feb 6).",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (introductory swing lesson)",
+        "socialTime": "8:00 PM – 11:30 PM (live band 8–11 PM, DJ until 11:30 PM)",
+        "scheduleSummary": "Select Saturdays (typically 2x/month) · 7:00–8:00 PM beginner lesson · 8:00–11:00 PM live band · DJ through 11:30 PM. Verified Jan 9, Jan 23 & Feb 6, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Introductory beginner-friendly swing lesson 7:00–8:00 PM taught by a professional instructor (e.g. Anne Patrone); no partner required.",
+      "coverCharge": "$25",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://letsswingnj.org/",
+      "calendarUrl": "https://letsswingnj.org/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Nonprofit Morris County swing dance series hosting regular live-band Lindy Hop dances at the Madison Community House with a beginner lesson and DJ'd breaks."
+    },
+    {
+      "id": "rob-and-sheila-watermelon-dance-cherry-hill",
+      "name": "The Watermelon Dance & Westie Wednesdays – Rob and Sheila Dance",
+      "organizer": "Rob and Sheila Dance",
+      "city": "Cherry Hill",
+      "metro": "South Jersey / Philadelphia",
+      "state": "NJ",
+      "address": "The Dance Loft NJ, 1652 Kings Hwy N, 2nd Fl, Cherry Hill, NJ 08034",
+      "lat": 39.9152,
+      "lng": -75.009179,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing party with DJs Rob & Sheila, often finishing with a late-night steal dance.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6,
+          3
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "1st & 3rd Saturdays 8:00–8:45 PM (or 7:00 PM check listing) · Wednesdays WCS lessons",
+        "socialTime": "1st & 3rd Saturdays 8:45 PM – 11:30 PM · Wednesdays practice dance",
+        "scheduleSummary": "1st & 3rd Saturdays (The Watermelon Dance; verified Sat Jan 2, 2027: 8:00–8:45 PM lesson, 8:45–11:30 PM social) plus weekly Westie Wednesdays (off Dec 23 & 30)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-levels WCS lesson before the dance covering basics for brand-new dancers, fundamentals, and opposite-role options; no partner needed. BYOB.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": "Unlimited free parking in a well-lit shopping center lot; 15–20 min from Ben Franklin & Walt Whitman Bridges.",
+      "website": "https://robandsheiladance.com/",
+      "calendarUrl": "https://robandsheiladance.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "South Jersey's flagship West Coast Swing hub hosted by pros Rob and Sheila at The Dance Loft in Cherry Hill, featuring twice-monthly Watermelon Saturday parties and weekly Westie Wednesdays."
+    },
+    {
+      "id": "joy2dance-all-wcs-party-hillsborough",
+      "name": "Joy2Dance – ALL West Coast Swing Party",
+      "organizer": "Joy2Dance",
+      "city": "Hillsborough",
+      "metro": "Central New Jersey",
+      "state": "NJ",
+      "address": "Joy2Dance, 178 US-206, Hillsborough, NJ 08844",
+      "lat": 40.535573,
+      "lng": -74.618673,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd all-West Coast Swing social party.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "3:00 PM – 3:45 PM (free newcomer / opposite-role WCS lesson)",
+        "socialTime": "3:45 PM – 7:00 PM",
+        "scheduleSummary": "Monthly Sunday afternoon WCS party · 3:00–3:45 PM newcomer lesson · 3:45–7:00 PM social party. Verified Sun Jan 3, 2027 (instructor Keith Stremmel)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Newcomer WCS lesson 3:00–3:45 PM (also great for learning the opposite role); proceeds donated to the National Dance Institute.",
+      "coverCharge": "$20 (lessons and/or party; cash, Venmo, or Zelle at the door)",
+      "ageLimit": null,
+      "parkingNotes": "Free parking; enter from the back of the building.",
+      "website": "https://patch.com/new-jersey/hillsborough/calendar/event/20270103/ab58adc3-f8e1-453c-9dea-757898f1c4c3/all-west-coast-swing-party",
+      "calendarUrl": null,
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Central Jersey monthly Sunday afternoon all-West Coast Swing charity dance party at Joy2Dance in Hillsborough, benefiting the National Dance Institute."
+    },
+    {
+      "id": "cjds-no-name-dance-suzanne-patterson-princeton",
+      "name": "Central Jersey Dance Society – No Name Dance",
+      "organizer": "Central Jersey Dance Society (CJDS)",
+      "city": "Princeton",
+      "metro": "Central New Jersey",
+      "state": "NJ",
+      "address": "Suzanne Patterson Center, 45 Stockton St, Princeton, NJ 08540",
+      "lat": 40.346678,
+      "lng": -74.66709,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Ballroom"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd mixed social dance playlist featuring East Coast Swing, West Coast Swing, Hustle, Night Club 2-Step, Country 2-Step, and ballroom/Latin.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM (rotating pre-dance lesson)",
+        "socialTime": "Following lesson until 11:00 PM",
+        "scheduleSummary": "Monthly 3rd Saturday · 7:00–11:00 PM (lesson + mixed swing/ballroom social). Verified Dec 19, 2026 & Sat Jan 16, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Pre-dance group lesson included; no partner needed. Light refreshments and snacks served.",
+      "coverCharge": "$15",
+      "ageLimit": null,
+      "parkingNotes": "GPS: 1 Monument Dr. Plenty of parking in the lot next to Suzanne Patterson Center, Morven Mansion parking area, Theological Seminary lot, and nearby streets.",
+      "website": "https://www.centraljerseydance.org/",
+      "calendarUrl": "https://www.centraljerseydance.org/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Monthly Saturday social dance hosted by Central Jersey Dance Society at Princeton's Suzanne Patterson Center, featuring a strong mix of East Coast Swing, West Coast Swing, Hustle, and ballroom."
+    },
+    {
+      "id": "tristate-jazz-society-haddonfield",
+      "name": "Tri-State Jazz Society – Haddonfield Sunday Jazz & Swing Concerts",
+      "organizer": "Tri-State Jazz Society",
+      "city": "Haddonfield",
+      "metro": "South Jersey / Philadelphia",
+      "state": "NJ",
+      "address": "Haddonfield United Methodist Church, 29 Warwick Rd, Haddonfield, NJ 08033",
+      "lat": 39.894776,
+      "lng": -75.037469,
+      "venueType": "church_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Leading professional traditional jazz, hot jazz, and swing ensembles (2027 Haddonfield dates: Miss Maybell & Her Ragtime Romeos Feb 21, The Sleep Chasers Apr 18, Neville Dickie w/ Danny Coots & Dan Levinson Jun 13).",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "2:00 PM – 4:30 PM",
+        "scheduleSummary": "Bi-monthly Sunday afternoons in Haddonfield (alternating with Wallingford, PA) · 2:00–4:30 PM. Verified 2027 NJ dates: Feb 21, Apr 18 & Jun 13, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$10 members / $20 general admission (pay at the door; no advance sales)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.tristatejazz.org/",
+      "calendarUrl": "https://www.tristatejazz.org/the-music/concert-schedule",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Founded in 1988, the Tri-State Jazz Society presents live traditional jazz, ragtime, stride, and swing concerts on Sunday afternoons in Haddonfield, NJ (alternating monthly with Wallingford, PA)."
+    },
+    {
+      "id": "bergen-westies-wcs-ridgefield-park",
+      "name": "Bergen Westies – West Coast Swing Class & Social",
+      "organizer": "Bergen Westies",
+      "city": "Ridgefield Park",
+      "metro": "Northern New Jersey",
+      "state": "NJ",
+      "address": "1 Teaneck Rd, Ridgefield Park, NJ 07660",
+      "lat": 40.842619,
+      "lng": -74.022305,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing following the class.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:30 PM (WCS class)",
+        "socialTime": "Following class until 11:00 PM",
+        "scheduleSummary": "Select Fridays · 7:30–11:00 PM West Coast Swing class & social in Bergen County. Verified Fri Dec 18, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "West Coast Swing class starts at 7:30 PM followed by social dancing until 11:00 PM.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://allevents.in/ridgefield/bergen-westies-wcs-class-and-social/200030975521125",
+      "calendarUrl": null,
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Bergen County Friday evening West Coast Swing class and social dance in Ridgefield Park."
+    },
+    {
+      "id": "rob-and-sheila-tuesday-westies-cherry-hill",
+      "name": "Tuesday Westies – Rob and Sheila Dance (West Coast Swing)",
+      "organizer": "Rob and Sheila Dance",
+      "city": "Cherry Hill",
+      "metro": "South Jersey / Philadelphia",
+      "state": "NJ",
+      "address": "The Dance Loft NJ, 1652 Kings Hwy N, 2nd Fl, Cherry Hill, NJ 08034",
+      "lat": 39.9152001,
+      "lng": -75.0091791,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Social dance party music by DJ Sheila.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:30 PM intermediate drop-in lesson · 8:05 PM beginner lesson (4-week beginner series starts the first Tuesday of each month)",
+        "socialTime": "8:35 PM – about 10:30 PM social dance party",
+        "scheduleSummary": "Every Tuesday · 7:30–10:30 PM · Intermediate lesson 7:30 PM, beginners 8:05 PM, DJ'd West Coast Swing social dance party from 8:35 PM. Confirmed dancing Tue Dec 22, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in intermediate lesson and a progressive beginner series for brand-new dancers or those learning the opposite role. No partner or experience needed.",
+      "coverCharge": "$15 for the night (class + social); first time free; 18 and under free with an adult; $40 for 8 weeks of beginner classes when paid the first Tuesday of the month",
+      "ageLimit": null,
+      "parkingNotes": "Free off-street parking in the Ellisburg Shopping Center lot; ballroom entrance is to the left of Fevzi's Mediterranean restaurant.",
+      "website": "https://robandsheiladance.com/tuesday-westies/",
+      "calendarUrl": "https://robandsheiladance.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Weekly Tuesday West Coast Swing lessons and social dance party hosted by pros Rob and Sheila at The Dance Loft NJ in Cherry Hill. This is the weekly social; the same organizers' 1st/3rd Saturday Watermelon Dances and Westie Wednesdays are already listed separately."
+    },
+    {
+      "id": "west-coast-swing-and-more-confidance-morris-plains",
+      "name": "West Coast Swing & More Dance Party @ ConfiDance",
+      "organizer": "DJ David Muzii",
+      "city": "Morris Plains",
+      "metro": "Northern New Jersey",
+      "state": "NJ",
+      "address": "ConfiDance Center, 32 Gibraltar Dr, Morris Plains, NJ 07950",
+      "lat": 40.857389,
+      "lng": -74.4895652,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ David Muzii spins current, classic and new West Coast Swing, with some Two Step, Hustle and Night Club Two Step; occasional guest dancer-DJs.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:30 PM complimentary intermediate West Coast Swing lesson (e.g. Daniel Cruz)",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "Monthly Friday party · 7:30–11:00 PM · complimentary WCS lesson 7:30 PM, dancing 8:30–11:00 PM. Verified editions Nov 13, 2026, Dec 11, 2026 and Fri Jan 8, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Complimentary lesson at 7:30 PM; all levels welcome.",
+      "coverCharge": "$20 cash, includes lesson and dance; light refreshments; BYOB",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://allevents.in/morris-plains/west-coast-swing-and-more-dance-party-confidance/200031052372634",
+      "calendarUrl": null,
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Monthly Friday-night West Coast Swing dance party at ConfiDance Center in Morris Plains, organized by DJ David Muzii, with a complimentary lesson before the DJ'd social."
+    },
+    {
+      "id": "country-fusion-swing-the-nook-hackettstown",
+      "name": "Country Fusion Swing Dance Lessons – The Nook (Kara Ann)",
+      "organizer": "Country Fusion with Kara Ann",
+      "city": "Hackettstown",
+      "metro": "Northern New Jersey",
+      "state": "NJ",
+      "address": "The Nook @ Rock Ridge Golf Course, 500 Schooleys Mountain Rd, Hackettstown, NJ 07840",
+      "lat": 40.8296969,
+      "lng": -74.821395,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Instructor-led country swing lesson night with country music.",
+      "schedule": {
+        "frequency": "biweekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": "Lesson night runs 7:30 PM – 10:30 PM",
+        "scheduleSummary": "Every other Tuesday · 7:30–10:30 PM country fusion swing lessons. Verified dates Nov 10, Nov 24, Dec 8 and Dec 22, 2026 on The Nook's calendar, continuing from Tue Jan 5, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "No partner and no dance experience needed; drop in on any date. Covers closed hold, timing, footwork, honky-tonk two-step and basic country swing turn patterns.",
+      "coverCharge": "$10 at the door",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.thenooknj.com/",
+      "calendarUrl": "https://www.thenooknj.com/",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Biweekly country fusion swing dance lesson night with instructor Kara Ann at The Nook, a restaurant/live-music venue at Rock Ridge Golf Course in Hackettstown. Described by the venue as one of the first regular country swing offerings in Northern New Jersey."
+    },
+    {
+      "id": "st-pauls-chatham-seasonal-big-band-swing-dances",
+      "name": "St. Paul's Chatham Seasonal Big Band Swing Dances",
+      "organizer": "St. Paul's Episcopal Church, Chatham",
+      "city": "Chatham",
+      "metro": "Northern New Jersey",
+      "state": "NJ",
+      "address": "St. Paul's Episcopal Church, 200 Main St, Chatham, NJ 07928",
+      "lat": 40.7401182,
+      "lng": -74.3804502,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live 18-piece Bottle Hill Big Band playing classic swing-era dance music.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          5,
+          6
+        ],
+        "lessonTime": "Beginner-friendly swing lesson about 30–45 minutes before the band (e.g. 7:00 PM)",
+        "socialTime": "Live big band from about 7:15–7:45 PM until about 10:15 PM",
+        "scheduleSummary": "Seasonal swing dance series with the Bottle Hill Big Band: Valentine's Day Swing Dance Fri Feb 13, 2026; Swing into Summer Sat Jun 27, 2026; Swing into Winter Sat Nov 14, 2026. 2027 dates not yet posted; check stpaulschatham.org/events."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly swing lesson led by instructor Nissreen Almazouni; no experience or partner required.",
+      "coverCharge": "$35 per person (Nov 14, 2026 Swing into Winter)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.stpaulschatham.org/events",
+      "calendarUrl": "https://www.stpaulschatham.org/events",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Community church hall in Chatham hosting a recurring seasonal series of live big band swing dances (Valentine's, summer and winter editions in 2026) with the Bottle Hill Big Band and a beginner swing lesson, open to the public."
+    }
+  ],
+  "bands": [
+    {
+      "id": "swingadelic",
+      "name": "Swingadelic",
+      "city": "Hoboken",
+      "metro": "Northern New Jersey",
+      "state": "NJ",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues"
+      ],
+      "subgenre": "Little big band swing, jump blues & jazz",
+      "bio": "New Jersey's premier 'little big band' founded in 1998 in Hoboken by bassist Dave Post, known for high-energy swing, jump blues, and jazz standards for Lindy Hoppers across NJ and NYC.",
+      "members": [
+        "Dave Post (bass, bandleader)",
+        "Audrey Welber (reeds)",
+        "Michael Weisberger",
+        "John DiSanto",
+        "Bryan Davis",
+        "Carlos Francis",
+        "Neal Pawley",
+        "Alex Jeun",
+        "Rob Edwards",
+        "John Bauers",
+        "Boo Reiners",
+        "Paul Pizzuti"
+      ],
+      "website": "http://www.swingadelic.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "lets-swing-nj-madison-community-house-madison",
+          "venueName": "Madison Community House (Let's Swing NJ)",
+          "city": "Madison",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Let's Swing NJ — Thu Dec 31, 2026 (NYE) & Sat Jan 23, 2027 (lesson 7:00 PM, band 8:00–11:00 PM)",
+          "cover": "$25 (regular Saturday dances)",
+          "notes": "Verified on Let's Swing NJ's official 2026–2027 calendar."
+        }
+      ],
+      "sourceUrl": "https://letsswingnj.org/events/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "the-midiri-brothers-sextet",
+      "name": "The Midiri Brothers Sextet",
+      "city": "Haddon Heights",
+      "metro": "South Jersey / Philadelphia",
+      "state": "NJ",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "Classic Swing Era small-group & big-band arrangements",
+      "bio": "Acclaimed South Jersey swing ensemble led by twin brothers Joe and Paul Midiri, delighting swing dancers and jazz festival audiences with authentic arrangements of Benny Goodman, Artie Shaw, and the Dorsey Brothers.",
+      "members": [
+        "Joe Midiri (clarinet, saxophones)",
+        "Paul Midiri (vibraphone, trombone, drums)"
+      ],
+      "website": "https://www.facebook.com/midiribros",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "tristate-jazz-society-haddonfield",
+          "venueName": "Tri-State Jazz Society (Wallingford, PA / Haddonfield, NJ series)",
+          "city": "Haddonfield",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "2:00 PM",
+          "endTime": "4:30 PM",
+          "scheduleText": "Tri-State Jazz Society concert — Sun Jan 10, 2027 (2:00–4:30 PM, Wallingford PA venue; regular performer for TSJS Haddonfield/Wallingford series)",
+          "cover": "$10 members / $20 general",
+          "notes": "Verified on Tri-State Jazz Society's official 2027 concert schedule."
+        }
+      ],
+      "sourceUrl": "https://www.tristatejazz.org/the-music/concert-schedule",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "bottle-hill-big-band",
+      "name": "Bottle Hill Big Band",
+      "city": "Madison",
+      "metro": "Northern New Jersey",
+      "state": "NJ",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "subgenre": "Classic big band swing",
+      "bio": "Morris County big band named after Madison's historic Bottle Hill district, performing classic swing-era dance charts for community swing dances and concerts in Chatham and Madison, NJ.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "St. Paul's Episcopal Church",
+          "city": "Chatham",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Swing into Winter Featuring the Bottle Hill Big Band & Swing Lessons — Sat Nov 14, 2026 (200 Main St, Chatham, NJ)",
+          "cover": null,
+          "notes": "Verified via AllEvents / Humanitix / TAPinto Chatham."
+        }
+      ],
+      "sourceUrl": "https://www.tapinto.net/towns/chatham/events/swing-into-winter-with-the-bottle-hill-big-band-at-st-paul-s-episcopal-church",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "crescent-city-maulers-nj",
+      "name": "Crescent City Maulers",
+      "city": "North Jersey",
+      "metro": "Northern New Jersey",
+      "state": "NJ",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Jump blues / swing / rhythm & blues",
+      "bio": "New Jersey jump, swing and rhythm & blues band credited with helping bring back 1940s–50s dance traditions in the early 1990s; featured on swing compilations alongside the Brian Setzer Orchestra, Royal Crown Revue and Big Bad Voodoo Daddy. Core members include 'Big Al' Sagnella (guitar, vocals), Tony 'Scams' Salimbene (sax) and Len 'Boom Boom' Zaccaro (drums).",
+      "members": [
+        "'Big Al' Sagnella (guitar, vocals)",
+        "Tony 'Scams' Salimbene (sax)",
+        "Len 'Boom Boom' Zaccaro (drums)"
+      ],
+      "website": "http://www.crescentcitymaulers.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "lets-swing-nj-madison-community-house-madison",
+          "venueName": "Madison Community House (Let's Swing NJ)",
+          "city": "Madison",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Let's Swing NJ swing dance — Sat Dec 5, 2026 and Sat Jan 9, 2027 (lesson 7:00 PM, band 8:00–11:00 PM, DJ until 11:30 PM)",
+          "cover": "$25",
+          "notes": "Verified on Let's Swing NJ's official event calendar."
+        }
+      ],
+      "sourceUrl": "https://letsswingnj.org/events/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "swing-that-cat-camden-county",
+      "name": "Swing That Cat",
+      "city": "Camden County",
+      "metro": "South Jersey / Philadelphia",
+      "state": "NJ",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues"
+      ],
+      "subgenre": "Jump blues / jump, jive & wail swing",
+      "bio": "Female-led Camden County, NJ band playing jump blues, swing, cabaret and New Orleans-flavored dance music ('Dance your tail off!'). Released the original album LEAP; played the 7th Annual West Philly Swing Thing (Nov 13, 2026) and opened for DD Verni & the Cadillac Band's Rock n' Swing show at New Brunswick PAC (Nov 28, 2026).",
+      "members": [
+        "Michele Peraino (vocals)",
+        "Chris Peraino (guitar, co-founder)"
+      ],
+      "website": "https://swingthatcat.band/home",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "118 North",
+          "city": "Wayne, PA",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:00 PM",
+          "endTime": null,
+          "scheduleText": "Swing That Cat with Mighty Joe Castro and the Gravamen — Fri Jan 15, 2027, 8:00 PM (118 North, Wayne, PA)",
+          "cover": null,
+          "notes": "Listed on the band's Bandsintown upcoming dates."
+        },
+        {
+          "venueId": null,
+          "venueName": "New Brunswick Performing Arts Center (Rock n' Swing Show)",
+          "city": "New Brunswick",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Opened for DD Verni & the Cadillac Band — Sat Nov 28, 2026",
+          "cover": null,
+          "notes": "Concert show, not a dance social. Reported by The Jersey Sound."
+        }
+      ],
+      "sourceUrl": "https://swingthatcat.band/home",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "swingman-and-the-misfit-mutts-nj",
+      "name": "Swingman & The Misfit Mutts",
+      "city": "Clifton",
+      "metro": "Northern New Jersey",
+      "state": "NJ",
+      "styles": [
+        "East Coast Swing",
+        "Blues"
+      ],
+      "subgenre": "Swing & blues dance band",
+      "bio": "North Jersey dance band founded by drummer/saxophonist Ray 'Swingman' Grabowski, a contemporary band with swing and blues overtones created for dancing, playing swing, jitterbug, cha-cha and rumba, sometimes with dancers performing among the audience.",
+      "members": [
+        "Ray 'Swingman' Grabowski (drums, sax, founder)",
+        "Rich Fischer (lead guitar)",
+        "Paul 'Butch' Mastranda (bass)",
+        "Kim Latiano (lead vocals)"
+      ],
+      "website": "https://www.swingmanmmb.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Wayne Ale House",
+          "city": "Wayne",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Fri Dec 11, 2026, 8:00–11:00 PM (611 Ratzer Rd, Wayne, NJ)",
+          "cover": null,
+          "notes": "From the band's events page. Restaurant gig; dance floor not confirmed."
+        },
+        {
+          "venueId": null,
+          "venueName": "Athenia Veterans Post – Christmas Dinner Dance",
+          "city": "Clifton",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Fri Dec 18, 2026, 8:00–11:00 PM (Huron Ave, Clifton, NJ)",
+          "cover": "$45 per person",
+          "notes": "Dinner dance listed on the band's events page."
+        },
+        {
+          "venueId": null,
+          "venueName": "Dante's Restaurant – New Year's Eve",
+          "city": "Clifton",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "9:00 PM",
+          "endTime": "12:00 AM",
+          "scheduleText": "Thu Dec 31, 2026, 9:00 PM–12:00 AM (955 Valley Rd, Clifton, NJ)",
+          "cover": null,
+          "notes": "Restaurant gig; dance floor not confirmed."
+        }
+      ],
+      "sourceUrl": "https://www.swingmanmmb.com/events",
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}

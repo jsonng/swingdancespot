@@ -28,11 +28,11 @@ beforeEach(() => {
 const valid = { name: "Jane Doe", email: "jane@example.com", topic: "partnership", message: "Hello, we'd love to partner on an event." };
 
 describe("contact form", () => {
-  it("creates the contact_messages table and keeps 525 venues and 182 bands", () => {
+  it("creates the contact_messages table and keeps 559 venues and 190 bands", () => {
     const tables = (db.prepare("SELECT name FROM sqlite_master WHERE type='table'").all() as { name: string }[]).map((t) => t.name);
     expect(tables).toContain("contact_messages");
-    expect((db.prepare("SELECT COUNT(*) c FROM venues WHERE origin='seed'").get() as { c: number }).c).toBe(525);
-    expect((db.prepare("SELECT COUNT(*) c FROM bands").get() as { c: number }).c).toBe(182);
+    expect((db.prepare("SELECT COUNT(*) c FROM venues WHERE origin='seed'").get() as { c: number }).c).toBe(559);
+    expect((db.prepare("SELECT COUNT(*) c FROM bands").get() as { c: number }).c).toBe(190);
   });
 
   it("POST /api/contact stores a valid message as unread and returns 201", async () => {
