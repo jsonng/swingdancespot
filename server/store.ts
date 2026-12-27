@@ -1,6 +1,6 @@
 import { randomBytes } from "node:crypto";
 import type { DatabaseSync } from "node:sqlite";
-import { findCity, resolveLocation } from "../shared/cities";
+import { findCity, findOklahomaCity, resolveLocation, resolveOklahomaLocation } from "../shared/cities";
 import { isInUSA, stateName } from "../shared/states";
 import type { RegionsResponse } from "../shared/types";
 import { buildScheduleSummary, centralNow, formatHHMM } from "../shared/schedule";
@@ -261,6 +261,8 @@ export function createStore(db: DatabaseSync) {
     let location: { lat: number; lng: number; metro: string; approximate: boolean } | null;
     if (state === "TX") {
       location = resolveLocation(input.city, input.lat, input.lng);
+    } else if (state === "OK") {
+      location = resolveOklahomaLocation(input.city, input.lat, input.lng);
     } else if (hasCoords) {
       location = isInUSA(input.lat as number, input.lng as number)
         ? { lat: input.lat as number, lng: input.lng as number, metro: input.metro?.trim() || input.city.trim(), approximate: false }
@@ -272,7 +274,7 @@ export function createStore(db: DatabaseSync) {
       throw new LocationError(
         hasCoords
           ? "Those coordinates aren't in the USA — double-check latitude and longitude."
-          : state === "TX"
+          : state === "TX" || state === "OK"
             ? "We don't know that city's location yet — add latitude and longitude, or pick a listed city."
             : `We couldn't find that address in ${stateName(state)} — check the street address, city, and state.`,
       );
@@ -288,7 +290,12 @@ export function createStore(db: DatabaseSync) {
       id,
       name: input.name,
       organizer: input.organizer,
-      city: (state === "TX" ? findCity(input.city)?.name : null) ?? input.city,
+      city:
+        (state === "TX"
+          ? findCity(input.city)?.name
+          : state === "OK"
+            ? findOklahomaCity(input.city)?.name
+            : null) ?? input.city,
       metro: location.metro,
       state,
       address: input.address,

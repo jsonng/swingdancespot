@@ -1,6 +1,6 @@
 import { Check, LoaderCircle } from "lucide-react";
 import { useEffect, useMemo, useState, type FormEvent, type ReactNode } from "react";
-import { findCity, TEXAS_CITIES } from "../../shared/cities";
+import { findCity, findOklahomaCity, OKLAHOMA_CITIES, TEXAS_CITIES } from "../../shared/cities";
 import { US_STATES } from "../../shared/states";
 import { MUSIC_TYPES, ORDINALS, SIZE_TIERS, SUBMIT_STYLES, VENUE_TYPES, WEEKDAY_SHORT } from "../../shared/constants";
 import { buildScheduleSummary, formatHHMM } from "../../shared/schedule";
@@ -181,7 +181,12 @@ export function SubmitDanceModal({ open, onClose, onSubmit }: SubmitDanceModalPr
   };
   const toggleIn = <T,>(list: T[], value: T) => (list.includes(value) ? list.filter((v) => v !== value) : [...list, value]);
 
-  const knownCity = draft.state === "TX" ? findCity(draft.city) : null;
+  const knownCity =
+    draft.state === "TX"
+      ? findCity(draft.city)
+      : draft.state === "OK"
+        ? findOklahomaCity(draft.city)
+        : null;
   const videoId = parseYouTubeId(draft.youtubeUrl);
   const summary = useMemo(() => {
     if (draft.daysOfWeek.length === 0) return null;
@@ -369,7 +374,7 @@ export function SubmitDanceModal({ open, onClose, onSubmit }: SubmitDanceModalPr
               <input
                 className="field"
                 name="city"
-                list="tx-cities"
+                list={draft.state === "TX" ? "tx-cities" : draft.state === "OK" ? "ok-cities" : undefined}
                 value={draft.city}
                 onChange={(e) => set("city", e.target.value)}
                 placeholder="City"
@@ -378,6 +383,11 @@ export function SubmitDanceModal({ open, onClose, onSubmit }: SubmitDanceModalPr
               />
               <datalist id="tx-cities">
                 {TEXAS_CITIES.map((c) => (
+                  <option key={c.name} value={c.name} />
+                ))}
+              </datalist>
+              <datalist id="ok-cities">
+                {OKLAHOMA_CITIES.map((c) => (
                   <option key={c.name} value={c.name} />
                 ))}
               </datalist>
