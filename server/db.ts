@@ -28,6 +28,8 @@ import kansasFile from "./data/us-kansas-research.json";
 import idahoFile from "./data/us-idaho-research.json";
 import arkansasFile from "./data/us-arkansas-research.json";
 import maineFile from "./data/us-maine-research.json";
+import westVirginiaFile from "./data/us-west-virginia-research.json";
+import rhodeIslandFile from "./data/us-rhode-island-research.json";
 import nye2026EventsFile from "./data/special-events-nye-2026.json";
 import type { SpecialEvent, VenueRecord } from "../shared/types";
 import { migrateBands, seedBands } from "./bands";
@@ -51,9 +53,10 @@ export const TEXAS_SEED_VENUES = (seedFile as unknown as { venues: VenueRecord[]
  * and Connecticut, Alabama, and Nebraska statewide,
  * and Kansas statewide,
  * and Idaho statewide,
- * and Arkansas and Maine statewide.
+ * and Arkansas and Maine statewide,
+ * and West Virginia and Rhode Island statewide.
  */
-export const US_WAVE_VENUES: VenueRecord[][] = [wave1File, wave2File, caRegionalFile, txRegionalFile, denverFile, wave4File, ocFile, wave5File, wave6File, wave7File, wave8File, wave9File, oklahomaFile, houstonSweepFile, kentuckyFile, atjsFile, newJerseyFile, southCarolinaFile, wave10WiInIaFile, connecticutFile, alabamaFile, nebraskaFile, kansasFile, idahoFile, arkansasFile, maineFile].map(
+export const US_WAVE_VENUES: VenueRecord[][] = [wave1File, wave2File, caRegionalFile, txRegionalFile, denverFile, wave4File, ocFile, wave5File, wave6File, wave7File, wave8File, wave9File, oklahomaFile, houstonSweepFile, kentuckyFile, atjsFile, newJerseyFile, southCarolinaFile, wave10WiInIaFile, connecticutFile, alabamaFile, nebraskaFile, kansasFile, idahoFile, arkansasFile, maineFile, westVirginiaFile, rhodeIslandFile].map(
   (f) => (f as unknown as { venues: VenueRecord[] }).venues,
 );
 /** All seed venues nationwide (Texas first, then US waves), de-duplicated by id. */

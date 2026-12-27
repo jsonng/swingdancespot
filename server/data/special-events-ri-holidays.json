@@ -1,0 +1,81 @@
+{
+  "events": [
+    {
+      "id": "snowball-2027-providence-swings-studio-one-lincoln",
+      "title": "The Snowball – Providence Swings Winter Swing Dance with Paper Moon Jazz Band",
+      "eventType": "special_social",
+      "organizer": "Providence Swings",
+      "venueName": "Studio One RI Dance Complex",
+      "venueId": "studio-one-ri-friday-double-dance-party-lincoln",
+      "city": "Lincoln",
+      "metro": "Greater Providence",
+      "state": "RI",
+      "address": "Studio One RI Dance Complex, 85 Industrial Cir, Suite 4102, Lincoln, RI 02865",
+      "lat": 41.89215,
+      "lng": -71.409395,
+      "date": "2027-01-23",
+      "endDate": null,
+      "lessonTime": "7:00 PM – 8:00 PM",
+      "startTime": "7:00 PM",
+      "endTime": "11:00 PM",
+      "timezone": "America/New_York",
+      "styles": [
+        "Lindy Hop",
+        "Swing"
+      ],
+      "musicType": "live_band",
+      "liveBand": "Paper Moon Jazz Band",
+      "coverCharge": "$28 early bird through Jan 13; $35 regular (online or door); $30 students at door",
+      "ageLimit": null,
+      "ticketUrl": "https://www.zeffy.com/en-US/ticketing/snowball--2027",
+      "website": "https://provswings.com/",
+      "description": "Providence Swings' winter social dance, Saturday, Jan 23, 2027, at Studio One RI in Lincoln. Beginner lesson 7–8 PM, then social dancing to live music by Providence's Paper Moon Jazz Band 8–11 PM. Tickets at the door available; volunteer discounts and scholarships offered.",
+      "tags": [
+        "winter",
+        "live-band",
+        "lindy-hop",
+        "lesson",
+        "special-social"
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "valentines-2027-towers-roger-ceresis-all-starz-narragansett",
+      "title": "Valentine's Day at The Towers – Dance with Roger Ceresi's All Starz",
+      "eventType": "holiday_dance",
+      "organizer": "Friends of the Towers",
+      "venueName": "The Towers",
+      "venueId": null,
+      "city": "Narragansett",
+      "metro": "South County",
+      "state": "RI",
+      "address": "The Towers, 35 Ocean Rd, Narragansett, RI 02882",
+      "lat": 41.429829,
+      "lng": -71.455681,
+      "date": "2027-02-13",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": "7:00 PM",
+      "endTime": "10:00 PM",
+      "timezone": "America/New_York",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Jump Blues"
+      ],
+      "musicType": "live_band",
+      "liveBand": "Roger Ceresi's All Starz",
+      "coverCharge": "$50 per person",
+      "ageLimit": null,
+      "ticketUrl": "https://www.eventbrite.com/e/valentines-day-at-the-towers-tickets-2006066813842",
+      "website": "https://www.thetowersri.com/events/",
+      "description": "Valentine's dance at The Towers, the historic Narragansett landmark, on Saturday, Feb 13, 2027, 7–10 PM. The Towers invites guests to \"dance the night away with Roger Cerisi's Allstars,\" the Rhode Island jump blues/swing band. Cash bar and hors d'oeuvres. The same band played the Towers Valentine's Bash in February 2026.",
+      "tags": [
+        "valentines-day",
+        "live-band",
+        "holiday-dance"
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}

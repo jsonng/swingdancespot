@@ -109,21 +109,21 @@ function extractJsonLdBlocks(html: string): unknown[] {
 }
 
 describe("Cloudflare Worker API (D1)", () => {
-  it("GET /api/health returns approved venue count (642)", async () => {
+  it("GET /api/health returns approved venue count (654)", async () => {
     const res = await req("/api/health");
     expect(res.status).toBe(200);
     const body = (await res.json()) as { ok: boolean; venues: number; pendingSubmissions: number };
     expect(body.ok).toBe(true);
-    expect(body.venues).toBe(642);
+    expect(body.venues).toBe(654);
     expect(body.pendingSubmissions).toBe(0);
   });
 
-  it("GET /api/venues returns all 642 venues and supports state filtering", async () => {
+  it("GET /api/venues returns all 654 venues and supports state filtering", async () => {
     const allRes = await req("/api/venues");
     expect(allRes.status).toBe(200);
     expect(allRes.headers.get("cache-control")).toContain("public");
     const allBody = (await allRes.json()) as { venues: { id: string; state: string; bands: unknown[] }[] };
-    expect(allBody.venues.length).toBe(642);
+    expect(allBody.venues.length).toBe(654);
 
     const txRes = await req("/api/venues?state=TX");
     expect(txRes.status).toBe(200);
@@ -132,34 +132,34 @@ describe("Cloudflare Worker API (D1)", () => {
     expect(txBody.venues.every((v) => v.state === "TX")).toBe(true);
   });
 
-  it("GET /api/bands returns all 223 bands and 327 gigs", async () => {
+  it("GET /api/bands returns all 225 bands and 331 gigs", async () => {
     const res = await req("/api/bands");
     expect(res.status).toBe(200);
     const body = (await res.json()) as { bands: { id: string; gigs: unknown[] }[] };
-    expect(body.bands.length).toBe(223);
+    expect(body.bands.length).toBe(225);
     const totalGigs = body.bands.reduce((sum, b) => sum + b.gigs.length, 0);
-    expect(totalGigs).toBe(327);
+    expect(totalGigs).toBe(331);
   });
 
-  it("GET /api/stats returns nationwide stats with all 39 states + DC", async () => {
+  it("GET /api/stats returns nationwide stats with all 41 states + DC", async () => {
     const res = await req("/api/stats");
     expect(res.status).toBe(200);
     const body = (await res.json()) as {
       summary: { venues: number; bands: number; states: number };
       states: { key: string }[];
     };
-    expect(body.summary.venues).toBe(642);
-    expect(body.summary.bands).toBe(223);
-    expect(body.summary.states).toBe(40);
-    expect(body.states.length).toBe(39);
+    expect(body.summary.venues).toBe(654);
+    expect(body.summary.bands).toBe(225);
+    expect(body.summary.states).toBe(41);
+    expect(body.states.length).toBe(41);
   });
 
-  it("GET /api/regions returns 39 jurisdictions and 642 totalVenues", async () => {
+  it("GET /api/regions returns 41 jurisdictions and 654 totalVenues", async () => {
     const res = await req("/api/regions");
     expect(res.status).toBe(200);
     const body = (await res.json()) as { totalVenues: number; states: { code: string }[] };
-    expect(body.totalVenues).toBe(642);
-    expect(body.states.length).toBe(39);
+    expect(body.totalVenues).toBe(654);
+    expect(body.states.length).toBe(41);
   });
 });
 
@@ -201,7 +201,7 @@ describe("Cloudflare Worker SEO, Sitemap, Robots & Redirects", () => {
 
     const stateLocs = xml.match(/<loc>https:\/\/swingdancespot\.com\/states\/[^<]+<\/loc>/g) ?? [];
     const cityLocs = xml.match(/<loc>https:\/\/swingdancespot\.com\/cities\/[^<]+<\/loc>/g) ?? [];
-    expect(stateLocs.length).toBe(39);
+    expect(stateLocs.length).toBe(41);
     expect(cityLocs.length).toBeGreaterThanOrEqual(250);
   });
 
@@ -216,7 +216,7 @@ describe("Cloudflare Worker SEO, Sitemap, Robots & Redirects", () => {
     const ld = extractJsonLdBlocks(html);
     expect(ld.length).toBeGreaterThanOrEqual(1);
     expect((ld[0] as { "@type": string; numberOfItems: number })["@type"]).toBe("ItemList");
-    expect((ld[0] as { numberOfItems: number }).numberOfItems).toBe(39);
+    expect((ld[0] as { numberOfItems: number }).numberOfItems).toBe(41);
   });
 
   it("GET /states/tx 301-redirects to /states/texas", async () => {

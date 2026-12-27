@@ -1,0 +1,43 @@
+{
+  "events": [
+    {
+      "id": "festival-2027-january-jamboree-morgantown-elks",
+      "title": "January Jamboree 2027 – Western Swing & Honky-Tonk Dance Concert (Levi & The Tonehounds)",
+      "eventType": "festival",
+      "organizer": "Morgantown Swing / All Things Swing",
+      "venueName": "Morgantown Elks Lodge #411",
+      "venueId": null,
+      "city": "Morgantown",
+      "metro": "Morgantown",
+      "state": "WV",
+      "address": "Morgantown Elks Lodge #411, 1138 Chestnut Ridge Rd, Morgantown, WV 26505",
+      "lat": 39.651684,
+      "lng": -79.945146,
+      "date": "2027-01-30",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": "6:00 PM",
+      "endTime": "10:00 PM",
+      "timezone": "America/New_York",
+      "styles": [
+        "Western Swing",
+        "Country Swing",
+        "Swing"
+      ],
+      "musicType": "live_band",
+      "liveBand": "Levi & The Tonehounds with the Jamboree All-Stars",
+      "coverCharge": "$19.99 online / $25 at the door; $35 weekend pass (online)",
+      "ageLimit": null,
+      "ticketUrl": "https://sites.google.com/view/morgantownswing/jam",
+      "website": "https://sites.google.com/view/morgantownswing/jam",
+      "description": "Headline event of the 2nd Annual January Jamboree (Jan 29–31, 2027), a celebration of Appalachia's influence on western swing, honky-tonk and blues. Doors 6 PM, band 7–10 PM. The venue listing confirms a dance floor, with table seating, a cash bar and kitchen open until 9 PM. Other Jamboree events: Friday Jan 29 western swing/blues jam at Andrew White Guitars (6–9 PM, $25 online), free Saturday Jan 30 midday skating, dancing and jamming with Al Anderson at The Shack Neighborhood House in Pursglove (noon–4 PM), and a free Sunday Jan 31 gospel sing at Andrew White Guitars.",
+      "tags": [
+        "festival",
+        "western-swing",
+        "live-band",
+        "dance-floor"
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}

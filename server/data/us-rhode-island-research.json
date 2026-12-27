@@ -1,0 +1,316 @@
+{
+  "wave": "us-rhode-island-statewide",
+  "researchedAt": "2026-12-27",
+  "states": [
+    "RI"
+  ],
+  "coverage": "statewide",
+  "venues": [
+    {
+      "id": "first-on-the-floor-waterfalls-wednesdays-emotive-studio-pawtucket",
+      "name": "Waterfalls Wednesdays – West Coast Swing Lessons & Social (First on the Floor RI)",
+      "organizer": "First on the Floor RI",
+      "city": "Pawtucket",
+      "metro": "Greater Providence",
+      "state": "RI",
+      "address": "Emotive Studio at Lorraine Mills, 560 Mineral Spring Ave, Pawtucket, RI 02860",
+      "lat": 41.872836,
+      "lng": -71.407236,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:15 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Wednesday · Level 2+ class ~7:15–8:00 PM · All-levels class ~8:00–9:00 PM · Social dancing 9:00–11:00 PM. Closed Dec 23 & Dec 30, 2026 for the holidays; resumes Wed Jan 6, 2027.",
+        "excludedDates": [
+          "2026-12-23",
+          "2026-12-30"
+        ]
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-levels class ~8:00–9:00 PM is beginner-friendly and starts from scratch; instructors Matt Davis & Desirae Vasquez of Rising Tide Swing. No partner needed.",
+      "coverCharge": "$20 lesson + dance · $15 with student ID · $10 dance only",
+      "ageLimit": null,
+      "parkingNotes": "Free parking in the Lorraine Mills lot. Emotive Studio is upstairs inside the historic Lorraine Mills; for GPS, search \"Ink Solutions\" (standalone building across from Lorraine Fabrics).",
+      "website": "https://www.firstonthefloorri.com/",
+      "calendarUrl": "https://www.firstonthefloorri.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Weekly West Coast Swing night run by First on the Floor RI, a welcoming WSDC-affiliated community of 500+ members, at Emotive Studio inside the historic Lorraine Mills in Pawtucket. Two lessons precede two hours of social dancing. First on the Floor also hosts the Northeast Swing Classic WSDC event."
+    },
+    {
+      "id": "first-on-the-floor-sunday-social-emotive-studio-pawtucket",
+      "name": "Sunday Social – West Coast Swing (First on the Floor RI)",
+      "organizer": "First on the Floor RI",
+      "city": "Pawtucket",
+      "metro": "Greater Providence",
+      "state": "RI",
+      "address": "Emotive Studio at Lorraine Mills, 560 Mineral Spring Ave, Pawtucket, RI 02860",
+      "lat": 41.872836,
+      "lng": -71.407236,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "6:00 PM – 10:00 PM",
+        "scheduleSummary": "Sundays during the indoor season (November–April) at Emotive Studio · Social dancing 6:00–10:00 PM. In summer (about May–October) the Sunday social moves outdoors to the Van Leesten Memorial Bridge in Providence."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Social dance; some Sundays add an all-levels lesson (e.g., the Dec 20, 2026 holiday party had a 7:30 PM lesson).",
+      "coverCharge": "$10",
+      "ageLimit": null,
+      "parkingNotes": "Free parking in the Lorraine Mills lot; studio is upstairs.",
+      "website": "https://www.firstonthefloorri.com/events",
+      "calendarUrl": "https://www.firstonthefloorri.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "First on the Floor RI's Sunday evening West Coast Swing social, held indoors at Emotive Studio in Pawtucket from November through April. Recent Sunday editions included a holiday WCS party (Dec 20, 2026) and a West Coast Swing & Country Swing social (Dec 27, 2026)."
+    },
+    {
+      "id": "first-on-the-floor-summer-sundays-van-leesten-bridge-providence",
+      "name": "Summer Sunday West Coast Swing on the Bridge (First on the Floor RI)",
+      "organizer": "First on the Floor RI",
+      "city": "Providence",
+      "metro": "Greater Providence",
+      "state": "RI",
+      "address": "Michael S. Van Leesten Memorial Bridge (Providence Pedestrian Bridge), Bridge St at James St, Providence, RI 02903",
+      "lat": 41.820359,
+      "lng": -71.405207,
+      "venueType": "outdoor_public_space",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Outdoor DJ'd social dancing on the pedestrian bridge.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "6:00 PM (free beginner lesson)",
+        "socialTime": "7:00 PM",
+        "scheduleSummary": "Summer season only (about June–October), Sundays outdoors on the Van Leesten Memorial Bridge · Free beginner lesson ~6:00 PM (part of Providence Fitness in the Parks) · WCS social ~7:00 PM. 2026 season ran June 14–October; some Sundays added a 5 PM intermediate lesson."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner West Coast Swing lesson (donations encouraged) before the social; occasional Sundays feature Country Swing basics.",
+      "coverCharge": "Free beginner lesson (donations encouraged); social pricing not listed",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.firstonthefloorri.com/events",
+      "calendarUrl": "https://www.firstonthefloorri.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Seasonal outdoor Sunday West Coast Swing community dance on Providence's pedestrian bridge over the Providence River, organized by First on the Floor RI. Held each summer (2025 and 2026 seasons confirmed); returns in summer 2027, with exact start date to be announced. Weather cancellations happen."
+    },
+    {
+      "id": "studio-one-ri-friday-double-dance-party-lincoln",
+      "name": "Friday Night Double Dance Party – West Coast Swing & Ballroom (Studio One RI)",
+      "organizer": "Studio One RI Dance Complex",
+      "city": "Lincoln",
+      "metro": "Greater Providence",
+      "state": "RI",
+      "address": "Studio One RI Dance Complex, 85 Industrial Cir, Suite 4102, Lincoln, RI 02865",
+      "lat": 41.89215,
+      "lng": -71.409395,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing",
+        "Ballroom"
+      ],
+      "musicType": "dj",
+      "musicNotes": "West Coast Swing room in the Blue Ballroom with DJ Wes Cooper; traditional ballroom mix in the Main Ballroom with DJ John Soares.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:30 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Friday · Complimentary group lesson 7:30–8:00 PM (Main Ballroom) · Open dancing 8:00–10:00 PM in two rooms (West Coast Swing in the Blue Ballroom, ballroom mix in the Main Ballroom). Upcoming cancellations: Fri Jan 1 and Fri Jan 22, 2027.",
+        "excludedDates": [
+          "2027-01-01",
+          "2027-01-22"
+        ]
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Complimentary group lesson 7:30–8:00 PM in the Main Ballroom; lesson changes weekly.",
+      "coverCharge": "$15 per person (covers both rooms)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://studio1ri.com/",
+      "calendarUrl": "https://studio1ri.com/faq/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Weekly Friday night dance party at Studio One RI Dance Complex in Lincoln, which has one of the largest dance floors in Rhode Island (over 2,300 sq ft). The night splits into a dedicated West Coast Swing room and a ballroom room, after a short complimentary lesson. $15 admission includes both rooms and light refreshments."
+    },
+    {
+      "id": "studio-one-ri-first-thursday-wcs-dance-party-lincoln",
+      "name": "First Thursday West Coast Swing Dance Party (Studio One RI)",
+      "organizer": "Studio One RI Dance Complex",
+      "city": "Lincoln",
+      "metro": "Greater Providence",
+      "state": "RI",
+      "address": "Studio One RI Dance Complex, 85 Industrial Cir, Suite 4102, Lincoln, RI 02865",
+      "lat": 41.89215,
+      "lng": -71.409395,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "First Thursday of the month · West Coast Swing group lesson 7:00 PM · Open dancing 8:00–10:00 PM. Listed on Studio One RI's calendar as a monthly series of 10 dates starting Dec 3, 2026 (through Sep 2027)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "West Coast Swing group lesson at 7:00 PM before the dance party.",
+      "coverCharge": "$15 lesson & dance · $10 dance only",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://studio1ri.com/",
+      "calendarUrl": "https://studio1ri.com/faq/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Monthly first-Thursday West Coast Swing dance party at Studio One RI in Lincoln, with a group lesson at 7 PM followed by open West Coast Swing dancing 8–10 PM."
+    },
+    {
+      "id": "myrtle-paper-moon-jazz-band-first-friday-east-providence",
+      "name": "Paper Moon Jazz Band First Friday Swing Night (Myrtle)",
+      "organizer": "Myrtle",
+      "city": "East Providence",
+      "metro": "Greater Providence",
+      "state": "RI",
+      "address": "Myrtle, 134 Waterman Ave, East Providence, RI 02914",
+      "lat": 41.823597,
+      "lng": -71.373993,
+      "venueType": "bar_club",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Swing",
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live Paper Moon Jazz Band residency: Django Reinhardt-inspired jazz and Swing Era standards from the 1920s–40s.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Monthly residency, usually the first Friday (8:00–11:00 PM). Recent dates: Sep 4, Nov 6, Dec 4, 2026; next listed Fri Jan 8, 2027 (second Friday, after New Year's Day)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "No cover",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.givemyrtle.com/upcoming-events",
+      "calendarUrl": "https://www.givemyrtle.com/upcoming-events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Monthly live swing-jazz night at Myrtle, a bar and arts venue in East Providence. The venue's listing says the Paper Moon Jazz Band returns for its residency every first Friday, 8–11 PM, no cover, and \"Dancing encouraged! Come dance the night away.\" No lesson is listed."
+    }
+  ],
+  "bands": [
+    {
+      "id": "paper-moon-jazz-band-providence",
+      "name": "Paper Moon Jazz Band",
+      "city": "Providence",
+      "metro": "Greater Providence",
+      "state": "RI",
+      "styles": [
+        "Swing",
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Hot jazz, gypsy jazz & Swing Era standards",
+      "bio": "Rhode Island-based hot jazz band, twice named \"Favorite Jazz Act\" by Motif Magazine, playing traditional and gypsy jazz from Django Reinhardt to Frank Sinatra; offers swing dance jazz band services.",
+      "members": [],
+      "website": "https://www.papermoonjazzband.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "myrtle-paper-moon-jazz-band-first-friday-east-providence",
+          "venueName": "Paper Moon Jazz Band First Friday Swing Night (Myrtle)",
+          "city": "East Providence",
+          "frequency": "monthly",
+          "dayOfWeek": "Friday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Monthly residency at Myrtle, usually first Fridays, 8–11 PM; next listed Fri Jan 8, 2027",
+          "cover": "No cover",
+          "notes": "Myrtle listing: \"Dancing encouraged! Come dance the night away with the Paper Moon Jazz Band!\""
+        },
+        {
+          "venueId": null,
+          "venueName": "Studio One RI Dance Complex (Providence Swings Snowball)",
+          "city": "Lincoln",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Providence Swings Snowball dance, Sat Jan 23, 2027, Studio One RI, Lincoln (beginner lesson 7–8 PM, live-band social dance 8–11 PM)",
+          "cover": "$28 early bird through Jan 13; $35 regular",
+          "notes": "Announced by Providence Swings as the Snowball band."
+        }
+      ],
+      "sourceUrl": "https://www.givemyrtle.com/upcoming-events/7kgybeht7jkmd4jlglpfm928lf4f2g",
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}

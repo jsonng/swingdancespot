@@ -1,0 +1,289 @@
+{
+  "venues": [
+    {
+      "id": "morgantown-swing-tuesday-monongalia-arts-center",
+      "name": "Morgantown Swing Tuesday Guided Swing Dance Party (Monongalia Arts Center)",
+      "organizer": "Morgantown Swing Dance Community (Morgantown Swing, WVU Swing Dance & All Things Swing)",
+      "city": "Morgantown",
+      "metro": "Morgantown",
+      "state": "WV",
+      "address": "Monongalia Arts Center (The MAC), 107 High St, Morgantown, WV 26505",
+      "lat": 39.628026,
+      "lng": -79.957508,
+      "venueType": "arts_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing music for the open dance floor.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 8:00 PM",
+        "scheduleSummary": "Every Tuesday · All-levels lesson 7:00–7:30 PM · Open dance floor with DJ 7:30–8:00 PM. Closed Dec 22 & 29, 2026; resumes Tue Jan 5, 2027.",
+        "excludedDates": [
+          "2026-12-22",
+          "2026-12-29"
+        ]
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-levels lesson at 7:00 PM designed for first-timers; no partner or experience needed.",
+      "coverCharge": "Sliding-scale donation ($1–5 Swing Supporter, $6–10 Lindy Leader, $11+ Big Band Patron); punch cards and Pay-It-Forward passes available",
+      "ageLimit": null,
+      "parkingNotes": "Street meters and city lots downtown.",
+      "website": "https://www.morgantownswing.com/",
+      "calendarUrl": "https://sites.google.com/view/morgantownswing/where-to-dance/tuesdays",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Morgantown's weekly community Lindy Hop and swing night, a drop-in 'guided dance party' at the Monongalia Arts Center downtown. Morgantown Swing Dance Community is a collaboration of Morgantown Swing, WVU Swing Dance and All Things Swing, and was profiled by WDTV in August 2026. Related offerings that are lessons rather than socials: free WVU Swing Dance Club intro lessons on select Wednesdays (WVU Agricultural Sciences Building) and All Things Swing's Thursday progressive series at Andrew White Guitars (lesson plus open practice)."
+    },
+    {
+      "id": "socialsteps-wednesday-wcs-st-albans-american-legion-73",
+      "name": "SocialSteps Wednesday West Coast Swing Lessons & Social (St. Albans American Legion Post 73)",
+      "organizer": "SocialSteps (Charleston West Coast Swing)",
+      "city": "St. Albans",
+      "metro": "Charleston / Kanawha Valley",
+      "state": "WV",
+      "address": "St. Albans American Legion Post 73, 1011 Pennsylvania Ave, St. Albans, WV 25177",
+      "lat": 38.382453,
+      "lng": -81.836651,
+      "venueType": "lodge_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing music; themed nights such as 'West Coast Swing Soul Night' spin soul, R&B and blues WCS tracks.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM Level 2 · 7:30 PM – 8:00 PM Beginner series",
+        "socialTime": "8:00 PM – 9:15 PM",
+        "scheduleSummary": "Most Wednesdays · Level 2 workshop 7:00–7:30 PM · Beginner series lesson 7:30 PM (4-week series starting the 1st Wednesday of the month; next series starts Wed Jan 6, 2027) · Open social dancing about 8:00–9:15 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "4-week beginner West Coast Swing series, $10 per person per week (cash); no partner or experience needed. Level 2 workshop for dancers who know the basics.",
+      "coverCharge": "$10 per person per week (cash)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://allevents.in/org/socialsteps/20595012",
+      "calendarUrl": "https://allevents.in/org/socialsteps/20595012",
+      "sourcePlatform": "allevents",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "West Coast Swing lessons followed by social dancing on Wednesday nights at St. Albans American Legion Post 73, run by SocialSteps (Facebook: charlestonwestcoastswing). Weekly Wednesday Level 2 workshops ran through Dec 16, 2026, and the next 4-week beginner series is listed for Jan 6, 13 and 20, 2027. Mary Louise King's Charleston dance listing also describes West Coast Swing meeting Wednesdays at this American Legion with a lesson and social dancing. No alcohol permitted. SocialSteps has also hosted Saturday WCS workshop/social events and occasional country swing workshops here."
+    },
+    {
+      "id": "bluefield-area-shag-society-tuesday-princeton-elks",
+      "name": "Bluefield Area Shag Society – Tuesday Carolina Shag Night (Princeton Elks Club)",
+      "organizer": "Bluefield Area Shag Society (BASS)",
+      "city": "Princeton",
+      "metro": "Bluefield / Princeton",
+      "state": "WV",
+      "address": "Princeton Elks Lodge #1459, 270 Princeton Elks St, Princeton, WV 24739",
+      "lat": 37.329968,
+      "lng": -81.146117,
+      "venueType": "lodge_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Beach music for Carolina Shag.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:00 PM – 6:30 PM (line dancing lesson)",
+        "socialTime": "6:30 PM – 8:30 PM",
+        "scheduleSummary": "Every Tuesday, all year · Line dancing lesson 6:00–6:30 PM · Carolina Shag open dancing 6:30–8:30 PM at the Princeton Elks Club."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Come for the lesson, stay for the dancing; first visit is free and no partner is needed. Beginner shag series offered periodically.",
+      "coverCharge": "First visit free; $3 members / $5 non-members weekly; $20 annual membership",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.bluefieldshag.com/",
+      "calendarUrl": "https://www.bluefieldshag.com/events.html",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "501(c)(7) nonprofit Carolina Shag club founded in 2004, dancing every Tuesday at the Princeton Elks Club. The club also runs monthly socials and fundraisers, including shag dances at Ole No. 3 Tavern and Grill in Bluefield (WVVA, March and August 2026)."
+    },
+    {
+      "id": "mid-ohio-valley-shag-club-thursday-parkersburg-moose",
+      "name": "Mid Ohio Valley Shag Club – Thursday Shag Dancing (Parkersburg Moose Lodge)",
+      "organizer": "Mid Ohio Valley Shag Club (Mid Ohio Valley Shaggers Inc.)",
+      "city": "Parkersburg",
+      "metro": "Mid-Ohio Valley",
+      "state": "WV",
+      "address": "Parkersburg Moose Lodge #1118, 1 Moose Ln, Parkersburg, WV 26101",
+      "lat": 39.248515,
+      "lng": -81.559043,
+      "venueType": "lodge_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Beach music for Carolina Shag.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 9:00 PM",
+        "scheduleSummary": "Every Thursday · Shag dancing 7:00–9:00 PM at the Parkersburg Moose Lodge; come early for a bite to eat. Listed Thursdays include Dec 17, 24 & 31, 2026 and Jan 7 & 14, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Club invites newcomers to learn the shag; free dance lessons have been offered (e.g., beginning Feb 5, 2026).",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://allevents.in/parkersburg/mid-ohio-valley-shag-club-weekly-shag-dancing/200030922297955",
+      "calendarUrl": "https://allevents.in/parkersburg/mid-ohio-valley-shag-club-weekly-shag-dancing/200030922297955",
+      "sourcePlatform": "allevents",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Carolina Shag club dedicated to preserving the shag in the Mid-Ohio Valley. Weekly Thursday dancing at the Parkersburg Moose Lodge is confirmed by the club's recurring AllEvents listing running into January 2027 and the club's 2026 Facebook posts. Also hosts an annual 'Shaggin by the River' riverside party."
+    },
+    {
+      "id": "charleston-area-shag-society-friday-st-albans-water-company",
+      "name": "Charleston Area Shag Society – Friday Shag Dancing (St. Albans Water Company)",
+      "organizer": "Charleston Area Shag Society (CASS WV)",
+      "city": "St. Albans",
+      "metro": "Charleston / Kanawha Valley",
+      "state": "WV",
+      "address": "St. Albans Water Company party room (downstairs), 1499 MacCorkle Ave SW, St. Albans, WV 25177",
+      "lat": 38.387528,
+      "lng": -81.820298,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Shag dancing to DJs playing beach music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "6:30 PM (free lesson, sometimes offered)",
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "Most Fridays · Optional free shag lesson sometimes at 6:30 PM · Shag dancing 7:00–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free shag lesson sometimes offered at 6:30 PM; the club has also announced beginner shag classes.",
+      "coverCharge": "$4 members / $8 non-members (per Charleston WV Dance listing)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.facebook.com/WVSHAGCASS/",
+      "calendarUrl": "https://www.facebook.com/WVSHAGCASS/",
+      "sourcePlatform": "facebook",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Carolina Shag club (est. 1998) in the Charleston area and ACSC member club. The club's Facebook page lists 1499 MacCorkle Avenue SW, St. Albans, and posted on Dec 24, 2026. Friday schedule, times and cover come from Mary Louise King's Charleston dance listing and the Shepherd's Center of Charleston December 2024 newsletter; the ACSC directory lists the club at the St. Albans Water Co. every Friday at 7:00 PM. The club also organizes shag parties, including a July 25, 2026 party at the Belpre Shrine Club in Belpre, Ohio."
+    },
+    {
+      "id": "big-band-200-club-osiris-shrine-wheeling",
+      "name": "Big Band 200 Club Dances (Osiris Shrine Ballroom)",
+      "organizer": "Big Band 200 Club",
+      "city": "Wheeling",
+      "metro": "Wheeling / Northern Panhandle",
+      "state": "WV",
+      "address": "Osiris Shrine, 91 Kruger St, Wheeling, WV 26003",
+      "lat": 40.042765,
+      "lng": -80.658084,
+      "venueType": "ballroom",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Ballroom (Foxtrot, Waltz)"
+      ],
+      "musicType": "both",
+      "musicNotes": "Usually a live big band (often the Wally Gingers Orchestra, sometimes Wally Merriman); some dances use a DJ.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "About 4–5 Saturday dances a year, 7:00–10:00 PM, at the Osiris Shrine ballroom. Most recent listed dance: Sat Dec 5, 2026 with the Wally Gingers Orchestra. 2027 dates not yet published."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$35 per person, $15 students with ID (Dec 2025 club pricing); dance subscription $85 per person",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.facebook.com/profile.php?id=100069932496432",
+      "calendarUrl": "https://stayhappening.com/e/the-wally-gingers-orchestra-at-big-band-200-club-E2IT03X3WSE",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Long-running Wheeling big band dance club (formerly the Swinging 200 Club) that holds several ballroom dances a year with live big bands for swing, foxtrot and ballroom dancing. Non-members may attend. Dress code: coat and tie for gentlemen, dressy attire for ladies; BYOB, coffee and doughnuts at intermission. Reservations through the membership chair. No 2027 dates were published as of Dec 27, 2026, so check the club's Facebook page before going."
+    }
+  ],
+  "bands": [
+    {
+      "id": "levi-and-the-tonehounds-morgantown",
+      "name": "Levi & The Tonehounds",
+      "city": "Morgantown",
+      "metro": "Morgantown",
+      "state": "WV",
+      "styles": [
+        "Western Swing",
+        "Country Swing",
+        "Swing"
+      ],
+      "subgenre": "Western swing / rockabilly / honky-tonk",
+      "bio": "Morgantown and Berkeley Springs, WV western swing and rockabilly band led by Levi Houston Sanders, recreating the sounds of Bob Wills and his Texas Playboys. Sanders is also a member of the bluegrass band the Hillbilly Biscuits.",
+      "members": [
+        "Levi Houston Sanders (leader)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Morgantown Elks Lodge #411",
+          "city": "Morgantown",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "7:00 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "January Jamboree 2027 headline Western Swing & Honky-Tonk dance concert, Sat Jan 30, 2027, doors 6 PM, band 7–10 PM, Morgantown Elks Lodge #411",
+          "cover": "$19.99 online / $25 at the door; $35 weekend pass",
+          "notes": "With the Jamboree All-Stars. Venue lists a dance floor, table seating, cash bar and kitchen open until 9 PM."
+        }
+      ],
+      "sourceUrl": "https://sites.google.com/view/morgantownswing/jam",
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}
