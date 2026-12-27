@@ -1,0 +1,79 @@
+{
+  "events": [
+    {
+      "id": "valentines-2027-mobile-big-band-society-dinner-dance-uss-alabama",
+      "title": "Valentine's Dinner Dance with Mobile Big Band Society",
+      "eventType": "holiday_dance",
+      "organizer": "Mobile Big Band Society",
+      "venueName": "USS Alabama Battleship Memorial Park (Aircraft Pavilion)",
+      "venueId": null,
+      "city": "Mobile",
+      "metro": "Mobile",
+      "state": "AL",
+      "address": "USS Alabama Battleship Park, 2703 Battleship Pkwy, Mobile, AL 36602",
+      "lat": 30.684373,
+      "lng": -88.0153161,
+      "date": "2027-02-12",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": "6:30 PM",
+      "endTime": "9:30 PM",
+      "timezone": "America/Chicago",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "musicType": "live_band",
+      "liveBand": "Mobile Big Band Society (Chip Herrington)",
+      "coverCharge": "$65",
+      "ageLimit": null,
+      "ticketUrl": "https://www.eventbrite.com/e/valentines-dinner-dance-with-mobile-big-band-society-tickets-2005974451584",
+      "website": "https://www.mobilebigband.org/event/valentines-dinner-dance-with-mobile-big-band-society/",
+      "description": "Annual Valentine's dinner dance with live big band music for swing, cha cha, waltz and rumba, a catered buffet dinner and cash bar, surrounded by vintage aircraft at the USS Alabama Battleship Memorial Park. Listed on the Mobile Big Band Society events page for Friday, Feb 12, 2027, 6:30–9:30 PM.",
+      "tags": [
+        "valentines-2027",
+        "live-band",
+        "big-band",
+        "dinner-dance"
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "festival-2027-rocket-city-swing-huntsville",
+      "title": "Rocket City Swing 2027",
+      "eventType": "festival",
+      "organizer": "Rocket City Swing / Rocket Westies",
+      "venueName": "Marriott Huntsville at the Space & Rocket Center",
+      "venueId": null,
+      "city": "Huntsville",
+      "metro": "Huntsville",
+      "state": "AL",
+      "address": "Marriott Huntsville at the Space & Rocket Center, 5 Tranquility Base, Huntsville, AL 35805",
+      "lat": 34.7110092,
+      "lng": -86.6496182,
+      "date": "2027-11-11",
+      "endDate": "2027-11-14",
+      "lessonTime": null,
+      "startTime": null,
+      "endTime": null,
+      "timezone": "America/Chicago",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "liveBand": null,
+      "coverCharge": null,
+      "ageLimit": null,
+      "ticketUrl": null,
+      "website": "https://rocketcityswing.com/",
+      "description": "WSDC registry West Coast Swing weekend with leveled workshops, intensives, competitions and social dancing, formerly known as Westies on the Water. The official site lists the 2027 edition for Nov 11–14, 2027 in Huntsville (2026 was on hiatus/Nov 19–22 listing).",
+      "tags": [
+        "festival-2027",
+        "west-coast-swing",
+        "competition"
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}

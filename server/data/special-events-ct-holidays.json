@@ -1,0 +1,118 @@
+{
+  "events": [
+    {
+      "id": "nye-2026-vinnies-jump-and-jive-swing-dance-middletown",
+      "title": "Vinnie's Jump & Jive New Year's Eve Swing Dance",
+      "eventType": "holiday_dance",
+      "organizer": "Vinnie's Jump & Jive",
+      "venueName": "Vinnie's Jump & Jive",
+      "venueId": "vinnies-jump-and-jive-second-saturday-swing-middletown",
+      "city": "Middletown",
+      "metro": "Middletown",
+      "state": "CT",
+      "address": "635 Main St, Middletown, CT 06457",
+      "lat": 41.56371,
+      "lng": -72.651829,
+      "date": "2026-12-31",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": "7:30 PM",
+      "endTime": "10:30 PM",
+      "timezone": "America/New_York",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Swing"
+      ],
+      "musicType": "dj",
+      "liveBand": null,
+      "coverCharge": "$10",
+      "ageLimit": null,
+      "ticketUrl": "https://www.vinniesjumpandjive.com/happenings/",
+      "website": "https://www.vinniesjumpandjive.com/happenings/",
+      "description": "New Year's Eve swing dance at Vinnie's Jump & Jive in Middletown with DJ Dan Multer, Thursday Dec 31, 2026, 7:30–10:30 PM, $10.",
+      "tags": [
+        "nye-2026",
+        "swing",
+        "dj"
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "nye-2026-midnight-in-mystic-masquerade-haley-mansion",
+      "title": "Midnight in Mystic: A NYE Masquerade with The Cartells",
+      "eventType": "holiday_dance",
+      "organizer": "Inn at Mystic / Haley Mansion",
+      "venueName": "Haley Mansion (Inn at Mystic)",
+      "venueId": null,
+      "city": "Mystic",
+      "metro": "Southeastern Connecticut",
+      "state": "CT",
+      "address": "9 Williams Ave, Mystic, CT 06355",
+      "lat": 41.350041,
+      "lng": -71.959196,
+      "date": "2026-12-31",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": "7:00 PM",
+      "endTime": "11:59 PM",
+      "timezone": "America/New_York",
+      "styles": [
+        "Swing",
+        "Ballroom"
+      ],
+      "musicType": "live_band",
+      "liveBand": "The Cartells",
+      "coverCharge": null,
+      "ageLimit": null,
+      "ticketUrl": "https://business.mysticchamber.org/holiday-happenings/Details/midnight-in-mystic-a-nye-masquerade-1954747",
+      "website": "https://www.innatmystic.com/",
+      "description": "New Year's Eve dinner dance at the historic Haley Mansion in Mystic: cocktails 7–8 PM, elevated dinner, live music by The Cartells (a Connecticut swing/jazz dance band) and dancing throughout the evening, with a midnight champagne toast. Cocktail or formal attire; masquerade optional.",
+      "tags": [
+        "nye-2026",
+        "live-band",
+        "dinner-dance",
+        "historic-hotel"
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "workshop-2027-mario-stephanie-robau-polish-home-windsor-locks",
+      "title": "Mario & Stephanie Robau Workshop Weekend (Hustle, West Coast Swing & C&W Two-Step)",
+      "eventType": "workshop",
+      "organizer": "Ken Mercik (DJKenM)",
+      "venueName": "Polish Home",
+      "venueId": "ken-mercik-friday-wcs-polish-home-windsor-locks",
+      "city": "Windsor Locks",
+      "metro": "Hartford",
+      "state": "CT",
+      "address": "9 First St, Windsor Locks, CT 06096",
+      "lat": 41.919731,
+      "lng": -72.62973,
+      "date": "2027-01-15",
+      "endDate": "2027-01-17",
+      "lessonTime": "7:00 PM (Fri)",
+      "startTime": "7:00 PM",
+      "endTime": "5:00 PM (Sun)",
+      "timezone": "America/New_York",
+      "styles": [
+        "West Coast Swing",
+        "Hustle",
+        "Country Two-Step"
+      ],
+      "musicType": "dj",
+      "liveBand": null,
+      "coverCharge": "$15 pre-reg / $20 at door per workshop; weekend package $100 pre-reg / $120 at door",
+      "ageLimit": null,
+      "ticketUrl": "https://www.djkenm.com/",
+      "website": "https://www.djkenm.com/",
+      "description": "Workshop weekend with Mario & Stephanie Robau at the Polish Home: Friday Hustle lessons and dance 9 PM–midnight; Saturday WCS workshops and dance 8–11 PM; Sunday C&W Two-Step with Stephanie Robau. No true-beginner classes; open to all, no partner required.",
+      "tags": [
+        "workshop",
+        "west-coast-swing",
+        "2027"
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}

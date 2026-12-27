@@ -1,0 +1,652 @@
+{
+  "wave": "us-connecticut-statewide",
+  "researchedAt": "2026-12-27",
+  "states": [
+    "CT"
+  ],
+  "coverage": "statewide",
+  "notes": "Connecticut statewide sweep including community centers, jazz societies, restaurants/supper clubs with dance floors. The Love Dogs (HCD West Hartford Swing Jan 8 & Jun 4, 2027; Shoreline Swing Nov 21, 2026) already exist as band 'the-love-dogs-boston' in us-wave4-research.json, so they are not duplicated here; Product may attach those CT gigs to the existing band. No CT jazz society or restaurant/supper club was found with a confirmed recurring swing dance floor.",
+  "venues": [
+    {
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "CT",
+      "id": "hcd-west-hartford-swing-town-hall-west-hartford",
+      "name": "HCD West Hartford Swing",
+      "organizer": "Hartford Community Dance (HCD)",
+      "city": "West Hartford",
+      "metro": "Hartford",
+      "address": "West Hartford Town Hall, 50 S Main St, West Hartford, CT 06107",
+      "lat": 41.758478,
+      "lng": -72.742599,
+      "venueType": "community_center",
+      "sizeTier": "large",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing/jump blues bands from NYC, Boston and New England. 2027 lineup on HCD site: The Love Dogs (Jan 8, Jun 4), Eight to the Bar (Feb 5, Sep 17), Red Satin (Mar 5), The Cartells (Apr 2, Oct 8), Roger Ceresi's All Starz (May 7, Nov 5); no dance July/August; Dec 3 TBD.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (free beginner swing workshop)",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "Usually the first Friday of each month (except July & August) · Free beginner workshop 7:00–8:00 PM · Live band dancing 8:00–10:30 PM. Upcoming: Jan 8, Feb 5, Mar 5, Apr 2, May 7, Jun 4, Sep 17, Oct 8, Nov 5, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner swing workshop 7–8 PM taught by a professional instructor; swing basics covered in the first 20 minutes, arrive on time.",
+      "coverCharge": "$15 general; $5 students under 25 with school ID; free for children 12 & under; free for volunteers",
+      "website": "https://www.hcdance.org/swing/",
+      "sourcePlatform": "official_website",
+      "description": "Hartford Community Dance's most popular event, often drawing 200+ dancers to the wooden dance floor of the West Hartford Town Hall auditorium for live-band swing dancing. Alcohol-free and smoke-free; balcony seating for listeners."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "CT",
+      "id": "hcd-swing-jam-temple-beth-torah-wethersfield",
+      "name": "HCD Swing Jam",
+      "organizer": "Hartford Community Dance (HCD)",
+      "city": "Wethersfield",
+      "metro": "Hartford",
+      "address": "Temple Beth Torah, 130 Main St, Wethersfield, CT 06109",
+      "lat": 41.709612,
+      "lng": -72.654682,
+      "venueType": "community_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Professional DJs; swing is the main event with occasional waltz, Latin, foxtrot, hustle and night club two-step. Upcoming DJs: Karolina Lodogar (Jan 23, 2027), Ron McCarthy (Feb 27), Joni Fraser (Mar 27).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:15 PM – 8:00 PM (free lesson)",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "Fourth Saturday of every month (except July & August) · Free lesson 7:15–8:00 PM · DJ swing dance 8:00–10:30 PM. HCD's upcoming list: Jan 23, Feb 27, Mar 27, Apr 22, May 27, Jun 24, 2027 (Apr 22, May 27 and Jun 24, 2027 fall on Thursdays, so confirm those dates with HCD)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free lesson featuring swing and other dances, 7:15–8:00 PM.",
+      "coverCharge": "$10 general; $8 students with school ID; free for volunteers",
+      "website": "https://www.hcdance.org/swing-jam/",
+      "sourcePlatform": "official_website",
+      "description": "Hartford Community Dance's monthly DJ swing dance at Temple Beth Torah in Wethersfield. HCD notes an annual Halloween Swing Jam (2023 edition documented on its site)."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Free on-site parking",
+      "calendarUrl": "https://hartfordunderground.com/calendar/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "CT",
+      "id": "hartford-underground-swing-out-hartford-ballroom",
+      "name": "Hartford Underground Wednesday Swing-Out",
+      "organizer": "Hartford Underground (Connecticut Swing Dance Society)",
+      "city": "Hartford",
+      "metro": "Hartford",
+      "address": "Hartford Ballroom, 56 Arbor St, 4th Floor, Hartford, CT 06106",
+      "lat": 41.759884,
+      "lng": -72.703085,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Vintage Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Music provided by local DJs; occasional special-event dances with live music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM (intro lesson, e.g. Swing 1: Fundamentals of Lindy Hop / Intro to East Coast Swing)",
+        "socialTime": "7:30 PM – 9:00 PM",
+        "scheduleSummary": "Every Wednesday · Lesson 7:00–7:30 PM · Social dancing 7:30–9:00 PM. Listed on the Hartford Underground calendar for every Wednesday in January and February 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Weekly intro lesson before the social; 4-week 'Swing 1: Fundamentals of Lindy Hop 6-Count' series starts Jan 6, 2027.",
+      "coverCharge": "$10 DJ social dance",
+      "website": "https://hartfordunderground.com/",
+      "sourcePlatform": "official_website",
+      "description": "Nonprofit vintage swing dance group serving Greater Hartford with a weekly Wednesday lesson and social at Hartford Ballroom, plus special-event dances."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "CT",
+      "id": "ken-mercik-friday-wcs-polish-home-windsor-locks",
+      "name": "Ken Mercik's Friday Night West Coast Swing",
+      "organizer": "Ken Mercik (DJKenM)",
+      "city": "Windsor Locks",
+      "metro": "Hartford",
+      "address": "Polish Home, 9 First St, Windsor Locks, CT 06096",
+      "lat": 41.919731,
+      "lng": -72.62973,
+      "venueType": "lodge_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing",
+        "Hustle",
+        "Country Two-Step"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd by Ken Mercik; mostly West Coast Swing with a mix of other dances.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM Beginner/Novice · 8:00 PM – 9:00 PM Intermediate/Advanced",
+        "socialTime": "9:00 PM – midnight",
+        "scheduleSummary": "Friday nights, ~49–50 weeks per year (occasional snow cancellations; no dance the second weekend of November) · Lessons 7–9 PM · Dancing 9 PM–midnight. Holiday weeks sometimes shift (e.g., Sat Dec 26, 2026)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner/Novice WCS lesson 7–8 PM and Intermediate/Advanced lesson 8–9 PM; guest champion instructors on workshop weekends. Dance Ambassador program helps newcomers.",
+      "coverCharge": "$15 including both lessons (price since June 1, 2026); workshop weekends priced separately",
+      "website": "https://www.djkenm.com/index.php/friday-night-dance-mainmenu",
+      "sourcePlatform": "official_website",
+      "description": "Long-running weekly Friday West Coast Swing night at the Polish Home in Windsor Locks, listed by CTvisit (Aug 2026) as a Connecticut swing spot. Non-smoking hall with a full bar downstairs. Hosts workshop weekends such as Mario & Stephanie Robau, Jan 15–17, 2027."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "CT",
+      "id": "west-coast-jamn-tuesday-east-hartford",
+      "name": "WestCoastJamn Tuesday West Coast Swing",
+      "organizer": "WestCoastJamn (Angelique Early & Tony Hurtado)",
+      "city": "East Hartford",
+      "metro": "Hartford",
+      "address": "837 Main St, East Hartford, CT 06108",
+      "lat": 41.768944,
+      "lng": -72.644093,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing to a variety of music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:15 PM – 8:00 PM Basic WCS · 8:00 PM – 8:45 PM Int/Adv WCS",
+        "socialTime": "8:45 PM – 10:30 PM",
+        "scheduleSummary": "Every Tuesday · Basic lesson 7:15–8:00 PM · Int/Adv lesson 8:00–8:45 PM · Dance 8:45–10:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Basic WCS lesson 7:15–8:00 PM; all welcome, no partner needed.",
+      "coverCharge": "$20 one or both lessons (dance included); $15 college students with ID; $15 dance only",
+      "website": "https://westcoastjamn.com/",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Tuesday West Coast Swing lessons and social run by Angelique Early and Tony Hurtado at 837 Main Street, East Hartford (moved from the East Hartford Cultural Center). Confirmed dancing in 2026 (Meetup listing for Tue Jun 30, 2026); official site current with 2026 copyright."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "CT",
+      "id": "swing-collective-garage-swing-new-britain",
+      "name": "Garage Swing (The Swing Collective)",
+      "organizer": "The Swing Collective",
+      "city": "New Britain",
+      "metro": "Hartford",
+      "address": "The Garage Dance & Coffee Lounge, 1385 East St, New Britain, CT 06053",
+      "lat": 41.690293,
+      "lng": -72.759742,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social with guest champion instructors for workshops.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "6:00 PM – 8:00 PM (two workshops; basic WCS understanding required)",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Monthly Saturday West Coast Swing workshops & social (billed as 'Third Saturdays at the Garage'). Next: Sat Jan 30, 2027 with champion guest instructor Alex Kim (workshops 6–8 PM, social 8–11 PM). Announced future pros: Feb 20, Apr 17, Jun 18, Jul 17, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Workshops require a basic understanding of West Coast Swing.",
+      "coverCharge": "$20 social only; $30 one workshop + social; $40 both workshops + social (Jan 30, 2027 pricing)",
+      "website": "https://theswingcollective.com/",
+      "sourcePlatform": "official_website",
+      "description": "Monthly West Coast Swing workshop-and-social night presented by The Swing Collective at The Garage Dance & Coffee Lounge in New Britain, with touring WSDC champion instructors."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Parking for classes at 19 Grand St (CHC Knowledge & Technology Center), near Main and Grand.",
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "CT",
+      "id": "vinnies-jump-and-jive-second-saturday-swing-middletown",
+      "name": "Vinnie's Jump & Jive Second Saturday Swing Dance",
+      "organizer": "Vinnie's Jump & Jive",
+      "city": "Middletown",
+      "metro": "Middletown",
+      "address": "Vinnie's Jump & Jive, 635 Main St, Middletown, CT 06457",
+      "lat": 41.56371,
+      "lng": -72.651829,
+      "venueType": "dance_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live bands on Second Saturday dances (e.g., Stevedore Stompers Jan 9, 2027; Tenpenny Bounce Nov 14, 2026) with DJ Dan Multer during band breaks.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM (free beginner swing lesson with admission)",
+        "socialTime": "7:30 PM – 10:30 PM",
+        "scheduleSummary": "Second Saturday of the month · Free beginner swing lesson 7:00–7:30 PM · Swing dance 7:30–10:30 PM. Next: Sat Jan 9, 2027 with Stevedore Stompers."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner swing lesson 7:00–7:30 PM included with dance admission.",
+      "coverCharge": "$15",
+      "website": "https://www.vinniesjumpandjive.com/happenings/",
+      "sourcePlatform": "official_website",
+      "description": "Nonprofit community dance hall (celebrating its 25th anniversary) at its permanent home, 635 Main Street, Middletown. Monthly Second Saturday swing dances with live bands, swing and blues lessons, and a New Year's Eve swing dance."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://ctexaminer.com/series/elm-city-swing-weekly-tuesday-social-dance-and-blues-intro-to-swing-class/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "CT",
+      "id": "elm-city-swing-blues-tuesday-social-new-haven",
+      "name": "Elm City Swing & Blues Tuesday Social",
+      "organizer": "Elm City Swing and Blues (formerly Yale Swing, Blues & Fusion)",
+      "city": "New Haven",
+      "metro": "New Haven",
+      "address": "St. John's Episcopal Church Parish Hall, 400 Humphrey St, New Haven, CT 06511",
+      "lat": 41.316137,
+      "lng": -72.916315,
+      "venueType": "church_hall",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd social with Lindy Hop, Balboa and blues music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (intro to swing / lesson series)",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Every Tuesday · Lesson 7:00–8:00 PM · Social dance 8:00–10:00 PM (Lindy, Balboa, Blues). Monthly specials include Monthly Balboa nights."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Intro to Swing lesson series teaching basic 6- and 8-count Lindy Hop figures.",
+      "coverCharge": "Sliding scale: $10–20 lesson + social; $5–10 social only",
+      "website": "https://linktr.ee/elmcityswingandblues",
+      "sourcePlatform": "official_website",
+      "description": "Non-competitive swing, blues and fusion dance community (formerly the Yale graduate club Yale Swing, Blues & Fusion) hosting a weekly Tuesday lesson and social at St. John's Episcopal Church. CT Examiner lists the weekly Tuesday social monthly through December 2027."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Parking right outside the building, behind Backer's suit store.",
+      "calendarUrl": "https://www.meetup.com/connection-dance/events/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "CT",
+      "id": "connection-dance-wednesday-wcs-orange",
+      "name": "Connection Dance Wednesday West Coast Swing Social",
+      "organizer": "Connection Dance (Kristen Shaw)",
+      "city": "Orange",
+      "metro": "New Haven",
+      "address": "Ballroom Dancesport, 163 Boston Post Rd (behind Backer's), Orange, CT 06477",
+      "lat": 41.272572,
+      "lng": -72.994408,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social/practice.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:15 PM – 8:00 PM Beginner · 8:00 PM – 9:00 PM Intermediate",
+        "socialTime": "9:00 PM – 10:30 PM (social dance/practice)",
+        "scheduleSummary": "Every Wednesday · Beginner class 7:15–8:00 PM · Intermediate lesson 8:00–9:00 PM · Social dance/practice 9:00–10:30 PM. Listed on Meetup for Wed Dec 30, 2026 and every Wednesday in January 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner/newcomer class $5 (free for first-timers).",
+      "coverCharge": "$5 social/practice only; $20 intermediate class & social",
+      "website": "https://kshawcreates.com/connection-dance/",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Wednesday West Coast Swing classes followed by a social dance/practice and optional critique session, run by instructor and event director Kristen Shaw in Orange, CT."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "CT",
+      "id": "shoreline-swing-east-lyme-community-center-niantic",
+      "name": "Shoreline Swing – Live Band Swing Dance",
+      "organizer": "Shoreline Swing, Inc.",
+      "city": "Niantic",
+      "metro": "Southeastern Connecticut",
+      "address": "East Lyme Community Center, 41 Society Rd, Niantic, CT 06357",
+      "lat": 41.346797,
+      "lng": -72.217082,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live bands every dance: Neal and the Vipers (Jan 16, 2027), The Love Dogs (Nov 21, 2026), Dave Howard Band (Oct 17, 2026).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (free beginner lesson)",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Third Saturday of every month (no dances July & August per older listings) · Free beginner lesson 7:00–8:00 PM · Live music dancing from 8:00 PM. Next: Sat Jan 16, 2027 with Neal and the Vipers."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner swing lesson 7–8 PM; no partner necessary.",
+      "coverCharge": "$20 general; $10 students (up to age 22) and volunteers",
+      "website": "https://sites.google.com/site/shorelineswingct/home",
+      "sourcePlatform": "official_website",
+      "description": "Shoreline Swing's monthly live-music swing dances on the large hardwood floor of the East Lyme Community Center in Niantic, serving southeastern Connecticut (East Lyme/Mystic area)."
+    }
+  ],
+  "bands": [
+    {
+      "id": "eight-to-the-bar-connecticut",
+      "name": "Eight to the Bar",
+      "city": "Connecticut",
+      "metro": "Connecticut",
+      "state": "CT",
+      "styles": [
+        "Swing",
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Swing, boogie-woogie & Motown",
+      "bio": "Connecticut swing band founded in 1975 by pianist/vocalist Cynthia Lyon, drawing on swing, boogie-woogie and Motown; voted CT Magazine Best Musical Group 2024.",
+      "members": [
+        "Cynthia Lyon (piano)",
+        "Brinna Jones (vocals)",
+        "George Lesiw (guitar)",
+        "Collin Tilton (saxophone)",
+        "Eric Kuhn (bass)",
+        "Justin Blackburn (drums)"
+      ],
+      "website": "https://eighttothebar.com/home",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "hcd-west-hartford-swing-town-hall-west-hartford",
+          "venueName": "HCD West Hartford Swing (West Hartford Town Hall)",
+          "city": "West Hartford",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:00 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "HCD West Hartford Swing: Fri Feb 5, 2027 and Fri Sep 17, 2027 (lesson 7 PM, dance 8:00–10:30 PM)",
+          "cover": "$15",
+          "notes": "Listed on HCD's West Hartford Swing 2027 lineup."
+        }
+      ],
+      "sourceUrl": "https://www.hcdance.org/swing/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "red-satin-coventry",
+      "name": "Red Satin",
+      "city": "Coventry",
+      "metro": "Hartford",
+      "state": "CT",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "subgenre": "Swing, big band & variety dance band",
+      "bio": "12-piece Coventry, CT swing/big band led by Frank Pappalardo with vocalist Val Rogers, playing swing, jazz, big band and classics for dances since 1990.",
+      "members": [
+        "Frank Pappalardo (bandleader/emcee)",
+        "Val Rogers (vocals)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "hcd-west-hartford-swing-town-hall-west-hartford",
+          "venueName": "HCD West Hartford Swing (West Hartford Town Hall)",
+          "city": "West Hartford",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:00 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "HCD West Hartford Swing: Fri Mar 5, 2027 (lesson 7 PM, dance 8:00–10:30 PM)",
+          "cover": "$15",
+          "notes": "Listed on HCD's West Hartford Swing 2027 lineup."
+        }
+      ],
+      "sourceUrl": "https://www.hcdance.org/swing/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "the-cartells-connecticut",
+      "name": "The Cartells",
+      "city": "Connecticut",
+      "metro": "Connecticut",
+      "state": "CT",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "subgenre": "Jazz, swing, Motown & R&B dance band",
+      "bio": "Popular Connecticut dance band playing jazz, swing, Motown, R&B and rock; inducted into Mohegan Sun's Wolf Den Hall of Fame. Regular HCD West Hartford Swing band.",
+      "members": [],
+      "website": "https://thecartells.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "hcd-west-hartford-swing-town-hall-west-hartford",
+          "venueName": "HCD West Hartford Swing (West Hartford Town Hall)",
+          "city": "West Hartford",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:00 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "HCD West Hartford Swing: Fri Apr 2, 2027 and Fri Oct 8, 2027 (lesson 7 PM, dance 8:00–10:30 PM)",
+          "cover": "$15",
+          "notes": "Listed on HCD's West Hartford Swing 2027 lineup."
+        },
+        {
+          "venueId": null,
+          "venueName": "Haley Mansion (Inn at Mystic) – Midnight in Mystic NYE Masquerade",
+          "city": "Mystic",
+          "frequency": "one-off",
+          "dayOfWeek": "Thursday",
+          "startTime": "7:00 PM",
+          "endTime": "11:59 PM",
+          "scheduleText": "New Year's Eve dinner, live music by The Cartells and dancing, Thu Dec 31, 2026, 7 PM–midnight",
+          "cover": null,
+          "notes": "Greater Mystic Chamber listing; The Cartells site lists 'Inn at Mystic – ring in the New Year' Dec 31."
+        }
+      ],
+      "sourceUrl": "https://www.hcdance.org/swing/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "roger-ceresis-all-starz",
+      "name": "Roger Ceresi's All Starz",
+      "city": "Rhode Island",
+      "metro": "New England",
+      "state": "RI",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Jump Blues"
+      ],
+      "subgenre": "Jump blues, rhythm & blues & rock 'n' roll",
+      "bio": "Rhode Island jump blues / R&B band led by vocalist Roger Ceresi, paying tribute to 1950s–70s legends such as Louis Prima, Fats Domino and Big Joe Turner.",
+      "members": [
+        "Roger Ceresi (vocals)"
+      ],
+      "website": "https://rogerceresi.com/allstarz.html",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "hcd-west-hartford-swing-town-hall-west-hartford",
+          "venueName": "HCD West Hartford Swing (West Hartford Town Hall)",
+          "city": "West Hartford",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:00 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "HCD West Hartford Swing: Fri May 7, 2027 and Fri Nov 5, 2027 (lesson 7 PM, dance 8:00–10:30 PM)",
+          "cover": "$15",
+          "notes": "Listed by HCD as \"Roger Cerisi's All Starz\"."
+        }
+      ],
+      "sourceUrl": "https://www.hcdance.org/swing/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "neal-and-the-vipers-rhode-island",
+      "name": "Neal & The Vipers",
+      "city": "Rhode Island",
+      "metro": "New England",
+      "state": "RI",
+      "styles": [
+        "Swing",
+        "East Coast Swing"
+      ],
+      "subgenre": "American roots: blues, rock & roll, rockabilly",
+      "bio": "Rhode Island roots band led by Neal Vitullo, performing for over 30 years; Rhode Island Music Hall of Fame 2019.",
+      "members": [
+        "Neal Vitullo",
+        "Dave Howard",
+        "Steve Bigelow",
+        "Mike LaBelle"
+      ],
+      "website": "https://nealandthevipers.com/neal-the-vipers",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "shoreline-swing-east-lyme-community-center-niantic",
+          "venueName": "Shoreline Swing (East Lyme Community Center)",
+          "city": "Niantic",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Shoreline Swing dance with Neal and the Vipers, Sat Jan 16, 2027 (free lesson 7 PM, live music 8 PM)",
+          "cover": "$20",
+          "notes": "Listed by Shoreline Swing at the East Lyme Community Center."
+        }
+      ],
+      "sourceUrl": "https://allevents.in/east-lyme/swing-dance-with-neal-and-the-vipers/200031188116504",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "stevedore-stompers",
+      "name": "Stevedore Stompers",
+      "city": "Connecticut",
+      "metro": "Middletown",
+      "state": "CT",
+      "styles": [
+        "Swing",
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Swing / jump band",
+      "bio": "Swing dance band booked for Vinnie's Jump & Jive Second Saturday swing dances in Middletown (Jan 10, 2026 and Jan 9, 2027).",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "vinnies-jump-and-jive-second-saturday-swing-middletown",
+          "venueName": "Vinnie's Jump & Jive",
+          "city": "Middletown",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "7:30 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "Vinnie's Second Saturday Swing Dance with Stevedore Stompers, Sat Jan 9, 2027, 7:30–10:30 PM (DJ Dan Multer during band breaks)",
+          "cover": "$15",
+          "notes": "Listed on Vinnie's Jump & Jive Happenings page."
+        }
+      ],
+      "sourceUrl": "https://www.vinniesjumpandjive.com/happenings/",
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}

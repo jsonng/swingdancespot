@@ -1,0 +1,372 @@
+{
+  "wave": "us-nebraska-statewide",
+  "researchedAt": "2026-12-27",
+  "states": [
+    "NE"
+  ],
+  "coverage": "statewide Nebraska recurring swing venues, restaurants/bars with dance floors, lodge halls, and live swing bands; includes community/lodge halls and jazz sources",
+  "venues": [
+    {
+      "id": "omaha-jitterbugs-friday-night-out-eagles-ballroom",
+      "name": "Jitterbugs' Night Out (Omaha Jitterbugs)",
+      "organizer": "Omaha Jitterbugs",
+      "city": "Omaha",
+      "metro": "Omaha / Council Bluffs",
+      "state": "NE",
+      "address": "Eagles Ballroom (upstairs F.O.E. #38), 201 S 24th St, Omaha, NE 68102",
+      "lat": 41.2586205,
+      "lng": -95.946793,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": "100–200",
+      "floorType": null,
+      "ageLimit": "All ages (children under 15 must be accompanied by an adult)",
+      "parkingNotes": "Free parking around the ballroom (see parking map on the Jitterbugs site)",
+      "calendarUrl": "https://jitterbugs.org/events/calendar/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "musicNotes": "Social dancing to the Jitterbugs' DJ, with live music on select nights (e.g., UNO Jazz Band on Apr 24, Oct 30 and Dec 11, 2026). Cover is $10 normally; live music nights vary (e.g., $15).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "8:15 PM – 9:00 PM (beginning lesson included with admission)",
+        "socialTime": "9:00 PM – midnight",
+        "scheduleSummary": "Every Friday · Doors 8:00 PM · Beginning lesson 8:15–9:00 PM · Social dancing 9:00 PM–midnight. Calendar lists JNO on Jan 8, 15, 22 and 29, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Weekly beginning dance lesson 8:15–9:00 PM taught by JIVE volunteers; no partner needed.",
+      "coverCharge": "$10 general admission (includes lesson); $5 for JIVE volunteers; live music nights vary",
+      "website": "https://jitterbugs.org/events/jitterbugs-night-out/",
+      "sourcePlatform": "official_website",
+      "description": "Omaha Jitterbugs (501(c)(3), since 2001) weekly Friday swing dance in the upstairs Eagles Ballroom at F.O.E. #38, drawing dancers from Omaha, Council Bluffs and Lincoln. Usually 100+ dancers. Smoke-free, all ages. Free entry passes available through the Omaha and Council Bluffs Public Library pass programs. The Jitterbugs also run the annual Cowtown Jamborama swing festival (Sept 10–12, 2027)."
+    },
+    {
+      "id": "omaha-jitterbugs-lindy-in-the-park-stinson-park",
+      "name": "Lindy in the Park (Omaha Jitterbugs)",
+      "organizer": "Omaha Jitterbugs",
+      "city": "Omaha",
+      "metro": "Omaha / Council Bluffs",
+      "state": "NE",
+      "address": "Stinson Park, Aksarben Village (Main Stage, 67th & Center St), Omaha, NE 68106",
+      "lat": 41.2379792,
+      "lng": -96.0153814,
+      "venueType": "outdoor_park",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://jitterbugs.org/events/lindy-in-the-park/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "styles": [
+        "Lindy Hop",
+        "Solo Jazz"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Outdoor summer swing dancing on the Stinson Park main stage during the farmers market; includes a group Shim Sham.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "Sundays during the farmers market (summer)",
+        "scheduleSummary": "Every Sunday during the summer farmers market season. 2026 season ran through Sun June 28, 2026; the Jitterbugs page says 'Check back for 2027 details.'"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Open to first-timers; group Shim Sham on stage.",
+      "coverCharge": "Free (donations accepted)",
+      "website": "https://jitterbugs.org/events/lindy-in-the-park/",
+      "sourcePlatform": "official_website",
+      "description": "Free outdoor summer swing dance hosted by Omaha Jitterbugs every Sunday during the farmers market at Stinson Park in Aksarben Village. Seasonal; 2027 dates not yet posted as of Dec 27, 2026."
+    },
+    {
+      "id": "omaha-westies-monday-wcs-candlelight-bar-grill",
+      "name": "Omaha Westies Monday West Coast Swing at Candlelight Bar & Grill",
+      "organizer": "Omaha Westies (supported by Omaha West Coast Swing Dance Club)",
+      "city": "Omaha",
+      "metro": "Omaha / Council Bluffs",
+      "state": "NE",
+      "address": "Candlelight Bar & Grill, 5031 Grover St, Omaha, NE 68106",
+      "lat": 41.2269397,
+      "lng": -95.9908674,
+      "venueType": "restaurant",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.westcoastomaha.org/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ Jon plays the dance party.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:30 PM (West Coast Swing lesson)",
+        "socialTime": "8:30 PM (dance party)",
+        "scheduleSummary": "Every Monday · WCS lesson 7:30 PM · Dance party 8:30 PM. No dance Monday, Jan 4, 2027. Beginning January 2027 only cash is accepted at the door."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "West Coast Swing lesson with the Omaha Westies; first night free for newcomers; no partner needed.",
+      "coverCharge": "$5 (first night free for new dancers); cash only at the door starting January 2027",
+      "website": "https://www.westcoastomaha.org/",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Monday West Coast Swing lesson and dance party at Candlelight Bar & Grill, a bar and grill that serves food. Confirmed continuing in the Omaha West Coast Swing Dance Club newsletter of Dec 27, 2026 ('TOMORROW MONDAY, DECEMBER 28, 2026 (and every Monday)')."
+    },
+    {
+      "id": "402-flo-thursday-swing-stocks-n-bonds-omaha",
+      "name": "402 Flo Thursday Country Swing & West Coast Swing at Stocks N Bonds",
+      "organizer": "402 Flo",
+      "city": "Omaha",
+      "metro": "Omaha / Council Bluffs",
+      "state": "NE",
+      "address": "Stocks N Bonds, 8528 Park Dr, Omaha, NE 68127",
+      "lat": 41.2015359,
+      "lng": -96.044801,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": "Plentiful parking",
+      "calendarUrl": "https://www.westcoastomaha.org/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "styles": [
+        "Country Swing",
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Honky-tonk dance club with a big dance floor; lessons alternate weekly between Country Swing and West Coast Swing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:30 PM (progressive lesson)",
+        "socialTime": "Dancing before and after the lesson",
+        "scheduleSummary": "Every Thursday · Lesson 7:30 PM · Dancing before and after the lesson. Lessons and dancing resume after the holidays; no lesson or dance on Thursday, Dec 31, 2026 (New Year's Eve). Omaha WCS club holds its 'Club Night Out' here on some third Thursdays."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Progressive lessons starting with basics; beginners welcome, boots optional.",
+      "coverCharge": "$5 (students with ID free)",
+      "website": "https://www.westcoastomaha.org/",
+      "sourcePlatform": "official_website",
+      "description": "Weekly Thursday swing lesson and social at Stocks N Bonds, a honky-tonk bar with a large dance floor in southwest Omaha, run by 402 Flo and alternating Country Swing and West Coast Swing. Listed as resuming after the holidays in the Omaha West Coast Swing Dance Club newsletter of Dec 27, 2026."
+    },
+    {
+      "id": "omaha-wcs-club-first-thursday-vfw",
+      "name": "Omaha West Coast Swing Dance Club First Thursday Dance",
+      "organizer": "Omaha West Coast Swing Dance Club",
+      "city": "Omaha",
+      "metro": "Omaha / Council Bluffs",
+      "state": "NE",
+      "address": "VFW Club (Benson VFW Post 2503), 8904 Military Rd, Omaha, NE 68134",
+      "lat": 41.3106668,
+      "lng": -96.0517604,
+      "venueType": "vfw_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.westcoastomaha.org/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Social dance music by DJ Jon.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:00 PM (West Coast Swing lesson)",
+        "socialTime": "7:45 PM (social dance party)",
+        "scheduleSummary": "First Thursday monthly · WCS lesson 7:00 PM · Social dance 7:45 PM. Next: Thursday, Jan 7, 2027; newsletter says these dances continue into 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Lesson is best for dancers with some experience, but newer dancers are welcome.",
+      "coverCharge": "$5 (free admission with purchase of a new club membership at the door)",
+      "website": "https://www.westcoastomaha.org/",
+      "sourcePlatform": "official_website",
+      "description": "Monthly first-Thursday West Coast Swing lesson and social dance party hosted by the Omaha West Coast Swing Dance Club (nonprofit founded 1997) at the VFW on Military Road. Confirmed continuing into 2027 in the club's Dec 27, 2026 newsletter."
+    },
+    {
+      "id": "bob-fields-swing-time-monthly-tuesday-vfw-omaha",
+      "name": "Bob Fields & Swing Time Monthly Swing Dance at the VFW",
+      "organizer": "Bob Fields & Swing Time (Swing Time fans; contact swingtimefans@gmail.com)",
+      "city": "Omaha",
+      "metro": "Omaha / Council Bluffs",
+      "state": "NE",
+      "address": "VFW Club (Benson VFW Post 2503), 8904 Military Rd, Omaha, NE 68134",
+      "lat": 41.3106668,
+      "lng": -96.0517604,
+      "venueType": "vfw_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Ballroom (Foxtrot, Waltz)"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing music by Bob Fields and his Swing Time band.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": null,
+        "scheduleSummary": "One Tuesday a month · Live swing music by Bob Fields and his Swing Time band at the VFW, 8904 Military Rd. Which Tuesday and start time are not published in the listing (e.g., July 28, 2026 was a listed date); contact swingtimefans@gmail.com to confirm dates."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": null,
+      "website": "https://www.westcoastomaha.org/",
+      "sourcePlatform": "official_website",
+      "description": "Monthly Tuesday live swing dance with Bob Fields and his Swing Time band at the VFW on Military Road in Omaha, listed in the regional dance list of the Omaha West Coast Swing Dance Club newsletter of Dec 27, 2026 ('TUESDAY ONCE A MONTH - BOB FIELD'S AND HIS SWINGTIME BAND PLAYING SWING MUSIC - AT THE VFW')."
+    }
+  ],
+  "bands": [
+    {
+      "id": "bob-fields-and-swing-time-omaha",
+      "name": "Bob Fields & Swing Time",
+      "city": "Omaha",
+      "metro": "Omaha / Council Bluffs",
+      "state": "NE",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Ballroom (Foxtrot, Waltz)"
+      ],
+      "subgenre": "Swing / big band standards",
+      "bio": "Omaha-area swing band fronted by vocalist Bob Fields, playing jazz and big band standards. Plays a monthly Tuesday swing dance at the VFW, 8904 Military Rd, Omaha.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "bob-fields-swing-time-monthly-tuesday-vfw-omaha",
+          "venueName": "VFW Club, 8904 Military Rd, Omaha",
+          "city": "Omaha",
+          "frequency": "monthly",
+          "dayOfWeek": "Tuesday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "One Tuesday a month at the VFW (8904 Military Rd, Omaha), per the Omaha West Coast Swing Dance Club newsletter regional dance list (Dec 27, 2026). Contact swingtimefans@gmail.com.",
+          "cover": null,
+          "notes": "Specific Tuesday of the month and times not published."
+        }
+      ],
+      "sourceUrl": "https://www.westcoastomaha.org/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "jordi-and-the-jitterbugs-omaha",
+      "name": "Jordi and the Jitterbugs",
+      "city": "Omaha",
+      "metro": "Omaha / Council Bluffs",
+      "state": "NE",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Early swing / vintage jazz for dancers",
+      "bio": "Omaha swing band led by musician and Lindy Hopper Jordi 'JordanTheNinja', playing high-energy early swing and jazz for dancers. Played the live dances at Cowtown Jamborama 2026 and the Omaha Jitterbugs' Jingle Ball on Dec 19, 2026.",
+      "members": [],
+      "website": "https://jitterbugs.org/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "omaha-jitterbugs-friday-night-out-eagles-ballroom",
+          "venueName": "Eagles Ballroom (Omaha Jitterbugs) – Jingle Ball 2026",
+          "city": "Omaha",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Live music for the Omaha Jitterbugs' annual Jingle Ball, Sat Dec 19, 2026.",
+          "cover": null,
+          "notes": "Annual holiday dance."
+        },
+        {
+          "venueId": "omaha-jitterbugs-friday-night-out-eagles-ballroom",
+          "venueName": "Eagles Ballroom (Omaha Jitterbugs) – Cowtown Jamborama 2026",
+          "city": "Omaha",
+          "frequency": "select_dates",
+          "dayOfWeek": null,
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Live music for the Friday and Saturday night dances at Cowtown Jamborama, Sept 11–13, 2026.",
+          "cover": null,
+          "notes": "2027 Jamborama (Sept 10–12, 2027) band lineup not yet announced."
+        }
+      ],
+      "sourceUrl": "https://jitterbugs.org/jamborama-2026/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "uno-jazz-band-omaha",
+      "name": "UNO Jazz Band",
+      "city": "Omaha",
+      "metro": "Omaha / Council Bluffs",
+      "state": "NE",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "University jazz ensemble / big band",
+      "bio": "University of Nebraska Omaha jazz ensemble that plays live swing dance nights for the Omaha Jitterbugs, including the Halloween Bash (Oct 30, 2026), the Jazz Holiday JNO (Dec 11, 2026) and Apr 24, 2026.",
+      "members": [],
+      "website": "https://events.unomaha.edu/event/uno-jazz-bands-at-omaha-jitterbugs-december-12",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "omaha-jitterbugs-friday-night-out-eagles-ballroom",
+          "venueName": "Eagles Ballroom (Omaha Jitterbugs) – Jitterbugs' Night Out",
+          "city": "Omaha",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "9:00 PM",
+          "endTime": "midnight",
+          "scheduleText": "Live music JNO nights in 2026: Fri Apr 24, Fri Oct 30 (UNO Halloween), Fri Dec 11 (Jazz Holiday JNO). $15 on live band nights.",
+          "cover": "$15",
+          "notes": "Select dates; no 2027 dates posted yet."
+        }
+      ],
+      "sourceUrl": "https://jitterbugs.org/calendar/month/2026-12/",
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}

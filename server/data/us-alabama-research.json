@@ -1,0 +1,630 @@
+{
+  "wave": "alabama",
+  "researchedAt": "2026-12-27",
+  "states": [
+    "AL"
+  ],
+  "coverage": "Statewide Alabama: Birmingham/Vestavia Hills, Huntsville/Madison, Auburn, Mobile/Spanish Fort. Holiday/special events saved separately in special-events-al-holidays.json.",
+  "venues": [
+    {
+      "id": "steel-city-swing-wednesday-magnolia-ballroom-vestavia-hills",
+      "name": "Steel City Swing Wednesday Night Hop at The Magnolia Ballroom",
+      "organizer": "Steel City Swing",
+      "city": "Vestavia Hills",
+      "metro": "Birmingham",
+      "state": "AL",
+      "address": "The Magnolia Ballroom, 2198 Columbiana Rd, Ste 100, Vestavia Hills, AL 35216",
+      "lat": 33.4328768,
+      "lng": -86.8119058,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa",
+        "Collegiate Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing music for lessons and the social hour. Occasional special live-band evenings are held at other venues (e.g., 'Swingin' on Highland' with The Swing Kings at The Clubhouse on Highland, Wed Dec 16, 2026).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM (Beginner and Intermediate)",
+        "socialTime": "7:30 PM – 8:30 PM",
+        "scheduleSummary": "Every Wednesday · Beginner & Intermediate lessons 6:30–7:30 PM · Social dancing 7:30–8:30 PM at The Magnolia Ballroom."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner drop-in lesson for brand-new dancers; no partner or experience needed, partners rotate. Pay what you can (suggested $7–10).",
+      "coverCharge": "Pay what you can (suggested $7–10)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.steelcityswing.com/",
+      "calendarUrl": "https://www.steelcityswing.com/classes.html",
+      "sourcePlatform": "official_website",
+      "youtubeVideos": [],
+      "description": "Birmingham's volunteer-run Lindy Hop and swing club, active since 2007. Moved to The Magnolia Ballroom (Bailey Dance) starting Wednesday, Feb 4, 2026; weekly Wednesday lessons and social confirmed by the club site and a Vestavia Voice feature (July 2, 2026). The Magnolia is at the same address previously listed for the club.",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "beach-shaggers-of-birmingham-vfw-post-668",
+      "name": "Beach Shaggers of Birmingham – Sunday Shag Dances",
+      "organizer": "Beach Shaggers of Birmingham",
+      "city": "Birmingham",
+      "metro": "Birmingham",
+      "state": "AL",
+      "address": "Kelly Ingram VFW Post 668, 1801 11th Ave N, Birmingham, AL 35234",
+      "lat": 33.5243136,
+      "lng": -86.8160713,
+      "venueType": "vfw_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood (\"Great wooden dance floor\")",
+      "styles": [
+        "Carolina Shag",
+        "Bop / Carolina Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Beach and shag music by club DJs.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "Carolina Shag lesson usually 30 minutes before each dance (included in entry)",
+        "socialTime": "2:00 PM – 5:00 PM",
+        "scheduleSummary": "Twice a month on Sundays, 2:00–5:00 PM (2027 dates posted, e.g., Jan 10 & 24, Feb 14 & 28, Mar 14). See the club's 2027 dance list for exact dates."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Carolina Shag lessons included in the entry fee, usually 30 minutes before each dance. First visit is free.",
+      "coverCharge": "$5 members; first visit free; $35 annual dues",
+      "ageLimit": null,
+      "parkingNotes": "Enter through the back door.",
+      "website": "https://www.beachshaggersclub.com/",
+      "calendarUrl": "https://www.beachshaggersclub.com/",
+      "sourcePlatform": "official_website",
+      "youtubeVideos": [],
+      "description": "501(c)(7) Carolina Shag club founded in 1992 and long-time ACSC member. Dances twice a month on Sunday afternoons at Kelly Ingram VFW Post 668; the club website posts its 2027 dance dates. Also hosts the Shag-A-Rama shag weekend (held in Panama City Beach, FL).",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "concordia-ballroom-dance-club-birmingham",
+      "name": "Concordia Ballroom Dance Club Open Dances",
+      "organizer": "Concordia Ballroom Dance Club (Concordia Beneficial Society)",
+      "city": "Birmingham",
+      "metro": "Birmingham",
+      "state": "AL",
+      "address": "Concordia Club, 3400 1st Ave N, Birmingham, AL 35222",
+      "lat": 33.5236861,
+      "lng": -86.7864382,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood (expansive hardwood floor)",
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Ballroom"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live bands such as the Drew White Orchestra and the Randy and Peppi Band play foxtrots, waltzes, rumbas, cha chas, East Coast Swing, West Coast Swing, Texas two-step and more.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM free dance lesson",
+        "socialTime": "7:30 PM – 10:30 PM",
+        "scheduleSummary": "At least four dances a month per the club, often Friday open dances with a live band · Free lesson 7:00 PM · Band 7:30–10:30 PM. Check dates with the dance coordinator, (205) 218-3702."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free half-hour dance lesson at 7 PM before the band starts.",
+      "coverCharge": "$10 per person (cash only)",
+      "ageLimit": null,
+      "parkingNotes": "Free parking on site.",
+      "website": "https://www.concordiaclub.org/dancing.html",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "youtubeVideos": [],
+      "description": "Historic Birmingham club (founded 1888) whose Concordia Banquet Hall & Dance Club hosts ballroom and country-western open dances with live bands; the club says East Coast Swing and West Coast Swing are among the dances played. 2026 open dances listed on Bham Now and Birmingham365 (e.g., Mar 27, Jul 31, Sep 25, Nov 27, 2026). Mixed ballroom rather than a dedicated swing night.",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "huntsville-swing-dance-society-thursday-mill-kat",
+      "name": "Huntsville Swing Dance Society – Weekly Dose of Swing (Thursdays)",
+      "organizer": "Huntsville Swing Dance Society (HSDS)",
+      "city": "Huntsville",
+      "metro": "Huntsville",
+      "state": "AL",
+      "address": "Mill Kat Healing Arts, 806 Governors Dr SW #101, Huntsville, AL 35801",
+      "lat": 34.7201439,
+      "lng": -86.5908308,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Blues",
+        "Charleston",
+        "Collegiate Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing and jazz curated by HSDS DJs.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "Welcome lessons on request for new dancers (no official weekly lesson currently)",
+        "socialTime": "7:00 PM – 9:00 PM",
+        "scheduleSummary": "Every Thursday · Social dancing 7:00–9:00 PM at Mill Kat Healing Arts, with welcome lessons for beginners on request. Listed weekly through at least April 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Board members give new dancers a personalized Welcome Lesson.",
+      "coverCharge": "$10",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.huntsvilleswingdance.org/",
+      "calendarUrl": "https://www.huntsvilleswingdance.org/schedule-923227-496178.html",
+      "sourcePlatform": "official_website",
+      "youtubeVideos": [],
+      "description": "Nonprofit swing dance society supporting swing in Huntsville since 1995. Weekly Thursday social at Mill Kat Healing Arts; Hville Blast lists the Thursday series ('Learn to Swing Dance at Mill Kat Healing Arts!') weekly from Dec 31, 2026 into 2027.",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "hsds-4th-saturday-live-band-mill-kat-huntsville",
+      "name": "HSDS 4th Saturday Live Band Dance at Mill Kat Healing Arts",
+      "organizer": "Huntsville Swing Dance Society (HSDS)",
+      "city": "Huntsville",
+      "metro": "Huntsville",
+      "state": "AL",
+      "address": "Mill Kat Healing Arts, 806 Governors Dr SW #101, Huntsville, AL 35801",
+      "lat": 34.7201439,
+      "lng": -86.5908308,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Blues",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live (or DJ'd) band dances most months; e.g., 'HSDS Presents: In the Mood' with Huntsville's In The Mood Big Swing Band on Sat Oct 24, 2026 (season finale).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM beginner lesson",
+        "socialTime": "8:00 PM – 11:00 PM live music & social dancing; 11:00 PM – 12:00 AM Blues Power Hour",
+        "scheduleSummary": "4th Saturday most months · Beginner lesson 7–8 PM · Live music & social dancing 8–11 PM · Blues Power Hour 11 PM–midnight."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly drop-in class, no partner or experience needed; complimentary blues lesson in the Blues Power Hour.",
+      "coverCharge": "$20 lesson & social; $15 student/military; $15 social only",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.huntsvilleswingdance.org/schedule-923227-496178.html",
+      "calendarUrl": "https://www.huntsvilleswingdance.org/calendar.html",
+      "sourcePlatform": "official_website",
+      "youtubeVideos": [],
+      "description": "HSDS monthly Saturday dance at Mill Kat Healing Arts, usually with a live band, per the society's official schedule page. The October 24, 2026 edition was billed as the season finale, so confirm upcoming Saturday dates with HSDS.",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "north-alabama-wcs-tuesday-sweet-home-swing-ravenwood-huntsville",
+      "name": "Sweet Home Swing – Tuesday Night West Coast Swing Social at Ravenwood Meadery",
+      "organizer": "North Alabama West Coast Swing Association (NAWCSA)",
+      "city": "Huntsville",
+      "metro": "Huntsville",
+      "state": "AL",
+      "address": "Ravenwood Meadery, Lowe Mill ARTS & Entertainment, 2211 Seminole Dr SW, Railroad Room 7, Huntsville, AL 35805",
+      "lat": 34.7165455,
+      "lng": -86.5980808,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "Beginner lesson about 6:30 PM; 'Beyond the Basics' class 6:30–7:30 PM upstairs at Saturn Jive Dance Space (Studio 2008)",
+        "socialTime": "Social dancing until 10:00 PM",
+        "scheduleSummary": "Every Tuesday · 6:30–10:00 PM at Ravenwood Meadery, Lowe Mill. Next listed date Tue Dec 29, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner's lesson before the social; Beyond the Basics class for dancers comfortable with six-count basics.",
+      "coverCharge": "No set cover; donation bucket",
+      "ageLimit": null,
+      "parkingNotes": "Enter through the main gate of Lowe Mill, drive to the end of the building and turn right into the water tower parking lot; the meadery is on the dock by the accessibility ramp.",
+      "website": "https://www.northalabamawcs.org/",
+      "calendarUrl": "https://www.northalabamawcs.org/",
+      "sourcePlatform": "official_website",
+      "youtubeVideos": [],
+      "description": "Weekly West Coast Swing social presented by the North Alabama West Coast Swing Association (Sweet Home Swing) at Ravenwood Meadery in Lowe Mill. The association's site lists the Tuesday social on Dec 29, 2026.",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "saturn-jive-3rd-friday-swing-ravenwood-huntsville",
+      "name": "Saturn Jive 3rd Friday Swing Dance at Ravenwood Meadery",
+      "organizer": "Saturn Jive Dance Space",
+      "city": "Huntsville",
+      "metro": "Huntsville",
+      "state": "AL",
+      "address": "Ravenwood Meadery, Lowe Mill ARTS & Entertainment, 2211 Seminole Dr SW, Railroad Room 7, Huntsville, AL 35805",
+      "lat": 34.7165455,
+      "lng": -86.5980808,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Swing",
+        "Blues"
+      ],
+      "musicType": "both",
+      "musicNotes": "Often with a live band, e.g., Flying on Instruments Jazz Ensemble (Dec 18, 2026 and Jan 15, 2027 listings) and The Po-Boys New Orleans Sound (Nov 20, 2026). Band plays from about 6:30 PM until 9 PM, then a free late-night blues dance upstairs at Saturn Jive Dance Space (Lowe Mill Studio 2008) with DJ James Seals.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "Dance lesson on the first band break",
+        "socialTime": "6:00 PM – 9:00 PM, then late-night blues upstairs",
+        "scheduleSummary": "Every 3rd Friday · Swing dance at Ravenwood Meadery from 6:00 PM, live band ~6:30–9:00 PM, then free blues late night upstairs at Saturn Jive Studio 2008. Listed for Dec 18, 2026 and Jan 15, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Lesson during the first band break.",
+      "coverCharge": "$15 (live-band nights have been $20, $10 students/military)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://saturnjivedancespace.wordpress.com/",
+      "calendarUrl": "https://saturnjivedancespace.wordpress.com/schedule/",
+      "sourcePlatform": "event_listing",
+      "youtubeVideos": [],
+      "description": "Monthly swing-era social hosted by Saturn Jive Dance Space, a cultural movement arts center in Lowe Mill, in the Railroad Room at Ravenwood Meadery. Event listings describe it as 'Every 3rd Friday' with 1920s–40s swing music, and list Dec 18, 2026 and Jan 15, 2027 dates.",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "rocket-westies-tuesday-wcs-guajana-rum-madison",
+      "name": "The Rocket Westies – Tuesday Night West Coast Swing",
+      "organizer": "The Rocket Westies",
+      "city": "Madison",
+      "metro": "Huntsville",
+      "state": "AL",
+      "address": "Guajana Rum, 9582 Madison Blvd, Suite 3, Madison, AL 35758",
+      "lat": 34.6688618,
+      "lng": -86.7714937,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM free beginner Fundamentals (Evolution/progressive class earlier or alongside, $10)",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Every Tuesday · Free beginner lesson 6:30–7:30 PM · Social dancing 7:30–9:30 PM. Home venue listed as Guajana Rum – Madison; occasional alternate locations announced on Facebook."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner West Coast Swing lesson every Tuesday; no partner needed.",
+      "coverCharge": "Free social and beginner lesson; progressive lesson $10",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://rocketwesties.com/socials/",
+      "calendarUrl": "https://rocketwesties.com/",
+      "sourcePlatform": "official_website",
+      "youtubeVideos": [],
+      "description": "Huntsville/Madison West Coast Swing community that also organizes Rocket City Swing. Its official Socials page names Guajana Rum – Madison as the current home venue for the free weekly Tuesday social. Earlier 2026 posts and listings (July–October 2026) placed the Tuesday social at The Beer Hog – Madison, 130 Plaza Blvd, so check the club's Facebook page for the week's location.",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "madjam-swing-dance-madison-ballroom-madison",
+      "name": "MadJam Swing Dance at Madison Ballroom",
+      "organizer": "MadJam Swing Dance",
+      "city": "Madison",
+      "metro": "Huntsville",
+      "state": "AL",
+      "address": "Madison Ballroom Dance Studio, 100 Westchester Rd, Madison, AL 35758",
+      "lat": 34.6738982,
+      "lng": -86.758935,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Swing",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Usually DJ'd (e.g., DJ James Seals); occasional live-band editions such as The Po-Boys (Jun 13, 2026) and Moondust Big Band (Nov 14, 2026).",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM beginner and Lindy Hop lessons",
+        "socialTime": "8:00 PM – 10:00 PM (live-band editions to 11:00 PM)",
+        "scheduleSummary": "Select Saturdays, often the 2nd Saturday (2026: Feb 14, Mar 14, Apr 11, Jun 13, Jul 11, Nov 14; next listed Sat Jan 9, 2027) · Lessons 7–8 PM · Social 8–10 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner swing lesson plus an intermediate Lindy Hop track; no partner needed.",
+      "coverCharge": "$10 lesson + dance; $5 dance only (live-band nights $20 / $15)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://allevents.in/org/alabama-woodworker/26180829",
+      "calendarUrl": null,
+      "sourcePlatform": "event_listing",
+      "youtubeVideos": [],
+      "description": "Recurring Saturday swing dance with lessons at Madison Ballroom Dance Studio, organized under the MadJam name. Upcoming January MadJam Swing Dance is listed for Saturday, Jan 9, 2027.",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "ausda-friday-swing-jan-dempsey-auburn",
+      "name": "AU Swing Dance Association Friday Night Swing at Jan Dempsey Community Arts Center",
+      "organizer": "AU Swing Dance Association (AUSDA)",
+      "city": "Auburn",
+      "metro": "Auburn / Opelika",
+      "state": "AL",
+      "address": "Jan Dempsey Community Arts Center – Dance Studio, 222 E Drake Ave, Auburn, AL 36830",
+      "lat": 32.6141067,
+      "lng": -85.4792019,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM beginner & intermediate lessons (city listing shows 6:30 PM start)",
+        "socialTime": "8:00 PM – 9:00 PM",
+        "scheduleSummary": "Every Friday during Auburn Parks & Rec sessions · Lessons from 6:30/7:00 PM · Social dancing 8:00–9:00 PM. Spring 2027 session runs Jan 8 – May 28, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner and intermediate swing lessons; partners rotate, no partner needed.",
+      "coverCharge": "Free",
+      "ageLimit": "15+ (Spring 2027 city listing)",
+      "parkingNotes": null,
+      "website": "https://auburnswing.wixsite.com/ausda",
+      "calendarUrl": "https://auburnal.myrec.com/info/activities/program_details.aspx?ProgramID=30044",
+      "sourcePlatform": "official_website",
+      "youtubeVideos": [],
+      "description": "Auburn University student swing club that teaches free Friday swing lessons and hosts social dancing at the city-run Jan Dempsey Community Arts Center. City of Auburn Parks & Recreation lists the Spring 2027 session (Jan 8 – May 28, 2027, Fridays 7–9 PM). Follows the university calendar, so expect breaks between sessions.",
+      "isCollegeClub": true,
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "mobile-big-band-society-bluegill-spanish-fort",
+      "name": "Mobile Big Band Society – Summer of Swing at Bluegill Restaurant",
+      "organizer": "Mobile Big Band Society",
+      "city": "Spanish Fort",
+      "metro": "Mobile",
+      "state": "AL",
+      "address": "Bluegill Restaurant, 3775 Battleship Pkwy, Spanish Fort, AL 36527",
+      "lat": 30.6734858,
+      "lng": -87.9578155,
+      "venueType": "restaurant",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live big band music from the Mobile Big Band Society on the deck overlooking Mobile Bay.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "6:30 PM – 8:30 PM",
+        "scheduleSummary": "3rd Tuesday monthly, spring through fall (2026 dates: May 19, Jun 16, Jul 21, Aug 18, Sep 15, Oct 20) · 6:30–8:30 PM. Season typically resumes in spring."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free admission",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.mobilebigband.org/",
+      "calendarUrl": "https://www.mobilebigband.org/events/list/?eventDisplay=past",
+      "sourcePlatform": "official_website",
+      "youtubeVideos": [],
+      "description": "Seafood restaurant on the Mobile Delta with a dance floor. The Mobile Big Band Society plays monthly third-Tuesday swing and jazz evenings here from spring through fall; the band's site says to 'grab a table by the dance floor,' and its 2026 event list shows Bluegill dates May–October 2026.",
+      "lastVerified": "2026-12-27"
+    }
+  ],
+  "bands": [
+    {
+      "id": "mobile-big-band-society",
+      "name": "Mobile Big Band Society",
+      "city": "Mobile",
+      "metro": "Mobile",
+      "state": "AL",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "subgenre": "Big band / swing",
+      "bio": "501(c)(3) big band dedicated to preserving and performing music of the Big Band era across the Alabama Gulf Coast, led by Chip Herrington. Plays dance events including monthly evenings at Bluegill Restaurant and its annual Valentine's Dinner Dance.",
+      "members": [],
+      "website": "https://www.mobilebigband.org/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "mobile-big-band-society-bluegill-spanish-fort",
+          "venueName": "Bluegill Restaurant",
+          "city": "Spanish Fort",
+          "frequency": "monthly",
+          "dayOfWeek": "Tuesday",
+          "startTime": "6:30 PM",
+          "endTime": "8:30 PM",
+          "scheduleText": "3rd Tuesday monthly, spring through fall (2026: May 19 – Oct 20)",
+          "cover": "Free",
+          "notes": "Dance floor by the tables on the deck."
+        },
+        {
+          "venueId": null,
+          "venueName": "USS Alabama Battleship Memorial Park",
+          "city": "Mobile",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "6:30 PM",
+          "endTime": "9:30 PM",
+          "scheduleText": "Valentine's Dinner Dance, Fri Feb 12, 2027, 6:30–9:30 PM",
+          "cover": "$65",
+          "notes": "Annual dinner dance."
+        }
+      ],
+      "sourceUrl": "https://www.mobilebigband.org/events/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "flying-on-instruments-jazz-ensemble-huntsville",
+      "name": "Flying on Instruments Jazz Ensemble",
+      "city": "Huntsville",
+      "metro": "Huntsville",
+      "state": "AL",
+      "styles": [
+        "Swing",
+        "Lindy Hop",
+        "Blues"
+      ],
+      "subgenre": "Jazz ensemble (standards, swing, bebop)",
+      "bio": "Huntsville-based jazz band led by drummer Trace Hill that plays standards, swing, Latin and bebop. Has played HSDS dances and is the live band listed for Saturn Jive's swing dances at Ravenwood Meadery.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "saturn-jive-3rd-friday-swing-ravenwood-huntsville",
+          "venueName": "Ravenwood Meadery (Saturn Jive swing dance)",
+          "city": "Huntsville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "6:30 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "Listed as the live band for Saturn Jive swing dances on Fri Dec 18, 2026 and Fri Jan 15, 2027",
+          "cover": "$15",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://allevents.in/huntsville/swing-dance-at-ravenwood-meadery/200031164128621",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "huntsvilles-in-the-mood-big-swing-band",
+      "name": "Huntsville's In The Mood Big Swing Band",
+      "city": "Huntsville",
+      "metro": "Huntsville",
+      "state": "AL",
+      "styles": [
+        "Swing",
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Big band swing orchestra",
+      "bio": "Huntsville swing and jazz orchestra founded in 2014 that describes itself as primarily a dance band, playing swing dances, dinners and public concerts around North Alabama.",
+      "members": [],
+      "website": "https://www.hsvinthemood.org/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "hsds-4th-saturday-live-band-mill-kat-huntsville",
+          "venueName": "Mill Kat Healing Arts (HSDS Presents: In the Mood)",
+          "city": "Huntsville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "HSDS Season Finale swing dance, Sat Oct 24, 2026",
+          "cover": "$20 lesson & dance; $15 dance only",
+          "notes": "Per the band's public events list and the HSDS event listing."
+        }
+      ],
+      "sourceUrl": "https://www.hsvinthemood.org/full-schedule-dates/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "moondust-big-band-huntsville",
+      "name": "Moondust Big Band",
+      "city": "Huntsville",
+      "metro": "Huntsville",
+      "state": "AL",
+      "styles": [
+        "Swing",
+        "Lindy Hop",
+        "Ballroom"
+      ],
+      "subgenre": "Big band / swing",
+      "bio": "Tennessee Valley big band established in 2007, successor to the Charlie Lyle Big Band, playing fully instrumented big band and swing music from the Great American Songbook.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "madjam-swing-dance-madison-ballroom-madison",
+          "venueName": "Madison Ballroom (MadJam Presents: Moondust Big Band)",
+          "city": "Madison",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "MadJam live-band swing dance, Sat Nov 14, 2026 · Lessons 7–8 PM · Live band 8–11 PM",
+          "cover": "$20 lesson + band; $15 band only",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://allevents.in/madison/madjam-presents-moondust-big-band/200030879795410",
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}

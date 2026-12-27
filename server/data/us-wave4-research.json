@@ -1503,6 +1503,30 @@
           "scheduleText": "Swing City Holiday Potluck Special with The Love Dogs, Sat Dec 12, 2026, 9:00 PM–midnight (lesson 8 PM)",
           "cover": null,
           "notes": null
+        },
+        {
+          "venueId": "hcd-west-hartford-swing-town-hall-west-hartford",
+          "venueName": "HCD West Hartford Swing (West Hartford Town Hall)",
+          "city": "West Hartford",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:00 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "HCD West Hartford Swing: Fri Jan 8, 2027 (lesson 7 PM, dance 8:00–10:30 PM)",
+          "cover": "$15",
+          "notes": "Listed on HCD's West Hartford Swing 2027 lineup."
+        },
+        {
+          "venueId": "hcd-west-hartford-swing-town-hall-west-hartford",
+          "venueName": "HCD West Hartford Swing (West Hartford Town Hall)",
+          "city": "West Hartford",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:00 PM",
+          "endTime": "10:30 PM",
+          "scheduleText": "HCD West Hartford Swing: Fri Jun 4, 2027 (lesson 7 PM, dance 8:00–10:30 PM)",
+          "cover": "$15",
+          "notes": "Listed on HCD's West Hartford Swing 2027 lineup."
         }
       ],
       "sourceUrl": "http://havetodance.com/calendar.html",
