@@ -1,0 +1,767 @@
+{
+  "wave": "us-idaho-statewide",
+  "researchedAt": "2026-12-27",
+  "states": [
+    "ID"
+  ],
+  "coverage": "statewide Idaho recurring swing venues (Lindy Hop, WCS, country swing, vintage swing), lodge/community/university halls, and live swing bands; includes community centers, jazz/big band sources, supper-club checks and holiday events",
+  "venues": [
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "All ages (Solid is an all-ages restaurant)",
+      "parkingNotes": null,
+      "calendarUrl": "https://events.yodel.today/boise-id/profile/Heirloom-Dance-Studio/63823",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "boise-swingin-at-solid-monday-lindy-hop",
+      "name": "Swingin' @ Solid: Monday Vintage Lindy Hop (Heirloom Dance)",
+      "organizer": "Heirloom: A Dance Company",
+      "city": "Boise",
+      "metro": "Boise / Treasure Valley",
+      "address": "Solid Grill & Bar, 405 S 8th St, Boise, ID 83702",
+      "lat": 43.613290238509,
+      "lng": -116.2058214391,
+      "venueType": "restaurant",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ-played vintage swing, big band and jazz for Lindy Hop.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM (beginner lesson)",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Monday · Beginner lesson 8–9 PM · Open dancing 9–11 PM. Listed for Dec 28, 2026 and Mondays in January–April 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner Lindy Hop lesson 8–9 PM; beginners welcome, no partner needed.",
+      "coverCharge": "$5 at the door (cash and card accepted)",
+      "website": "https://heirloomdancestudio.com/",
+      "sourcePlatform": "event_listing",
+      "description": "Heirloom: A Dance Company's weekly Monday vintage Lindy Hop night at Solid Grill & Bar in downtown Boise. Beginner lesson 8 PM, open dancing 9–11 PM, $5 at the door. Heirloom also runs Boise Parks & Recreation social partner dance classes."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "All ages (Solid is an all-ages restaurant)",
+      "parkingNotes": null,
+      "calendarUrl": "https://events.yodel.today/boise-id/profile/Heirloom-Dance-Studio/63823",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "boise-swingin-at-solid-tuesday-west-coast-swing",
+      "name": "Swingin' @ Solid: Tuesday West Coast Swing (Heirloom Dance)",
+      "organizer": "Heirloom: A Dance Company",
+      "city": "Boise",
+      "metro": "Boise / Treasure Valley",
+      "address": "Solid Grill & Bar, 405 S 8th St, Boise, ID 83702",
+      "lat": 43.613290238509,
+      "lng": -116.2058214391,
+      "venueType": "restaurant",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ-played mix from country to pop, hip hop and EDM for West Coast Swing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM (beginner West Coast Swing lesson)",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Tuesday · Beginner WCS lesson 8–9 PM · Open dancing 9–11 PM. Listed for Dec 29, 2026 and Tuesdays through early February 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner West Coast Swing lesson 8–9 PM; no experience needed.",
+      "coverCharge": "$5 at the door (cash and card accepted)",
+      "website": "https://heirloomdancestudio.com/",
+      "sourcePlatform": "event_listing",
+      "description": "Heirloom: A Dance Company's weekly Tuesday West Coast Swing night at Solid Grill & Bar in downtown Boise. Beginner lesson 8 PM, open dancing until 11 PM, $5 at the door."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "All ages; under 18 must be accompanied by an adult",
+      "parkingNotes": null,
+      "calendarUrl": "https://www.meetup.com/boise-country-dancers/events/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "garden-city-farm-wednesday-country-swing",
+      "name": "We-Dance-Day: Wednesday Country Swing at The Farm (Dirt Road Dancing)",
+      "organizer": "Dirt Road Dancing at The Farm",
+      "city": "Garden City",
+      "metro": "Boise / Treasure Valley",
+      "address": "The Farm, 5137 N Glenwood St, Garden City, ID 83714",
+      "lat": 43.651322235063,
+      "lng": -116.279829234238,
+      "venueType": "dance_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country swing social dancing on The Farm's 2,600 sq ft dance floor.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:30 PM (country swing lesson with Dirt Road Dancing)",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Wednesday · Doors 7 PM · Lesson 7:30 PM · Social dancing 9–11 PM. December 2026 calendar shows Country Swing every Wednesday."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly country swing lesson, basic into intermediate movement; no experience necessary.",
+      "coverCharge": "$10 at the door ($8 pre-purchase online)",
+      "website": "https://thefarmboise.com/prices-schedule/",
+      "sourcePlatform": "official_website",
+      "description": "Alcohol-free, all-ages country dancehall in Garden City. Wednesday nights are country swing with Dirt Road Dancing: lesson at 7:30 PM and social dancing 9–11 PM."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "All ages; under 18 must be accompanied by an adult",
+      "parkingNotes": null,
+      "calendarUrl": "https://thefarmboise.com/prices-schedule/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "garden-city-farm-thursday-west-coast-swing-208-swing",
+      "name": "West Coast Swing Thursdays at The Farm (208 Swing)",
+      "organizer": "208 Swing at The Farm",
+      "city": "Garden City",
+      "metro": "Boise / Treasure Valley",
+      "address": "The Farm, 5137 N Glenwood St, Garden City, ID 83714",
+      "lat": 43.651322235063,
+      "lng": -116.279829234238,
+      "venueType": "dance_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "West Coast Swing social dancing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:30 PM beginner WCS lesson; 8:15 PM intermediate WCS lesson",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Thursday · Doors 7 PM · Beginner WCS lesson 7:30 PM · Intermediate lesson 8:15 PM · Dancing 9–11 PM. Closed Thanksgiving (Nov 26, 2026) and Christmas Eve (Dec 24, 2026); Thu Dec 31, 2026 is The Farm's Neon New Year's Party.",
+        "excludedDates": [
+          "2026-12-24",
+          "2026-12-31"
+        ]
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner and intermediate West Coast Swing lessons; new, beginner and experienced dancers welcome.",
+      "coverCharge": "$10 lesson & dance at the door; $8 paid in advance",
+      "website": "https://208swing.com/",
+      "sourcePlatform": "official_website",
+      "description": "208 Swing's weekly Thursday West Coast Swing lessons and social dance at The Farm, an alcohol-free all-ages dancehall in Garden City. 208 Swing teaches West Coast Swing, barcoast and country two-step."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "All ages; under 18 must be accompanied by an adult",
+      "parkingNotes": null,
+      "calendarUrl": "https://www.meetup.com/boise-country-dancers/events/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "garden-city-farm-friday-country-swing",
+      "name": "Friday Country Swing Dancing at The Farm (Dirt Road Dancing)",
+      "organizer": "Dirt Road Dancing at The Farm",
+      "city": "Garden City",
+      "metro": "Boise / Treasure Valley",
+      "address": "The Farm, 5137 N Glenwood St, Garden City, ID 83714",
+      "lat": 43.651322235063,
+      "lng": -116.279829234238,
+      "venueType": "dance_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country swing social dancing on The Farm's 2,600 sq ft dance floor.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "7:30 PM (country swing lesson with Dirt Road Dancing)",
+        "socialTime": "9:00 PM – midnight",
+        "scheduleSummary": "Every Friday · Doors 7 PM · Lesson 7:30 PM · Social dancing 9 PM–midnight. Closed Christmas Day (Dec 25, 2026)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner basics plus a new move each week; no experience or partner necessary.",
+      "coverCharge": "$12 at the door ($10 pre-purchase online)",
+      "website": "https://thefarmboise.com/prices-schedule/",
+      "sourcePlatform": "official_website",
+      "description": "Friday night country swing at The Farm in Garden City, taught by Dirt Road Dancing. Lesson at 7:30 PM, social dancing from 9 PM to midnight."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "All ages; under 18 must be accompanied by an adult",
+      "parkingNotes": null,
+      "calendarUrl": "https://www.meetup.com/boise-country-dancers/events/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "garden-city-farm-saturday-advanced-country-swing-social",
+      "name": "Saturday Advanced Country Swing Lesson & Social at The Farm",
+      "organizer": "Dirt Road Dancing at The Farm",
+      "city": "Garden City",
+      "metro": "Boise / Treasure Valley",
+      "address": "The Farm, 5137 N Glenwood St, Garden City, ID 83714",
+      "lat": 43.651322235063,
+      "lng": -116.279829234238,
+      "venueType": "dance_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Saturday combines line dancing and advanced country swing, with social dancing on the main floor.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:30 PM – 9:00 PM (Advanced Country Swing in studio three; line dancing also offered)",
+        "socialTime": "9:00 PM – midnight (social dancing on main floor)",
+        "scheduleSummary": "Every Saturday · Doors 7 PM · Advanced Country Swing 7:30–9 PM · Social dancing 9 PM–midnight."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Advanced Country Swing class with Dirt Road Dancing; line dancing runs the same night.",
+      "coverCharge": "$12 at the door ($10 pre-purchase online)",
+      "website": "https://thefarmboise.com/prices-schedule/",
+      "sourcePlatform": "meetup",
+      "description": "Saturday nights at The Farm in Garden City feature line dancing and an Advanced Country Swing lesson with Dirt Road Dancing, followed by social dancing on the main floor from 9 PM to midnight."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "nampa-rusty-lace-dance-hall-country-swing",
+      "name": "Rusty Lace Dance Hall – Country Swing Nights",
+      "organizer": "Rusty Lace Dance Hall",
+      "city": "Nampa",
+      "metro": "Boise / Treasure Valley",
+      "address": "Rusty Lace Dance Hall, 1309 1st St S, Nampa, ID 83651",
+      "lat": 43.577975524333,
+      "lng": -116.558630731233,
+      "venueType": "dance_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing",
+        "West Coast Swing",
+        "Country Two-Step"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ-spun country swing and country dance music (e.g., DJ Memo).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (lessons; swing lessons Wednesdays, Fridays and Saturdays)",
+        "socialTime": "8:00 PM – 11:00 PM Monday–Thursday; 8:00 PM – midnight Friday & Saturday",
+        "scheduleSummary": "Open Monday–Saturday · Doors 6:30 PM · Lessons 7–8 PM · Social dancing 8–11 PM Mon–Thu and until midnight Fri–Sat. Swing lessons Wednesdays, Fridays and Saturdays 7–8 PM (per the hall's Nov 2026 posts). Sundays reserved for private events. Hosts Amplify 208 country swing convention Apr 1–3, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Lessons 7–8 PM; swing lessons offered Wednesday, Friday and Saturday nights.",
+      "coverCharge": null,
+      "website": "https://www.instagram.com/rustylacedancehall/",
+      "sourcePlatform": "news_article",
+      "description": "New country swing dance hall in downtown Nampa, opened fall 2026 (grand opening Oct 17, 2026). Open Monday through Saturday with lessons and social dancing; swing lessons Wednesday, Friday and Saturday. Regular admission price not published in sources checked. Schedule per BoiseDev (Oct 23, 2026) and the hall's social posts."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "All ages; under 18 $5 with an adult",
+      "parkingNotes": null,
+      "calendarUrl": "https://www.icwda.dance/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "boise-icwda-monthly-country-dance-boise-valley-dance-center",
+      "name": "ICWDA Monthly Country Dance (West Coast Swing / Country Swing nights)",
+      "organizer": "Idaho Country Western Dance Association",
+      "city": "Boise",
+      "metro": "Boise / Treasure Valley",
+      "address": "Boise Valley Dance Center (Boise Valley Square Dance Hall), 6534 W Diamond St, Boise, ID 83709",
+      "lat": 43.568688460419,
+      "lng": -116.266265484086,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing",
+        "West Coast Swing",
+        "East Coast Swing",
+        "Country Two-Step"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country music with some blues and folk; styles include two-step, West Coast Swing, country swing, East Coast Swing, cha-cha, waltz and line dancing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:00 PM (beginning lesson, progressing to beyond beginner/intermediate ~7:40 PM)",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Second Saturday monthly · Lesson 7 PM · Social dancing 8–10 PM. 2027: Jan 9 (West Coast Swing, Stacy O'Neal), Feb 13 (Cha-cha), Mar 13 (Two Step), Apr 10 (West Coast Swing, Michael Kielbasa), May 8 (Night Club), Jun 12 (Two Step)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Monthly lesson starts at beginning level, then progresses to beyond beginner/intermediate.",
+      "coverCharge": "$12 non-member ($10 after 8 PM); $7 member & active military; $5 under 18 with an adult (includes lesson)",
+      "website": "https://www.icwda.dance/",
+      "sourcePlatform": "official_website",
+      "description": "Idaho Country Western Dance Association (formed 2004) monthly Saturday country dance at the Boise Valley Dance Center. Country swing, West Coast Swing and East Coast Swing are core styles; January and April 2027 lessons are West Coast Swing."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.swingdevils.org/calendar.html",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "moscow-swing-devils-thursday-vintage-swing-moose-lodge",
+      "name": "Thursday Night Vintage Swing (Swing Devils of the Palouse)",
+      "organizer": "Swing Devils of the Palouse, Inc.",
+      "city": "Moscow",
+      "metro": "Moscow / Pullman (Palouse)",
+      "address": "Moscow Moose Lodge, 210 N Main St, Moscow, ID 83843",
+      "lat": 46.735082211722,
+      "lng": -117.001318764392,
+      "venueType": "lodge_hall",
+      "sizeTier": "small",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "musicNotes": "Vintage swing jazz, blues and modern swing DJed by a local dancer; occasional live band nights (band nights TBD on the calendar).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM (drop-in beginner lesson; Beyond the Basics/series lessons)",
+        "socialTime": "8:00 PM onward",
+        "scheduleSummary": "Every Thursday · Drop-in lessons 7 PM · Dancing from 8 PM. Summer 'Thursday Night Lite' (May–August) is free with donations welcome. Theme nights in fall 2026 included a Formal Dance (Nov 19), Halloween Dance (Oct 29) and Festive Wear Dance (Dec 3)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in beginner lesson every week, generally East Coast Swing basics; no partner necessary.",
+      "coverCharge": "$5 members and students, $7 non-members; live band nights usually $7 members/students, $10 non-members",
+      "website": "https://www.swingdevils.org/",
+      "sourcePlatform": "official_website",
+      "description": "Swing Devils of the Palouse (501(c)(3), established 1997) weekly Thursday vintage swing dance at the Moscow Moose Lodge, serving Moscow, the University of Idaho and the Palouse."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.swingdevils.org/calendar.html",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "moscow-swing-devils-second-friday-west-coast-swing-moose-lodge",
+      "name": "Second Friday West Coast Swing (Swing Devils of the Palouse)",
+      "organizer": "Swing Devils of the Palouse, Inc.",
+      "city": "Moscow",
+      "metro": "Moscow / Pullman (Palouse)",
+      "address": "Moscow Moose Lodge, 210 N Main St, Moscow, ID 83843",
+      "lat": 46.735082211722,
+      "lng": -117.001318764392,
+      "venueType": "lodge_hall",
+      "sizeTier": "small",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "West Coast Swing social dancing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (beginner lesson)",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Second Friday of the month · Beginner lesson 7–8 PM · Dancing 8–10 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner West Coast Swing lesson 7–8 PM.",
+      "coverCharge": "$5 members, $7 non-members",
+      "website": "https://www.swingdevils.org/",
+      "sourcePlatform": "official_website",
+      "description": "Monthly second-Friday West Coast Swing dance hosted by Swing Devils of the Palouse at the Moscow Moose Lodge."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "calendarUrl": "https://www.danielandthegang.com/upcoming-events.html",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "coeur-dalene-daniel-and-the-gang-monthly-swing-skate-plaza",
+      "name": "Daniel and the Gang Monthly Swing Dance",
+      "organizer": "Daniel and the Gang (Daniel Connelly)",
+      "city": "Coeur d'Alene",
+      "metro": "Coeur d'Alene / North Idaho",
+      "address": "Skate Plaza Roller Rink, 5685 N Pioneer Dr, Coeur d'Alene, ID 83815",
+      "lat": 47.723479919382,
+      "lng": -116.792908584241,
+      "venueType": "skating_rink",
+      "sizeTier": "medium",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Jazz, pop, blues and big band; group dances, contra and line dances, waltz and swing. Biannual live music (e.g., Vintage Swing Revival with live swing band, Sept 17, 2027).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM (dance lesson)",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "Third Friday monthly · Lesson 7–7:30 PM · Open dance 7:30–10 PM at Skate Plaza unless noted. 2027: Jan 15, Feb 19 (St. Valentine's Swing), Mar 19, Apr 16, May 21, Jun 18 (outdoor, location TBD), Jul 16, Aug 20, Sep 17 (live swing band), Oct 15 (Halloween Costume Swing), Nov 19, Dec 17 (Christmas Masquerade Swing)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "30-minute dance lesson 7–7:30 PM; new dancers welcome.",
+      "coverCharge": "$10",
+      "website": "https://www.danielandthegang.com/",
+      "sourcePlatform": "official_website",
+      "description": "Daniel Connelly has hosted the Coeur d'Alene area's largest organized swing dance for over a decade. Monthly themed third-Friday swing dance at Skate Plaza Roller Rink with a lesson and open dancing."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://followmyleaddancestudio.com/calendar",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "post-falls-follow-my-lead-friday-moonlight-country-swing",
+      "name": "Moonlight Swing Class & Social (Follow My Lead)",
+      "organizer": "Follow My Lead Dance Studio",
+      "city": "Post Falls",
+      "metro": "Coeur d'Alene / North Idaho",
+      "address": "Follow My Lead Studio 2, 221 E Railroad Ave, Post Falls, ID 83854",
+      "lat": 47.71001481773,
+      "lng": -116.946182097771,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country swing social dance party.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "6:00 PM Swing Fundamentals (optional); 7:00 PM country swing class",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "Every Friday · Swing Fundamentals 6 PM · Country swing class 7 PM · Moonlight Swing social dance from 8 PM to 10:30 PM. Listed every Friday Jan 1 – Apr 23, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Country swing class before the social focuses on fundamentals, grounding and shaping.",
+      "coverCharge": "$15 for the Moonlight Swing class, which includes the social dance from 8 PM (social-only price not listed); cash, check or Venmo at the door",
+      "website": "https://followmyleaddancestudio.com/classes/moonlight-swing-class-and-social",
+      "sourcePlatform": "official_website",
+      "description": "Follow My Lead Dance Studio's weekly Friday country swing class and Moonlight Swing social dance at its Post Falls studio, with Aaron Sylvia and Andrew Russell."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://followmyleaddancestudio.com/calendar",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "post-falls-follow-my-lead-second-sunday-vintage-swing",
+      "name": "Vintage Swing Classes & Social (Follow My Lead)",
+      "organizer": "Follow My Lead Dance Studio",
+      "city": "Post Falls",
+      "metro": "Coeur d'Alene / North Idaho",
+      "address": "Follow My Lead Studio 2, 221 E Railroad Ave, Post Falls, ID 83854",
+      "lat": 47.71001481773,
+      "lng": -116.946182097771,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Vintage swing classes followed by social dancing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "Classes during the 3:00 PM – 6:00 PM session",
+        "socialTime": "3:00 PM – 6:00 PM (classes & social)",
+        "scheduleSummary": "Second Sunday of the month · 3–6 PM. 2027: Jan 10, Feb 14 (Valentine's Day), Mar 14, Apr 11."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Vintage swing classes with Clayton & Quinn Fosberg, followed by social dancing.",
+      "coverCharge": null,
+      "website": "https://followmyleaddancestudio.com/classes/vintage-dance-party",
+      "sourcePlatform": "official_website",
+      "description": "Monthly second-Sunday vintage swing classes and social at Follow My Lead Studio 2 in Post Falls. Price not published on the studio page."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://eagles486.com/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "coeur-dalene-eagles-third-sunday-tea-dance-cda-big-band",
+      "name": "CDA Big Band Tea Dance at the Coeur d'Alene Eagles",
+      "organizer": "Coeur d'Alene Big Band / Coeur d'Alene Eagles Aerie #486",
+      "city": "Coeur d'Alene",
+      "metro": "Coeur d'Alene / North Idaho",
+      "address": "Fraternal Order of Eagles Aerie #486, 209 E Sherman Ave, Coeur d'Alene, ID 83814",
+      "lat": 47.673573723403,
+      "lng": -116.783929187859,
+      "venueType": "lodge_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Ballroom (Waltz, Foxtrot)"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live 18-piece Coeur d'Alene Big Band playing swing classics ('In the Mood', 'Sing, Sing, Sing'), ballads, waltzes, polkas and Latin rhythms.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "3:00 PM – 6:00 PM",
+        "scheduleSummary": "Third Sunday of the month, 3–6 PM, in the Eagles ballroom, roughly September/November through May. December 2026 newsletter lists CDA Big Band, Sun Dec 20, ballroom 3–6 PM."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Not listed in the Dec 2026 newsletter (Nov 2025 press reported $10; a Jan 2026 listing said free entry)",
+      "website": "https://www.cdabigband.com",
+      "sourcePlatform": "official_website",
+      "description": "Monthly Sunday afternoon big band tea dance with the live Coeur d'Alene Big Band in the ballroom of the Coeur d'Alene Eagles, a long-running North Idaho swing dance tradition."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.byui.edu/calendar/categories/weekly-activities",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "rexburg-byui-wednesday-country-dancing-manwaring-center",
+      "name": "BYU-Idaho Wednesday Country Dancing",
+      "organizer": "BYU-Idaho Student Activities",
+      "city": "Rexburg",
+      "metro": "Rexburg / Idaho Falls (Eastern Idaho)",
+      "address": "Hyrum Manwaring Student Center, 220BC Grand Ballroom, BYU-Idaho, Rexburg, ID 83460",
+      "lat": 43.8184603,
+      "lng": -111.7825376,
+      "venueType": "university_hall",
+      "sizeTier": "large",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country swing dancing; instruction covers progressive, triple step and cowboy cha-cha.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (instruction)",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Wednesday (during the semester) · Instruction 7–8 PM · Dancing until 11 PM. BYU-Idaho calendar lists Wed Jan 13 and Jan 20, 2027, 7–11 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Instruction 7–8 PM from volunteer instructors.",
+      "coverCharge": "$3 with I-Card (general admission previously listed at $5)",
+      "website": "https://www.byui.edu/calendar/categories/weekly-activities",
+      "sourcePlatform": "university_calendar",
+      "description": "BYU-Idaho's weekly Wednesday country swing dance in the Manwaring Center Grand Ballroom, a staple of the Rexburg student dance scene.",
+      "isCollegeClub": true
+    },
+    {
+      "crowdSizeLabel": "200+",
+      "floorType": null,
+      "ageLimit": "Mostly ages 18–24 (BYU-Idaho students)",
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "rexburg-roots-and-boots-country-swing",
+      "name": "Roots and Boots Country Swing Dancing (Rexburg)",
+      "organizer": "Roots and Boots",
+      "city": "Rexburg",
+      "metro": "Rexburg / Idaho Falls (Eastern Idaho)",
+      "address": "Roots and Boots (We R Self Storage event space), 433 Airport Rd, Rexburg, ID 83440",
+      "lat": 43.834954074235,
+      "lng": -111.807975417556,
+      "venueType": "dance_hall",
+      "sizeTier": "large",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ country swing and line dancing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3,
+          5,
+          6
+        ],
+        "lessonTime": "7:30 PM (instruction)",
+        "socialTime": "7:30 PM – midnight",
+        "scheduleSummary": "Wednesday, Friday and Saturday nights, 7:30 PM–midnight, with instruction at 7:30 PM (East Idaho News, May 2025; winter 2026 instruction schedule). Host venue's site says events run three nights a week."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Swing and line dance instruction offered.",
+      "coverCharge": "$6 at the door (as reported May 2025)",
+      "website": "https://www.instagram.com/rootsandboots_rexburg/",
+      "sourcePlatform": "news_article",
+      "description": "Roots and Boots country swing dance venue in Rexburg, drawing roughly 300 people a night (capacity 400), mostly BYU-Idaho students. Rexburg Chamber held a ribbon cutting there in March 2026. Weekly nights per 2025–early 2026 sources; check Instagram for current nights."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "state": "ID",
+      "id": "pocatello-roots-and-boots-wednesday-country-swing-veterans-center",
+      "name": "Roots and Boots Pocatello Wednesday Country Swing",
+      "organizer": "Roots and Boots Pocatello",
+      "city": "Pocatello",
+      "metro": "Pocatello (Eastern Idaho)",
+      "address": "Bannock County Veterans Memorial Center, 300 N Johnson Ave, Pocatello, ID 83204",
+      "lat": 42.860489714188,
+      "lng": -112.457471257889,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Line dancing and modern country swing; song requests taken on the dance floor.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "8:00 PM – 8:30 PM (instruction)",
+        "socialTime": "8:30 PM – midnight",
+        "scheduleSummary": "Every Wednesday · Instruction 8–8:30 PM · Open dance floor 8:30 PM–midnight. Posts through Dec 22, 2026 confirm it is still running."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Weekly instruction 8–8:30 PM; all experience levels welcome.",
+      "coverCharge": "$6 regular; $5 with valid student ID",
+      "website": "https://www.instagram.com/rootsandboots_pocatello",
+      "sourcePlatform": "facebook",
+      "description": "Roots and Boots Pocatello weekly Wednesday country swing and line dance night at the Bannock County Veterans Memorial Center (community veterans hall). Formerly associated with Buckles 'n' Boots country swing in the Pocatello/Chubbuck area."
+    }
+  ],
+  "bands": [
+    {
+      "id": "coeur-dalene-big-band",
+      "name": "Coeur d'Alene Big Band",
+      "city": "Coeur d'Alene",
+      "metro": "Coeur d'Alene / North Idaho",
+      "state": "ID",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Ballroom (Waltz, Foxtrot)"
+      ],
+      "subgenre": "Big band swing",
+      "bio": "18-piece big band organized from several musical groups in the early 1930s, playing dance events around Coeur d'Alene, Post Falls and Spokane Valley. Plays the third Sunday of the month tea dance at the CDA Eagles, September through May.",
+      "members": [],
+      "website": "https://www.cdabigband.com",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "coeur-dalene-eagles-third-sunday-tea-dance-cda-big-band",
+          "venueName": "Fraternal Order of Eagles Aerie #486 ballroom, Coeur d'Alene",
+          "city": "Coeur d'Alene",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "3:00 PM",
+          "endTime": "6:00 PM",
+          "scheduleText": "Third Sunday of the month tea dance, 3–6 PM, at the CDA Eagles ballroom (Sept/Nov through May). December 2026 Eagles newsletter lists CDA Big Band on Sun Dec 20.",
+          "cover": "Not listed in Dec 2026 newsletter",
+          "notes": "Contact Stan Schedler at 208-765-9119 or cdabigband@gmail.com."
+        }
+      ],
+      "sourceUrl": "https://www.cdabigband.com",
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}
