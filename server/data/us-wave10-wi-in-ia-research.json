@@ -1,0 +1,1201 @@
+{
+  "wave": "us-wave10-wi-in-ia",
+  "researchedAt": "2026-12-27",
+  "states": [
+    "WI",
+    "IN",
+    "IA"
+  ],
+  "coverage": "statewide",
+  "notes": "Wisconsin, Indiana, and Iowa statewide research: Wave 10 WI/IN/IA records plus the WI/IN restaurant & supper-club dance-floor follow-up. NJ and SC from Wave 10 live in us-new-jersey-research.json and us-south-carolina-research.json.",
+  "venues": [
+    {
+      "id": "third-coast-swing-falcon-bowl-milwaukee",
+      "name": "Third Coast Swing – Weekly Tuesday Live Band Swing Dance",
+      "organizer": "Third Coast Swing",
+      "city": "Milwaukee",
+      "metro": "Milwaukee",
+      "state": "WI",
+      "address": "Falcon Bowl, 801 E Clarke St, Milwaukee, WI 53212",
+      "lat": 43.065579,
+      "lng": -87.901522,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": "80–120",
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa",
+        "Blues"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Rotating roster of ~12 local live swing bands every Tuesday (Dec 2026 lineup included 3rd Ward Jazz Band, Old Sam & the Teardrops, Sazerac 5, Westerlees, and Anna Brinck and the Midnight Violets).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (free basic swing lesson)",
+        "socialTime": "8:00 PM – 10:00 PM (live swing band)",
+        "scheduleSummary": "Weekly Tuesdays · 7:00–8:00 PM free basic swing lesson · 8:00–10:00 PM live swing band. Verified active Dec 2026 (including Dec 29, 2026)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free 1-hour basic swing dance lesson 7:00–8:00 PM in the main ballroom; no partner or experience needed. Occasional behind-the-stage Level 2 Balboa Club lessons.",
+      "coverCharge": "Free admission (tip the band)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://milwaukeestomp.com/",
+      "calendarUrl": "https://www.falconbowlmke.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Milwaukee's flagship weekly Tuesday live-band swing dance in Riverwest's historic Falcon Bowl ballroom, drawing 80–120 swing and blues dancers onto a 2,000 sq ft wood floor since 2023."
+    },
+    {
+      "id": "the-argo-swing-jazz-wednesdays-whitefish-bay",
+      "name": "Swing Jazz Wednesdays at The Argo",
+      "organizer": "The Argo",
+      "city": "Whitefish Bay",
+      "metro": "Milwaukee",
+      "state": "WI",
+      "address": "The Argo | The Marquee Ballroom, 334 E Silver Spring Dr, Whitefish Bay, WI 53217",
+      "lat": 43.118565,
+      "lng": -87.905648,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live vintage swing and hot jazz bands weekly (e.g. Micro Brew Swing Band on Dec 30, 2026; The Sazerac 5).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM (free swing dance lesson)",
+        "socialTime": "7:00 PM onward (live swing band)",
+        "scheduleSummary": "Weekly Wednesdays · Doors & free swing dance lesson 6:00 PM · Live swing band 7:00 PM. Verified Dec 30, 2026 (Micro Brew Swing Band)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free drop-in beginner-friendly swing dance lesson at 6:00 PM before the live band.",
+      "coverCharge": "Free",
+      "ageLimit": "All ages (under 18 must be accompanied by parent or legal guardian)",
+      "parkingNotes": "Free parking available.",
+      "website": "https://www.eventbrite.com/e/swing-jazz-wednesdays-micro-brew-swing-band-free-tickets-2004740630191",
+      "calendarUrl": null,
+      "sourcePlatform": "eventbrite",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Casual weekly Wednesday live-band swing night at The Argo's Marquee Ballroom in Whitefish Bay with a free 6:00 PM swing lesson and restaurant/lounge open from 4:00 PM."
+    },
+    {
+      "id": "lindy-hop-mke-villa-terrace-milwaukee",
+      "name": "Vintage Night at the Villa Terrace – Lindy Hop Milwaukee",
+      "organizer": "Lindy Hop Milwaukee",
+      "city": "Milwaukee",
+      "metro": "Milwaukee",
+      "state": "WI",
+      "address": "Villa Terrace Decorative Arts Museum, 2220 N Terrace Ave, Milwaukee, WI 53202",
+      "lat": 43.057742,
+      "lng": -87.880885,
+      "venueType": "museum",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd vintage swing music under the vaulted ceilings of Villa Terrace.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "6:30 PM (beginner Lindy Hop lesson)",
+        "socialTime": "Following lesson until 8:30 PM",
+        "scheduleSummary": "2nd Thursday monthly · 6:30–8:30 PM (beginner Lindy Hop lesson + social dancing). Verified 2027 dates: Jan 14, Feb 11 & Mar 11, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly Lindy Hop lesson kicks off the evening at 6:30 PM.",
+      "coverCharge": "$15",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://lindyhopmke.com/events/",
+      "calendarUrl": "https://lindyhopmke.com/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Monthly 2nd-Thursday vintage Lindy Hop social hosted by Lindy Hop Milwaukee at the lakefront Villa Terrace Decorative Arts Museum."
+    },
+    {
+      "id": "milwaukee-rebels-wcs-delaware-house-milwaukee",
+      "name": "Milwaukee Rebels Swing Dance Club – West Coast Swing",
+      "organizer": "Milwaukee Rebels Swing Dance Club",
+      "city": "Milwaukee",
+      "metro": "Milwaukee",
+      "state": "WI",
+      "address": "Delaware House, 2499 S Delaware Ave, Milwaukee, WI 53207",
+      "lat": 42.998103,
+      "lng": -87.89143,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing music for Sunday practice parties and monthly Saturday dances.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          0,
+          6
+        ],
+        "lessonTime": "Sundays 6:30 PM (Level 1 WCS) · Monthly Saturdays 7:30 PM",
+        "socialTime": "Sundays 7:15 PM – 9:30 PM (practice party) · Monthly Saturdays after lesson",
+        "scheduleSummary": "Most Sundays 6:30 PM lesson + 7:15–9:30 PM practice party; plus monthly Saturday dances at 7:30 PM. Verified 2027 dates: Sun Jan 10, Sat Jan 23, Sun Feb 7 & Sat Feb 27, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in Level 1 beginner WCS lesson at 6:30 PM on scheduled Sundays; no partner or experience needed. Clean, dry, salt-free shoes strictly required.",
+      "coverCharge": "$10 members / $15 nonmembers (Sunday lesson & dance); Level 1 lesson free with $35/yr membership",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.milwaukeerebels.com/",
+      "calendarUrl": "https://www.milwaukeerebels.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Milwaukee's longtime West Coast Swing club (est. 1998) hosting Sunday lessons/practice parties and monthly Saturday dances at Delaware House in Bay View."
+    },
+    {
+      "id": "jumptown-swing-cafe-coda-madison",
+      "name": "Jumptown Swing – Wednesday Swing Social",
+      "organizer": "Jumptown Swing",
+      "city": "Madison",
+      "metro": "Madison",
+      "state": "WI",
+      "address": "Café CODA, 1224 Williamson St, Madison, WI 53703",
+      "lat": 43.083632,
+      "lng": -89.363908,
+      "venueType": "jazz_club",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd swing and jazz social dancing at Madison's premier jazz club, with occasional live jazz/swing nights.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "Weekly Wednesdays · 7:30–10:00 PM social dancing at Café CODA. Verified active Dec 2026 & Jan 6, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Jumptown offers separate Intro to Lindy Hop class series; smooth-soled clean shoes recommended and annual waiver required.",
+      "coverCharge": "$10",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://jumptownswing.com/",
+      "calendarUrl": "https://jumptownswing.com/events/category/social-dances/list/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Madison's weekly Wednesday Lindy Hop, Charleston, and Balboa social dance hosted by Jumptown Swing at Café CODA on Williamson Street."
+    },
+    {
+      "id": "mwcsc-weekly-tuesday-dancesport-madison",
+      "name": "Madison West Coast Swing Club – Weekly Tuesday Social",
+      "organizer": "Madison West Coast Swing Club",
+      "city": "Madison",
+      "metro": "Madison",
+      "state": "WI",
+      "address": "Dancesport of Madison, 6529 Normandy Ln, Madison, WI 53719",
+      "lat": 43.056324,
+      "lng": -89.491842,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing spanning pop, R&B, blues, and contemporary tracks.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM (Level 1 beginner series; 5th Tuesday drop-in all-levels)",
+        "socialTime": "7:30 PM – 9:30 PM (check-in closes 8:15 PM)",
+        "scheduleSummary": "Weekly Tuesdays · 6:30–7:30 PM lesson · 7:30–9:30 PM social dancing (check-in closes 8:15 PM). Verified active Dec 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Monthly Level 1 beginner lesson series 6:30–7:30 PM (drop-in all-levels lessons on 5th Tuesdays and December 2026).",
+      "coverCharge": "$7 members / $10 nonmembers / $5 student members (plus card fees; new members get first night free)",
+      "ageLimit": null,
+      "parkingNotes": "Free parking in front lot (Grand Canyon Dr) or back lot (Normandy Ln) at Market Square shopping center; enter outdoor passage between Pink Poodle and Play It Again Sports.",
+      "website": "https://mwcsc.org/dance-events/weekly-dances/",
+      "calendarUrl": "https://mwcsc.org/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Weekly Tuesday West Coast Swing lesson and 2-hour social dance hosted by the Madison West Coast Swing Club at Dancesport of Madison."
+    },
+    {
+      "id": "mwcsc-monthly-dance-myarts-madison",
+      "name": "Madison West Coast Swing Club – Monthly Saturday Dance",
+      "organizer": "Madison West Coast Swing Club",
+      "city": "Madison",
+      "metro": "Madison",
+      "state": "WI",
+      "address": "Madison Youth Arts Center (MYArts), 1055 E Mifflin St, Madison, WI 53703",
+      "lat": 43.085066,
+      "lng": -89.37166,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social following guest-instructor workshop.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (guest intermediate + beginner crash course)",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "Typically 2nd Saturday monthly · Doors 6:45 PM · Lessons 7:00–8:00 PM · Social dancing 8:00–10:30 PM. Verified Dec 12, 2026; Jan 9 (tentative) & Feb 13, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Admission includes 60-minute lesson; most monthly dances offer a concurrent beginner crash course alongside the visiting instructor's intermediate lesson (intermediate doors close at 7:10 PM).",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://mwcsc.org/dance-events/monthly-dances/",
+      "calendarUrl": "https://mwcsc.org/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Monthly Saturday West Coast Swing dance with visiting guest instructors at Madison Youth Arts Center (MYArts)."
+    },
+    {
+      "id": "naptown-stomp-athenaeum-indianapolis",
+      "name": "Naptown Stomp – Weekly Thursday Lindy Hop Classes & Social",
+      "organizer": "Naptown Stomp – Lindy Hop Society, Inc.",
+      "city": "Indianapolis",
+      "metro": "Indianapolis",
+      "state": "IN",
+      "address": "The Athenaeum, 401 E Michigan St, Indianapolis, IN 46204",
+      "lat": 39.773509,
+      "lng": -86.150275,
+      "venueType": "community_center",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd vintage swing music spun by local Naptown Stomp DJs at the weekly social dance after classes.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "6:30 PM – 8:30 PM (multi-level Lindy Hop class series)",
+        "socialTime": "8:00 PM – 10:00 PM (Stomping Grounds social dance)",
+        "scheduleSummary": "Weekly Thursdays · Classes 6:30–8:30 PM · Social dance afterward (8:00–10:00 PM). Relocated to The Athenaeum in 2026; closed Dec 24 & 31, returning Jan 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Level 1 'Learn to Swing Dance! Lindy Hop Basics' class series ($50 members / $60 nonmembers, includes social dance admission); registering for a higher level includes lower levels free.",
+      "coverCharge": "$10 social dance ($7 members, $5 students); included with class pass",
+      "ageLimit": null,
+      "parkingNotes": "Metered street parking, lots, and garages near The Athenaeum; free partner parking lots (Goodyear, Firestone) within ~9 min walk. Primary entrance via Coat Check Coffee/Basile Theatre doors on Michigan St.",
+      "website": "https://www.naptownstomp.org/",
+      "calendarUrl": "https://www.naptownstomp.org/classes",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Indianapolis's nonprofit Lindy Hop society hosting weekly Thursday swing classes and social dances downtown at the historic Athenaeum."
+    },
+    {
+      "id": "fountain-square-theatre-swing-night-indianapolis",
+      "name": "Swing Night at Fountain Square Theatre",
+      "organizer": "Fountain Square Theatre Building",
+      "city": "Indianapolis",
+      "metro": "Indianapolis",
+      "state": "IN",
+      "address": "Fountain Square Theatre Building, 1105 Prospect St, Indianapolis, IN 46203",
+      "lat": 39.752273,
+      "lng": -86.139511,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Rotating lineup of regional big bands and swing bands (2026 lineup included Swing Shift Indy, Midtown Madmen, GMH Big Band, Directors Jazz Orchestra, Richmond Jazz Orchestra, and Ball State Jazz).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM (swing dance lesson)",
+        "socialTime": "8:30 PM – 11:30 PM (live swing band & dance)",
+        "scheduleSummary": "2nd & 4th Fridays monthly · 7:30 PM swing lesson ($3) · 8:30–11:30 PM live swing band ($12). Verified late-2026 schedule (Dec 4 Midtown Madmen, Dec 18 GMH)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in swing dance lesson at 7:30 PM for $3 before the live band takes the stage.",
+      "coverCharge": "$12 dance ($3 optional 7:30 PM lesson)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://fountainsquareindy.com/events/",
+      "calendarUrl": "https://fountainsquareindy.com/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Long-running twice-monthly live-band swing dance in the historic Fountain Square Theatre ballroom at the corner of Shelby St & Prospect St."
+    },
+    {
+      "id": "indiana-roof-ballroom-big-band-series-indianapolis",
+      "name": "Indiana Roof Ballroom – Big Band Dance Series",
+      "organizer": "Indiana Roof Ballroom",
+      "city": "Indianapolis",
+      "metro": "Indianapolis",
+      "state": "IN",
+      "address": "Indiana Roof Ballroom, 140 W Washington St, Indianapolis, IN 46204",
+      "lat": 39.767193,
+      "lng": -86.160649,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": "Sprung Wood",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Ballroom"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Full live big bands: 2027 season features Starlighters Dance Band (Jan 24), GMH Big Band (Mar 21), Sentimental Journey Dance Band (Jul 25), West Winds Big Band (Sep 19), and Steve Anthony Orchestra (Nov 21).",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "5:00 PM – 9:00 PM (doors 4:00 PM)",
+        "scheduleSummary": "Select Sundays · Doors 4:00 PM · Live big band dancing 5:00–9:00 PM. Verified 2027 dates: Jan 24, Mar 21, Jul 25, Sep 19 & Nov 21, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$25 reserved seat (cashless venue — major debit/credit cards only)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.indianaroof.com/big-band-dance-series",
+      "calendarUrl": "https://www.indianaroof.com/big-band-dance-series",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Signature Sunday afternoon live big-band dance series at Indianapolis's historic 1927 Indiana Roof Ballroom. Business-to-formal attire, cashless bar, and reserved table seating."
+    },
+    {
+      "id": "indys-finest-wcs-estereo-indianapolis",
+      "name": "Indy's Finest West Coast Swing – Wednesday Class & Social",
+      "organizer": "Indy's Finest (Eric Byers)",
+      "city": "Indianapolis",
+      "metro": "Indianapolis",
+      "state": "IN",
+      "address": "Estereo Night Club, 6378 E 82nd St, Indianapolis, IN 46250",
+      "lat": 39.905388,
+      "lng": -86.058238,
+      "venueType": "club",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing spanning Top 40, blues, R&B, country, and rock.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM (Beginner WCS & concurrent Advanced Concepts class)",
+        "socialTime": "Following lessons (hours of open WCS dancing)",
+        "scheduleSummary": "Weekly Wednesdays · 7:00 PM beginner & advanced concepts WCS classes followed by open social dancing. Verified active Dec 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "7:00 PM beginner class for newcomers and those brushing up basics, running alongside an advanced concepts class; no partner required.",
+      "coverCharge": "$15 (includes both lesson and social dance)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.indysfinest.dance/",
+      "calendarUrl": "https://www.indysfinest.dance/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Indianapolis's weekly Wednesday West Coast Swing night led by Eric Byers at Estereo Night Club on the northeast side."
+    },
+    {
+      "id": "iu-swing-dance-club-imu-bloomington",
+      "name": "Swing Dance Club at Indiana University – Weekly Monday & Friday Swing",
+      "organizer": "Swing Dance Club at Indiana University",
+      "city": "Bloomington",
+      "metro": "Bloomington",
+      "state": "IN",
+      "address": "Indiana Memorial Union (IMU) Georgian Room, 900 E 7th St, Bloomington, IN 47405",
+      "lat": 39.168424,
+      "lng": -86.523411,
+      "venueType": "university",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Balboa",
+        "Collegiate Shag"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd vintage swing and jazz; club also organizes live-music dance outings and special events.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1,
+          5
+        ],
+        "lessonTime": "Mondays 7:00–8:00 PM (Intermediate) & 8:00–9:00 PM (Beginner)",
+        "socialTime": "Mondays 9:00 PM – 10:30 PM · Fridays 7:00 PM – 9:00 PM (open practice/social in SPH 171)",
+        "scheduleSummary": "Weekly Mondays (academic year, excl. holidays) in IMU Georgian Room: 7–8 PM Interm., 8–9 PM Beg., 9–10:30 PM social; plus Fridays 7–9 PM open practice/social in SPH 171."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Savoy-style Lindy Hop beginner lesson Mondays 8:00–9:00 PM, plus intermediate 7:00–8:00 PM; open to both students and community members.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://iuswingdance.weebly.com/",
+      "calendarUrl": "https://iuswingdance.weebly.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Founded in 1998, the Swing Dance Club at IU hosts weekly Savoy-style Lindy Hop lessons and social dances in the Indiana Memorial Union Georgian Room, welcoming students and Bloomington community members.",
+      "isCollegeClub": true
+    },
+    {
+      "id": "purdue-night-train-west-lafayette",
+      "name": "Purdue Night Train – Weekly Wednesday Swing Lessons & Social",
+      "organizer": "Purdue Night Train",
+      "city": "West Lafayette",
+      "metro": "Lafayette",
+      "state": "IN",
+      "address": "Purdue University (Stewart Center / campus rooms), 128 Memorial Mall, West Lafayette, IN 47907",
+      "lat": 40.424686,
+      "lng": -86.913669,
+      "venueType": "university",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing social dancing after weekly lessons; club also hosts the annual Whistle Stop weekend exchange (Oct 23–25, 2026).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM (Beginner Lindy Hop)",
+        "socialTime": "8:00 PM – 9:00 PM (Weekly Social Dance)",
+        "scheduleSummary": "Weekly Wednesdays (academic semesters) · 7:00–8:00 PM Beginner Lindy Hop · 8:00–9:00 PM social dance. Room announced weekly via email/Discord/Instagram (Stewart Center anchor). Verified Fall 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Ongoing beginner Lindy Hop track Wednesdays 7:00–8:00 PM; no partner or prior experience needed.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": "Room locations on Purdue's West Lafayette campus vary weekly; check Purdue Night Train's email list, Discord, or Instagram before attending.",
+      "website": "https://swingpurdue.wixsite.com/mysite",
+      "calendarUrl": "https://swingpurdue.wixsite.com/mysite",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Purdue University's swing dance club offering weekly Wednesday beginner Lindy Hop lessons and social dancing during the academic year, plus its annual Whistle Stop weekend event.",
+      "isCollegeClub": true
+    },
+    {
+      "id": "heartland-swing-valley-junction-west-des-moines",
+      "name": "Heartland Swing – Monthly Social Dances & Live Band Events",
+      "organizer": "Heartland Swing",
+      "city": "West Des Moines",
+      "metro": "Des Moines",
+      "state": "IA",
+      "address": "Valley Junction Activity Center, 217 5th St, West Des Moines, IA 50265",
+      "lat": 41.571357,
+      "lng": -93.708812,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd monthly social dances plus live-band feature nights (e.g. High Society Big Band at the Jan 9, 2027 Gatsby Gala; Junction Jazz Society).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5,
+          6
+        ],
+        "lessonTime": "7:15 PM – 8:00 PM (beginner swing lesson)",
+        "socialTime": "8:00 PM – 10:00 PM (regular) / 8:00 PM – 11:00 PM (live band galas)",
+        "scheduleSummary": "Monthly Friday/Saturday dances · Beginner lesson 7:15–8:00 PM · Social dancing 8:00–10:00/11:00 PM. Verified 2027 dates: Sat Jan 9 (Gatsby Gala w/ High Society Big Band), Fri Feb 12, Fri Dec 10, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly swing lesson included at 7:15 PM before every social dance; no partner or experience needed. Heartland Swing also holds Tuesday class series at Mainframe Studios (Room 108) in Des Moines.",
+      "coverCharge": "$20 (live-band galas; regular monthly dance cover varies by event)",
+      "ageLimit": "17+ (for Gatsby Gala; check individual events)",
+      "parkingNotes": "Free parking in historic Valley Junction.",
+      "website": "https://heartlandswing.com/",
+      "calendarUrl": "https://heartlandswing.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Des Moines's 501(c)(3) nonprofit Lindy Hop community hosting monthly social dances and live big-band galas at Valley Junction Activity Center, plus the annual Heartland SwingOut weekend (Mar 26–27, 2027)."
+    },
+    {
+      "id": "iowa-city-swing-dance-masonic-lodge-iowa-city",
+      "name": "Iowa City Swing Dance – Weekly Thursday Swing",
+      "organizer": "Iowa City Swing Dance",
+      "city": "Iowa City",
+      "metro": "Iowa City",
+      "state": "IA",
+      "address": "Masonic Lodge Event Room, 312 E College St, Iowa City, IA 52240",
+      "lat": 41.659011,
+      "lng": -91.531419,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston",
+        "Balboa"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd vintage jazz and swing music during the social/practice session.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM – 7:45 PM (Beginner) · 8:15 PM – 9:15 PM (Level 2)",
+        "socialTime": "7:45 PM – 8:15 PM (Social Dance / Practice)",
+        "scheduleSummary": "Weekly Thursdays · 7:00–7:45 PM Beginner lesson · 7:45–8:15 PM social/practice · 8:15–9:15 PM Level 2. New 4-week series starts 1st Thursday of each month."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in beginner lesson Thursdays 7:00–7:45 PM (best to start 1st Thursday of the month); no registration or partner needed.",
+      "coverCharge": "$10 ($5 students; first class free)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://danceiowacity.com/swing.html",
+      "calendarUrl": "https://danceiowacity.com/swing.html",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Weekly Thursday Lindy Hop, Charleston, and Balboa lessons and social practice in downtown Iowa City's Masonic Lodge event room."
+    },
+    {
+      "id": "iowa-city-swing-the-green-house-iowa-city",
+      "name": "Swing Dance & Social at The Green House",
+      "organizer": "Iowa City Swing Dance",
+      "city": "Iowa City",
+      "metro": "Iowa City",
+      "state": "IA",
+      "address": "The Green House, 505 E Washington St, Iowa City, IA 52240",
+      "lat": 41.659973,
+      "lng": -91.528519,
+      "venueType": "club",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd Lindy Hop and swing music in a relaxed botanical cocktail lounge setting.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM (beginner swing lesson)",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Select Tuesdays · 7:00 PM beginner lesson · 7:30–9:30 PM DJ'd swing social. Verified Dec 1, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free 30-minute beginner swing dance lesson at 7:00 PM; no partner or experience required.",
+      "coverCharge": "Free (donations welcome; support the host bar with drinks/tips)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://danceiowacity.com/swing.html",
+      "calendarUrl": "https://happeningnext.com/event/swing-dance-andamp-social-eid3a0e99gdof",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Relaxed free Tuesday evening Lindy Hop lesson and DJ'd social dance at The Green House cocktail lounge in downtown Iowa City."
+    },
+    {
+      "id": "iowa-west-coast-swing-ps1-iowa-city",
+      "name": "Iowa West Coast Swing – Wednesday Foundations & Social",
+      "organizer": "Iowa West Coast Swing",
+      "city": "Iowa City",
+      "metro": "Iowa City",
+      "state": "IA",
+      "address": "PS1 Close House (Public Space One), 538 S Gilbert St, Iowa City, IA 52240",
+      "lat": 41.654337,
+      "lng": -91.530166,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing music for social dancing between and after lessons.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "6:15 PM – 7:00 PM (Beginner) · 7:30 PM – 8:30 PM (Intermediate)",
+        "socialTime": "7:00 PM – 7:30 PM & 8:30 PM – 9:00 PM",
+        "scheduleSummary": "Select Wednesdays · 6:15–7:00 PM beginner WCS · 7:00–7:30 PM social · 7:30–8:30 PM intermediate · 8:30–9:00 PM social. Verified active 2026 at PS1 Close House."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "6:15–7:00 PM beginner lesson covering 6-count and 8-count patterns, connection, and footwork; no partner or experience required.",
+      "coverCharge": "$10 ($5 first-time attendees)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.publicspaceone.com/events/wcs2026-2-nk9m5-ek7t9-zhpb9-4wbjl-hkzee-a7rf3",
+      "calendarUrl": "https://www.publicspaceone.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Iowa West Coast Swing's Wednesday evening West Coast Swing lessons and social dancing at Public Space One's Close House in Iowa City."
+    },
+    {
+      "id": "cyclone-swing-society-memorial-union-ames",
+      "name": "Cyclone Swing Society – Weekly Swing Lessons & Social",
+      "organizer": "Cyclone Swing Society (Iowa State University)",
+      "city": "Ames",
+      "metro": "Ames",
+      "state": "IA",
+      "address": "Iowa State University Memorial Union, 2229 Lincoln Way, Ames, IA 50011",
+      "lat": 42.022837,
+      "lng": -93.645006,
+      "venueType": "university",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing music at weekly meetings plus special public dances at Memorial Union.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [],
+        "lessonTime": null,
+        "socialTime": null,
+        "scheduleSummary": "Weekly lessons and open social dancing during ISU academic semesters (exact weekday/times announced per semester via ISU Student Organizations)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly weekly lessons in East Coast Swing, Lindy Hop, and Charleston; open to both ISU students and non-ISU community members.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.stuorg.iastate.edu/cycloneswingsociety/information",
+      "calendarUrl": null,
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Iowa State University's registered swing dance organization hosting weekly lessons, open social dancing, and public dances at the Memorial Union in Ames.",
+      "isCollegeClub": true
+    },
+    {
+      "id": "swing-house-big-band-dance-tincan-roadhouse-union-grove",
+      "name": "Swing House Big Band Dance at TinCAN Roadhouse",
+      "organizer": "Swing House Big Band (Scott Cincotta / Cincotta Music Enterprises)",
+      "city": "Union Grove",
+      "metro": "Racine / Kenosha",
+      "state": "WI",
+      "address": "TinCAN Roadhouse, 20715 Durand Ave, Union Grove, WI 53182",
+      "lat": 42.6814936,
+      "lng": -88.0685679,
+      "venueType": "restaurant",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Ballroom (Foxtrot, Waltz)"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live Swing House Big Band playing music from the big band era: swing, foxtrots, Latin, waltzes and more.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "6:30 PM – 7:00 PM (free swing dance instruction, no partner necessary)",
+        "socialTime": "7:00 PM – 9:00 PM (live big band dancing)",
+        "scheduleSummary": "2nd & 4th Wednesdays (some dates shift, e.g. Oct 28, 2026 Halloween Gala) · Free swing dance instruction 6:30–7:00 PM · Dancing 7:00–9:00 PM · Free, no cover, no reservations required. Listed dates include Wed Dec 9, 2026 and Wed Jan 13, Jan 27, Feb 10, Feb 24, Mar 10 & Mar 24, 2027 (no Dec 23, 2026 date listed)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free swing dance instruction 6:30–7:00 PM before the band; no partner necessary.",
+      "coverCharge": "Free – no cover, no reservations required",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://tincanroadhouse.com/",
+      "calendarUrl": "https://www.upcomingevents.com/milwaukee/venues/tincan-roadhouse-378515",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Dinner-and-dancing big band ballroom dance at TinCAN Roadhouse, a restaurant and bar & grill in Union Grove (Racine County) with a banquet/dining hall. The restaurant's own site invites guests to 'come join us for dinner and check out the Dance with The Swing House Big Band @ TinCAN Roadhouse on the 2nd and 4th Wednesdays of the month.' Listings describe it as a ballroom dance: 'Dance or just listen to the music from the big band era.' Contact: Scott Cincotta 262-939-4299; restaurant 262-878-3033."
+    },
+    {
+      "id": "studebaker-swing-social-hammer-and-quill-south-bend",
+      "name": "Studebaker Swing Social at The Hammer & Quill",
+      "organizer": "Vintage Swing South Bend (Michigan Indiana Social Swing Society)",
+      "city": "South Bend",
+      "metro": "South Bend / Michiana",
+      "state": "IN",
+      "address": "The Hammer & Quill, 613 E Jefferson Blvd, South Bend, IN 46617",
+      "lat": 41.6751637,
+      "lng": -86.2421625,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ-selected swing and blues: 'dance to favorites from the Swing Era and beyond, specially selected by our DJs.' The club describes its music as the big band swing sounds of the Savoy Ballroom era.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:00 PM (short beginner lesson)",
+        "socialTime": "After the lesson – 10:00 PM",
+        "scheduleSummary": "First Thursday of the month · Short beginner lesson 7:00 PM · Social dancing until 10:00 PM · $10 cover. Next listed: Thursday, February 4, 2027, 7–10 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Short beginner lesson at 7:00 PM; no partner or experience necessary.",
+      "coverCharge": "$10",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://michiganindianasocialswingsociety.wordpress.com/",
+      "calendarUrl": "https://michiganindianasocialswingsociety.wordpress.com/event-calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Monthly swing and blues social hosted by Vintage Swing South Bend at The Hammer & Quill, a craft cocktail bar on South Bend's East Bank that serves small plates (sister business of The General Deli & Cafe). The club says it partners with The General Deli and The Hammer & Quill 'to bring you social dancing every month' with food and drink; the group's own posts describe 'a hot dance floor.' Note: music is DJ'd, not live, and one Visit South Bend listing gives the address as 609 E Jefferson Blvd (bar's own directory listing and South Bend Tribune give 613)."
+    }
+  ],
+  "bands": [
+    {
+      "id": "micro-brew-swing-band",
+      "name": "Micro Brew Swing Band",
+      "city": "Milwaukee",
+      "metro": "Milwaukee",
+      "state": "WI",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "8-piece micro-arranged big band swing",
+      "bio": "Lively Milwaukee-based 8-piece horn band taking classic Big Band Era sounds and 'micro-arranging' them with bold brass and driving rhythms for swing dancing and listening.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "the-argo-swing-jazz-wednesdays-whitefish-bay",
+          "venueName": "The Argo | The Marquee Ballroom",
+          "city": "Whitefish Bay",
+          "frequency": "select_dates",
+          "dayOfWeek": "Wednesday",
+          "startTime": "7:00 PM",
+          "endTime": null,
+          "scheduleText": "Swing Jazz Wednesdays at The Argo — Wed Dec 30, 2026 (free swing lesson 6:00 PM, band 7:00 PM)",
+          "cover": "Free",
+          "notes": "Verified via Eventbrite Swing Jazz Wednesdays listing."
+        }
+      ],
+      "sourceUrl": "https://www.eventbrite.com/e/swing-jazz-wednesdays-micro-brew-swing-band-free-tickets-2004740630191",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "the-sazerac-5",
+      "name": "The Sazerac 5",
+      "city": "Milwaukee",
+      "metro": "Milwaukee",
+      "state": "WI",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "New Orleans traditional jazz & vintage swing",
+      "bio": "Milwaukee traditional jazz and swing combo regularly performing for live-band Lindy Hop dancers at Falcon Bowl's Third Coast Swing and The Argo's Swing Jazz Wednesdays.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "third-coast-swing-falcon-bowl-milwaukee",
+          "venueName": "Falcon Bowl (Third Coast Swing)",
+          "city": "Milwaukee",
+          "frequency": "select_dates",
+          "dayOfWeek": "Tuesday",
+          "startTime": "8:00 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Third Coast Swing Weekly Live Band Swing Dance — Tue Dec 15, 2026 (8:00–10:00 PM)",
+          "cover": "Free (tip the band)",
+          "notes": "Rotating regular band in Third Coast Swing's ~12-band roster."
+        },
+        {
+          "venueId": "the-argo-swing-jazz-wednesdays-whitefish-bay",
+          "venueName": "The Argo | The Marquee Ballroom",
+          "city": "Whitefish Bay",
+          "frequency": "select_dates",
+          "dayOfWeek": "Wednesday",
+          "startTime": "7:00 PM",
+          "endTime": null,
+          "scheduleText": "Swing Jazz Wednesdays at The Argo (verified 2026 dates)",
+          "cover": "Free",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://allevents.in/milwaukee/third-coast-swing-weekly-live-band-swing-dance-december-2026-edition/200031127683224",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "cream-city-hotclub",
+      "name": "Cream City Hotclub",
+      "city": "Milwaukee",
+      "metro": "Milwaukee",
+      "state": "WI",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "East Coast Swing"
+      ],
+      "subgenre": "Hot jazz & gypsy swing",
+      "bio": "Milwaukee hot jazz and Django-inspired gypsy swing ensemble performing regularly at Milwaukee jazz lounges and cultural venues including Transfer Pizzeria Café and the Mitchell Park Domes.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Mitchell Park Domes",
+          "city": "Milwaukee",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "6:30 PM",
+          "endTime": "7:45 PM",
+          "scheduleText": "Open Late concert at Mitchell Park Domes — Sat Dec 19, 2026 (6:30–7:45 PM)",
+          "cover": null,
+          "notes": "Also performs Martini Jazz Lounge sets at Transfer Pizzeria Café in Milwaukee."
+        }
+      ],
+      "sourceUrl": "https://milwaukeedomes.org/event/cream-city-hotclub/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "ladies-must-swing",
+      "name": "Ladies Must Swing!",
+      "city": "Madison",
+      "metro": "Madison",
+      "state": "WI",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "subgenre": "All-female big band swing",
+      "bio": "Madison's celebrated all-female big band carrying on the legacy of longtime bandleader June Dalton (who passed in Oct 2025), performing classic swing-era charts for dancers across Dane County and Wisconsin.",
+      "members": [],
+      "website": "https://ladiesmustswing.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Elks Lodge 410",
+          "city": "Madison",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Swing into the Season: Live Big Band Music & Dancing — Sat Dec 12, 2026",
+          "cover": null,
+          "notes": "Also performed at Café CODA (1224 Williamson St, Madison) on Thu May 7, 2026."
+        }
+      ],
+      "sourceUrl": "https://ladiesmustswing.com/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "swing-shift-indy",
+      "name": "Swing Shift Indy",
+      "city": "Indianapolis",
+      "metro": "Indianapolis",
+      "state": "IN",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "subgenre": "Traditional & modern big band swing",
+      "bio": "Professional Indianapolis big band active for over 30 years with full saxophone, trombone, trumpet, rhythm, and vocal sections, directed by local university and school music educators.",
+      "members": [],
+      "website": "https://swingshiftindy.org/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "fountain-square-theatre-swing-night-indianapolis",
+          "venueName": "Fountain Square Theatre Building",
+          "city": "Indianapolis",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:30 PM",
+          "endTime": "11:30 PM",
+          "scheduleText": "Friday Night Swing Dance at Fountain Square Theatre (2026 dates: Jan 9, Feb 27, Jul 24, Aug 28 & Oct 9, 2026)",
+          "cover": "$12 ($3 optional lesson)",
+          "notes": "Also plays regular shows at The Jazz Kitchen (Indianapolis) and Hoosier Village (Zionsville, Dec 17, 2026)."
+        }
+      ],
+      "sourceUrl": "https://swingshiftindy.org/?page_id=34",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "midtown-madmen",
+      "name": "Midtown Madmen",
+      "city": "Indianapolis",
+      "metro": "Indianapolis",
+      "state": "IN",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "subgenre": "1950s rock 'n' roll, swing & jump blues",
+      "bio": "Energetic Indianapolis four-piece vintage band blending 1950s rock 'n' roll with swing and jump blues, a frequent headliner for Fountain Square Theatre's Friday Swing Nights.",
+      "members": [],
+      "website": "https://www.midtownmadmen.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "fountain-square-theatre-swing-night-indianapolis",
+          "venueName": "Fountain Square Theatre Building",
+          "city": "Indianapolis",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:30 PM",
+          "endTime": "11:30 PM",
+          "scheduleText": "Swing Night at Fountain Square Theatre — Fri Oct 30 & Fri Dec 4, 2026",
+          "cover": "$12 ($3 optional lesson)",
+          "notes": "Verified on Fountain Square Theatre's 2026 Swing Night schedule."
+        }
+      ],
+      "sourceUrl": "https://www.midtownmadmen.com/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "gm-horns-big-band",
+      "name": "GM Horns Big Band (GMH Big Band)",
+      "city": "Indianapolis",
+      "metro": "Indianapolis",
+      "state": "IN",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Ballroom"
+      ],
+      "subgenre": "Big band swing & jazz",
+      "bio": "Indianapolis big band performing regularly for swing dancers and jazz audiences at Fountain Square Theatre, The Jazz Kitchen, and the Indiana Roof Ballroom Big Band Dance Series.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "fountain-square-theatre-swing-night-indianapolis",
+          "venueName": "Fountain Square Theatre Building",
+          "city": "Indianapolis",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "8:30 PM",
+          "endTime": "11:30 PM",
+          "scheduleText": "Swing Night at Fountain Square Theatre — Fri Dec 18, 2026",
+          "cover": "$12",
+          "notes": null
+        },
+        {
+          "venueId": "indiana-roof-ballroom-big-band-series-indianapolis",
+          "venueName": "Indiana Roof Ballroom",
+          "city": "Indianapolis",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "5:00 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "Big Band Dance Series at Indiana Roof Ballroom — Sun Mar 21, 2027",
+          "cover": "$25",
+          "notes": "Also played The Jazz Kitchen Holiday Big Band Series on Tue Dec 22, 2026."
+        }
+      ],
+      "sourceUrl": "https://www.indianaroof.com/big-band-dance-series",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "high-society-big-band",
+      "name": "High Society Big Band",
+      "city": "Des Moines",
+      "metro": "Des Moines",
+      "state": "IA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Roaring '20s & swing-era big band jazz",
+      "bio": "Des Moines big band specializing in Jazz Age and classic swing-era repertoire for social dancers, headlining Heartland Swing's annual Great Gatsby Gala in West Des Moines.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "heartland-swing-valley-junction-west-des-moines",
+          "venueName": "Valley Junction Activity Center (Heartland Swing)",
+          "city": "West Des Moines",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "8:00 PM",
+          "endTime": "11:00 PM",
+          "scheduleText": "Heartland Swing 3rd Annual Great Gatsby Gala — Sat Jan 9, 2027 (lesson 7:15 PM, band 8:00–11:00 PM)",
+          "cover": "$20",
+          "notes": "Verified via Heartland Swing and Eventbrite."
+        }
+      ],
+      "sourceUrl": "https://www.eventbrite.com/e/great-gatsby-gala-roaring-20s-dance-with-high-society-big-band-tickets-2006503467886",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "the-nola-jazz-band",
+      "name": "The NOLA Jazz Band",
+      "city": "Des Moines",
+      "metro": "Des Moines",
+      "state": "IA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Blues"
+      ],
+      "subgenre": "New Orleans traditional jazz, blues & roots",
+      "bio": "Des Moines-based New Orleans jazz, blues, and roots band comprised of veteran Iowa musicians, featured on Iowa PBS's Studio Three Live and performing at jazz clubs, dances, and festivals across the Midwest.",
+      "members": [],
+      "website": "https://www.nolajazzband.com/",
+      "instagram": null,
+      "gigs": [],
+      "sourceUrl": "https://www.nolajazzband.com/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "swing-house-big-band-union-grove",
+      "name": "Swing House Big Band",
+      "city": "Union Grove",
+      "metro": "Racine / Kenosha",
+      "state": "WI",
+      "styles": [
+        "East Coast Swing",
+        "Ballroom (Foxtrot, Waltz)"
+      ],
+      "subgenre": "Big band era swing & ballroom",
+      "bio": "Southeast Wisconsin big band led through Scott Cincotta's Cincotta Music Enterprises (Union Grove). Plays recurring ballroom dances at TinCAN Roadhouse in Union Grove and appeared at Taste of Wisconsin in Kenosha (July 25, 2026).",
+      "members": [],
+      "website": "https://cincottamusicent-llc.com/swinghousebb/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "swing-house-big-band-dance-tincan-roadhouse-union-grove",
+          "venueName": "TinCAN Roadhouse",
+          "city": "Union Grove",
+          "frequency": "monthly",
+          "dayOfWeek": "Wednesday",
+          "startTime": "7:00 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "Ballroom Dance with the Swing House Big Band, 2nd & 4th Wednesdays, 7:00–9:00 PM (free lesson 6:30 PM). Listed: Dec 9, 2026; Jan 13 & 27, Feb 10 & 24, Mar 10 & 24, 2027.",
+          "cover": "Free",
+          "notes": "Free swing dance instruction 6:30–7:00 PM."
+        }
+      ],
+      "sourceUrl": "https://www.upcomingevents.com/milwaukee/venues/tincan-roadhouse-378515",
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}

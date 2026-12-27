@@ -13,7 +13,7 @@ const now = centralNow(new Date("2026-12-20T18:00:00Z"));
 const mapVisible = (results: ReturnType<typeof computeResults>) => results.all.filter((r) => r.passes && r.inRegion);
 
 describe("region filters", () => {
-  it("College Scenes restricts both the list and the map to the seventeen college clubs", () => {
+  it("College Scenes restricts both the list and the map to the twenty college clubs", () => {
     const results = computeResults(venues, { ...DEFAULT_FILTERS, region: "college" }, now);
     const college = [
       "aggie-country-dance-club-vfw-bryan",
@@ -22,11 +22,14 @@ describe("region filters", () => {
       "arizona-swing-cats-monday-tucson",
       "bubble-city-swing-thursday-urbana",
       "cal-poly-swing-club-sunday-lessons",
+      "cyclone-swing-society-memorial-union-ames",
       "davis-swing-dancers-monday-uc-davis",
+      "iu-swing-dance-club-imu-bloomington",
       "michigan-tech-swing-club-houghton",
       "osu-swing-club-friday-social-corvallis",
       "penn-state-swing-monday-state-college",
       "penn-state-swing-wednesday-the-press",
+      "purdue-night-train-west-lafayette",
       "swing-ann-arbor-wednesday-night-swing",
       "swing-dance-at-uci-tuesday-lessons",
       "texas-tech-country-swing-lubbock",
