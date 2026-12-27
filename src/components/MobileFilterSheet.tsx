@@ -15,6 +15,7 @@ import {
 import type { RegionsResponse } from "../../shared/types";
 import type { FilterState } from "../lib/filters";
 import { MusicDot } from "./Badges";
+import { statesAlphabetical } from "../lib/regions";
 
 interface MobileFilterSheetProps {
   open: boolean;
@@ -184,7 +185,7 @@ export function MobileFilterSheet(props: MobileFilterSheetProps) {
                   }`}
                 >
                   <option value="">All USA ({regions.totalVenues})</option>
-                  {regions.states.map((s) => (
+                  {statesAlphabetical(regions.states).map((s) => (
                     <option key={s.code} value={s.code}>
                       {s.name} ({s.count})
                     </option>

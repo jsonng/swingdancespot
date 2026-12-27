@@ -7,6 +7,7 @@ import type { RegionsResponse } from "../../shared/types";
 import { MusicDot } from "./Badges";
 import { CitySelect } from "./CitySelect";
 import { Popover } from "./Popover";
+import { statesAlphabetical } from "../lib/regions";
 
 interface FilterBarProps {
   filters: FilterState;
@@ -148,7 +149,7 @@ export function FilterBar({ filters, onChange, regions, onState, onCity, onNearM
           }`}
         >
           <option value="">All USA ({total})</option>
-          {regions.states.map((s) => (
+          {statesAlphabetical(regions.states).map((s) => (
             <option key={s.code} value={s.code}>
               {s.name} ({s.count})
             </option>

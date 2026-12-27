@@ -73,6 +73,19 @@ export function cityState(city: string, state?: string | null): string {
   return `${city}, ${(state || "TX").toUpperCase()}`;
 }
 
+/** Case-insensitive alphabetical comparison for dropdown option labels. */
+export function compareAlpha(a: string, b: string): number {
+  return a.localeCompare(b, undefined, { sensitivity: "base" }) || a.localeCompare(b);
+}
+
+/**
+ * States in alphabetical order by full state name, for the State picker dropdowns.
+ * The /api/regions order (by venue count) is left unchanged for /stats and other consumers.
+ */
+export function statesAlphabetical<T extends { name: string }>(states: readonly T[]): T[] {
+  return [...states].sort((a, b) => compareAlpha(a.name, b.name));
+}
+
 export interface MetroOption {
   state: string;
   name: string;

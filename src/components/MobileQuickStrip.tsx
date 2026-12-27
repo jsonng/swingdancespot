@@ -1,7 +1,7 @@
 import { ChevronDown, Loader2, LocateFixed, Music, Star, X } from "lucide-react";
 import type { RegionsResponse } from "../../shared/types";
 import type { FilterState } from "../lib/filters";
-import { metroShortName } from "../lib/regions";
+import { metroShortName, statesAlphabetical } from "../lib/regions";
 import { CitySelect } from "./CitySelect";
 
 interface MobileQuickStripProps {
@@ -62,7 +62,7 @@ export function MobileQuickStrip(p: MobileQuickStripProps) {
           className="absolute inset-0 h-full w-full cursor-pointer opacity-0"
         >
           <option value="">All USA ({p.regions.totalVenues})</option>
-          {p.regions.states.map((s) => (
+          {statesAlphabetical(p.regions.states).map((s) => (
             <option key={s.code} value={s.code}>
               {s.name} ({s.count})
             </option>

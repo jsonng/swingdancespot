@@ -17,7 +17,7 @@ import {
 import type { Band, MusicType, RegionsResponse, SubmitDanceInput, Venue } from "../../shared/types";
 import { api } from "../lib/api";
 import { DEFAULT_FILTERS, type FilterState } from "../lib/filters";
-import { regionsFromVenues } from "../lib/regions";
+import { regionsFromVenues, statesAlphabetical } from "../lib/regions";
 import { initialStatsFilters, saveStatsFilters } from "../lib/filter-storage";
 import { MusicDot } from "./Badges";
 import { CitySelect } from "./CitySelect";
@@ -415,7 +415,7 @@ function StatsDesktopFilters({ filters, regions, onChange, onState, onCity, onCl
             }
           >
             <option value="">All USA ({regions.totalVenues})</option>
-            {regions.states.map((s) => (
+            {statesAlphabetical(regions.states).map((s) => (
               <option key={s.code} value={s.code}>
                 {s.name} ({s.count})
               </option>
@@ -489,7 +489,7 @@ function StatsMobileStrip({ filters, regions, onState, onCity }: Omit<StatsFilte
           className="absolute inset-0 h-full w-full cursor-pointer opacity-0"
         >
           <option value="">All USA ({regions.totalVenues})</option>
-          {regions.states.map((s) => (
+          {statesAlphabetical(regions.states).map((s) => (
             <option key={s.code} value={s.code}>
               {s.name} ({s.count})
             </option>
@@ -579,7 +579,7 @@ function StatsFilterSheet({
                   }
                 >
                   <option value="">All USA ({regions.totalVenues})</option>
-                  {regions.states.map((s) => (
+                  {statesAlphabetical(regions.states).map((s) => (
                     <option key={s.code} value={s.code}>
                       {s.name} ({s.count})
                     </option>

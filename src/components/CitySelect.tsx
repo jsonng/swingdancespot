@@ -1,7 +1,7 @@
 import { ChevronDown } from "lucide-react";
 import type { RegionsResponse } from "../../shared/types";
 import type { FilterState } from "../lib/filters";
-import { metroShortName } from "../lib/regions";
+import { compareAlpha, metroShortName, statesAlphabetical } from "../lib/regions";
 
 export interface CityOption {
   state: string;
@@ -13,6 +13,7 @@ export const CROSS_STATE = "*";
 
 /**
  * Every metro/city in the selected state, or every metro nationwide grouped by state.
+ * Options are listed alphabetically (states by full name, metros by displayed name).
  * A metro that spans several states (e.g. Washington, DC across DC/MD/VA) is listed once, under its largest state.
  */
 export function cityGroups(regions: RegionsResponse, state: string | null): { code: string; name: string; cities: CityOption[] }[] {
@@ -24,7 +25,7 @@ export function cityGroups(regions: RegionsResponse, state: string | null): { co
         name: s.name,
         cities: [...s.metros]
           .map((m) => ({ state: s.code, name: m.name, count: m.count }))
-          .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)),
+          .sort((a, b) => compareAlpha(metroShortName(a.name), metroShortName(b.name))),
       }))
       .filter((g) => g.cities.length > 0);
   }
@@ -36,7 +37,7 @@ export function cityGroups(regions: RegionsResponse, state: string | null): { co
       else byName.set(m.name, { state: m.count > prev.count ? s.code : prev.state, count: prev.count + m.count, states: prev.states + 1 });
     }
   }
-  return regions.states
+  return statesAlphabetical(regions.states)
     .map((s) => ({
       code: s.code,
       name: s.name,
@@ -46,7 +47,7 @@ export function cityGroups(regions: RegionsResponse, state: string | null): { co
           const agg = byName.get(m.name)!;
           return { state: agg.states > 1 ? CROSS_STATE : s.code, name: m.name, count: agg.count };
         })
-        .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)),
+        .sort((a, b) => compareAlpha(metroShortName(a.name), metroShortName(b.name))),
     }))
     .filter((g) => g.cities.length > 0);
 }
