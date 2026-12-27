@@ -1,0 +1,531 @@
+{
+  "wave": "arkansas",
+  "researchedAt": "2026-12-27",
+  "states": [
+    "AR"
+  ],
+  "coverage": "Statewide Arkansas: Little Rock/Central AR, Hot Springs, Northwest Arkansas (Fayetteville), Fort Smith/Van Buren and smaller cities.",
+  "venues": [
+    {
+      "id": "diamond-state-dance-club-wednesday-twenty-seven-little-rock",
+      "name": "Diamond State Dance Club Wednesday Swing Night at Twenty Seven",
+      "organizer": "Diamond State Dance Club (formerly Little Rock Bop Club)",
+      "city": "Little Rock",
+      "metro": "Little Rock",
+      "state": "AR",
+      "address": "Twenty Seven, 614 President Clinton Ave, Upper Floor, Little Rock, AR 72201",
+      "lat": 34.747307,
+      "lng": -92.264082,
+      "venueType": "event_venue",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Swing",
+        "Bop"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd social dancing (DJs Mike, Kay, Art and Brandi rotate). Weekly beginner lesson rotates between East Coast Swing, West Coast Swing, line dance and other social styles.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM – 7:45 PM",
+        "socialTime": "7:45 PM – 10:00 PM",
+        "scheduleSummary": "Every Wednesday · Beginner-friendly lesson 7:00–7:45 PM · Social dancing until 10:00 PM at Twenty Seven (upper floor), River Market. No dance Dec 23 or Dec 30, 2026 (holidays); resumes Wednesday, Jan 6, 2027.",
+        "excludedDates": [
+          "2026-12-23",
+          "2026-12-30"
+        ]
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly lesson included with entry; no partner or prior experience required.",
+      "coverCharge": "$10 members / $15 guests; $25 annual membership",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.diamondstatedanceclub.com/",
+      "calendarUrl": "https://www.blsdance.org/calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Little Rock's weekly social swing dance club, formerly the Little Rock Bop Club and a member of the American Bop Association. Meets every Wednesday at Twenty Seven (formerly Club 27) in the River Market, with a beginner lesson followed by social dancing to swing, bop and related social dance music. Cover per the club website (the Twenty Seven venue page still shows older $7/$10 pricing). December 2026 calendar confirms holiday cancellations on Dec 23 and Dec 30 and a return on Jan 6, 2027."
+    },
+    {
+      "id": "coast-to-coast-swing-richardson-ballroom-little-rock",
+      "name": "Coast to Coast Swing Open Dance at Richardson Ballroom",
+      "organizer": "Richardson Ballroom (Adam Richardson)",
+      "city": "Little Rock",
+      "metro": "Little Rock",
+      "state": "AR",
+      "address": "Richardson Ballroom, 11324 Arcade Dr #20, Little Rock, AR 72212",
+      "lat": 34.770031,
+      "lng": -92.399834,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd evening dedicated to West Coast and East Coast Swing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "2nd Saturday monthly · Coast to Coast Swing dance 7:00–10:00 PM. Starting Nov 14, 2026 the earlier 'Ballroom with a Twist' portion was dropped and the whole evening is West Coast and East Coast Swing."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$15 (includes hors d'oeuvres and beverages); reservations required by text 501-258-7776",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.richardsonballroom.com/",
+      "calendarUrl": "https://www.blsdance.org/calendar/",
+      "sourcePlatform": "community_calendar",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Monthly swing social hosted by instructor Adam Richardson at Richardson Ballroom in west Little Rock. Listed on the Ballroom, Latin & Swing community calendar as a monthly 2nd Saturday series continuing from November 2026, and on Richardson Ballroom's public event listing for Nov 14, 2026."
+    },
+    {
+      "id": "bls-dance-party-lets-dance-studio-little-rock",
+      "name": "BLS Dance Party (Ballroom, Latin & Swing Social Dance Association)",
+      "organizer": "Ballroom, Latin & Swing Social Dance Association (BLS)",
+      "city": "Little Rock",
+      "metro": "Little Rock",
+      "state": "AR",
+      "address": "Let's Dance Studio, 7509 Cantrell Rd, Ste 110, Little Rock, AR 72207",
+      "lat": 34.771235,
+      "lng": -92.357117,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Swing",
+        "Ballroom"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd mix of American-style ballroom, Latin and swing; lessons rotate through swing styles such as Charleston (Nov 2026 Great Gatsby party) and Nightclub Two Step.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "2nd Friday monthly (per BLS community calendar from Jan 8, 2027) · Free group dance lesson 7:00–7:30 PM · Dance party 7:30–10:00 PM at Let's Dance Studio."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free group dance lesson at 7 PM; no partner needed.",
+      "coverCharge": "$15 members / $20 guests (includes light refreshments and soft drinks)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.blsdance.org/",
+      "calendarUrl": "https://www.blsdance.org/calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Social dance association active since 1993 hosting Friday night dances with a mix of ballroom, Latin and swing at Let's Dance Studio. The BLS site describes Friday dances starting with a free lesson at 7 PM; the BLS community calendar lists the dance party as a monthly 2nd Friday series beginning Jan 8, 2027 (the Central Arkansas Dance Association page mentions 2nd and 4th Fridays, so check the calendar for extra dates)."
+    },
+    {
+      "id": "spa-city-bop-swing-dance-club-barrett-center-hot-springs",
+      "name": "Spa City Bop & Swing Dance Club at Barrett Event Center",
+      "organizer": "Spa City Bop & Swing Dance Club",
+      "city": "Hot Springs",
+      "metro": "Hot Springs",
+      "state": "AR",
+      "address": "Barrett Event Center (old VFW building), 2231 E Grand Ave, Hot Springs, AR 71901",
+      "lat": 34.506578,
+      "lng": -93.006831,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Bop",
+        "Jitterbug",
+        "Swing",
+        "West Coast Swing",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ Scotty Mack plays bop, swing, oldies and related social dance music.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "6:30 PM – 9:30 PM",
+        "scheduleSummary": "Saturday club dances, 6:30–9:30 PM, on dates posted to the club calendar: Jan 9, 23 & 30; Feb 13 & 27; Mar 13 & 27; Apr 10 & 24; May 1, 14 & 29; Jun 12 & 26; Jul 10, 24 & 31; Aug 14 & 28, 2027 (typically two or three Saturdays a month)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Lessons are offered before some dances (club notices list lessons around 6:15 PM when scheduled).",
+      "coverCharge": "$7 members / $10 guests (club calendar page; the club home page lists guests at $12); $25 annual membership",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "http://www.spacitydanceclub.com/",
+      "calendarUrl": "https://localendar.com/public/gingerjohnson",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Hot Springs nonprofit social dance club founded in 2002 and devoted to bop, jitterbug and swing, also dancing West Coast, East Coast, country, waltz and cha cha; about 195 members and part of the American Bop Association. Dances are held at the Barrett Event Center (old VFW building, next to the KOA) on E Grand Ave. A Dec 14, 2026 board memo says the club is weighing Barrett Center and Elks Lodge #380 for its next 12-month venue contract, so confirm the location before traveling. Hosts the annual Dancin' In The Park weekend and a 25th anniversary dance on July 24, 2027."
+    },
+    {
+      "id": "stardust-big-band-monthly-dance-arlington-crystal-ballroom-hot-springs",
+      "name": "Stardust Big Band Monthly Dance at the Arlington Hotel Crystal Ballroom",
+      "organizer": "The Stardust Big Band",
+      "city": "Hot Springs",
+      "metro": "Hot Springs",
+      "state": "AR",
+      "address": "Arlington Resort Hotel & Spa, 239 Central Ave, Hot Springs, AR 71901",
+      "lat": 34.51724,
+      "lng": -93.054007,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live big band music by the Stardust Big Band: Glenn Miller, Count Basie, Benny Goodman, Duke Ellington and Woody Herman swing, plus Latin, waltz and pop standards.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "3:00 PM – 5:45 PM",
+        "scheduleSummary": "Monthly Sunday afternoon dance, 3:00–5:45 PM, in the Arlington Hotel Crystal Ballroom. Listed dates: Dec 13, 2026; Jan 31, Feb 21 and Mar 21, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$10 per person, no dress code",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.stardustband.net/",
+      "calendarUrl": "https://www.stardustband.net/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "The Stardust Big Band is the monthly house band for dances in the Crystal Ballroom of the historic Arlington Resort Hotel on Bathhouse Row. The band describes itself as a ballroom dance band and invites the public to its monthly dances to dance or listen. Also plays the Arlington's New Year's Eve Gala."
+    },
+    {
+      "id": "nwa-swing-dance-society-six-twelve-fayetteville",
+      "name": "NWA Swing Dance Society Monthly Swing Dance at Six Twelve",
+      "organizer": "NWA Swing Dance Society (NWA Lindy Hop and Swing Society)",
+      "city": "Fayetteville",
+      "metro": "Northwest Arkansas",
+      "state": "AR",
+      "address": "Six Twelve Coffeehouse & Bar, 3980 W Wedington Dr, Fayetteville, AR 72704",
+      "lat": 36.078732,
+      "lng": -94.217189,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live swing bands on many dates (Bonnie and the Boys, Jump Company, Sassy Swingers, Rachel B Band) with DJ music on other dates.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          4
+        ],
+        "lessonTime": "Intro lesson (East Coast Swing), about 7:00 PM in 2026",
+        "socialTime": "Social dancing after the lesson until about 10:00 PM (2026 format)",
+        "scheduleSummary": "Monthly swing dance at Six Twelve. Through 2026 it was held on 4th Saturdays (7:00 PM lesson, social to 10:00 PM); the Dec 26, 2026 dance was cancelled. The society's 2027 listings move to 4th Fridays, 6:15–9:00 PM: Jan 22 (Sassy Swingers), Feb 26 (Bonnie & the Boys), May 28, Jul 23 and Sep 24 (Jump Company), plus an extra 2nd Friday dance on Jan 8, 2027 (Rachel B Band)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Intro lesson in East Coast Swing / Lindy Hop basics before the social; no partner needed.",
+      "coverCharge": "Free (2026 Meetup listings: 'FREE FOURTH-SATURDAYS')",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.meetup.com/nwa-lindy-hop-blues-and-swing-society/",
+      "calendarUrl": "https://events.yodel.today/fayetteville-ar/profile/NWA-Swing-Dance-Society-Organizers/144432",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Northwest Arkansas's long-running Lindy Hop and swing society holds a monthly beginner-friendly swing dance at Six Twelve Coffeehouse & Bar in west Fayetteville, often with live bands. The 2026 series ran on fourth Saturdays; public 2027 listings from the organizers show the dance moving to fourth Fridays with live bands. Confirm the night and time on the society's Facebook group or Meetup before going."
+    },
+    {
+      "id": "ua-swing-kids-monday-adohi-hall-fayetteville",
+      "name": "UA Swing Kids Monday Night Swing Dancing",
+      "organizer": "UA Swing Kids (University of Arkansas student organization)",
+      "city": "Fayetteville",
+      "metro": "Northwest Arkansas",
+      "state": "AR",
+      "address": "Adohi Hall Performance Space, 225 S Stadium Dr, Fayetteville, AR 72701",
+      "lat": 36.060806,
+      "lng": -94.175726,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston",
+        "Blues",
+        "Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Recorded swing music for lessons and open dance time.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "Lesson during the 7:00–8:30 PM session",
+        "socialTime": "7:00 PM – 8:30 PM",
+        "scheduleSummary": "Mondays 7:00–8:30 PM when University of Arkansas classes are in session (not holidays or breaks) · Lesson plus open dance. Spring 2027 dates listed from Jan 25, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner lesson designed for first-timers; no partner needed.",
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": "Free parking nearby after 5 PM; check lot signs for green/yellow permits.",
+      "website": "https://hogsync.uark.edu/UASK/",
+      "calendarUrl": "https://hogsync.uark.edu/UASK/",
+      "sourcePlatform": "university_calendar",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "isCollegeClub": true,
+      "description": "University of Arkansas student swing dance club teaching Lindy Hop, Charleston and Blues in a relaxed, inclusive setting. Weekly Monday lessons and open dancing in the Adohi Hall Performance Space during the semester; the club's HogSync page lists spring 2027 sessions weekly from Jan 25, 2027."
+    }
+  ],
+  "bands": [
+    {
+      "id": "stardust-big-band",
+      "name": "The Stardust Big Band",
+      "city": "Hot Springs",
+      "metro": "Hot Springs",
+      "state": "AR",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "subgenre": "Big band / swing",
+      "bio": "Arkansas big band and self-described ballroom dance band with a library of 300+ charts, from Glenn Miller, Count Basie, Benny Goodman and Duke Ellington to modern big band and pop. House band for monthly dances in the Crystal Ballroom of the historic Arlington Hotel in Hot Springs.",
+      "members": [],
+      "website": "https://www.stardustband.net/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "stardust-big-band-monthly-dance-arlington-crystal-ballroom-hot-springs",
+          "venueName": "Arlington Resort Hotel & Spa (Crystal Ballroom)",
+          "city": "Hot Springs",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "3:00 PM",
+          "endTime": "5:45 PM",
+          "scheduleText": "Monthly Sunday afternoon dance, 3:00–5:45 PM: Jan 31, Feb 21 and Mar 21, 2027",
+          "cover": "$10",
+          "notes": "Come to dance or listen."
+        },
+        {
+          "venueId": null,
+          "venueName": "Arlington Resort Hotel & Spa (Crystal Ballroom) – NYE Gala",
+          "city": "Hot Springs",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "8:30 PM",
+          "endTime": null,
+          "scheduleText": "New Year's Eve Gala, Thu Dec 31, 2026, live music from 8:30 PM with the Arkansas Jazz Orchestra",
+          "cover": null,
+          "notes": "Dinner gala with dancing."
+        }
+      ],
+      "sourceUrl": "https://www.stardustband.net/",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "arkansas-jazz-orchestra",
+      "name": "Arkansas Jazz Orchestra",
+      "city": "Hot Springs",
+      "metro": "Hot Springs",
+      "state": "AR",
+      "styles": [
+        "Swing",
+        "Ballroom"
+      ],
+      "subgenre": "Big band / jazz orchestra",
+      "bio": "Arkansas big band playing Basie, Ellington, Kenton, Herman and Rich charts alongside modern big band repertoire; sister group of the Stardust Big Band.",
+      "members": [],
+      "website": "https://www.arkansasjazzorchestra.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Arlington Resort Hotel & Spa (Crystal Ballroom) – NYE Gala",
+          "city": "Hot Springs",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "8:30 PM",
+          "endTime": null,
+          "scheduleText": "New Year's Eve Gala, Thu Dec 31, 2026, live music from 8:30 PM with the Stardust Big Band",
+          "cover": null,
+          "notes": "Dinner gala with dancing."
+        }
+      ],
+      "sourceUrl": "https://www.arlingtonhotel.com/blog/ring-in-the-new-year-at-the-arlington",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "bonnie-and-the-boys",
+      "name": "Bonnie and the Boys",
+      "city": "Fayetteville",
+      "metro": "Northwest Arkansas",
+      "state": "AR",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Swing"
+      ],
+      "subgenre": "Swing / dance band",
+      "bio": "Northwest Arkansas band that plays live swing dance music for the NWA Swing Dance Society's monthly dances at Six Twelve Coffeehouse & Bar.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "nwa-swing-dance-society-six-twelve-fayetteville",
+          "venueName": "Six Twelve Coffeehouse & Bar",
+          "city": "Fayetteville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "6:15 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "NWA Swing Dance Society 4th Friday dance, Fri Feb 26, 2027, 6:15–9:00 PM",
+          "cover": null,
+          "notes": "Listed by NWA Swing Dance Society Organizers as '4th Friday - Dance to Bonnie & the Boys'."
+        }
+      ],
+      "sourceUrl": "https://events.yodel.today/fayetteville-ar/profile/NWA-Swing-Dance-Society-Organizers/144432",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "jump-company-nwa",
+      "name": "Jump Company",
+      "city": "Fayetteville",
+      "metro": "Northwest Arkansas",
+      "state": "AR",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Swing"
+      ],
+      "subgenre": "Jump swing / dance band",
+      "bio": "Northwest Arkansas swing band that plays dance music for the NWA Swing Dance Society at Six Twelve Coffeehouse & Bar.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "nwa-swing-dance-society-six-twelve-fayetteville",
+          "venueName": "Six Twelve Coffeehouse & Bar",
+          "city": "Fayetteville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "6:15 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "NWA Swing Dance Society 4th Friday dances, 6:15–9:00 PM: Fri May 28, Fri Jul 23 and Fri Sep 24, 2027",
+          "cover": null,
+          "notes": "Also played the society's dance on Aug 22, 2026."
+        }
+      ],
+      "sourceUrl": "https://events.yodel.today/fayetteville-ar/profile/NWA-Swing-Dance-Society-Organizers/144432",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "sassy-swingers-nwa",
+      "name": "Sassy Swingers",
+      "city": "Fayetteville",
+      "metro": "Northwest Arkansas",
+      "state": "AR",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Swing"
+      ],
+      "subgenre": "Swing / dance band",
+      "bio": "Band booked by the NWA Swing Dance Society for its January 2027 monthly swing dance at Six Twelve Coffeehouse & Bar.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "nwa-swing-dance-society-six-twelve-fayetteville",
+          "venueName": "Six Twelve Coffeehouse & Bar",
+          "city": "Fayetteville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "6:15 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "NWA Swing Dance Society 4th Friday dance, Fri Jan 22, 2027, 6:15–9:00 PM",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://events.yodel.today/fayetteville-ar/profile/NWA-Swing-Dance-Society-Organizers/144432",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "rachel-b-band",
+      "name": "The Rachel B Band",
+      "city": "Fayetteville",
+      "metro": "Northwest Arkansas",
+      "state": "AR",
+      "styles": [
+        "Lindy Hop",
+        "Swing"
+      ],
+      "subgenre": "Swing / dance band",
+      "bio": "Fayetteville band that has played swing dance nights for the NWA Swing Dance Society at Six Twelve Coffeehouse & Bar, including April 2026 and an upcoming January 2027 dance.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "nwa-swing-dance-society-six-twelve-fayetteville",
+          "venueName": "Six Twelve Coffeehouse & Bar",
+          "city": "Fayetteville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "6:15 PM",
+          "endTime": "9:00 PM",
+          "scheduleText": "NWA Swing Dance Society dance, Fri Jan 8, 2027, 6:15–9:00 PM (Rachel B Band @ Six Twelve)",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://events.yodel.today/fayetteville-ar/profile/NWA-Swing-Dance-Society-Organizers/144432",
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}

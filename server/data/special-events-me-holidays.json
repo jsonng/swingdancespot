@@ -1,0 +1,79 @@
+{
+  "events": [
+    {
+      "id": "special-2027-rodeo-swing-eriks-church-windham",
+      "title": "Country Swing Class & Social Dancing with Rodeo Swing Maine at Erik's Church",
+      "eventType": "special_social",
+      "organizer": "Erik's Church / Rodeo Swing Maine",
+      "venueName": "Erik's Church",
+      "venueId": null,
+      "city": "Windham",
+      "metro": "Greater Portland",
+      "state": "ME",
+      "address": "Erik's Church, 824 Roosevelt Trail, Windham, ME 04062",
+      "lat": 43.840712,
+      "lng": -70.444058,
+      "date": "2027-01-20",
+      "endDate": null,
+      "lessonTime": "7:00 PM – 8:00 PM",
+      "startTime": "7:00 PM",
+      "endTime": "10:00 PM",
+      "timezone": "America/New_York",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "liveBand": null,
+      "coverCharge": "Free entry",
+      "ageLimit": null,
+      "ticketUrl": "https://allevents.in/windham/country-swing-class-and-social-dancing-with-rodeo-swing-maine/200031218225516",
+      "website": "https://www.rodeoswing.com/",
+      "description": "Special country swing night hosted by Erik's Church in Windham, with a beginner country swing class 7–8 PM and social dancing 8–10 PM led by Rodeo Swing Maine instructors. No experience or partner needed. Free entry. Wednesday, Jan 20, 2027.",
+      "tags": [
+        "country-swing",
+        "special-social",
+        "free",
+        "lesson"
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "special-2027-rodeo-swing-skips-lounge-buxton",
+      "title": "Country Swing Dance: Class & Social Dancing with Rodeo Swing Maine at Skip's Lounge",
+      "eventType": "special_social",
+      "organizer": "Rodeo Swing Maine",
+      "venueName": "Skip's Lounge",
+      "venueId": null,
+      "city": "Buxton",
+      "metro": "Southern Maine",
+      "state": "ME",
+      "address": "Skip's Lounge, 288 Narragansett Trail, Buxton, ME 04093",
+      "lat": 43.607711,
+      "lng": -70.531881,
+      "date": "2027-02-04",
+      "endDate": null,
+      "lessonTime": "7:00 PM – 8:00 PM",
+      "startTime": "7:00 PM",
+      "endTime": "10:00 PM",
+      "timezone": "America/New_York",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "liveBand": null,
+      "coverCharge": "Free entry",
+      "ageLimit": "21+",
+      "ticketUrl": "https://www.rodeoswing.com/",
+      "website": "https://www.rodeoswing.com/",
+      "description": "Special country swing dance at Skip's Lounge in Buxton with Rodeo Swing Maine: beginner class 7–8 PM, social dance 8–10 PM. Free entry, 21+. Thursday, Feb 4, 2027.",
+      "tags": [
+        "country-swing",
+        "special-social",
+        "free",
+        "lesson",
+        "21+"
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}

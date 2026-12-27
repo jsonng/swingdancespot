@@ -1470,6 +1470,18 @@
           "scheduleText": "Swing City Valentine's Day Social, Sat Feb 13, 2027, 9:00 PM–midnight",
           "cover": "$24/$22",
           "notes": null
+        },
+        {
+          "venueId": "portland-swing-project-thursday-night-stomp-woodfords-club-portland",
+          "venueName": "Thursday Night Stomp (Portland Swing Project) – Woodfords Club",
+          "city": "Portland",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "7:30 PM",
+          "endTime": "9:30 PM",
+          "scheduleText": "Thursday Night Stomp live music night, Thu Apr 1, 2027, Woodfords Club, Portland (dancing 7:30–9:30 PM)",
+          "cover": "$20 band night",
+          "notes": "Listed on Portland Swing Project's 2027 Thursday Night Stomp schedule; $20 to support the band traveling from Boston."
         }
       ],
       "sourceUrl": "http://swingcityboston.com/calendar/calendar.cgi?num=all",

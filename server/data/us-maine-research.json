@@ -1,0 +1,276 @@
+{
+  "venues": [
+    {
+      "id": "portland-swing-project-thursday-night-stomp-woodfords-club-portland",
+      "name": "Thursday Night Stomp (Portland Swing Project) – Woodfords Club",
+      "organizer": "Portland Swing Project",
+      "city": "Portland",
+      "metro": "Greater Portland",
+      "state": "ME",
+      "address": "Woodfords Club, 179 Woodford St, Portland, ME 04103",
+      "lat": 43.671042,
+      "lng": -70.286855,
+      "venueType": "historic_club_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Swing",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "Mostly live-band nights at Woodfords Club in 2027 (Hadacol Bouncers Feb 4, Bonnie & the Cats Mar 4, Annie & the Fur Trappers Apr 1, Ragtime Destroyers May 6); Apr 29 is a DJ'd night.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:10 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Select Thursdays, roughly twice a month, alternating with 3Rivers in Westbrook · Beginning lesson 7:10–7:30 PM (arrive by 7 PM) · Music and dancing 7:30–9:30 PM. 2027 Woodfords Club dates: Jan 7, Feb 4 (Hadacol Bouncers), Mar 4 (Bonnie & the Cats), Apr 1 (Annie & the Fur Trappers), Apr 29 (DJ'd, special 4th Thursday), May 6 (Ragtime Destroyers), Jun 3."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginning swing lesson 7:10–7:30 PM; absolute beginners welcome, no partner needed. On some live-band nights the lesson is listed as TBD.",
+      "coverCharge": "$10 DJ nights / $15 band nights at the door (cash or check preferred, or Venmo); pay-what-you-can option. Apr 1, 2027 band night $20 to support the band traveling from Boston.",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.portlandswingproject.com/thursday-night-stomp",
+      "calendarUrl": "https://www.portlandswingproject.com/thursday-night-stomp",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Portland Swing Project's signature swing dance, Thursday Night Stomp, held on select Thursdays at the historic Woodfords Club (est. 1913) in Portland's Woodfords neighborhood. Each night opens with a short beginner lesson, followed by two hours of Lindy Hop and swing dancing. In 2027 the dance alternates between Woodfords Club and 3Rivers in Westbrook; Woodfords hosts most of the live-band nights. Portland Swing Project takes a break from regular dances June–August and runs occasional summer editions."
+    },
+    {
+      "id": "portland-swing-project-thursday-night-stomp-3rivers-westbrook",
+      "name": "Thursday Night Stomp (Portland Swing Project) – 3Rivers, Westbrook",
+      "organizer": "Portland Swing Project",
+      "city": "Westbrook",
+      "metro": "Greater Portland",
+      "state": "ME",
+      "address": "3Rivers, 479 Main St, Westbrook, ME 04092",
+      "lat": 43.681591,
+      "lng": -70.350412,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Swing",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing nights on the 2027 3Rivers dates.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:10 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Select Thursdays, roughly monthly, alternating with Woodfords Club in Portland · Beginning lesson 7:10–7:30 PM (arrive by 7 PM) · DJ'd music and dancing 7:30–9:30 PM. 2027 3Rivers dates: Jan 21, Feb 25, Mar 18, Apr 15, May 20."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginning swing lesson 7:10–7:30 PM; absolute beginners welcome, no partner needed.",
+      "coverCharge": "$10 DJ nights / $15 band nights at the door (cash or check preferred, or Venmo); pay-what-you-can option",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.portlandswingproject.com/thursday-night-stomp",
+      "calendarUrl": "https://www.portlandswingproject.com/thursday-night-stomp",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "The Westbrook location of Portland Swing Project's Thursday Night Stomp, held at 3Rivers, 479 Main St, Westbrook, on select Thursdays in 2027 (all listed 3Rivers dates are DJ'd swing nights). Beginner lesson at 7:10 PM, dancing 7:30–9:30 PM. 3Rivers also hosts Portland Swing Project's Thursday C- and D-level classes."
+    },
+    {
+      "id": "wcs-portland-maine-monday-west-coast-swing-gold-room",
+      "name": "Monday West Coast Swing Dance (West Coast Swing Portland Maine) – Gold Room",
+      "organizer": "West Coast Swing Portland Maine",
+      "city": "Portland",
+      "metro": "Greater Portland",
+      "state": "ME",
+      "address": "Gold Room, 512 Warren Ave, Portland, ME 04103",
+      "lat": 43.686862,
+      "lng": -70.319071,
+      "venueType": "bar_club",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dance.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "6:30 PM (lessons)",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Monday · Lessons 6:30 PM · West Coast Swing social dance 9:00–11:00 PM at the Gold Room. Where to Ballroom lists Mondays Dec 28, 2026 through Feb 22, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Lessons at 6:30 PM listed at $15.",
+      "coverCharge": "$5 social dance; lessons $15",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.facebook.com/WCSPortlandMaine",
+      "calendarUrl": "https://wheretoballroom.com/events/us/me/portland",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Weekly Monday West Coast Swing night hosted by West Coast Swing Portland Maine at the Gold Room (Headliners Comedy Club), 512 Warren Ave, Portland. Lessons start at 6:30 PM and the social dance runs 9–11 PM. Details come from the Where to Ballroom listing, which schedules the night weekly into February 2027; the organizer's Facebook page could not be loaded directly."
+    },
+    {
+      "id": "rodeo-swing-maine-tuesday-country-swing-zero-bar-portland",
+      "name": "Country Swing Tuesday Class & Social Dance (Rodeo Swing Maine) – Zero Bar & Grille",
+      "organizer": "Rodeo Swing Maine",
+      "city": "Portland",
+      "metro": "Greater Portland",
+      "state": "ME",
+      "address": "Zero Bar & Grille, 155 Riverside St, Portland, ME 04103",
+      "lat": 43.682522,
+      "lng": -70.328038,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country music for country swing partner dancing; line dancing sometimes breaks out on the shared floor.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – late",
+        "scheduleSummary": "Every Tuesday · Country swing class 7:00–8:00 PM · Social dancing from 8 PM until late (AllEvents lists open dancing 8–10 PM). AllEvents lists upcoming Tuesdays from Jan 5, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Class starts from the basics every week; no partner or experience needed, partners rotate.",
+      "coverCharge": "$10 to dance (class + social), cash or Venmo; free to watch. Includes a $5 food credit.",
+      "ageLimit": null,
+      "parkingNotes": "Free parking. Inside the bar, go to the back right of the dining room, beyond the pool tables.",
+      "website": "https://www.rodeoswing.com/",
+      "calendarUrl": "https://allevents.in/org/rodeo-swing-maine/27918301",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-27",
+      "youtubeVideos": [],
+      "description": "Rodeo Swing Maine's weekly Tuesday country swing night at Zero Bar & Grille on Riverside Street in Portland, on a 40' x 60' wood dance floor. A one-hour class for beginners and experienced dancers is followed by social dancing. Rodeo Swing Maine also runs occasional special country swing nights elsewhere in southern Maine, such as Erik's Church in Windham (Jan 20, 2027) and Skip's Lounge in Buxton (Feb 4, 2027)."
+    }
+  ],
+  "bands": [
+    {
+      "id": "hadacol-bouncers-portland",
+      "name": "Hadacol Bouncers",
+      "city": "Portland",
+      "metro": "Greater Portland",
+      "state": "ME",
+      "styles": [
+        "Lindy Hop",
+        "Swing",
+        "Blues"
+      ],
+      "subgenre": "New Orleans & Chicago-style jazz, roots & blues",
+      "bio": "Portland, Maine New Orleans and Chicago-style jazz band formed in summer 2013 for a Portland swing dance festival; co-led by Tom Whitehead (piano) and Peter Dunphy (banjo), with a close association with the swing dance crowd.",
+      "members": [
+        "Tom Whitehead (piano, co-leader)",
+        "Peter Dunphy (banjo, co-leader)"
+      ],
+      "website": "https://www.hadacolbouncers.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "portland-swing-project-thursday-night-stomp-woodfords-club-portland",
+          "venueName": "Thursday Night Stomp (Portland Swing Project) – Woodfords Club",
+          "city": "Portland",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "7:30 PM",
+          "endTime": "9:30 PM",
+          "scheduleText": "Thursday Night Stomp live music night, Thu Feb 4, 2027, Woodfords Club, Portland (dancing 7:30–9:30 PM)",
+          "cover": "$15 band night",
+          "notes": "Listed on Portland Swing Project's 2027 Thursday Night Stomp schedule."
+        }
+      ],
+      "sourceUrl": "https://www.portlandswingproject.com/thursday-night-stomp",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "bonnie-and-the-cats-maine",
+      "name": "Bonnie & the Cats",
+      "city": "Maine",
+      "metro": "Greater Portland",
+      "state": "ME",
+      "styles": [
+        "Swing",
+        "Lindy Hop",
+        "Blues"
+      ],
+      "subgenre": "Swing, jump blues & vintage dance music",
+      "bio": "Maine swing/vintage dance band led by Bonnie Edwards (also billed as Bonnie & the Practical Cats), a regular live band for Portland Swing Project dances, including the Ketcha Outdoors community swing dances in Scarborough.",
+      "members": [
+        "Bonnie Edwards (bandleader)"
+      ],
+      "website": "https://www.bonnieandthecats.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "portland-swing-project-thursday-night-stomp-woodfords-club-portland",
+          "venueName": "Thursday Night Stomp (Portland Swing Project) – Woodfords Club",
+          "city": "Portland",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "7:30 PM",
+          "endTime": "9:30 PM",
+          "scheduleText": "Thursday Night Stomp live music night, Thu Mar 4, 2027, Woodfords Club, Portland (dancing 7:30–9:30 PM)",
+          "cover": "$15 band night",
+          "notes": "Listed on Portland Swing Project's 2027 Thursday Night Stomp schedule."
+        }
+      ],
+      "sourceUrl": "https://www.portlandswingproject.com/thursday-night-stomp",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "ragtime-destroyers-portland",
+      "name": "The Ragtime Destroyers",
+      "city": "Portland",
+      "metro": "Greater Portland",
+      "state": "ME",
+      "styles": [
+        "Lindy Hop",
+        "Swing",
+        "Charleston"
+      ],
+      "subgenre": "New Orleans-inspired 1920s–30s jazz, ragtime & jug band",
+      "bio": "Portland swing band known for pop-up swing dance sessions in Portland parks, playing New Orleans-inspired jazz and jug band music of the 1920s and 30s; has played swing dance nights for Portland Swing Project, Bowdoin's Polar Bear Swing Dance and Watts Hall in Thomaston.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "portland-swing-project-thursday-night-stomp-woodfords-club-portland",
+          "venueName": "Thursday Night Stomp (Portland Swing Project) – Woodfords Club",
+          "city": "Portland",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "7:30 PM",
+          "endTime": "9:30 PM",
+          "scheduleText": "Thursday Night Stomp live music night, Thu May 6, 2027, Woodfords Club, Portland (dancing 7:30–9:30 PM)",
+          "cover": "$15 band night",
+          "notes": "Listed on Portland Swing Project's 2027 Thursday Night Stomp schedule."
+        }
+      ],
+      "sourceUrl": "https://www.portlandswingproject.com/thursday-night-stomp",
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}
