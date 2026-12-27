@@ -21,11 +21,11 @@ function makeApp() {
 afterAll(() => fs.rmSync(tmp, { recursive: true, force: true }));
 
 describe("special events API & SEO", () => {
-  it("lists all 119 seeded special events (41 NYE 2026 + 27 Wave 10 + CT, AL, NE holiday events + 42 Glenn Miller 2027 stops) with state and tag filters", async () => {
+  it("lists all 121 seeded special events (41 NYE 2026 + 27 Wave 10 + CT, AL, NE, KS holiday events + 42 Glenn Miller 2027 stops) with state and tag filters", async () => {
     const { db, app } = makeApp();
     try {
       const all = await request(app).get("/api/events").expect(200);
-      expect(all.body.events).toHaveLength(119);
+      expect(all.body.events).toHaveLength(121);
       expect(all.body.events.some((e: { id: string }) => /swing-?46/i.test(e.id))).toBe(false);
 
       const counts: Record<string, number> = {};
@@ -34,7 +34,7 @@ describe("special events API & SEO", () => {
         counts[e.state] = (counts[e.state] || 0) + 1;
         if (e.venueId) linked++;
       }
-      expect(counts).toEqual({ TX: 15, CA: 15, FL: 14, SC: 12, IL: 8, IA: 8, NJ: 5, AL: 4, NE: 4, CT: 3, NY: 3, MN: 3, TN: 3, WI: 3, MO: 2, NC: 2, VT: 2, PA: 2, IN: 2, GA: 1, MS: 1, AR: 1, NH: 1, MI: 1, VA: 1, MD: 1, CO: 1, RI: 1 });
+      expect(counts).toEqual({ TX: 15, CA: 15, FL: 14, SC: 12, IL: 8, IA: 8, NJ: 5, AL: 4, NE: 4, CT: 3, NY: 3, MN: 3, TN: 3, WI: 3, MO: 2, NC: 2, VT: 2, PA: 2, IN: 2, KS: 2, GA: 1, MS: 1, AR: 1, NH: 1, MI: 1, VA: 1, MD: 1, CO: 1, RI: 1 });
       expect(linked).toBe(29);
 
       const tx = await request(app).get("/api/events?state=tx").expect(200);
@@ -46,7 +46,7 @@ describe("special events API & SEO", () => {
       expect(nyeEve.body.events.every((e: { tags: string[] }) => e.tags.includes("nye-eve"))).toBe(true);
 
       const stats = await request(app).get("/api/stats").expect(200);
-      expect(stats.body.specialEventCount).toBe(119);
+      expect(stats.body.specialEventCount).toBe(121);
     } finally {
       db.close();
     }

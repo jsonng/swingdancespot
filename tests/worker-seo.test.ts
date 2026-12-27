@@ -109,21 +109,21 @@ function extractJsonLdBlocks(html: string): unknown[] {
 }
 
 describe("Cloudflare Worker API (D1)", () => {
-  it("GET /api/health returns approved venue count (606)", async () => {
+  it("GET /api/health returns approved venue count (614)", async () => {
     const res = await req("/api/health");
     expect(res.status).toBe(200);
     const body = (await res.json()) as { ok: boolean; venues: number; pendingSubmissions: number };
     expect(body.ok).toBe(true);
-    expect(body.venues).toBe(606);
+    expect(body.venues).toBe(614);
     expect(body.pendingSubmissions).toBe(0);
   });
 
-  it("GET /api/venues returns all 606 venues and supports state filtering", async () => {
+  it("GET /api/venues returns all 614 venues and supports state filtering", async () => {
     const allRes = await req("/api/venues");
     expect(allRes.status).toBe(200);
     expect(allRes.headers.get("cache-control")).toContain("public");
     const allBody = (await allRes.json()) as { venues: { id: string; state: string; bands: unknown[] }[] };
-    expect(allBody.venues.length).toBe(606);
+    expect(allBody.venues.length).toBe(614);
 
     const txRes = await req("/api/venues?state=TX");
     expect(txRes.status).toBe(200);
@@ -141,25 +141,25 @@ describe("Cloudflare Worker API (D1)", () => {
     expect(totalGigs).toBe(315);
   });
 
-  it("GET /api/stats returns nationwide stats with all 35 states + DC", async () => {
+  it("GET /api/stats returns nationwide stats with all 36 states + DC", async () => {
     const res = await req("/api/stats");
     expect(res.status).toBe(200);
     const body = (await res.json()) as {
       summary: { venues: number; bands: number; states: number };
       states: { key: string }[];
     };
-    expect(body.summary.venues).toBe(606);
+    expect(body.summary.venues).toBe(614);
     expect(body.summary.bands).toBe(213);
-    expect(body.summary.states).toBe(36);
-    expect(body.states.length).toBe(35);
+    expect(body.summary.states).toBe(37);
+    expect(body.states.length).toBe(36);
   });
 
-  it("GET /api/regions returns 35 jurisdictions and 606 totalVenues", async () => {
+  it("GET /api/regions returns 36 jurisdictions and 614 totalVenues", async () => {
     const res = await req("/api/regions");
     expect(res.status).toBe(200);
     const body = (await res.json()) as { totalVenues: number; states: { code: string }[] };
-    expect(body.totalVenues).toBe(606);
-    expect(body.states.length).toBe(35);
+    expect(body.totalVenues).toBe(614);
+    expect(body.states.length).toBe(36);
   });
 });
 
@@ -201,7 +201,7 @@ describe("Cloudflare Worker SEO, Sitemap, Robots & Redirects", () => {
 
     const stateLocs = xml.match(/<loc>https:\/\/swingdancespot\.com\/states\/[^<]+<\/loc>/g) ?? [];
     const cityLocs = xml.match(/<loc>https:\/\/swingdancespot\.com\/cities\/[^<]+<\/loc>/g) ?? [];
-    expect(stateLocs.length).toBe(35);
+    expect(stateLocs.length).toBe(36);
     expect(cityLocs.length).toBeGreaterThanOrEqual(250);
   });
 
@@ -216,7 +216,7 @@ describe("Cloudflare Worker SEO, Sitemap, Robots & Redirects", () => {
     const ld = extractJsonLdBlocks(html);
     expect(ld.length).toBeGreaterThanOrEqual(1);
     expect((ld[0] as { "@type": string; numberOfItems: number })["@type"]).toBe("ItemList");
-    expect((ld[0] as { numberOfItems: number }).numberOfItems).toBe(35);
+    expect((ld[0] as { numberOfItems: number }).numberOfItems).toBe(36);
   });
 
   it("GET /states/tx 301-redirects to /states/texas", async () => {

@@ -56,7 +56,7 @@ describe("swing bands API", () => {
     const res = await request(app).get("/api/venues");
     expect(res.status).toBe(200);
     const venues = res.body.venues as Venue[];
-    expect(venues).toHaveLength(606);
+    expect(venues).toHaveLength(614);
     const radio = venues.find((v) => v.id === "radio-coffee-beer-south-austin");
     expect(radio?.bands?.map((b) => b.id)).toEqual(["golden-hour-quartet"]);
     expect(radio?.bands?.[0].scheduleText).toBe("Every Sunday, 8:00–10:00 PM");
@@ -76,7 +76,7 @@ describe("swing bands API", () => {
     const bands = (await request(app).get("/api/bands")).body.bands as Band[];
     expect(bands).toHaveLength(213);
     expect(bands.reduce((n, b) => n + b.gigs.length, 0)).toBe(315);
-    expect((await request(app).get("/api/health")).body.venues).toBe(606);
+    expect((await request(app).get("/api/health")).body.venues).toBe(614);
   });
 });
 

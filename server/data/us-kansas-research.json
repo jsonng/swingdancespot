@@ -1,0 +1,342 @@
+{
+  "venues": [
+    {
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "ageLimit": null,
+      "parkingNotes": "Free off-street parking directly behind The Lux building at 1st and Market; street parking also available.",
+      "calendarUrl": "https://wichitaswingdance.com/classes/",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "wsds-swingin-saturdays-lux-ballroom-wichita",
+      "name": "Swingin' Saturdays at The Lux Ballroom (Wichita Swing Dance Society)",
+      "organizer": "Wichita Swing Dance Society",
+      "city": "Wichita",
+      "metro": "Wichita",
+      "state": "KS",
+      "address": "The Lux Ballroom, 120 E 1st St N, Wichita, KS 67202",
+      "lat": 37.687981,
+      "lng": -97.337877,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd social dance; occasional live-band Swingin' Saturdays (Friends University Jazz Band played Apr 18, 2026).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:00 PM",
+        "scheduleSummary": "1st & 3rd Saturdays · Beginner-friendly Intro to Swing lesson 7:00–7:30 PM · DJ'd social dance 7:30–9:00 PM at The Lux Ballroom."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly drop-in lesson; no partner or experience needed.",
+      "coverCharge": "$10 (covers lesson and dance); cash or Venmo",
+      "website": "https://wichitaswingdance.com/would-you-like-to-dance/",
+      "sourcePlatform": "official_website",
+      "description": "Wichita Swing Dance Society (founded 2000) runs Swingin' Saturdays on the 1st and 3rd Saturday of each month at The Lux Ballroom in downtown Wichita, on a competition-sized Brazilian cherry hardwood floor. Each night starts with a beginner-friendly lesson, followed by a DJ'd social dance. WSDS also runs monthly Thursday series classes (Level 1 and Level 2 in February 2027) at Woodland UMC and hosts an annual Halloween Swingout in October."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "wsds-lindy-balboa-open-practice-a-step-ahead-wichita",
+      "name": "Lindy Hop & Balboa Open Practice (Wichita Swing Dance Society)",
+      "organizer": "Wichita Swing Dance Society",
+      "city": "Wichita",
+      "metro": "Wichita",
+      "state": "KS",
+      "address": "A Step Ahead Dance Studio, 1085 S Washington St, Wichita, KS 67211",
+      "lat": 37.673494,
+      "lng": -97.326411,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "styles": [
+        "Lindy Hop",
+        "Balboa"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Free-form practice session with music for working on Lindy Hop and Balboa.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 9:00 PM",
+        "scheduleSummary": "1st & 3rd Tuesdays · Open practice 8:00–9:00 PM at A Step Ahead Dance Studio (listed dates include Nov 17 and Dec 1, 2026, and Jan 5 and Jan 19, 2027)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Not a formal class; a free-form practice where dancers can ask for help with moves, clean up technique, or practice dancing to faster music.",
+      "coverCharge": "Pay-what-you-can (suggested $5 to help cover studio rent)",
+      "website": "https://allevents.in/wichita/lindy-hop-and-balboa-open-practice/200031074127837",
+      "sourcePlatform": "event_listing",
+      "description": "Wichita Swing Dance Society's twice-monthly Tuesday open practice for Lindy Hop and Balboa at A Step Ahead Dance Studio in Wichita, open to newer dancers getting used to the basics and experienced dancers keeping skills sharp."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.eventbrite.com/o/social-swing-kc-86406278473",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "social-swing-kc-tuesday-wcs-cast-overland-park",
+      "name": "Social Swing KC — Tuesday West Coast Swing Class & Practicum",
+      "organizer": "Social Swing KC",
+      "city": "Overland Park",
+      "metro": "Kansas City",
+      "state": "KS",
+      "address": "Cabaret Arts & Social Theatre (C.A.S.T. KC), 9050 Metcalf Ave, Overland Park, KS 66212",
+      "lat": 38.965124,
+      "lng": -94.667725,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dance and community practice.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 9:30 PM",
+        "scheduleSummary": "Every Tuesday · 7:00–8:00 PM rotating content (leveled classes weeks 1–2, open practice week 3, mini private lessons week 4) · 8:00–9:30 PM social dance & community practice. Eventbrite lists upcoming Tuesdays starting Jan 5, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Level 1 & 2 leveled classes on weeks 1–2; no partner necessary, partners rotate.",
+      "coverCharge": "$20 single night (class + social); 5-class pass $75",
+      "website": "https://socialswing.dance/social-nights/",
+      "sourcePlatform": "official_website",
+      "description": "Social Swing KC (West Coast Swing community founded 2016) Tuesday night at C.A.S.T. KC near 91st & Metcalf in Overland Park, combining rotating classes, open practice or mini private lessons with a social dance and community practice. Note: the Social Swing 'Weekly Social Nights' page still shows an older $15 fee; the Memberships page and C.A.S.T. list $20 single-night entry."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://www.eventbrite.com/o/social-swing-kc-86406278473",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "social-swing-kc-thursday-wcs-cast-overland-park",
+      "name": "Social Swing KC — Thursday West Coast Swing Class & Social Dance Party",
+      "organizer": "Social Swing KC",
+      "city": "Overland Park",
+      "metro": "Kansas City",
+      "state": "KS",
+      "address": "Cabaret Arts & Social Theatre (C.A.S.T. KC), 9050 Metcalf Ave, Overland Park, KS 66212",
+      "lat": 38.965124,
+      "lng": -94.667725,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dance party.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 11:00 PM",
+        "scheduleSummary": "Every Thursday · 7:00 PM check-in, open floor practice & warm-up · 7:30–8:30 PM leveled classes (Levels 1–3) · 8:30–11:00 PM social dance party (announcements ~9 PM). Eventbrite lists upcoming Thursdays starting Jan 7, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Three leveled classes (Levels 1–3) with a rotating roster of KC instructors; hosted by Jesse Lopez and Ariel Peck. No partner necessary.",
+      "coverCharge": "$20 single night (class + social); 5-class pass $75",
+      "website": "https://socialswing.dance/local-events",
+      "sourcePlatform": "official_website",
+      "description": "Social Swing KC's flagship Thursday West Coast Swing night at C.A.S.T. KC in Overland Park, Kansas: warm-up and open practice from 7 PM, leveled classes 7:30–8:30 PM, then a social dance party until 11 PM."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "http://www.camelot-ballroom.com/calendar",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "camelot-monthly-wcs-night-kris-swearingen-overland-park",
+      "name": "Monthly West Coast Swing Night at Camelot Ballroom (Kris Swearingen)",
+      "organizer": "Camelot Ballroom / Kris Swearingen",
+      "city": "Overland Park",
+      "metro": "Kansas City",
+      "state": "KS",
+      "address": "Camelot Ballroom, 6635 W 151st St, Overland Park, KS 66223",
+      "lat": 38.854575,
+      "lng": -94.662966,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "West Coast Swing dance after lessons; Camelot's Sunday afternoon dances also mix in swing music.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – midnight",
+        "scheduleSummary": "Monthly Saturday · 7:00–8:00 PM beginner/basics and beyond-basics WCS lessons · 8:00 PM–midnight dance. Recent dates: Oct 10, Nov 20 and Dec 19, 2026. January 2027 date not yet posted."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginners/basics lesson in the side ballroom and beyond-basics lesson in the main ballroom, 7–8 PM.",
+      "coverCharge": "$15 at the door",
+      "website": "http://www.camelot-ballroom.com/wcs-monthly",
+      "sourcePlatform": "official_website",
+      "description": "Monthly Saturday West Coast Swing night hosted by Kris Swearingen at Camelot Ballroom in south Overland Park, a ballroom with a 6,000 sq. ft. floating hardwood dance floor. Camelot also offers Monday East Coast Swing classes (8–9 PM) and Sunday afternoon dances with a ballroom, Latin and swing mix."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "http://www.waltersdancecenter.com/Calendar.htm",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "walters-dance-center-tuesday-swing-classes-kansas-city-ks",
+      "name": "Tuesday West Coast Swing & Country Swing Classes at Walters Dance Center",
+      "organizer": "Walters Dance Center",
+      "city": "Kansas City",
+      "metro": "Kansas City",
+      "state": "KS",
+      "address": "Walters Dance Center, 5023 Minnesota Ave, Kansas City, KS 66102",
+      "lat": 39.115923,
+      "lng": -94.693928,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Class and practice-time format with instructors Shari; Saturday night ballroom dances use a mix of music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 9:00 PM (WCS weeks: beginning 7 PM, intermediate 8 PM)",
+        "socialTime": "9:00 PM – practice time",
+        "scheduleSummary": "Tuesday evenings · January 2027: Line Dance 6 PM, Beginning West Coast Swing 7 PM, Intermediate West Coast Swing 8 PM, practice time 9 PM · Dec 29, 2026 was a Country Swing night (line dance 7 PM, country swing 8 PM, practice 9 PM)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginning and intermediate West Coast Swing classes with Shari, followed by practice time; classes rotate, no partner needed.",
+      "coverCharge": "$15/person first class plus $5 per additional class",
+      "website": "http://www.waltersdancecenter.com/",
+      "sourcePlatform": "official_website",
+      "description": "Walters Dance Center, a dance studio in Kansas City, Kansas for over 50 years, holds weekly Tuesday swing classes: West Coast Swing (beginning and intermediate) with practice time in January 2027, with Country Swing on some Tuesdays such as Dec 29, 2026. Class-and-practice format rather than a DJ social."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": "https://carouselrendezvousdance.com/dance-schedule",
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "carousel-rendezvous-dance-club-woodshed-topeka",
+      "name": "Carousel Rendezvous Dance Club — Friday Live Music Dances at The Woodshed",
+      "organizer": "Carousel Rendezvous Dance Club",
+      "city": "Topeka",
+      "metro": "Topeka",
+      "state": "KS",
+      "address": "The Woodshed (former Moose Lodge), 1901 N Kansas Ave, Topeka, KS 66608",
+      "lat": 39.081298,
+      "lng": -95.660647,
+      "venueType": "lodge_hall",
+      "sizeTier": "medium",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Ballroom (Waltz, Foxtrot)",
+        "Latin",
+        "Country"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live bands at each dance: EZ Pieces (Oct 16), The Two Classics (Nov 20), The Heartstrings (Dec 11), Simple Pieces (Feb 12), Shermie at the Piano (Mar 12), and a big band to be announced for the April season finale. Music spans country, pop, waltz, swing and Latin.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "Monthly Friday evening dances 7:00–10:00 PM at The Woodshed · 2026/27 season: Oct 16, Nov 20, Dec 11, Feb 12, Mar 12, and April (Apr 9 per the schedule page; homepage says Apr 19) with a big band TBA."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$20 singles / $40 couples for guests (members check in)",
+      "website": "https://carouselrendezvousdance.com/",
+      "sourcePlatform": "official_website",
+      "description": "Member-based Topeka dance club supporting ballroom, swing and Latin dancing, hosting monthly Friday evening dances with live music at The Woodshed (former Moose Lodge). Guests are welcome. Multi-style social dance that includes swing; the April season finale features a big band."
+    },
+    {
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "calendarUrl": null,
+      "youtubeVideos": [],
+      "lastVerified": "2026-12-27",
+      "id": "785-dive-friday-swing-line-dance-manhattan",
+      "name": "Friday Swing & Line Dance Lessons and Open Dancing at 785 Dive",
+      "organizer": "785 Dive",
+      "city": "Manhattan",
+      "metro": "Manhattan",
+      "state": "KS",
+      "address": "785 Dive, 8234 S Port Dr, Manhattan, KS 66502",
+      "lat": 39.19469,
+      "lng": -96.524798,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "styles": [
+        "Country Swing",
+        "Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Country swing and line dance music; instructors Lola & Payton.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "8:00 PM – 9:00 PM",
+        "socialTime": "After lesson until close",
+        "scheduleSummary": "Every Friday · Beginner swing & line dance lessons 8:00–9:00 PM (swing moves first ~30 min, then line dances) · open dancing follows until close. Winter schedule: Fridays country dance lessons 8 PM; intermediate lessons 1st & 3rd Thursdays 8–9 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner swing and line dance lessons; family-friendly, children under 18 not allowed on the dance floor after 9 PM without an adult.",
+      "coverCharge": "Free lessons (venue asks guests to support the bar and kitchen)",
+      "website": "https://www.785dive.com/dancing",
+      "sourcePlatform": "official_website",
+      "description": "785 Dive, a beach-volleyball bar in Manhattan, Kansas, hosts country and swing dance nights Thursday through Saturday, with free beginner swing and line dance lessons every Friday at 8 PM followed by open dancing. Also hosts special swing events such as Swing Dancing With The Stars and Speed Date Dancing."
+    }
+  ],
+  "bands": []
+}

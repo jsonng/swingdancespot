@@ -1,0 +1,81 @@
+{
+  "events": [
+    {
+      "id": "swing-dance-2027-aviation-explorer-post-8-vaerus-topeka",
+      "title": "Aviation Explorers Post 8 3rd Annual Swing Dance (Diamond Anniversary)",
+      "eventType": "holiday_dance",
+      "organizer": "Aviation Explorers Post 8",
+      "venueName": "Vaerus Aviation at Topeka Regional Airport (Forbes Field)",
+      "venueId": null,
+      "city": "Topeka",
+      "metro": "Topeka",
+      "state": "KS",
+      "address": "Vaerus Aviation, 6410 SE Forbes Ave, Suite 2, Topeka, KS 66619",
+      "lat": 38.952238,
+      "lng": -95.676397,
+      "date": "2027-02-20",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": null,
+      "endTime": null,
+      "timezone": "America/Chicago",
+      "styles": [
+        "Swing",
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "live_band",
+      "liveBand": null,
+      "coverCharge": "Tickets available January 2027 (2026 edition: $60 ages 21+, $30 ages 14–20 at the door)",
+      "ageLimit": "Children under 14 not admitted",
+      "ticketUrl": "https://www.post8.org/dance",
+      "website": "https://www.post8.org/dance",
+      "description": "Annual swing dance fundraiser for Aviation Explorers Post 8, Saturday, Feb 20, 2027 (the weekend before Valentine's Day), celebrating Post 8's 75th diamond anniversary at Vaerus Aviation on Forbes Field. The theme is a musical journey from the swing sounds of the early 1950s to today's hits; guests are invited to bring a Valentine and dress in 1940s, 70s or semi-formal attire. Includes swing dance lessons and a live band with open dancing; door, lesson and band times are TBD. Proceeds support youth aviation education. In 2026 the event ran doors 6 PM, lessons 6:30–7:30 PM, live band and dancing 7:45–10 PM.",
+      "tags": [
+        "valentines-2027",
+        "swing-dance",
+        "live-band",
+        "fundraiser",
+        "annual"
+      ],
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "festival-2027-midwest-westie-fest-doubletree-overland-park",
+      "title": "Midwest Westie Fest 2027",
+      "eventType": "festival",
+      "organizer": "Midwest Westie Fest",
+      "venueName": "DoubleTree by Hilton Kansas City–Overland Park",
+      "venueId": null,
+      "city": "Overland Park",
+      "metro": "Kansas City",
+      "state": "KS",
+      "address": "DoubleTree by Hilton, 10100 College Blvd, Overland Park, KS 66210",
+      "lat": 38.927462,
+      "lng": -94.702471,
+      "date": "2027-07-15",
+      "endDate": "2027-07-18",
+      "lessonTime": null,
+      "startTime": null,
+      "endTime": null,
+      "timezone": "America/Chicago",
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "liveBand": null,
+      "coverCharge": null,
+      "ageLimit": null,
+      "ticketUrl": "https://www.midwestwestiefest.com/",
+      "website": "https://www.midwestwestiefest.com/",
+      "description": "Kansas City's only WSDC West Coast Swing workshop and competition weekend, July 15–18, 2027, at the DoubleTree by Hilton, 10100 College Blvd, Overland Park, Kansas. Part of the Rising Star Tour, with workshops, competitions and social dancing.",
+      "tags": [
+        "west-coast-swing",
+        "wsdc",
+        "festival",
+        "competition"
+      ],
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}
