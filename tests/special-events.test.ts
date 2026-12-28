@@ -21,11 +21,11 @@ function makeApp() {
 afterAll(() => fs.rmSync(tmp, { recursive: true, force: true }));
 
 describe("special events API & SEO", () => {
-  it("lists all 143 seeded special events (42 NYE 2026 + 27 Wave 10 + CT, AL, NE, KS, ID, AR, ME, WV, RI holiday events + 42 Glenn Miller 2027 stops + 8 SF Bay Area & LA 2027 backfill events) with state and tag filters", async () => {
+  it("lists all 156 seeded special events (42 NYE 2026 + 27 Wave 10 + CT, AL, NE, KS, ID, AR, ME, WV, RI holiday events + 42 Glenn Miller 2027 stops + 8 SF Bay Area & LA 2027 backfill events + 13 NYC, Chicago, Minneapolis, Dallas & Fort Lauderdale 2027 backfill events) with state and tag filters", async () => {
     const { db, app } = makeApp();
     try {
       const all = await request(app).get("/api/events").expect(200);
-      expect(all.body.events).toHaveLength(143);
+      expect(all.body.events).toHaveLength(156);
       expect(all.body.events.some((e: { id: string }) => /swing-?46/i.test(e.id))).toBe(false);
 
       const counts: Record<string, number> = {};
@@ -34,11 +34,11 @@ describe("special events API & SEO", () => {
         counts[e.state] = (counts[e.state] || 0) + 1;
         if (e.venueId) linked++;
       }
-      expect(counts).toEqual({ TX: 15, CA: 23, FL: 15, SC: 12, IL: 8, IA: 8, NJ: 5, AL: 4, NE: 4, CT: 3, NY: 3, MN: 3, TN: 3, WI: 3, MO: 2, NC: 2, VT: 2, PA: 2, ID: 4, IN: 2, KS: 2, GA: 1, MS: 1, AR: 5, NH: 1, MI: 1, VA: 1, MD: 1, CO: 1, RI: 3, ME: 2, WV: 1 });
-      expect(linked).toBe(37);
+      expect(counts).toEqual({ TX: 16, CA: 23, FL: 16, SC: 12, IL: 13, IA: 8, NJ: 5, AL: 4, NE: 4, CT: 3, NY: 5, MN: 7, TN: 3, WI: 3, MO: 2, NC: 2, VT: 2, PA: 2, ID: 4, IN: 2, KS: 2, GA: 1, MS: 1, AR: 5, NH: 1, MI: 1, VA: 1, MD: 1, CO: 1, RI: 3, ME: 2, WV: 1 });
+      expect(linked).toBe(46);
 
       const tx = await request(app).get("/api/events?state=tx").expect(200);
-      expect(tx.body.events).toHaveLength(15);
+      expect(tx.body.events).toHaveLength(16);
       expect(tx.body.events.every((e: { state: string }) => e.state === "TX")).toBe(true);
 
       const nyeEve = await request(app).get("/api/events?tag=nye-eve").expect(200);
@@ -46,7 +46,7 @@ describe("special events API & SEO", () => {
       expect(nyeEve.body.events.every((e: { tags: string[] }) => e.tags.includes("nye-eve"))).toBe(true);
 
       const stats = await request(app).get("/api/stats").expect(200);
-      expect(stats.body.specialEventCount).toBe(143);
+      expect(stats.body.specialEventCount).toBe(156);
     } finally {
       db.close();
     }

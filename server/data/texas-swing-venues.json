@@ -2077,6 +2077,303 @@
       "lastVerified": "2026-12-25",
       "youtubeVideos": [],
       "description": "Kerrville's country-western saloon and arena on Bandera Highway hosts Country Western Dance Night every Tuesday at 7:00 PM, with a DJ spinning country hits from classic two-step tunes to today's country anthems on a spacious indoor dance floor. Also hosts the New Year's Eve celebration with live band Mish Mash."
+    },
+    {
+      "id": "dance-place-tuesday-wcs-grapevine",
+      "name": "Tuesday West Coast Swing Night (The Dance Place)",
+      "organizer": "The Dance Place",
+      "city": "Grapevine",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "The Dance Place, 2150 W Northwest Hwy, #113, Grapevine, TX 76051",
+      "lat": 32.941157,
+      "lng": -97.098873,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ music for the social; wide mix of music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": "8:45 PM – 11:00 PM",
+        "scheduleSummary": "Every Tuesday · Beginner WCS 7:30 PM · Beginner Plus 8:00 PM · Social dance 8:45–11:00 PM. Listed weekly on the DFW Swing and Blues Meetup calendar through Mar 23, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner WCS at 7:30 PM (no experience or partner needed), Beginner Plus at 8:00 PM.",
+      "coverCharge": "$20 per person for both classes and the social",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://thedanceplacetexas.com/group-classes-%26-parties",
+      "calendarUrl": "https://www.meetup.com/dfw-swing-and-blues/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Weekly Tuesday West Coast Swing night at The Dance Place studio in Grapevine: beginner and beginner-plus classes followed by a social dance from 8:45 to 11 PM. BYOB welcome; partners not required.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "sandbox-weekly-west-coast-wednesdays-2155-carrollton",
+      "name": "West Coast Wednesdays (Sandbox Weekly at 2155 Ballroom & Events)",
+      "organizer": "Sandbox Weekly",
+      "city": "Carrollton",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "2155 Ballroom & Events, 2155 Marsh Ln, Ste 144, Carrollton, TX 75006",
+      "lat": 32.969029,
+      "lng": -96.853966,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Social dancing to music mixed by DJs.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Every Wednesday · Leveled lessons 7:00–9:00 PM (free First Timers class at 8:00 PM) · Social dancing 9:00 PM–midnight. Listed on the DFW Swing and Blues Meetup calendar for Dec 23 & 30, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free, repeatable First Timers class at 8:00 PM (arrive ~7:45 PM); Fundamentals/Connections/Intermediate at 7:00 PM; Refinements/Advanced at 8:00 PM.",
+      "coverCharge": "$20 class & social / $10 social only; first-timers free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://sandboxweekly.com",
+      "calendarUrl": "https://2155dance.com/west-coast-wednesdays/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Weekly Wednesday West Coast Swing lessons and social at 2155 Ballroom & Events in Carrollton, run by Sandbox Weekly. Leveled lessons from 7 PM, a free first-timers class at 8 PM, and social dancing 9 PM to midnight.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "interskate-monday-wcs-country-swing-lewisville",
+      "name": "Interskate Monday West Coast Swing & Country Swing Night",
+      "organizer": "Interskate Roller Rink",
+      "city": "Lewisville",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "Interskate Roller Rink, 1408 S State Hwy 121, Lewisville, TX 75067",
+      "lat": 33.021669,
+      "lng": -96.992772,
+      "venueType": "skating_rink",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Maple wood (uncoated roller-rink floor)",
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "Mondays · Lesson 7:00–8:00 PM · Social dancing 8:00–10:00 PM on the roller rink floor. Listed on the DFW Swing and Blues Meetup calendar for Mon Dec 21 and Mon Dec 28, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Lesson 7:00–8:00 PM.",
+      "coverCharge": "$10 entry; $15 with the lesson",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.interskate.net/",
+      "calendarUrl": "https://www.meetup.com/dfw-swing-and-blues/events/",
+      "sourcePlatform": "community_calendar",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monday night West Coast Swing and Country Swing lesson and social on the maple floor of Interskate Roller Rink in Lewisville. Lesson 7–8 PM, social dancing 8–10 PM.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "blues-dancing-with-eagles-foe-dallas",
+      "name": "Blues Dancing with Eagles (Dallas Fraternal Order of Eagles #3108)",
+      "organizer": "Jerry Warwick / Blues Dancing with Eagles",
+      "city": "Dallas",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "Dallas Fraternal Order of Eagles 3108, 8500 Arturo Dr, Dallas, TX 75228",
+      "lat": 32.812699,
+      "lng": -96.706215,
+      "venueType": "lodge_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ Jerry spinning blues.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "8:30 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Every other Thursday · Beginner/fundamental blues class 8:30 PM · Blues social 9:00 PM–midnight. Listed for Thu Dec 24, 2026, Thu Jan 7 and Thu Jan 21, 2027 on the DFW Swing and Blues Meetup calendar."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Fundamental blues class at 8:30 PM with Kat or Jerry; included in admission.",
+      "coverCharge": "$10 at the door (free for FOE members)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.meetup.com/dfw-swing-and-blues/events/",
+      "calendarUrl": "https://facebook.com/events/s/blues-dancing-with-eagles/1661098814946676/",
+      "sourcePlatform": "community_calendar",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Biweekly Thursday blues dance at the Dallas Fraternal Order of Eagles lodge on Arturo Drive, hosted by Jerry Warwick. Fundamental blues class at 8:30 PM, then a DJ blues social from 9 PM to midnight.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "fort-west-wcs-dancemakers-fort-worth",
+      "name": "Fort West West Coast Swing Workshop & Social (DanceMakers of Texas)",
+      "organizer": "Fort West",
+      "city": "Fort Worth",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "DanceMakers of Texas, 6125 SW Loop 820, Ste 140, Fort Worth, TX 76132",
+      "lat": 32.682675,
+      "lng": -97.417313,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ social (e.g., Hannah Robertson, Ivy Hotz).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "8:00 PM",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Usually 1st Friday (Sep 4, Oct 2, Nov 6, Dec 4, 2026) · Open-level workshop 8:00–9:00 PM · Social 9:00–11:00 PM · BYOB. January 2027 edition moves to Saturday, Jan 9, 2027, 8:00 PM–midnight."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Open-level workshop; prerequisite left side pass, right side pass, sugar push and sugar tuck.",
+      "coverCharge": "$20 workshop (social free) / $10 social only",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://allevents.in/org/fort-west/25786918",
+      "calendarUrl": "https://happeningnext.com/event/fort-west-january-2027-west-coast-swing-workshop-andamp-social-eid3a0egincxp",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly West Coast Swing workshop and social hosted by Fort West at DanceMakers of Texas in southwest Fort Worth, usually on the 1st Friday. Open-level workshop at 8 PM followed by a DJ social; BYOB.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "you-can-dance-dallas-third-saturday-country-swing-addison",
+      "name": "3rd Saturday Country & Swing Dance Party (You Can Dance Dallas)",
+      "organizer": "You Can Dance Dallas",
+      "city": "Addison",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "You Can Dance Dallas, 14833 Inwood Rd, Suite 600, Addison, TX 75001",
+      "lat": 32.949993,
+      "lng": -96.829282,
+      "venueType": "studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Country Swing",
+        "West Coast Swing",
+        "Country Two-Step"
+      ],
+      "musicType": "dj",
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "3rd Saturday · 2-Step class 7:00–8:00 PM · Country & swing social dancing 8:00–11:00 PM · BYOB. Listed for Sat Nov 21, 2026; studio site lists the Country & Swing party on 3rd Saturdays."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "2-Step class 7:00–8:00 PM (studio describes an early free dance lesson).",
+      "coverCharge": "$15 per person",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://sites.google.com/view/youcandancedallas",
+      "calendarUrl": "https://happeningnext.com/event/3rd-saturday-country-andamp-swing-dance-party-andamp-2-step-class-eid3a0eb2cdmf",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly 3rd Saturday Country & Swing dance party at You Can Dance Dallas in Addison, with a 2-step class at 7 PM and social dancing 8–11 PM on floating maple hardwood floors. BYOB, snacks provided.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "doc-session-community-center-swing-out-fort-worth",
+      "name": "Swing Out & Line Dancing (Andrew Doc Session Community Center)",
+      "organizer": "City of Fort Worth Parks & Recreation",
+      "city": "Fort Worth",
+      "metro": "Dallas-Fort Worth",
+      "state": "TX",
+      "address": "Andrew Doc Session Community Center, 201 S Sylvania Ave, Fort Worth, TX 76111",
+      "lat": 32.764229,
+      "lng": -97.308894,
+      "venueType": "community_center",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Music from all genres.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "12:00 PM – 2:00 PM",
+        "scheduleSummary": "Every Thursday, 12:00–2:00 PM · Session runs Dec 3, 2026 – Feb 25, 2027 · Ages 18+."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Community center membership or day pass required",
+      "ageLimit": "18+",
+      "parkingNotes": null,
+      "website": "https://www.active.com/fort-worth-tx/classes/swing-out-and-line-dancing-2026",
+      "calendarUrl": "https://www.active.com/fort-worth-tx/classes/swing-out-and-line-dancing-2026",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Weekly Thursday midday swing-out and line dancing session in the activity room of Fort Worth's Andrew Doc Session Community Center, run by City of Fort Worth Parks & Recreation. Winter session runs Dec 3, 2026 through Feb 25, 2027; requires a community center membership or day pass.",
+      "isCollegeClub": false
     }
   ]
 }

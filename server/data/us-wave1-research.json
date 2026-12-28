@@ -1826,6 +1826,610 @@
       "youtubeVideos": [],
       "description": "Monthly 4th-Sunday Dixieland/traditional jazz society afternoon at the Arcadia Elks Lodge; the society invites dancers to 'bring your dancing shoes.' Dynamo Events also runs separate Sunday evening dances ('The New Club 2025') at the same lodge.",
       "isCollegeClub": false
+    },
+    {
+      "id": "liswing-social-modega-long-island-city",
+      "name": "LISwing Social (Swingiversity West Coast Swing Tuesdays at Modega)",
+      "organizer": "Swingiversity",
+      "city": "Long Island City",
+      "metro": "New York City",
+      "state": "NY",
+      "address": "Modega, 11-05 44th Ave, Long Island City, NY 11101",
+      "lat": 40.749813,
+      "lng": -73.948262,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "8:00 PM (201) / 8:30 PM (101)",
+        "socialTime": "9:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Tuesday starting Tue, Jan 5, 2027 (LISwing launch) · 201: Beyond the Basics 8:00–9:00 PM · 101: Basics of West Coast Swing 8:30–9:30 PM · LISwing Social 9:00–11:00 PM. Listed weekly on Swingiversity's schedule for Jan 5, 12 & 19, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly 101 Basics class 8:30–9:30 PM (drop-in any week of the 4-week series); class ticket includes the social.",
+      "coverCharge": "Social only: pay what you like ($1 minimum); $25 one class (social included); $80 four-week pass",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.swingiversity.com/west-coast-swing-long-island-city/",
+      "calendarUrl": "https://www.swingiversity.com/schedule/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Swingiversity's new weekly Tuesday West Coast Swing night in Long Island City, Queens, at Modega near Court Square. Two drop-in class levels run from 8:00 PM, followed by the LISwing Social from 9:00 to 11:00 PM. No partner needed. Geocoded to the 44th Avenue street segment in Court Square (address-level match unavailable).",
+      "isCollegeClub": false,
+      "locationApproximate": true
+    },
+    {
+      "id": "flow-fridays-wcs-danznik-nyc",
+      "name": "Flow Fridays (NYC Swings Monthly West Coast Swing Party at Danznik)",
+      "organizer": "NYC Swings",
+      "city": "New York",
+      "metro": "New York City",
+      "state": "NY",
+      "address": "Danznik Studios, 240 W 37th St, 2nd Floor, New York, NY 10018",
+      "lat": 40.753425,
+      "lng": -73.991043,
+      "venueType": "dance_studio",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Rotating WCS DJs (DJ 4ier, DJ Snail, DJ Kit).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "8:30 PM – 9:30 PM",
+        "socialTime": "9:30 PM – 2:15 AM",
+        "scheduleSummary": "Monthly Friday (Jan 29, Feb 12, Mar 12, Apr 16, May 14, Jun 18, Jul 16, Aug 27, Sep 17, 2027) · Intro to West Coast Swing 8:30–9:30 PM (add-on) · Social dancing 9:30 PM–about 2:15 AM"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Intro to West Coast Swing 8:30 PM with Jes Ann & Dimitri, $15 add-on; no partner or experience needed.",
+      "coverCharge": "$25 advance / $35 day-of; $15 verified college students; members save 20%",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.danznik.com/e/flow-fridays/",
+      "calendarUrl": "https://www.nycswings.net/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "NYC's biggest monthly West Coast Swing party, hosted by NYC Swings at Danznik Studios in Midtown. Late-night DJ dancing from 9:30 PM to about 2 AM, with an optional intro class, a line dance lesson, raffle and birthday jam.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "soul-sunday-wcs-danznik-nyc",
+      "name": "Soul Sunday: West Coast Swing Social & Indoor Picnic (Danznik)",
+      "organizer": "NYC Swings with House of West and Swingiversity",
+      "city": "New York",
+      "metro": "New York City",
+      "state": "NY",
+      "address": "Danznik Studios, 240 W 37th St, 2nd Floor, New York, NY 10018",
+      "lat": 40.753425,
+      "lng": -73.991043,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Community DJs.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "3:00 PM – 5:00 PM",
+        "socialTime": "4:00 PM – 7:30 PM",
+        "scheduleSummary": "Monthly Sunday afternoon (Jan 31, 2027; Valentine's Day Sun, Feb 14, 2027) · WCS Beginner Boot Camp 3:00–5:00 PM (separately ticketed) · Social dance with community DJs about 4:00/5:00–7:30 PM, with a potluck indoor picnic"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "WCS Beginner Boot Camp 3:00–5:00 PM is separately ticketed ($50) and includes the social.",
+      "coverCharge": "$20 social; $15 verified college students",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.danznik.com/e/soul-sunday/",
+      "calendarUrl": "https://www.nycswings.net/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly Sunday afternoon West Coast Swing social and indoor potluck picnic at Danznik Studios, with rotating community DJs and pop-up learning sessions. The February 2027 edition falls on Valentine's Day (Sun, Feb 14).",
+      "isCollegeClub": false
+    },
+    {
+      "id": "jazz-and-gin-urbane-arts-club-brooklyn",
+      "name": "Jazz & Gin: Speakeasy Soirée (Prohibition Productions at The Urbane Arts Club)",
+      "organizer": "Prohibition Productions",
+      "city": "Brooklyn",
+      "metro": "New York City",
+      "state": "NY",
+      "address": "The Urbane Arts Club, 1016 Beverley Rd, Brooklyn, NY 11218",
+      "lat": 40.643719,
+      "lng": -73.969804,
+      "venueType": "historic_club_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "Live hot jazz/swing bands (e.g., Cait Jones, Adrien Chevalier) plus swing DJ Andrius.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "8:30 PM",
+        "socialTime": "7:00 PM – 12:00 AM",
+        "scheduleSummary": "Monthly Friday, 7:00 PM–midnight (Dec 11, 2026 holiday edition; Fri, Jan 22, 2027; 2027 dates listed Mar 26, May 7, Jun 11, Jul 16, Sep 10, Oct 29, Dec 17) · Live band sets about 7:45–11:15 PM · Free swing dance lesson about 8:30 PM · No events in August"
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free swing dance lesson around 8:30 PM included with admission.",
+      "coverCharge": "$20 early bird / $25 advance / $30 full price; VIP tables from $79",
+      "ageLimit": "21+ to drink (ID required)",
+      "parkingNotes": null,
+      "website": "https://www.prohibitionproductions.com/jazz-and-gin",
+      "calendarUrl": "https://www.prohibitionproductions.com/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly hot jazz and swing dance party in a former 1920s speakeasy in Ditmas Park/Kensington, Brooklyn. Prohibition Productions books NYC swing bands and a swing DJ in the club's 1,200 sq ft wood-floored ballroom, with a free swing lesson, burlesque and craft cocktails.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "redline-swing-swingout-rhythm-mount-kisco",
+      "name": "Redline Swing (Swingout Rhythm Dance Club at Redline Music Stage)",
+      "organizer": "Swingout Rhythm Dance Club",
+      "city": "Mount Kisco",
+      "metro": "Westchester",
+      "state": "NY",
+      "address": "Redline Music Stage at K1, 333 North Bedford Road, Mount Kisco, NY 10549",
+      "lat": 41.219208,
+      "lng": -73.717457,
+      "venueType": "music_venue",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing, traditional jazz and blues bands (e.g., Paumanok Stompers, Ahlfabet Swing Group, Danny Lipsitz & The Brass Tacks, Petey Hop & The Jackrabbits).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "8:00 PM – 10:00 PM",
+        "scheduleSummary": "First Wednesday of every month (live music for dancing; held monthly through 2026, e.g., Oct & Nov 2026) · Doors and beginner-friendly lesson 7:00 PM · Live music & dancing 8:00–10:00 PM. Special editions: New Year's Eve Eve Wed, Dec 30, 2026; Special Edition with the Boilermaker Jazz Band Thu, Mar 11, 2027 (tickets on sale Jan 1)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly swing lesson at 7:00 PM; no partner or experience required.",
+      "coverCharge": "$20 online until the day of the event / $25–$35 day-of",
+      "ageLimit": null,
+      "parkingNotes": "Plenty of free parking in the K1 Speed lot.",
+      "website": "https://www.swingoutrhythmdanceclub.com/",
+      "calendarUrl": "https://www.swingoutrhythmdanceclub.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Swingout Rhythm Dance Club's monthly live-band swing dance at Redline Music Stage inside K1 Speed in Mount Kisco, Westchester. A beginner-friendly lesson opens the night at 7:00 PM, followed by live music and dancing from 8:00 to 10:00 PM. Bar with food and drinks on site.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "second-story-swing-empress-room-nyc",
+      "name": "Second Story Swing (Sunday Afternoon Swing with Danny Lipsitz & The Brass Tacks at The Empress Room)",
+      "organizer": "Danny Lipsitz & The Brass Tacks",
+      "city": "New York",
+      "metro": "New York City",
+      "state": "NY",
+      "address": "The Empress Room, 987 2nd Ave, New York, NY 10022",
+      "lat": 40.756286,
+      "lng": -73.967583,
+      "venueType": "bar_lounge",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing by Danny Lipsitz and The Brass Tacks.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "4:00 PM – 7:00 PM",
+        "scheduleSummary": "Select Sunday afternoons, 4:00–7:00 PM (Dec 20, 2026; Jan 3, 10, 24 & 31, 2027) · Live swing by Danny Lipsitz and The Brass Tacks · $20 at the door"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$20 at the door",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://dannylipsitz.com/calendar",
+      "calendarUrl": "https://thisweekinswingnyc.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Sunday afternoon swing dance at The Empress Room, a cocktail lounge on the second floor above Madame Mikette's on the Upper East Side, with live swing by Danny Lipsitz and The Brass Tacks. This Week in Swing NYC describes an enormous room with wood floors and giant balconies, with food and drink available.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "glenn-crytzer-quartet-press-room-alamo-nyc",
+      "name": "Glenn Crytzer Quartet Monday Swing at The Press Room (Alamo Drafthouse Lower Manhattan)",
+      "organizer": "The Glenn Crytzer Orchestra / Alamo Drafthouse",
+      "city": "New York",
+      "metro": "New York City",
+      "state": "NY",
+      "address": "The Press Room, Alamo Drafthouse Cinema, 28 Liberty St, Suite SC301, New York, NY 10005",
+      "lat": 40.707875,
+      "lng": -74.008562,
+      "venueType": "bar_lounge",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing by the Glenn Crytzer Quartet.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": null,
+        "socialTime": "6:00 PM – 9:00 PM",
+        "scheduleSummary": "Every Monday, 6:00–9:00 PM (listed Dec 28, 2026 and Mondays through Feb 8, 2027) · Live swing by the Glenn Crytzer Quartet · No cover"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "No cover (buy food and drinks)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://drafthouse.com/yonkers/theater-bar/lower-manhattan",
+      "calendarUrl": "https://thisweekinswingnyc.com/",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Weekly Monday evening swing residency by the Glenn Crytzer Quartet at The Press Room, the bar at Alamo Drafthouse Lower Manhattan in the Financial District. The listing notes plenty of seats for listeners and space for dancers.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "peck-slip-social-saturday-jazz-brunch-crytzer-nyc",
+      "name": "Saturday Jazz Brunch Social with the Glenn Crytzer Quartet (Peck Slip Social)",
+      "organizer": "Peck Slip Social / Glenn Crytzer",
+      "city": "New York",
+      "metro": "New York City",
+      "state": "NY",
+      "address": "Peck Slip Social, 236 Front St, New York, NY 10038",
+      "lat": 40.707735,
+      "lng": -74.001855,
+      "venueType": "restaurant",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing by the Glenn Crytzer Quartet.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "1:00 PM – 4:00 PM",
+        "scheduleSummary": "Every Saturday, 1:00–4:00 PM (listed Dec 12, 19 & 26, 2026 and Jan 2, 9, 16, 23 & 30, 2027) · Live swing by the Glenn Crytzer Quartet · No cover · Walk-in"
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "No cover",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.peckslipsocial.com/events",
+      "calendarUrl": "http://www.dancemanhattan.com/calendar/event/41",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Weekly Saturday jazz brunch at Peck Slip Social in the South Street Seaport, with the Glenn Crytzer Quartet playing swinging tunes from 1:00 to 4:00 PM. Dance Manhattan lists it among Glenn Crytzer's swing dance socials and notes dance space for about 3–5 couples, so the floor is small.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "lockport-swing-thing-roxy-tuesdays-lockport",
+      "name": "The Lockport Swing Thing – Free Tuesday Swing Dance (ROXY Lockport)",
+      "organizer": "The Lockport Swing Thing (ROXY Lockport)",
+      "city": "Lockport",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "ROXY Lockport, 1017 S State St, Lockport, IL 60441",
+      "lat": 41.588136,
+      "lng": -88.058119,
+      "venueType": "theater",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd social dance on regular Tuesdays; live music on special editions (e.g., Mr. Lucky & his Orchestra of Tomorrow at the Dec 29, 2026 NYE-E-E party).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:30 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "Every Tuesday · Beginner & intermediate swing lessons (sometimes a 3rd advanced lesson) 6:30–7:30 PM · DJ'd social dance 7:30–9:30 PM. Listed on the ROXY Lockport calendar every Tuesday Jan 5 – Jun 29, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner lesson with RJ and Jessica and intermediate lesson with Eric Woltman in separate rooms, 6:30–7:30 PM; arrive 6:00–6:25 PM. No partner or sign-up required.",
+      "coverCharge": "Free",
+      "ageLimit": "All ages (family-friendly)",
+      "parkingNotes": "All parking in Lockport is free; street parking plus multiple public lots.",
+      "website": "https://www.roxylockport.com/series/the-lockport-swing-thing/",
+      "calendarUrl": "https://www.roxylockport.com/calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Free, family-friendly weekly Tuesday swing dance run by The Lockport Swing Thing at the historic ROXY Lockport (a 1936 movie theater turned event venue). Separate beginner and intermediate lessons at 6:30 PM, then a DJ'd social from 7:30 to 9:30 PM. No partner required. ROXY has a bar; outside beverages are not allowed and guests may bring their own food.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "roxy-lockport-live-big-band-swing-nights",
+      "name": "ROXY Lockport Live Big Band Swing Nights",
+      "organizer": "ROXY Lockport",
+      "city": "Lockport",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "ROXY Lockport, 1017 S State St, Lockport, IL 60441",
+      "lat": 41.588136,
+      "lng": -88.058119,
+      "venueType": "theater",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing bands: Mr. Lucky & his Orchestra of Tomorrow (2nd Thursdays), Outcast Jazz Band (4th Mondays), and a 3rd-Tuesday rotation including The Falconaires Orchestra, Del Bergeson Swing Orchestra, and Doug Horne and The Rhythm Makers Orchestra. Shout Section Big Band with school jazz bands is listed on 1st Sundays (Feb 7, Mar 7, Apr 4, 2027) on Shout Section's calendar.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM (3rd Tuesday band nights, with The Lockport Swing Thing)",
+        "socialTime": "See summary",
+        "scheduleSummary": "Monthly live-band swing dances · 2nd Thursday: Mr. Lucky & his Orchestra of Tomorrow, 7:00–9:30 PM (Jan 14, Feb 11, Mar 11, Apr 8, 2027) · 3rd Tuesday: rotating swing orchestras, lesson 6–7 PM, band 7–9:30 PM (Falconaires Jan 19 & Apr 20; Del Bergeson Feb 16 & May 18; Doug Horne & Rhythm Makers Mar 16 & Jun 15, 2027) · 4th Monday: Outcast Jazz Band, 8:00–10:00 PM (Jan 25, Feb 22, Mar 22, Apr 26, 2027) · Shout Section Big Band 1st Sundays 6–9 PM (Feb 7, Mar 7, Apr 4, 2027)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "3rd Tuesday band nights start with a swing dance lesson from The Lockport Swing Thing, 6:00–7:00 PM.",
+      "coverCharge": "$10 cash at the door (band nights)",
+      "ageLimit": null,
+      "parkingNotes": "All parking in Lockport is free; street parking plus public lots.",
+      "website": "https://www.roxylockport.com/",
+      "calendarUrl": "https://www.roxylockport.com/calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "The historic ROXY Lockport advertises 'Big Bands & Dancing' and hosts several monthly live swing-band dances: Mr. Lucky & his Orchestra of Tomorrow on 2nd Thursdays, a rotating 3rd-Tuesday swing orchestra with a Lockport Swing Thing lesson, and Outcast Jazz Band's Monday night swing set. Managed by lindy hopper Jessica Endres of The Lockport Swing Thing. No partner required.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "outcast-jazz-band-big-band-dance-party-epiphany-chicago",
+      "name": "Outcast Jazz Band's Big Band Dance Party (Epiphany Center for the Arts)",
+      "organizer": "Outcast Jazz Band / West Loop Entertainment",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "Epiphany Center for the Arts, 201 S Ashland Ave, Chicago, IL 60607",
+      "lat": 41.878841,
+      "lng": -87.666568,
+      "venueType": "event_venue",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live 18-piece Outcast Jazz Band playing Count Basie, Duke Ellington, Glenn Miller and other big band dance music, with vocalists Vince and Claudia Clark.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "6:00 PM – 6:30 PM (beginner, Traffic Jam! Swing); 7:15 PM – 7:45 PM (intermediate)",
+        "socialTime": "6:30 PM – 9:30 PM",
+        "scheduleSummary": "1st Sunday of the month · Doors 5:00 PM · Traffic Jam! Swing beginner lesson 6:00–6:30 PM · Showtime 6:30 PM · Intermediate lesson 7:15–7:45 PM · Dancing until 9:30 PM. Confirmed on Epiphany's calendar for Sun Jan 3, 2027; WindyHop lists 1st Sundays through Jun 6, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Traffic Jam! Swing teaches a beginner lesson 6:00–6:30 PM and an intermediate lesson 7:15–7:45 PM between sets.",
+      "coverCharge": "$10–$12.50 early bird / $20 general admission / $25 at door (plus fees)",
+      "ageLimit": "21+",
+      "parkingNotes": null,
+      "website": "https://epiphanychi.com/",
+      "calendarUrl": "https://epiphanychi.com/events/outcast-jazz-bands-big-band-dance-party-1-3/",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly 1st-Sunday big band dance party with the 18-piece Outcast Jazz Band on the huge dance floor of Epiphany Center for the Arts in Chicago's West Loop, with beginner and intermediate swing lessons from Traffic Jam! Swing.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "yorkville-big-band-swing-dance-american-legion-yorkville",
+      "name": "Yorkville Big Band Monthly Swing Dance (Yorkville American Legion)",
+      "organizer": "Yorkville Big Band",
+      "city": "Yorkville",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "Yorkville American Legion, 9054 E Veterans Pkwy, Yorkville, IL 60560",
+      "lat": 41.657749,
+      "lng": -88.42937,
+      "venueType": "lodge_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live 18-piece Yorkville Big Band with vocalist Marie Bartolotta.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 9:00 PM",
+        "scheduleSummary": "3rd Sunday of each month, September–May · Swing dance lesson 6:00–7:00 PM · Live Yorkville Big Band & swing dancing 7:00–9:00 PM. Listed: Jan 17, Feb 21, Mar 21, Apr 18 and May 16, 2027 (band site labels them 2026, but those dates fall on Sundays in 2027)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "One-hour swing dance lesson at 6:00 PM covering a variety of swing styles, for beginners through experts.",
+      "coverCharge": "$10 (18+) / $5 (under 18)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "http://www.yorkvillebigband.com/",
+      "calendarUrl": "http://www.yorkvillebigband.com/events",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly 3rd-Sunday swing dance with live music from the volunteer 18-piece Yorkville Big Band, a community band serving Yorkville and the western suburbs for over 30 years, at the Yorkville American Legion. Starts with an hour lesson, then live swing dancing.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "fitzgeralds-big-band-bbq-sundays-berwyn",
+      "name": "Big Band & BBQ Sunday Series (FitzGerald's Nightclub)",
+      "organizer": "FitzGerald's Nightclub",
+      "city": "Berwyn",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "FitzGerald's Nightclub, 6615 Roosevelt Rd, Berwyn, IL 60402",
+      "lat": 41.86517,
+      "lng": -87.789685,
+      "venueType": "music_venue",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Rotating big bands: Chicago Grandstand (1st Sundays), Shout Section Big Band (2nd Sundays), Chicago Skyliners Big Band with Bill O'Connell (3rd Sundays), British Buddy Big Band (4th Sundays), Dana Legg Stage Band (Jan 31, 2027).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM (doors 6:00 PM)",
+        "scheduleSummary": "Sunday evenings · Big Band & BBQ, show 7:00 PM, doors 6:00 PM, free, all ages. Listed on FitzGerald's calendar: Jan 3, 10, 17, 24 & 31; Feb 7, 14 (Valentine's Day, Shout Section), 21 & 28; Mar 7, 14, 21 & 28, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free (table reservations via Book Now)",
+      "ageLimit": "All ages",
+      "parkingNotes": "Limited street parking; rideshare or bicycle recommended.",
+      "website": "https://www.fitzgeraldsnightclub.com/",
+      "calendarUrl": "https://fitzgeraldsnightclub.com/calendar/",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Historic Berwyn nightclub and American roots-music room hosting a free Sunday 'Big Band & BBQ' series with rotating Chicagoland big bands and full-service dining by BabyGold Barbecue. FitzGerald's describes Shout Section's sets as music for 'listening to and dancing', and the band promotes the residency as 'grab dinner & dance'. No formal lesson.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "club-arcada-swing-nights-st-charles",
+      "name": "Club Arcada Speakeasy – Live Swing & Jump Blues Nights",
+      "organizer": "Club Arcada Speakeasy & Restaurant (Onesti Entertainment)",
+      "city": "St. Charles",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "Club Arcada, 3rd Floor, Historic Arcada Theatre, 105 E Main St, St. Charles, IL 60174",
+      "lat": 41.91379,
+      "lng": -88.312361,
+      "venueType": "restaurant",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing, jump blues and big band combos such as The Rhythm Rockets, The Flat Cats, Nite Hawks and Rosie & the Rivets.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          5,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "8:30 PM (club open 5:00 PM – midnight)",
+        "scheduleSummary": "Select Friday & Saturday dinner-and-dance nights, live entertainment from 8:30 PM. Upcoming swing nights on the official calendar: Fri Jan 8, 2027 (Nite Hawks: Big Band, Swing, Jazz, Jump & Blues), Sat Jan 9, 2027 (Rhythm Rockets 30th Anniversary) and Sat Jan 16, 2027 (The Flat Cats – Swinging Jazz & Blues)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$10–$15 entertainment fee if staying for the live music",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://clubarcada.com/",
+      "calendarUrl": "https://clubarcada.com/upcoming-events/",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Speakeasy-style steak and seafood restaurant on the 3rd floor of the historic Arcada Theatre in downtown St. Charles, with regular live swing entertainment. Club Arcada's own event pages invite guests to 'cut a rug on the dance floor' to The Rhythm Rockets and The Flat Cats. Reservations strongly encouraged.",
+      "isCollegeClub": false
     }
   ],
   "bands": [
@@ -2635,6 +3239,305 @@
         }
       ],
       "sourceUrl": "https://mayflowerclub.com/",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "danny-lipsitz-and-the-brass-tacks-nyc",
+      "name": "Danny Lipsitz & The Brass Tacks",
+      "city": "New York",
+      "metro": "New York City",
+      "state": "NY",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Swing / Jump Blues",
+      "bio": "NYC bandleader and saxophonist Danny Lipsitz leads The Brass Tacks, a swing, jump blues, klezmer and early rock 'n' roll band. The group has played Lincoln Center, Joe's Pub, swing dance weekends and swing dance events around the world, and Lipsitz co-produces the Broadway Night Off series.",
+      "members": [
+        "Danny Lipsitz (bandleader, saxophone)"
+      ],
+      "website": "https://dannylipsitz.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "second-story-swing-empress-room-nyc",
+          "venueName": "Second Story Swing at The Empress Room",
+          "city": "New York",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "16:00",
+          "endTime": "19:00",
+          "scheduleText": "Second Story Swing, select Sunday afternoons 4:00–7:00 PM (Dec 20, 2026; Jan 3, 10, 24 & 31, 2027)",
+          "cover": "$20 at the door",
+          "notes": "Band calendar lists Jan 3 & 24 as 'Second Story Swing' and Jan 10 as The Empress Room 4–7 PM; This Week in Swing NYC lists all four January Sundays as Second Story Swing at The Empress Room."
+        },
+        {
+          "venueId": null,
+          "venueName": "The Empress Room (Friday evenings)",
+          "city": "New York",
+          "frequency": "weekly",
+          "dayOfWeek": "Friday",
+          "startTime": "20:00",
+          "endTime": "23:00",
+          "scheduleText": "Friday evenings at The Empress Room, 8:00–11:00 PM (Jan 8, 15, 22 & 29, 2027)",
+          "cover": null,
+          "notes": "Listed on the band's calendar; dancing not specifically confirmed for the Friday sets."
+        },
+        {
+          "venueId": null,
+          "venueName": "Union Square Cafe",
+          "city": "New York",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "21:00",
+          "endTime": "00:30",
+          "scheduleText": "New Year's Eve, Thu, Dec 31, 2026, 9:00 PM–12:30 AM",
+          "cover": null,
+          "notes": "Restaurant prix-fixe NYE seatings with live band; dance floor not confirmed."
+        }
+      ],
+      "sourceUrl": "https://dannylipsitz.com/calendar",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "glenn-crytzer-quartet-nyc",
+      "name": "Glenn Crytzer Quartet",
+      "city": "New York",
+      "metro": "New York City",
+      "state": "NY",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Jazz Age / Swing",
+      "bio": "Guitarist, composer and bandleader Glenn Crytzer leads Jazz Age and swing era ensembles in New York City, including the Glenn Crytzer Orchestra. His quartet holds weekly residencies at The Press Room (Alamo Drafthouse Lower Manhattan) on Mondays and at Peck Slip Social's Saturday jazz brunch.",
+      "members": [
+        "Glenn Crytzer (bandleader, guitar)"
+      ],
+      "website": "https://www.glenncrytzer.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "glenn-crytzer-quartet-press-room-alamo-nyc",
+          "venueName": "The Press Room, Alamo Drafthouse Lower Manhattan",
+          "city": "New York",
+          "frequency": "weekly",
+          "dayOfWeek": "Monday",
+          "startTime": "18:00",
+          "endTime": "21:00",
+          "scheduleText": "Every Monday, 6:00–9:00 PM (Dec 28, 2026 through Feb 8, 2027)",
+          "cover": "No cover",
+          "notes": "Listing notes space for dancers."
+        },
+        {
+          "venueId": "peck-slip-social-saturday-jazz-brunch-crytzer-nyc",
+          "venueName": "Peck Slip Social",
+          "city": "New York",
+          "frequency": "weekly",
+          "dayOfWeek": "Saturday",
+          "startTime": "13:00",
+          "endTime": "16:00",
+          "scheduleText": "Saturday jazz brunch, 1:00–4:00 PM (Dec 26, 2026; Jan 2, 9, 16, 23 & 30, 2027)",
+          "cover": "No cover",
+          "notes": "Dance space for about 3–5 couples."
+        }
+      ],
+      "sourceUrl": "http://www.dancemanhattan.com/calendar/event/41",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "outcast-jazz-band-chicago",
+      "name": "Outcast Jazz Band",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "state": "IL",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "18-piece Chicagoland big band with over 40 years of performances at ballrooms and events, playing classic big band dance music of Count Basie, Duke Ellington and Glenn Miller, with vocalists Vince and Claudia Clark.",
+      "members": [
+        "Vince Clark (vocals)",
+        "Claudia Clark (vocals)"
+      ],
+      "website": "https://ojbmusic.com/",
+      "instagram": "https://www.instagram.com/outcastjazzbands",
+      "gigs": [
+        {
+          "venueId": "outcast-jazz-band-big-band-dance-party-epiphany-chicago",
+          "venueName": "Epiphany Center for the Arts",
+          "city": "Chicago",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "18:30",
+          "endTime": "21:30",
+          "scheduleText": "Big Band Dance Party, 1st Sunday of the month, 6:30–9:30 PM (Jan 3, 2027 confirmed on Epiphany's calendar; WindyHop lists 1st Sundays through Jun 2027)",
+          "cover": "$10–$25",
+          "notes": "Huge dance floor; Traffic Jam! Swing lessons."
+        },
+        {
+          "venueId": "roxy-lockport-live-big-band-swing-nights",
+          "venueName": "ROXY Lockport",
+          "city": "Lockport",
+          "frequency": "monthly",
+          "dayOfWeek": "Monday",
+          "startTime": "20:00",
+          "endTime": "22:00",
+          "scheduleText": "Monday Night Swing Set, usually 4th Monday, 8:00–10:00 PM (Jan 25, Feb 22, Mar 22, Apr 26, 2027)",
+          "cover": "$10 cash",
+          "notes": "Live music & dancing."
+        }
+      ],
+      "sourceUrl": "https://epiphanychi.com/events/outcast-jazz-bands-big-band-dance-party-1-3/",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "yorkville-big-band",
+      "name": "Yorkville Big Band",
+      "city": "Yorkville",
+      "metro": "Chicago",
+      "state": "IL",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Volunteer 18-piece swing band that has served Yorkville and the surrounding Chicago suburbs for over 30 years, hosting monthly swing dances and playing summer festivals.",
+      "members": [
+        "Marie Bartolotta (vocals)"
+      ],
+      "website": "http://www.yorkvillebigband.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "yorkville-big-band-swing-dance-american-legion-yorkville",
+          "venueName": "Yorkville American Legion",
+          "city": "Yorkville",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "19:00",
+          "endTime": "21:00",
+          "scheduleText": "Monthly swing dance, 3rd Sunday September–May; lesson 6–7 PM, band 7–9 PM (Jan 17, Feb 21, Mar 21, Apr 18, May 16, 2027)",
+          "cover": "$10 (18+) / $5 under 18",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "http://www.yorkvillebigband.com/events",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "mr-lucky-orchestra-of-tomorrow",
+      "name": "Mr. Lucky & his Orchestra of Tomorrow",
+      "city": "Lockport",
+      "metro": "Chicago",
+      "state": "IL",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Swing / Jump Blues",
+      "bio": "Chicagoland swing band that plays a monthly live swing dance at ROXY Lockport.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "roxy-lockport-live-big-band-swing-nights",
+          "venueName": "ROXY Lockport",
+          "city": "Lockport",
+          "frequency": "monthly",
+          "dayOfWeek": "Thursday",
+          "startTime": "19:00",
+          "endTime": "21:30",
+          "scheduleText": "2nd Thursday live music & dancing, 7:00–9:30 PM (Jan 14, Feb 11, Mar 11, Apr 8, May 13, Jun 10, 2027)",
+          "cover": "$10 cash",
+          "notes": "Also played the TLST NYE-E-E Party on Tue Dec 29, 2026."
+        }
+      ],
+      "sourceUrl": "https://www.roxylockport.com/calendar/",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "rhythm-rockets-chicago",
+      "name": "The Rhythm Rockets",
+      "city": "Chicago",
+      "metro": "Chicago",
+      "state": "IL",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "Swing / Jump Blues / Rhythm & Blues",
+      "bio": "Chicago swing and jump-blues combo formed during the neo-swing era, rooted in postwar 1940s–50s jazz and R&B with jump-and-jive influences of Louis Jordan and Louis Prima; celebrating its 30th anniversary in January 2027.",
+      "members": [
+        "Miss Shea (vocals)"
+      ],
+      "website": "https://therhythmrockets.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "club-arcada-swing-nights-st-charles",
+          "venueName": "Club Arcada Speakeasy",
+          "city": "St. Charles",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "20:30",
+          "endTime": "23:00",
+          "scheduleText": "30th Anniversary Show Extravaganza, Sat Jan 9, 2027, 8:30 PM",
+          "cover": "$10 entertainment fee",
+          "notes": "Dance floor; dinner available."
+        },
+        {
+          "venueId": "fitzgeralds-big-band-bbq-sundays-berwyn",
+          "venueName": "FitzGerald's Nightclub",
+          "city": "Berwyn",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "20:00",
+          "endTime": "23:30",
+          "scheduleText": "One For The Lovers Valentine's Dance, Sat Feb 13, 2027, show 8:00 PM",
+          "cover": "$20 GA / reserved tables",
+          "notes": "21+."
+        }
+      ],
+      "sourceUrl": "https://therhythmrockets.com/shows",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "chicago-skyliners-big-band",
+      "name": "Chicago Skyliners Big Band",
+      "city": "Berwyn",
+      "metro": "Chicago",
+      "state": "IL",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Big band formed in 1988 to keep the Big Band Era alive and a house band at FitzGerald's Nightclub in Berwyn since 1991, playing Basie, Buddy Rich, Kenton and Ferguson charts alongside original material, with Bill O'Connell.",
+      "members": [
+        "Bill O'Connell"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "fitzgeralds-big-band-bbq-sundays-berwyn",
+          "venueName": "FitzGerald's Nightclub",
+          "city": "Berwyn",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "19:00",
+          "endTime": null,
+          "scheduleText": "Big Band & BBQ, 3rd Sunday, 7:00 PM (Jan 17, Feb 21, Mar 21, 2027)",
+          "cover": "Free",
+          "notes": "All ages."
+        }
+      ],
+      "sourceUrl": "https://www.fitzgeraldsnightclub.com/tm-event/big-band-bbq-chicago-skyliners-w-bill-oconnell-7/",
       "lastVerified": "2026-12-28"
     }
   ]

@@ -2678,6 +2678,178 @@
       "lastVerified": "2026-12-28",
       "youtubeVideos": [],
       "description": "Weekly Sunday swing dance hosted by Swing Gang at The Torpedo Room (U.S.S. Tampa American Legion Post 5) on W Kennedy Blvd in Tampa. Features two hours of group classes (Lindy Hop, East Coast Swing, and Swing Rueda) from 6:00–8:00 PM followed by a DJ'd social dance from 8:00–11:00 PM (including DJ Richy Scally) for $10 admission with a complimentary bottle of water; BYO food and age-appropriate beverages permitted."
+    },
+    {
+      "id": "briannos-chart-house-first-monday-dinner-dancing-lakeville",
+      "name": "Dinner & Dancing with Beasley's Big Band (Brianno's Chart House)",
+      "organizer": "Brianno's Chart House / Courtney Burton & Beasley's Big Band",
+      "city": "Lakeville",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "address": "Brianno's Chart House, 11287 Klamath Trail, Lakeville, MN 55044",
+      "lat": 44.705849,
+      "lng": -93.29513,
+      "venueType": "restaurant",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live 18-piece Beasley's Big Band with vocalist Courtney Burton (big band swing, jazz standards). Other Monday 'Jazz Monday' nights at the Chart House sometimes feature Court's in Session.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          1
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "6:00 PM – 7:00 PM",
+        "socialTime": "7:00 PM – 9:00 PM",
+        "scheduleSummary": "1st Monday of the month (Jazz Mondays) · Complimentary dance lesson 6:00–7:00 PM · Live Beasley's Big Band, music & dancing 7:00–9:00 PM · No cover. Confirmed for Jan 4, Feb 1, Mar 1, Apr 5, May 3 and Jun 7, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Complimentary dance lesson 6:00–7:00 PM (listed as 'typically' offered, when available).",
+      "coverCharge": "No cover charge (dinner and drinks available for purchase)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.briannoscharthouse.com/music",
+      "calendarUrl": "https://courtneyburtonmusic.com/where-were-playing",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly first-Monday dinner-and-dancing night at Brianno's Chart House, a lakeside restaurant on Lake Kingsley in Lakeville. Beasley's Big Band with vocalist Courtney Burton plays live big band swing for social and swing dancing, with a complimentary dance lesson at 6 PM and no cover charge. Dinner reservations are recommended.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "west-cone-swing-quarterly-cinema-ballroom-st-paul",
+      "name": "West Cone Swing Quarterly Workshop & West Coast Swing Social (Cinema Ballroom)",
+      "organizer": "West Cone Swing",
+      "city": "St. Paul",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "address": "Cinema Ballroom, 1560 St Clair Ave, St. Paul, MN 55105",
+      "lat": 44.934196,
+      "lng": -93.166945,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dance (DJ varies by event), with free ice cream from Pumphouse Creamery.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 12:00 AM",
+        "scheduleSummary": "Quarterly Saturday · All-levels WCS workshop 7:00–8:00 PM (plus free beginner lesson in the side ballroom) · West Coast Swing social dance 8:00 PM–midnight. 2027 dates: Feb 6, May 22, Aug 28, Nov 6."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner lesson at 7:00 PM in the side ballroom alongside the all-levels guest workshop in the main ballroom. No partner or special shoes needed.",
+      "coverCharge": "$20 dance only / $25 workshop + dance ($10–$15 students; $10 free-beginner-lesson + dance)",
+      "ageLimit": null,
+      "parkingNotes": "Street parking on St. Clair Ave and Brimhall Ave; free ballroom-parking spots in The Grove garage (246 Snelling Ave) on weekends 10 AM–midnight.",
+      "website": "https://www.visitsaintpaul.com/events-calendar/west-cone-swing/",
+      "calendarUrl": "https://allevents.in/st-paul/west-cone-swing-workshop-dance-with-guest-teachers-delancey-and-tony/200031141461945",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Quarterly Saturday West Coast Swing workshop and ice cream social dance at the Cinema Ballroom on St. Clair Ave in St. Paul. Each edition brings guest All-Star teachers for an all-levels workshop, a free beginner lesson, and a DJ social until midnight with free ice cream. Payment at the door or via Venmo/PayPal.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "revelry-swing-rockabilly-night-pompano-beach",
+      "name": "Swing & Rockabilly Night at Revelry",
+      "organizer": "Revelry Pompano Beach",
+      "city": "Pompano Beach",
+      "metro": "South Florida",
+      "state": "FL",
+      "address": "Revelry, 227 S Federal Hwy, Pompano Beach, FL 33062",
+      "lat": 26.22978,
+      "lng": -80.102868,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live rockabilly/swing bands: Slip & The Spinouts (rockabilly, hillbilly swing) and The Mighty Flea Circus (rockabilly, jump blues, early rock & roll with horns).",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          5,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "About once a month on a Friday or Saturday (Friday shows usually 7:30–11 PM, Saturday shows 8–11 PM). Next confirmed date on Revelry's calendar: Sat, Mar 20, 2027, 8:00–11:00 PM with Slip & The Spinouts. Free, no cover; no lesson. Past 2026 dates included Fri Nov 6 and Sat Nov 21, 2026."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "No lesson; dance party, not a class.",
+      "coverCharge": "Free (no cover)",
+      "ageLimit": null,
+      "parkingNotes": "Free 65-space lot on site, plus street parking nearby.",
+      "website": "https://revelryfla.com/swing-rockabilly-night-pompano-beach/",
+      "calendarUrl": "https://revelryfla.com/event-organizer/revelry/",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Downtown Pompano Beach cocktail lounge and live music venue that pushes the tables back about once a month to turn the room into a rockabilly dance hall, with live swing and rockabilly bands and an open dance floor. Free admission, no partner needed; vintage dress encouraged.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "boca-lindy-hop-dance-party-fred-astaire-boca-raton",
+      "name": "Lindy Hop Dance Party in Boca (Fred Astaire Dance Studios)",
+      "organizer": "Swing Out, South Florida (SOSF) / DJ Kim",
+      "city": "Boca Raton",
+      "metro": "South Florida",
+      "state": "FL",
+      "address": "Fred Astaire Dance Studios, 70 S Dixie Hwy, Boca Raton, FL 33432",
+      "lat": 26.348943,
+      "lng": -80.087926,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "Usually DJ Kim spinning swing; the Sat Jan 9, 2027 party features live swing music by F'ness, with DJ music during band breaks.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:15 PM – 7:45 PM",
+        "socialTime": "7:45 PM – 11:00 PM",
+        "scheduleSummary": "Occasional Saturday evening swing dance parties (select dates). Held Sat Oct 10 and Sat Nov 21, 2026; next confirmed date Sat Jan 9, 2027, 7:00–11:00 PM (live music by F'ness). Doors 7:00 PM, beginner Lindy Hop lesson 7:15–7:45 PM, social dancing 7:45–11:00 PM. Check the SOSF calendar for later 2027 dates."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner Lindy Hop lesson 7:15–7:45 PM included.",
+      "coverCharge": "$15 ($10 students with ID); live-music nights $20 ($15 students)",
+      "ageLimit": null,
+      "parkingNotes": "Free parking in rear lot.",
+      "website": "https://www.swingoutsouthflorida.com/",
+      "calendarUrl": "https://www.meetdaisy.co/calendars/swing-out-south-florida/events/lindy-hop-dance-party",
+      "sourcePlatform": "regional_calendar",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Occasional Saturday Lindy Hop / East Coast Swing dance party in Boca Raton at Fred Astaire Dance Studios, listed on Swing Out South Florida's calendar. Beginner lesson at 7:15 PM, then social dancing to DJ'd (sometimes live) swing music until 11 PM. Light snacks, door-prize raffle, no partner necessary. Just north of the Broward–Palm Beach county line.",
+      "isCollegeClub": false
     }
   ],
   "bands": [
@@ -3465,6 +3637,97 @@
         }
       ],
       "sourceUrl": "https://www.thejazzphools.com",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "beasleys-big-band-mn",
+      "name": "Beasley's Big Band",
+      "city": "Minneapolis",
+      "metro": "Twin Cities",
+      "state": "MN",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "18-piece Twin Cities big band playing classic big band jazz in the tradition of Count Basie, Duke Ellington and Glenn Miller since 1991, often featuring vocalist Courtney Burton. Plays monthly dinner-and-dance nights at Brianno's Chart House in Lakeville, swing nights at Minneapolis Cider Co, and TC Swing's First Saturday dances.",
+      "members": [
+        "Courtney Burton (featured vocalist)"
+      ],
+      "website": "https://beasleysbigbandmn.com/home",
+      "instagram": "https://www.instagram.com/beasleysbigband/",
+      "gigs": [
+        {
+          "venueId": "briannos-chart-house-first-monday-dinner-dancing-lakeville",
+          "venueName": "Brianno's Chart House",
+          "city": "Lakeville",
+          "frequency": "monthly",
+          "dayOfWeek": "Monday",
+          "startTime": "19:00",
+          "endTime": "21:00",
+          "scheduleText": "1st Monday Dinner & Dancing with Courtney Burton, 7:00–9:00 PM, complimentary lesson 6:00 PM (Jan 4, Feb 1, Mar 1, Apr 5, May 3, Jun 7, 2027)",
+          "cover": "No cover",
+          "notes": "Dinner reservations recommended."
+        },
+        {
+          "venueId": null,
+          "venueName": "Minneapolis Cider Co",
+          "city": "Minneapolis",
+          "frequency": "select_dates",
+          "dayOfWeek": "Friday",
+          "startTime": "19:00",
+          "endTime": "22:00",
+          "scheduleText": "Valentine's Swing Dance, Friday Feb 12, 2027, 7:00–10:00 PM",
+          "cover": null,
+          "notes": "Also played swing nights at Minneapolis Cider Co in 2025–2026."
+        },
+        {
+          "venueId": "wabasha-street-caves-thursday-swing",
+          "venueName": "Wabasha Street Caves",
+          "city": "St. Paul",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "19:00",
+          "endTime": "22:00",
+          "scheduleText": "Occasional Thursday Night Swing Dancing appearances (listed among the Caves' rotating bands)",
+          "cover": "$15",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://beasleysbigbandmn.com/shows",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "slip-and-the-spinouts",
+      "name": "Slip & The Spinouts",
+      "city": "South Florida",
+      "metro": "South Florida",
+      "state": "FL",
+      "styles": [
+        "East Coast Swing",
+        "Swing"
+      ],
+      "subgenre": "Rockabilly / Hillbilly Swing / Roots",
+      "bio": "South Florida vintage American music trio playing rockabilly, rock 'n' roll, R&B, swing, hillbilly swing, country and blues. Billed by Revelry in Pompano Beach as the band it books most for its Swing and Rockabilly Night.",
+      "members": [],
+      "website": "http://www.slipandthespinouts.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "revelry-swing-rockabilly-night-pompano-beach",
+          "venueName": "Revelry",
+          "city": "Pompano Beach",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "20:00",
+          "endTime": "23:00",
+          "scheduleText": "Swing & Rockabilly Night, Sat Mar 20, 2027, 8:00–11:00 PM (free); previously played Fri Nov 6, 2026",
+          "cover": "Free",
+          "notes": "Open dance floor; tables pushed back for dancing."
+        }
+      ],
+      "sourceUrl": "https://revelryfla.com/event-organizer/revelry/",
       "lastVerified": "2026-12-28"
     }
   ]
