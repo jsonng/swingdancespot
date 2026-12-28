@@ -384,11 +384,16 @@ function eventPopupHtml(ev: SpecialEvent): string {
     escapeHtml(musicStr) +
     (ev.coverCharge ? " · " + escapeHtml(ev.coverCharge) : "") +
     "</div>" +
+    '<div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center">' +
+    '<a href="/events/' +
+    encodeURIComponent(ev.id) +
+    '" style="display:inline-block;padding:4px 10px;border-radius:999px;background:#c4820e;color:#fff;font-size:12px;font-weight:600;text-decoration:none">Event details →</a>' +
     (safeLink
-      ? '<div style="margin-top:8px"><a href="' +
+      ? '<a href="' +
         escapeHtml(safeLink) +
-        '" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:4px 10px;border-radius:999px;background:#c4820e;color:#fff;font-size:12px;font-weight:600;text-decoration:none">Tickets / Info ↗</a></div>'
+        '" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:3px 10px;border-radius:999px;border:1px solid #e0a127;color:#7a4f01;font-size:12px;font-weight:600;text-decoration:none">Tickets / Info ↗</a>'
       : "") +
+    "</div>" +
     "</div>"
   );
 }

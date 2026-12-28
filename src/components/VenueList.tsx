@@ -1,4 +1,4 @@
-import { CalendarSearch, MapPinned, Plus, RotateCcw, X } from "lucide-react";
+import { CalendarSearch, Clock, MapPin, MapPinned, Plus, RotateCcw, Star, X } from "lucide-react";
 import { formatLongDate, formatRange, formatShortDate, type CentralNow } from "../../shared/schedule";
 import { activeFilterCount, type FilterState, type Results } from "../lib/filters";
 import { distanceMiles, regionByKey } from "../lib/regions";
@@ -6,6 +6,8 @@ import { stateName } from "../../shared/states";
 import type { SpecialEvent } from "../../shared/types";
 import type { CommunityActions } from "./Community";
 import { VenueCard } from "./VenueCard";
+import { eventBadgeLabel, formatEventDateShort } from "./SpecialEventsList";
+import { eventFloorLabel } from "../lib/venue-list-events";
 
 interface VenueListProps {
   results: Results;
@@ -30,6 +32,13 @@ interface VenueListProps {
   nearLocation?: { lat: number; lng: number } | null;
   specialEventsByVenue?: Map<string, SpecialEvent[]>;
   onOpenSpecialEvent?: (event: SpecialEvent) => void;
+  /** Matching Special Events shown as their own cards in the Venues list (default-on). */
+  specialEventCards?: SpecialEvent[];
+  /** Number of matching Special Events shown as badges on listed venue cards. */
+  specialEventBadgeCount?: number;
+  selectedEventId?: string | null;
+  onFocusSpecialEvent?: (event: SpecialEvent) => void;
+  onHoverSpecialEvent?: (id: string | null) => void;
 }
 
 function regionLabel(filters: FilterState): string {
@@ -74,6 +83,18 @@ export function VenueList(props: VenueListProps) {
   const byDistance = <T extends { venue: { lat: number; lng: number } }>(list: T[]) =>
     near ? [...list].sort((a, b) => (distanceOf(a) ?? 0) - (distanceOf(b) ?? 0)) : list;
   const filterCount = activeFilterCount(filters);
+  const eventCards = status === "ready" ? (props.specialEventCards ?? []) : [];
+  const badgeCount = status === "ready" ? (props.specialEventBadgeCount ?? 0) : 0;
+  const specialShown = eventCards.length + badgeCount;
+  const specialNote =
+    specialShown > 0 ? (
+      <>
+        {" · "}
+        <span className="font-semibold text-[#8A5A00]" data-testid="special-events-note">
+          ★ {specialShown} special event{specialShown === 1 ? "" : "s"}
+        </span>
+      </>
+    ) : null;
 
   const eyebrow = results.window
     ? results.window.from === results.window.to
@@ -118,6 +139,7 @@ export function VenueList(props: VenueListProps) {
               : formatRange(results.window)
             : formatShortDate(now.date).replace(" ", ", ")}
           {dateActive && possible.length > 0 ? ` · +${possible.length} select-date` : ""}
+          {specialNote}
         </p>
         {(filters.bounds || regionActive || filterCount > 0 || filters.query) && (
           <button
@@ -152,6 +174,16 @@ export function VenueList(props: VenueListProps) {
           )}
           <span className="font-normal italic text-ink-3"> {where}</span>
         </h2>
+        {specialShown > 0 && (
+          <p className="mt-1 text-sm text-ink-2" data-testid="special-events-count">
+            Plus {specialShown} matching special event{specialShown === 1 ? "" : "s"}
+            {badgeCount > 0 && eventCards.length > 0
+              ? ` (${badgeCount} on venue cards, ${eventCards.length} listed below)`
+              : badgeCount > 0
+                ? " (shown on venue cards)"
+                : ""}
+          </p>
+        )}
         {dateActive && possible.length > 0 && (
           <p className="mt-1 text-sm text-ink-2" data-testid="possible-count">
             + {possible.length} more that run on select dates — check their calendars
@@ -211,7 +243,7 @@ export function VenueList(props: VenueListProps) {
               Try again
             </button>
           </div>
-        ) : results.listed.length === 0 ? (
+        ) : results.listed.length === 0 && eventCards.length === 0 ? (
           <div className="mx-4 mt-6 rounded-3xl border border-dashed border-line-2 bg-card/60 px-6 py-10 text-center" data-testid="empty-state">
             <CalendarSearch className="mx-auto size-8 text-ink-3" />
             <h3 className="mt-3 font-display text-xl font-semibold">No dances match — yet</h3>
@@ -247,6 +279,11 @@ export function VenueList(props: VenueListProps) {
           </div>
         ) : (
           <div className="space-y-2.5 p-3 lg:space-y-3 lg:p-4 lg:px-5">
+            {results.listed.length === 0 && (
+              <p className="px-1 text-sm text-ink-2" data-testid="no-venues-note">
+                No regular swing nights match — showing matching special events.
+              </p>
+            )}
             {byDistance(confirmed).map(renderCard)}
             {possible.length > 0 && (
               <>
@@ -261,6 +298,29 @@ export function VenueList(props: VenueListProps) {
                 {byDistance(possible).map(renderCard)}
               </>
             )}
+            {eventCards.length > 0 && (
+              <section className="space-y-2.5" data-testid="venue-list-special-events" aria-label="Special Events">
+                <div className="pb-1 pt-4">
+                  <h3 className="flex items-center gap-1.5 font-display text-lg font-semibold">
+                    <Star className="size-4 fill-[#C4820E] text-[#C4820E]" />
+                    Special Events
+                    <span className="rounded-full bg-mustard-soft px-2 py-0.5 text-[11px] font-bold text-[#7A4F01]">
+                      {eventCards.length}
+                    </span>
+                  </h3>
+                  <p className="text-xs text-ink-3">One-off and holiday dances that match your filters, soonest first.</p>
+                </div>
+                {eventCards.map((ev) => (
+                  <SpecialEventListCard
+                    key={ev.id}
+                    event={ev}
+                    selected={props.selectedEventId === ev.id}
+                    onFocus={props.onFocusSpecialEvent}
+                    onHover={props.onHoverSpecialEvent}
+                  />
+                ))}
+              </section>
+            )}
             <div className="rounded-2xl border border-dashed border-line-2 px-4 py-5 text-center text-sm text-ink-2">
               Missing a night?{" "}
               <button type="button" onClick={props.onSubmitDance} className="font-semibold text-ember underline-offset-4 hover:underline">
@@ -272,5 +332,101 @@ export function VenueList(props: VenueListProps) {
         )}
       </div>
     </div>
+  );
+}
+
+function SpecialEventListCard({
+  event,
+  selected,
+  onFocus,
+  onHover,
+}: {
+  event: SpecialEvent;
+  selected: boolean;
+  onFocus?: (event: SpecialEvent) => void;
+  onHover?: (id: string | null) => void;
+}) {
+  const floor = eventFloorLabel(event);
+  const timeStr = [
+    event.lessonTime ? `Lesson ${event.lessonTime}` : null,
+    event.startTime ? (event.endTime ? `${event.startTime}–${event.endTime}` : `Starts ${event.startTime}`) : null,
+  ]
+    .filter(Boolean)
+    .join(" · ");
+  return (
+    <article
+      data-testid={`venue-list-event-${event.id}`}
+      onMouseEnter={() => onHover?.(event.id)}
+      onMouseLeave={() => onHover?.(null)}
+      onClick={() => onFocus?.(event)}
+      className={`cursor-pointer rounded-2xl border bg-card p-3.5 shadow-[var(--shadow-card)] transition ${
+        selected ? "border-[#C4820E] ring-2 ring-mustard/35" : "border-mustard/35 hover:border-[#C4820E]/70"
+      }`}
+    >
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <span className="flex flex-wrap items-center gap-1.5">
+          <span className="inline-flex items-center gap-1 rounded-full border border-mustard/60 bg-mustard-soft px-2.5 py-0.5 text-[11px] font-bold text-[#7A4F01]">
+            <Star className="size-3 fill-[#C4820E] text-[#C4820E]" />
+            Special Event · {eventBadgeLabel(event)}
+          </span>
+          {floor && (
+            <span
+              data-testid="event-floor-badge"
+              className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[11px] font-semibold ${
+                floor === "Concert only" ? "border-line-2 bg-paper-2 text-ink-2" : "border-emerald-300 bg-emerald-50 text-emerald-800"
+              }`}
+            >
+              {floor}
+            </span>
+          )}
+        </span>
+        <span className="text-[11px] font-semibold text-ink-3">
+          {event.city}, {event.state}
+        </span>
+      </div>
+      <h4 className="mt-2 font-display text-[17px] font-semibold leading-snug text-ink">
+        <button
+          type="button"
+          onClick={(e) => {
+            e.stopPropagation();
+            onFocus?.(event);
+          }}
+          className="text-left hover:underline"
+        >
+          {event.title}
+        </button>
+      </h4>
+      <p className="mt-0.5 flex items-center gap-1 text-xs font-medium text-ink-2">
+        <MapPin className="size-3.5 shrink-0 text-ink-3" />
+        <span className="truncate">{event.venueName}</span>
+      </p>
+      <p className="mt-1.5 flex items-start gap-1.5 text-xs text-ink-2">
+        <Clock className="mt-[1px] size-3.5 shrink-0 text-[#B5760A]" />
+        <span>
+          {formatEventDateShort(event.date)}
+          {event.endDate && event.endDate > event.date ? ` – ${formatEventDateShort(event.endDate)}` : ""}
+          {timeStr ? ` · ${timeStr}` : ""}
+        </span>
+      </p>
+      <div
+        className="mt-3 flex flex-wrap items-center gap-2 border-t border-dashed border-line pt-2.5"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <button
+          type="button"
+          onClick={() => onFocus?.(event)}
+          className="inline-flex items-center gap-1 rounded-full border border-mustard/50 bg-card px-3 py-1 text-xs font-semibold text-[#7A4F01] transition hover:border-[#8A5A00] hover:bg-mustard-soft"
+        >
+          <MapPinned className="size-3" />
+          Show on map
+        </button>
+        <a
+          href={`/events/${encodeURIComponent(event.id)}`}
+          className="ml-auto inline-flex items-center gap-1 text-xs font-semibold text-[#8A5A00] hover:underline"
+        >
+          Event details ↗
+        </a>
+      </div>
+    </article>
   );
 }

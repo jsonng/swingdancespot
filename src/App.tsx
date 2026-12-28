@@ -18,6 +18,7 @@ import { VenueDetail, type MissingField } from "./components/VenueDetail";
 import { VenueList } from "./components/VenueList";
 import { BandList, ViewToggle, type BrowseView } from "./components/BandList";
 import { filterSpecialEvents, SpecialEventsList } from "./components/SpecialEventsList";
+import { splitVenueListSpecialEvents } from "./lib/venue-list-events";
 import { Music, X } from "lucide-react";
 import { ApiError } from "./lib/api";
 import { activeFilterCount, computeResults, DEFAULT_FILTERS, windowLabel, type BoundsBox, type FilterState } from "./lib/filters";
@@ -471,26 +472,36 @@ export function App() {
     }
   }, [view]);
 
-  const specialEventsByVenue = useMemo(() => {
-    const map = new Map<string, SpecialEvent[]>();
-    for (const ev of data.specialEvents) {
-      if (!ev.venueId) continue;
-      const list = map.get(ev.venueId) ?? [];
-      list.push(ev);
-      map.set(ev.venueId, list);
-    }
-    return map;
-  }, [data.specialEvents]);
-
   // Map pins use the same global filters as the events list (state, metro, map area, date, style, search).
   const mapSpecialEvents = useMemo(
     () => filterSpecialEvents(data.specialEvents, filters, "all", null, now),
     [data.specialEvents, filters, now],
   );
 
+  // Venues list (default-on): matching Special Events linked to a listed venue stay as badges on that
+  // venue card; every other matching event (standalone, or linked to a hidden venue) gets its own card.
+  const venueListEvents = useMemo(
+    () => splitVenueListSpecialEvents(mapSpecialEvents, results.listed.map((r) => r.venue.id)),
+    [mapSpecialEvents, results.listed],
+  );
+  const venueListBadgeCount = useMemo(() => {
+    let n = 0;
+    for (const list of venueListEvents.badgesByVenue.values()) n += list.length;
+    return n;
+  }, [venueListEvents]);
+  /** Mobile "List N" / filter-sheet count in Venues view: venue cards + Special Event cards shown. */
+  const venueListShown = results.listed.length + venueListEvents.cards.length;
+
   const focusSpecialEvent = useCallback((ev: SpecialEvent) => {
     setSelectedEventId(ev.id);
     setViewRequest({ id: Date.now(), center: [ev.lat, ev.lng], zoom: 13 });
+  }, []);
+
+  /** Special Event card in the Venues list: stay in Venues view, pan the map to its gold star and open the popup. */
+  const focusSpecialEventFromVenueList = useCallback((ev: SpecialEvent) => {
+    setSelectedEventId(ev.id);
+    setViewRequest({ id: Date.now(), center: [ev.lat, ev.lng], zoom: 13 });
+    setMobileTab("map");
   }, []);
 
   const openSpecialEventFromVenue = useCallback((ev: SpecialEvent) => {
@@ -632,8 +643,13 @@ export function App() {
             onRetry={data.reload}
             onSubmitDance={() => setSubmitOpen(true)}
             nearLocation={nearMe === "active" ? userLocation : null}
-            specialEventsByVenue={specialEventsByVenue}
+            specialEventsByVenue={venueListEvents.badgesByVenue}
             onOpenSpecialEvent={openSpecialEventFromVenue}
+            specialEventCards={venueListEvents.cards}
+            specialEventBadgeCount={venueListBadgeCount}
+            selectedEventId={selectedEventId}
+            onFocusSpecialEvent={focusSpecialEventFromVenueList}
+            onHoverSpecialEvent={setHoverEventId}
           />
           </div>
           </>
@@ -668,7 +684,7 @@ export function App() {
             onSearchArea={onSearchArea}
             areaActive={Boolean(filters.bounds)}
             onClearArea={clearArea}
-            specialEvents={view === "events" ? mapSpecialEvents : NO_SPECIAL_EVENTS}
+            specialEvents={view === "bands" ? NO_SPECIAL_EVENTS : mapSpecialEvents}
             selectedEventId={selectedEventId}
             hoverEventId={hoverEventId}
             onSelectEvent={(ev) => setSelectedEventId(ev.id)}
@@ -702,7 +718,7 @@ export function App() {
                     className={`rounded-full px-1.5 text-xs ${mobileTab === key ? "bg-paper-2" : "bg-white/15"}`}
                     data-testid="tab-list-count"
                   >
-                    {view === "events" ? mapSpecialEvents.length : view === "bands" ? bandShown : results.listed.length}
+                    {view === "events" ? mapSpecialEvents.length : view === "bands" ? bandShown : venueListShown}
                   </span>
                 )}
               </button>
@@ -723,7 +739,7 @@ export function App() {
         nearMeStatus={nearMe}
         onClearAll={clearAllMobile}
         view={view}
-        resultCount={view === "events" ? mapSpecialEvents.length : view === "bands" ? bandShown : results.listed.length}
+        resultCount={view === "events" ? mapSpecialEvents.length : view === "bands" ? bandShown : venueListShown}
       />
 
       <ContactModal open={contactOpen} onClose={() => setContactOpen(false)} />
