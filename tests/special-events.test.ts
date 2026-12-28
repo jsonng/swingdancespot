@@ -174,7 +174,7 @@ describe("data-driven, year-agnostic NYE quick tags & SEO", () => {
 
   it("renderEventsPageHtml uses the active NYE year, or evergreen copy when none", () => {
     const html2026 = renderEventsPageHtml([makeEvent({ id: "a", tags: ["nye-2026"] })]);
-    expect(html2026).toContain("<title>Special Swing Dance Events &amp; NYE 2026 Parties Across the USA | SwingDanceSpot</title>");
+    expect(html2026).toContain("<title>Swing Dance Events &amp; NYE 2026 Parties — 1 Across the USA</title>");
     expect(html2026).toContain("NYE 2026");
     expect(html2026).toContain("NYE · Dec 31");
 
@@ -193,7 +193,7 @@ describe("data-driven, year-agnostic NYE quick tags & SEO", () => {
     const title = htmlNone.match(/<title>([^<]*)<\/title>/)?.[1] ?? "";
     const desc = htmlNone.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? "";
     const lead = htmlNone.match(/<p class="lead">([^<]*)<\/p>/)?.[1] ?? "";
-    expect(title).toBe("Special Swing Dance Events, Festivals &amp; Holiday Balls Across the USA | SwingDanceSpot");
+    expect(title).toBe("Special Swing Dance Events, Festivals &amp; Balls — 1 in the USA");
     for (const part of [title, desc, lead]) {
       expect(part.length).toBeGreaterThan(0);
       expect(part).not.toContain("NYE");

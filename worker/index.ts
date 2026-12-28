@@ -26,6 +26,8 @@ import {
 import {
   groupDirectory,
   injectSpaSeoHtml,
+  spaSeoCountsFromDirectory,
+  type SpaSeoCounts,
   renderCityPageHtml,
   renderEventsPageHtml,
   renderNotFoundHtml,
@@ -919,7 +921,8 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
     const url = new URL(c.req.url);
     const pathname = url.pathname;
     const isRead = c.req.method === "GET" || c.req.method === "HEAD";
-    const seoRoute = pathname === "/" || pathname === "/stats" ? (pathname as "/" | "/stats") : null;
+    const seoRoute =
+      pathname === "/" || pathname === "/stats" || pathname === "/bands" ? (pathname as "/" | "/stats" | "/bands") : null;
     const spaRoute = seoRoute !== null || SPA_ROUTES.has(pathname);
 
     let assetResponse: Response;
@@ -938,7 +941,13 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
       headers.set("Content-Type", "text/html; charset=utf-8");
       if (isRead && seoRoute && (typed.headers.get("Content-Type") ?? "text/html").toLowerCase().includes("text/html")) {
         const html = await typed.text();
-        const enriched = injectSpaSeoHtml(html, seoRoute);
+        let counts: SpaSeoCounts | null = null;
+        try {
+          counts = spaSeoCountsFromDirectory(await createD1Store(c.env.DB).listStatesDirectoryCounts());
+        } catch {
+          counts = null; // fall back to countless titles/descriptions
+        }
+        const enriched = injectSpaSeoHtml(html, seoRoute, counts);
         return new Response(c.req.method === "HEAD" ? null : enriched, { status: 200, headers });
       }
       return new Response(c.req.method === "HEAD" ? null : typed.body, { status: 200, headers });

@@ -229,7 +229,7 @@ describe("Cloudflare Worker SEO, Sitemap, Robots & Redirects", () => {
     const res = await req("/states/texas");
     expect(res.status).toBe(200);
     const html = await res.text();
-    expect(html).toContain("<title>Swing Dancing in Texas — Weekly Socials, Lessons &amp; Bands</title>");
+    expect(html).toContain("<title>Swing Dancing in Texas — 64 Venues, Live Bands &amp; Socials</title>");
     expect(html).toContain('<link rel="canonical" href="https://swingdancespot.com/states/texas" />');
     expect(html).toContain('property="og:url" content="https://swingdancespot.com/states/texas"');
     expect(html).toContain('href="/?state=TX"');
@@ -303,7 +303,8 @@ describe("Cloudflare Worker SEO, Sitemap, Robots & Redirects", () => {
     expect(homeHtml).toContain('property="og:url" content="https://swingdancespot.com/"');
     const homeLd = extractJsonLdBlocks(homeHtml);
     expect(homeLd.length).toBe(1);
-    expect((homeLd[0] as { "@type": string })["@type"]).toBe("WebSite");
+    const homeGraph = (homeLd[0] as { "@graph": { "@type": string }[] })["@graph"];
+    expect(homeGraph.map((n) => n["@type"])).toEqual(["WebSite", "Organization"]);
 
     const statsRes = await app.fetch(new Request("https://swingdancespot.com/stats"), mockEnv);
     expect(statsRes.status).toBe(200);

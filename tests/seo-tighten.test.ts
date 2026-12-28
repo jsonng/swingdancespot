@@ -92,26 +92,25 @@ describe("Tightened city & state SEO titles and descriptions", () => {
       const title = titleOf(html);
       const desc = descOf(html);
       expect(title).toMatch(/Swing Danc/);
-      expect(title).toMatch(/Socials/);
-      expect(title).toMatch(/Lessons/);
+      expect(title).toMatch(/\d+ venues?/i);
       expect(title).not.toContain("| SwingDanceSpot");
-      expect(title.length).toBeLessThanOrEqual(65);
+      expect(title.length).toBeLessThanOrEqual(62);
       expect(desc).toMatch(/^Swing dancing in /);
-      expect(desc).toMatch(/weekly socials/);
-      expect(desc).toMatch(/beginner & adult swing lessons/);
-      expect(desc).toMatch(/live bands/);
-      expect(desc).toMatch(/\d+ venues?/);
-      expect(desc.length).toBeLessThanOrEqual(160);
+      expect(desc).toMatch(/weekly socials?|verified venue/);
+      expect(desc).toMatch(/beginner lessons|drop-in lessons|dance /i);
+      expect(desc).toMatch(/live swing bands?|Dance /);
+      expect(desc).toMatch(/\d+ verified venues?/);
+      expect(desc.length).toBeLessThanOrEqual(155);
       expect(desc.length).toBeGreaterThanOrEqual(110);
     });
   }
 
   it("Austin and Minneapolis titles follow the tightened template", async () => {
     expect(titleOf(await (await req("/cities/austin-tx")).text())).toBe(
-      "Swing Dancing in Austin, TX — Weekly Socials, Lessons & Bands",
+      "Swing Dancing in Austin, TX — 13 Venues & Live Bands",
     );
     expect(titleOf(await (await req("/cities/minneapolis-mn")).text())).toBe(
-      "Swing Dancing in Minneapolis, MN — Socials, Lessons & Live Bands",
+      "Swing Dancing in Minneapolis, MN — 4 Venues & Live Bands",
     );
   });
 
@@ -128,13 +127,13 @@ describe("Tightened city & state SEO titles and descriptions", () => {
       const title = titleOf(html);
       const desc = descOf(html);
       expect(title).toMatch(/^Swing Dancing in |Swing Dancing: /);
-      expect(title).toMatch(/Socials/);
-      expect(title).toMatch(/Lessons/);
-      expect(title.length).toBeLessThanOrEqual(65);
+      expect(title).toMatch(/\d+ venues?/i);
+      expect(title.length).toBeLessThanOrEqual(62);
       expect(desc).toMatch(/^Swing dancing in /);
-      expect(desc).toMatch(/weekly socials/);
-      expect(desc).toMatch(/beginner & adult swing lessons/);
-      expect(desc).toMatch(/live big bands/);
+      expect(desc).toMatch(/weekly socials?|verified venue/);
+      expect(desc).toMatch(/beginner lessons|drop-in lessons|dance /i);
+      expect(desc).toMatch(/live swing bands?|verified venues?/);
+      expect(desc.length).toBeLessThanOrEqual(155);
       expect(desc.length).toBeLessThanOrEqual(160);
     });
   }
@@ -174,7 +173,12 @@ describe("Technical SEO cleanup", () => {
       expect(html).toMatch(/property="og:description" content="[^"]+"/);
       const ld = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
       expect(ld.length).toBe(1);
-      expect(ld[0]["@type"]).toBe(type);
+      if (type === "WebSite") {
+        const graph = ld[0]["@graph"] as { "@type": string }[];
+        expect(graph.map((n) => n["@type"])).toEqual(["WebSite", "Organization"]);
+      } else {
+        expect(ld[0]["@type"]).toBe(type);
+      }
       expect(html).toMatch(/<h1 [^>]*>[^<]+<\/h1>\s*<div id="root"><\/div>/);
       expect(html).toContain('<script type="module"');
     }

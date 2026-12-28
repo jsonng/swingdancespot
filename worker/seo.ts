@@ -530,10 +530,77 @@ function venueToLocalBusinessJsonLd(v: Venue): Record<string, unknown> {
   };
 }
 
+const MONTHS: Record<string, number> = {
+  jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12,
+};
+
+/**
+ * Date for a one-off gig, only when its schedule text names exactly one explicit
+ * "Month D, YYYY" date (ranges like "January 8–10, 2027" or "also listed" dates are skipped).
+ */
+const MONTH_DAY_RE =
+  /\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+(\d{1,2})(?:\s*[\u2013-]\s*(\d{1,2}))?(?:,)?\s+(\d{4})\b/gi;
+const MONTH_DAY_ANY_RE =
+  /\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+\d{1,2}\b/i;
+
+function oneOffGigDate(gig: BandGig): string | null {
+  if (gig.frequency !== "one-off") return null;
+  const text = gig.scheduleText || "";
+  const found = [...text.matchAll(MONTH_DAY_RE)];
+  if (found.length !== 1) return null;
+  const m = found[0];
+  if (m[3]) return null; // date range like "January 8-10, 2027"
+  // Another month+day elsewhere in the text means more than one date is listed.
+  const rest = text.slice(0, m.index ?? 0) + text.slice((m.index ?? 0) + m[0].length);
+  if (MONTH_DAY_ANY_RE.test(rest)) return null;
+  const month = MONTHS[m[1].slice(0, 3).toLowerCase()];
+  const day = Number(m[2]);
+  const year = m[4];
+  if (!month || day < 1 || day > 31) return null;
+  return `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+}
+
+const SCHEMA_DAYS = new Set(["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]);
+
+/** Parse a single clock time like "7:30 PM", "7 PM", or "19:30" into "HH:MM"; null for anything else. */
+function parseClock(value: string | null | undefined): string | null {
+  if (!value) return null;
+  const s = value.trim();
+  let m = /^(\d{1,2}):(\d{2})$/.exec(s);
+  if (m) {
+    const h = Number(m[1]);
+    const min = Number(m[2]);
+    return h <= 23 && min <= 59 ? `${String(h).padStart(2, "0")}:${m[2]}` : null;
+  }
+  m = /^(\d{1,2})(?::(\d{2}))?\s*([AaPp])\.?[Mm]\.?$/.exec(s);
+  if (!m) return null;
+  let h = Number(m[1]);
+  const min = m[2] ? Number(m[2]) : 0;
+  if (h < 1 || h > 12 || min > 59) return null;
+  const pm = m[3].toLowerCase() === "p";
+  if (h === 12) h = pm ? 12 : 0;
+  else if (pm) h += 12;
+  return `${String(h).padStart(2, "0")}:${String(min).padStart(2, "0")}`;
+}
+
 function gigToEventJsonLd(band: Band, gig: BandGig): Record<string, unknown> {
   const url = safeHref(band.website) || safeHref(band.sourceUrl);
+  const date = oneOffGigDate(gig);
+  const clock = parseClock(gig.startTime);
+  const weekly = gig.frequency === "weekly" && gig.dayOfWeek && SCHEMA_DAYS.has(gig.dayOfWeek);
   return {
     "@type": "DanceEvent",
+    ...(date ? { startDate: clock ? `${date}T${clock}` : date } : {}),
+    ...(weekly
+      ? {
+          eventSchedule: {
+            "@type": "Schedule",
+            repeatFrequency: "P1W",
+            byDay: `https://schema.org/${gig.dayOfWeek}`,
+            ...(clock ? { startTime: clock } : {}),
+          },
+        }
+      : {}),
     name: `${band.name} Live Swing Dance at ${gig.venueName}`,
     description: gig.notes || `${band.name} (${band.subgenre}) performing live swing music at ${gig.venueName} — ${gig.scheduleText}.`,
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
@@ -556,10 +623,32 @@ function gigToEventJsonLd(band: Band, gig: BandGig): Record<string, unknown> {
   };
 }
 
+/** CollectionPage wrapper describing a city/state directory page, using only that page's own data. */
+function collectionPageLd(opts: {
+  title: string;
+  description: string;
+  path: string;
+  about: string;
+}): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: opts.title,
+    description: opts.description,
+    url: `${SITE_ORIGIN}${opts.path}`,
+    about: { "@type": "Thing", name: opts.about },
+    isPartOf: { "@type": "WebSite", name: "SwingDanceSpot", url: `${SITE_ORIGIN}/` },
+    mainEntity: { "@id": `${SITE_ORIGIN}${opts.path}#venues` },
+  };
+}
+
 export function renderStatesIndexHtml(venues: Venue[], bands: Band[]): string {
   const { states, cities } = groupDirectory(venues, bands);
   const totalGigs = bands.reduce((acc, b) => acc + b.gigs.length, 0);
-  const title = `Swing Dancing by State — ${venues.length} Venues & ${bands.length} Live Bands Across the USA | SwingDanceSpot`;
+  const title = pickTitle([
+    `Swing Dancing by State — ${venues.length} Venues & ${bands.length} Live Bands`,
+    `Swing Dancing by State — ${venues.length} Venues`,
+  ]);
   const description = `Browse ${venues.length} verified swing dancing venues, ${bands.length} live swing bands, and ${totalGigs} recurring gigs across ${states.length} US states & DC and ${cities.length} cities.`;
 
   const cards = states
@@ -629,9 +718,18 @@ ${cards}
   });
 }
 
-/** Pick the first title candidate that fits a ~65-character SERP title, else the shortest. */
-function pickTitle(candidates: string[], max = 65): string {
+/** Pick the first title candidate that fits a ~60-character SERP title, else the shortest. */
+function pickTitle(candidates: string[], max = 60): string {
   return candidates.find((t) => t.length <= max) ?? candidates.reduce((a, b) => (b.length < a.length ? b : a));
+}
+
+/** Shorten text to <= max chars at a word boundary (no ellipsis when it already fits). */
+function clampWords(text: string, max: number): string {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  const sp = cut.lastIndexOf(" ");
+  return `${(sp > max * 0.5 ? cut.slice(0, sp) : cut).replace(/[\s—–,:;&-]+$/, "")}…`;
 }
 
 function topStyles(venues: Venue[], limit: number): string[] {
@@ -649,7 +747,7 @@ function joinStyles(styles: string[]): string {
 }
 
 /** Trim a description to <= max chars at a sentence/word boundary. */
-function fitDescription(text: string, max = 160): string {
+function fitDescription(text: string, max = 155): string {
   const clean = text.replace(/\s+/g, " ").trim();
   if (clean.length <= max) return clean;
   const cut = clean.slice(0, max - 1);
@@ -658,83 +756,128 @@ function fitDescription(text: string, max = 160): string {
   return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:]$/, "")}…`;
 }
 
-export function citySeoTitle(city: CitySummary): string {
-  const place = `${city.city}, ${city.state}`;
-  return pickTitle([
-    `Swing Dancing in ${place} — Weekly Socials, Lessons & Bands`,
-    `Swing Dancing in ${place} — Socials, Lessons & Live Bands`,
-    `Swing Dancing in ${place}: Socials & Lessons`,
-    `Swing Dancing in ${place}`,
-  ]);
-}
-
 /** Append optional sentences while the whole description stays within max chars. */
-function buildDescription(base: string, optional: string[], max = 160): string {
+function buildDescription(base: string, optional: string[], max = 155): string {
   let out = base.replace(/\s+/g, " ").trim();
   for (const part of optional) {
     if (!part) continue;
     const next = `${out} ${part}`.trim();
     if (next.length <= max) out = next;
   }
-  return fitDescription(out, 160);
+  return fitDescription(out, max);
+}
+
+const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+
+/** Lesson hooks taken only from venue data: beginnerLesson flag and explicit "drop-in" wording. */
+function venueMentionsDropIn(v: Venue): boolean {
+  return /drop[- ]?in/i.test([v.lessonNotes, v.schedule?.scheduleSummary, v.coverCharge, v.description].filter(Boolean).join(" "));
+}
+
+function lessonFacts(venues: Venue[]): { beginner: number; dropIn: boolean } {
+  const beginner = venues.filter((v) => v.beginnerLesson).length;
+  const dropIn = venues.some((v) => venueMentionsDropIn(v));
+  return { beginner, dropIn };
+}
+
+function lessonPhrase(venues: Venue[]): string {
+  const { beginner, dropIn } = lessonFacts(venues);
+  if (beginner > 0 && dropIn) return "beginner & drop-in lessons";
+  if (beginner > 0) return "beginner lessons";
+  if (dropIn) return "drop-in lessons";
+  return "";
+}
+
+function venueLessonSentence(venues: Venue[]): string {
+  const { beginner } = lessonFacts(venues);
+  return beginner > 0 ? `Beginner lessons at ${plural(beginner, "venue")}.` : "";
+}
+
+function dropInSentence(venues: Venue[]): string {
+  return lessonFacts(venues).dropIn ? "Drop-in lessons too." : "";
+}
+
+function countTitleCandidates(prefix: string, place: string, n: number, bandCount: number, lessons: string): string[] {
+  const w = n === 1 ? "Venue" : "Venues";
+  const lessonWord = lessons ? "Lessons" : "";
+  const out: string[] = [];
+  if (bandCount > 0) {
+    out.push(`${prefix} ${place} — ${n} ${w}, Live Bands & Socials`);
+    out.push(`${prefix} ${place} — ${n} ${w} & Live Bands`);
+  } else {
+    out.push(`${prefix} ${place} — ${n} ${w}, Socials${lessonWord ? ` & ${lessonWord}` : ""}`);
+  }
+  out.push(`${prefix} ${place} — ${n} ${w} & Socials`);
+  out.push(`${prefix} ${place}: ${n} ${w}`);
+  out.push(`${prefix} ${place}`);
+  return out;
+}
+
+export function citySeoTitle(city: CitySummary, bandCount = 0): string {
+  const place = `${city.city}, ${city.state}`;
+  return pickTitle(countTitleCandidates("Swing Dancing in", place, city.venues.length, bandCount, lessonPhrase(city.venues)));
 }
 
 export function citySeoDescription(
   city: CitySummary,
-  stateName: string,
+  stateName_: string,
   weeklyCount: number,
   bandCount: number,
 ): string {
   const place = `${city.city}, ${city.state}`;
-  const n = city.venues.length;
-  const venues = `${n} ${n === 1 ? "venue" : "venues"}`;
-  const weekly = weeklyCount > 0 ? `, ${weeklyCount} weekly` : "";
-  const bands = bandCount > 0 ? ` & ${bandCount} live swing ${bandCount === 1 ? "band" : "bands"}` : "";
+  const weekly = weeklyCount > 0 ? `, ${weeklyCount} weekly ${weeklyCount === 1 ? "social" : "socials"}` : "";
+  const bands = bandCount > 0 ? ` & ${plural(bandCount, "live swing band")}` : "";
   const styles = topStyles(city.venues, 3);
-  const base = `Swing dancing in ${place}: weekly socials, beginner & adult swing lessons, live bands. ${venues}${weekly}${bands}.`;
+  const base = `Swing dancing in ${place}: ${plural(city.venues.length, "verified venue")}${weekly}${bands}.`;
   const optional: string[] = [];
-  // Prefer keeping at least the top style, then city context, then more styles.
+  const lessons = venueLessonSentence(city.venues);
+  if (lessons) optional.push(lessons);
   if (styles.length) optional.push(`Dance ${styles[0]}.`);
-  if (stateName) optional.push(`See nights, prices & beginner-friendly spots in ${city.city}, ${stateName}.`);
+  const dropIn = dropInSentence(city.venues);
+  if (dropIn) optional.push(dropIn);
   if (styles.length > 1) optional.push(`Also ${joinStyles(styles.slice(1))}.`);
-  optional.push(`See nights, prices & beginner-friendly spots in ${city.city}.`);
+  if (stateName_) optional.push(`See nights, prices & schedules in ${city.city}, ${stateName_}.`);
+  optional.push(`See nights, prices & schedules in ${city.city}.`);
   optional.push("See nights, prices & schedules.");
-  optional.push("See schedules & prices.");
   let out = buildDescription(base, optional);
-  // If the top style did not fit, try a shorter "Styles:" mention.
-  if (styles.length && !/Dance |Also |Styles: /.test(out)) {
+  if (styles.length && !/Dance /.test(out)) {
     out = buildDescription(out, [`Styles: ${styles[0]}.`, `${styles[0]}.`]);
   }
   return out;
 }
 
 export function stateSeoTitle(state: StateSummary): string {
+  // DC's only city is Washington, so name the district to avoid a duplicate title with /cities/washington-dc.
   const place = state.name === "District of Columbia" ? "Washington, DC" : state.name;
-  return pickTitle([
-    `Swing Dancing in ${place} — Weekly Socials, Lessons & Bands`,
-    `Swing Dancing in ${place} — Socials, Lessons & Live Bands`,
-    `Swing Dancing in ${place}: Socials & Lessons`,
-    `Swing Dancing in ${place}`,
-  ]);
+  if (state.name === "District of Columbia") {
+    return pickTitle([
+      `Swing Dancing in Washington, DC — ${state.venues.length} Venues in the District`,
+      `Swing Dancing in DC — ${state.venues.length} Venues & Live Bands`,
+    ]);
+  }
+  return pickTitle(countTitleCandidates("Swing Dancing in", place, state.venues.length, state.bands.length, lessonPhrase(state.venues)));
 }
 
 export function stateSeoDescription(state: StateSummary, weeklyCount: number, topCityNames: string): string {
-  const n = state.venues.length;
-  const weekly = weeklyCount > 0 ? `, ${weeklyCount} weekly` : "";
+  const weekly = weeklyCount > 0 ? `, ${weeklyCount} weekly ${weeklyCount === 1 ? "social" : "socials"}` : "";
   const b = state.bands.length;
-  const bands = b > 0 ? ` & ${b} live swing ${b === 1 ? "band" : "bands"}` : "";
+  const bands = b > 0 ? ` & ${plural(b, "live swing band")}` : "";
   const styles = topStyles(state.venues, 3);
   const statePlace = state.name === "District of Columbia" ? "Washington, DC" : state.name;
-  const base = `Swing dancing in ${statePlace}: weekly socials, beginner & adult swing lessons, live big bands. ${n} ${n === 1 ? "venue" : "venues"}${weekly}${bands}.`;
+  const cities = state.cities.length;
+  const base = `Swing dancing in ${statePlace}: ${plural(state.venues.length, "verified venue")}${weekly}${bands} across ${plural(cities, "city", "cities")}.`;
   const optional: string[] = [];
+  const lessons = venueLessonSentence(state.venues);
+  if (lessons) optional.push(lessons);
   if (styles.length) optional.push(`Dance ${styles[0]}.`);
+  const dropIn = dropInSentence(state.venues);
+  if (dropIn) optional.push(dropIn);
   if (topCityNames) optional.push(`Find socials in ${topCityNames}.`);
   if (styles.length > 1) optional.push(`Also ${joinStyles(styles.slice(1))}.`);
-  optional.push("See nights, prices & beginner-friendly spots.");
-  optional.push("See schedules & prices.");
+  optional.push("See nights, prices & schedules.");
   let out = buildDescription(base, optional);
-  if (styles.length && !/Dance |Also |Styles: /.test(out)) {
-    out = buildDescription(out, [`Styles: ${styles[0]}.`, `${styles[0]}.`]);
+  if (styles.length && !/Dance |Styles: /.test(out)) {
+    out = buildDescription(out, [`Styles: ${styles[0]}.`]);
   }
   return out;
 }
@@ -785,7 +928,16 @@ export function renderStatePageHtml(state: StateSummary): string {
     })),
   };
 
-  const jsonLd: unknown[] = [breadcrumbLd, venueListLd];
+  const jsonLd: unknown[] = [
+    breadcrumbLd,
+    { ...venueListLd, "@id": `${SITE_ORIGIN}/states/${state.slug}#venues` },
+    collectionPageLd({
+      title,
+      description,
+      path: `/states/${state.slug}`,
+      about: `Swing dancing in ${state.name}`,
+    }),
+  ];
   if (gigEntries.length > 0) {
     jsonLd.push({
       "@context": "https://schema.org",
@@ -870,7 +1022,7 @@ export function renderCityPageHtml(city: CitySummary, state: StateSummary): stri
     }
   }
 
-  const title = citySeoTitle(city);
+  const title = citySeoTitle(city, cityBands.length);
   const description = citySeoDescription(city, state.name, weeklyCount, cityBands.length);
 
   const venueCards = city.venues.map((v) => renderVenueCard(v, false)).join("\n");
@@ -909,7 +1061,16 @@ export function renderCityPageHtml(city: CitySummary, state: StateSummary): stri
     })),
   };
 
-  const jsonLd: unknown[] = [breadcrumbLd, venueListLd];
+  const jsonLd: unknown[] = [
+    breadcrumbLd,
+    { ...venueListLd, "@id": `${SITE_ORIGIN}/cities/${city.slug}#venues` },
+    collectionPageLd({
+      title,
+      description,
+      path: `/cities/${city.slug}`,
+      about: `Swing dancing in ${city.city}, ${city.state}`,
+    }),
+  ];
   if (gigEntries.length > 0) {
     jsonLd.push({
       "@context": "https://schema.org",
@@ -1126,7 +1287,10 @@ export function renderStatesIndexFromCounts(data: StatesDirectoryCounts): string
     .sort((a, b) => b.venueCount - a.venueCount || a.name.localeCompare(b.name));
 
   const totalCities = states.reduce((acc, s) => acc + s.cities.length, 0);
-  const title = `Swing Dancing by State — ${totalVenues} Venues & ${totalBands} Live Bands Across the USA | SwingDanceSpot`;
+  const title = pickTitle([
+    `Swing Dancing by State — ${totalVenues} Venues & ${totalBands} Live Bands`,
+    `Swing Dancing by State — ${totalVenues} Venues`,
+  ]);
   const description = `Browse ${totalVenues} verified swing dancing venues, ${totalBands} live swing bands, and ${totalGigs} recurring gigs across ${states.length} US states & DC and ${totalCities} cities.`;
 
   const cards = states
@@ -1255,38 +1419,109 @@ ${entries}
 `;
 }
 
-export function injectSpaSeoHtml(html: string, route: "/" | "/stats"): string {
-  const isStats = route === "/stats";
-  const canonical = isStats ? `${SITE_ORIGIN}/stats` : `${SITE_ORIGIN}/`;
-  const title = isStats
-    ? "Swing Dance Scene Rankings & Stats Across the USA | SwingDanceSpot"
-    : "SwingDanceSpot — Swing Dancing Venues & Live Bands Across the USA";
-  const description = isStats
-    ? "Compare swing dancing scenes across US metros and states with our 100-point Scene Vitality Score — weekly dances, live swing bands, style diversity, and beginner-friendly nights."
-    : "Find verified Lindy Hop, East Coast Swing, West Coast Swing, Balboa, Blues, and Shag social dances, weekly lessons, and live swing bands across the USA.";
+export interface SpaSeoCounts {
+  venues: number;
+  bands: number;
+  gigs: number;
+  states: number;
+  cities: number;
+}
 
-  const jsonLd = isStats
-    ? {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        name: title,
-        description,
-        url: canonical,
-        isPartOf: { "@type": "WebSite", name: "SwingDanceSpot", url: `${SITE_ORIGIN}/` },
-      }
-    : {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        name: "SwingDanceSpot",
-        url: canonical,
-        description,
-        sameAs: ["https://x.com/SwingDanceSpot"],
-        potentialAction: {
-          "@type": "SearchAction",
-          target: `${SITE_ORIGIN}/?q={search_term_string}`,
-          "query-input": "required name=search_term_string",
-        },
-      };
+export function spaSeoCountsFromDirectory(data: StatesDirectoryCounts): SpaSeoCounts {
+  const states = new Set<string>();
+  const cities = new Set<string>();
+  let venues = 0;
+  for (const row of data.venueCities) {
+    const code = row.state.toUpperCase();
+    states.add(code);
+    cities.add(`${code}|${row.city.trim().toLowerCase()}`);
+    venues += row.count;
+  }
+  let bands = 0;
+  for (const n of data.bandCounts.values()) bands += n;
+  let gigs = 0;
+  for (const n of data.gigCounts.values()) gigs += n;
+  return { venues, bands, gigs, states: states.size, cities: cities.size };
+}
+
+export function injectSpaSeoHtml(
+  html: string,
+  route: "/" | "/stats" | "/bands",
+  counts?: SpaSeoCounts | null,
+): string {
+  const isStats = route === "/stats";
+  const isBands = route === "/bands";
+  const canonical = `${SITE_ORIGIN}${route === "/" ? "/" : route}`;
+  const c = counts && counts.venues > 0 ? counts : null;
+
+  let title: string;
+  let description: string;
+  if (isStats) {
+    title = "Swing Dance Scene Rankings — Best US Cities & States";
+    description = c
+      ? `Compare swing dance scenes across ${c.cities} US cities & ${c.states} states with our Scene Vitality Score: weekly dances, live bands, styles & beginner nights.`
+      : "Compare swing dancing scenes across US metros and states with our 100-point Scene Vitality Score — weekly dances, live swing bands, style diversity, and beginner-friendly nights.";
+  } else if (isBands) {
+    title = c
+      ? pickTitle([
+          `Live Swing Bands — ${c.bands} Bands & ${c.gigs} Gigs Across the USA`,
+          `Live Swing Bands — ${c.bands} Bands Across the USA`,
+        ])
+      : "Live Swing Bands & Gigs Across the USA | SwingDanceSpot";
+    description = c
+      ? `Find ${c.bands} verified live swing bands and ${c.gigs} gigs across the USA — big bands, small combos & jazz groups playing Lindy Hop, swing & blues dances.`
+      : "Find verified live swing bands and their gigs across the USA — big bands, small combos, and jazz groups playing Lindy Hop, swing, and blues dances.";
+  } else {
+    title = c
+      ? pickTitle([
+          `Swing Dancing Near Me — ${c.venues} Venues & ${c.bands} Live Bands`,
+          `Swing Dancing Near Me — ${c.venues} Venues & Live Bands`,
+          "Swing Dancing Near Me — Venues & Live Bands Across the USA",
+        ])
+      : "Swing Dancing Near Me — Venues & Live Bands Across the USA";
+    description = c
+      ? `Find swing dancing near you: ${c.venues} verified venues, ${c.bands} live swing bands & weekly socials in ${c.cities} US cities. Lindy Hop, East Coast, West Coast & Balboa.`
+      : "Find swing dancing near you: verified Lindy Hop, East Coast Swing, West Coast Swing, Balboa, Blues, and Shag socials, weekly lessons, and live swing bands across the USA.";
+  }
+  description = fitDescription(description, 155);
+
+  const websiteLd = {
+    "@type": "WebSite",
+    "@id": `${SITE_ORIGIN}/#website`,
+    name: "SwingDanceSpot",
+    url: `${SITE_ORIGIN}/`,
+    description,
+    sameAs: ["https://x.com/SwingDanceSpot"],
+    publisher: { "@id": `${SITE_ORIGIN}/#organization` },
+    potentialAction: {
+      "@type": "SearchAction",
+      target: `${SITE_ORIGIN}/?q={search_term_string}`,
+      "query-input": "required name=search_term_string",
+    },
+  };
+  const organizationLd = {
+    "@type": "Organization",
+    "@id": `${SITE_ORIGIN}/#organization`,
+    name: "SwingDanceSpot",
+    url: `${SITE_ORIGIN}/`,
+    logo: `${SITE_ORIGIN}/icon-512.png`,
+    sameAs: ["https://x.com/SwingDanceSpot"],
+  };
+
+  const jsonLd =
+    isStats || isBands
+      ? {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          name: title,
+          description,
+          url: canonical,
+          isPartOf: { "@type": "WebSite", name: "SwingDanceSpot", url: `${SITE_ORIGIN}/` },
+        }
+      : {
+          "@context": "https://schema.org",
+          "@graph": [websiteLd, organizationLd],
+        };
 
   const seoHeadBlock = [
     `    <link rel="canonical" href="${escapeHtml(canonical)}" />`,
@@ -1313,7 +1548,9 @@ export function injectSpaSeoHtml(html: string, route: "/" | "/stats"): string {
   // which only replaces #root's children) keeps it after mount. Visually hidden, so no layout change.
   const h1 = isStats
     ? "US Swing Scene Rankings — Swing Dance Scenes Across the USA"
-    : "SwingDanceSpot — Swing Dancing Venues & Live Bands Across the USA";
+    : isBands
+      ? "Live Swing Bands & Gigs Across the USA"
+      : "SwingDanceSpot — Swing Dancing Venues & Live Bands Across the USA";
   const h1Html = `<h1 data-ssr-heading style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">${escapeHtml(h1)}</h1>`;
   if (!/data-ssr-heading/.test(out)) {
     if (/<div id="root">/i.test(out)) {
@@ -1405,6 +1642,136 @@ function renderSpecialEventCard(e: SpecialEvent): string {
       </article>`;
 }
 
+// ---- Special event structured data helpers ----
+
+function tzOffsetMinutes(instant: Date, tz: string): number | null {
+  try {
+    const name = new Intl.DateTimeFormat("en-US", { timeZone: tz, timeZoneName: "longOffset" })
+      .formatToParts(instant)
+      .find((p) => p.type === "timeZoneName")?.value;
+    if (!name) return null;
+    if (name === "GMT" || name === "UTC") return 0;
+    const m = /^GMT([+-])(\d{1,2})(?::(\d{2}))?$/.exec(name);
+    if (!m) return null;
+    const mins = Number(m[2]) * 60 + Number(m[3] ?? 0);
+    return m[1] === "-" ? -mins : mins;
+  } catch {
+    return null;
+  }
+}
+
+function addDaysIso(date: string, days: number): string {
+  const [y, m, d] = date.split("-").map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d + days));
+  return dt.toISOString().slice(0, 10);
+}
+
+/**
+ * ISO 8601 date-time with the event's own UTC offset (e.g. 2026-12-31T19:30:00-05:00),
+ * or the plain date when the clock time or timezone can't be parsed exactly.
+ */
+function eventDateTime(date: string, clock: string | null, tz: string | null | undefined): string {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !clock || !tz) return date;
+  const [y, m, d] = date.split("-").map(Number);
+  const [hh, mm] = clock.split(":").map(Number);
+  const localAsUtc = Date.UTC(y, m - 1, d, hh, mm);
+  let off = tzOffsetMinutes(new Date(localAsUtc), tz);
+  if (off === null) return date;
+  off = tzOffsetMinutes(new Date(localAsUtc - off * 60000), tz) ?? off;
+  const sign = off >= 0 ? "+" : "-";
+  const abs = Math.abs(off);
+  return `${date}T${clock}:00${sign}${String(Math.floor(abs / 60)).padStart(2, "0")}:${String(abs % 60).padStart(2, "0")}`;
+}
+
+function specialEventDates(e: SpecialEvent): { startDate: string; endDate?: string } {
+  const start = parseClock(e.startTime);
+  const startDate = eventDateTime(e.date, start, e.timezone);
+  const end = parseClock(e.endTime);
+  if (!end) return e.endDate ? { startDate, endDate: e.endDate } : { startDate };
+  let endDay = e.endDate ?? e.date;
+  // An end time earlier than the start time on a single-day event means it finishes after midnight.
+  if (!e.endDate && start && end < start) endDay = addDaysIso(e.date, 1);
+  return { startDate, endDate: eventDateTime(endDay, end, e.timezone) };
+}
+
+/** Offer only from unambiguous cover text ("$10", "$10/person", "Free", "No cover") or a ticket link. */
+function specialEventOffers(e: SpecialEvent): Record<string, unknown> | null {
+  const ticket = safeHref(e.ticketUrl);
+  let price: string | null = null;
+  const cover = (e.coverCharge ?? "").trim();
+  if (/^(free|free entry|free admission|no cover)\.?$/i.test(cover)) price = "0";
+  const m = /^\$(\d+(?:\.\d{1,2})?)(?:\s*(?:\/|per)\s*person)?$/i.exec(cover);
+  if (m) price = m[1];
+  if (price === null && !ticket) return null;
+  return {
+    "@type": "Offer",
+    ...(ticket ? { url: ticket } : {}),
+    ...(price !== null ? { price, priceCurrency: "USD" } : {}),
+  };
+}
+
+function specialEventJsonLd(e: SpecialEvent, opts: { past: boolean }): Record<string, unknown> {
+  const stateCode = (e.state || "TX").toUpperCase();
+  const dates = specialEventDates(e);
+  const offers = opts.past ? null : specialEventOffers(e);
+  const organizerUrl = safeHref(e.website);
+  return {
+    "@type": "DanceEvent",
+    name: e.title,
+    url: `${SITE_ORIGIN}/events/${e.id}`,
+    startDate: dates.startDate,
+    ...(dates.endDate ? { endDate: dates.endDate } : {}),
+    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+    eventStatus: "https://schema.org/EventScheduled",
+    location: {
+      "@type": "Place",
+      name: e.venueName,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: e.address,
+        addressLocality: e.city,
+        addressRegion: stateCode,
+        addressCountry: "US",
+      },
+      ...(Number.isFinite(e.lat) && Number.isFinite(e.lng)
+        ? { geo: { "@type": "GeoCoordinates", latitude: e.lat, longitude: e.lng } }
+        : {}),
+    },
+    organizer: { "@type": "Organization", name: e.organizer, ...(organizerUrl ? { url: organizerUrl } : {}) },
+    ...(e.liveBand ? { performer: { "@type": "MusicGroup", name: e.liveBand } } : {}),
+    ...(e.description ? { description: e.description } : {}),
+    ...(offers ? { offers } : {}),
+  };
+}
+
+function shortMonthDay(iso: string): string {
+  const parts = iso.split("-").map(Number);
+  if (parts.length !== 3 || parts.some((n) => !Number.isFinite(n))) return iso;
+  return new Date(Date.UTC(parts[0], parts[1] - 1, parts[2])).toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+}
+
+export function eventSeoTitle(e: SpecialEvent, past: boolean): string {
+  const stateCode = (e.state || "TX").toUpperCase();
+  const place = `${e.city}, ${stateCode}`;
+  const candidates = past
+    ? [`${e.title} (Past) — ${place}`, `${e.title} — ${place}`, `${e.title} (Past Event)`, e.title]
+    : [
+        `${e.title} — ${place}`,
+        `${e.title} — ${e.city}`,
+        `${e.title} | ${place}`,
+        e.title,
+      ];
+  const picked = candidates.find((t) => t.length <= 60);
+  if (picked) return picked;
+  // Long event names: show the full name (trimmed at a word boundary) rather than a stub plus city.
+  return clampWords(e.title, 60);
+}
+
 export function renderEventsPageHtml(events: SpecialEvent[]): string {
   const statesSet = new Set(events.map((e) => (e.state || "TX").toUpperCase()));
   const byDate = new Map<string, SpecialEvent[]>();
@@ -1447,8 +1814,14 @@ ${dayEvents.map(renderSpecialEventCard).join("\n")}
   const nyeYear = [...nyeYears].sort()[0];
 
   const title = nyeYear
-    ? `Special Swing Dance Events & NYE ${nyeYear} Parties Across the USA | SwingDanceSpot`
-    : "Special Swing Dance Events, Festivals & Holiday Balls Across the USA | SwingDanceSpot";
+    ? pickTitle([
+        `Swing Dance Events & NYE ${nyeYear} Parties — ${events.length} Across the USA`,
+        `Swing Dance Events & NYE ${nyeYear} Parties Across the USA`,
+      ])
+    : pickTitle([
+        `Special Swing Dance Events, Festivals & Balls — ${events.length} in the USA`,
+        "Special Swing Dance Events, Festivals & Balls Across the USA",
+      ]);
   const description = nyeYear
     ? `Browse ${events.length} verified upcoming special swing dance events, New Year's Eve ${nyeYear} swing parties, holiday balls, and festivals across ${statesSet.size} states.`
     : `Browse ${events.length} verified upcoming special swing dance events, holiday balls, festivals, and weekend exchanges across ${statesSet.size} states.`;
@@ -1456,45 +1829,11 @@ ${dayEvents.map(renderSpecialEventCard).join("\n")}
     ? `Verified one-off holiday swing dances, New Year's Eve ${nyeYear} balls, live-band parties, and weekend exchanges across the USA.`
     : "Verified one-off holiday swing dances, holiday balls, live-band parties, and weekend exchanges across the USA.";
 
-  const eventJsonLdItems = events.map((e, i) => {
-    const item: Record<string, unknown> = {
-      "@type": "DanceEvent",
-      name: e.title,
-      startDate: e.date,
-      ...(e.endDate ? { endDate: e.endDate } : {}),
-      eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-      eventStatus: "https://schema.org/EventScheduled",
-      location: {
-        "@type": "Place",
-        name: e.venueName,
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: e.address,
-          addressLocality: e.city,
-          addressRegion: e.state,
-          addressCountry: "US",
-        },
-        geo: {
-          "@type": "GeoCoordinates",
-          latitude: e.lat,
-          longitude: e.lng,
-        },
-      },
-      organizer: {
-        "@type": "Organization",
-        name: e.organizer,
-        ...(e.website ? { url: e.website } : {}),
-      },
-      ...(e.liveBand ? { performer: { "@type": "MusicGroup", name: e.liveBand } } : {}),
-      ...(e.description ? { description: e.description } : {}),
-      ...(e.ticketUrl || e.website ? { url: e.ticketUrl ?? e.website } : {}),
-    };
-    return {
-      "@type": "ListItem",
-      position: i + 1,
-      item,
-    };
-  });
+  const eventJsonLdItems = events.map((e, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    item: specialEventJsonLd(e, { past: false }),
+  }));
 
   const jsonLd: Record<string, unknown>[] = [
     {
@@ -1611,10 +1950,47 @@ export function renderEventDetailHtml(e: SpecialEvent, opts: { past: boolean; ve
     e.startTime ? (e.endTime ? `Dance ${e.startTime}–${e.endTime}` : `Starts ${e.startTime}`) : null,
   ].filter(Boolean);
 
-  const title = opts.past
-    ? `${e.title} (Past Event) — ${e.city}, ${stateCode} | SwingDanceSpot`
-    : `${e.title} — ${e.city}, ${stateCode} Swing Dance Event | SwingDanceSpot`;
-  const description = `${opts.past ? "Past event: " : ""}${e.title} at ${e.venueName}, ${e.city}, ${stateCode} on ${dateText}. ${typeLabel} with ${musicLabel}. Find more swing dancing in ${e.city} and ${sName}.`.slice(0, 300);
+  const title = eventSeoTitle(e, opts.past);
+  const shortDate = shortMonthDay(e.date);
+  const music = e.liveBand
+    ? `live band ${e.liveBand}`
+    : e.musicType === "live_band"
+      ? "a live band"
+      : e.musicType === "both"
+        ? "live band & DJ"
+        : "DJ music";
+  const lessonBit = e.lessonTime ? `, lesson ${e.lessonTime}` : "";
+  const styles = (e.styles ?? []).slice(0, 2);
+  const sentences = [
+    `${typeLabel} with ${music}${lessonBit}.`,
+    // Shorter fallbacks when the full band name doesn't fit the snippet.
+    e.liveBand || e.musicType === "live_band" || e.musicType === "both"
+      ? `${typeLabel} with live band${lessonBit}.`
+      : `${typeLabel} with ${music}.`,
+    styles.length ? `Dance ${joinStyles(styles)}.` : "",
+    e.lessonTime ? `Lesson at ${e.lessonTime}.` : "",
+    `More swing dancing in ${e.city} & ${sName}.`,
+    `More swing dancing in ${e.city}.`,
+  ];
+  // Very long event names: lead with the date/place so the snippet still says when and where.
+  const venueInTitle =
+    !!e.venueName &&
+    (e.title.toLowerCase().includes(e.venueName.toLowerCase()) ||
+      (/ at /.test(e.title) &&
+        e.venueName
+          .toLowerCase()
+          .split(/[^a-z0-9]+/)
+          .some((w) => w.length >= 5 && !["dance", "hall", "center", "ballroom", "theatre", "theater"].includes(w) && e.title.toLowerCase().includes(w))));
+  const atVenue = e.venueName && !venueInTitle ? ` at ${e.venueName}` : "";
+  const full = `${opts.past ? "Past event: " : ""}${e.title}${atVenue}, ${e.city}, ${stateCode}, ${shortDate}.`;
+  const description =
+    full.length <= 155
+      ? buildDescription(full, sentences, 155)
+      : buildDescription(
+          `${opts.past ? "Past event: " : ""}${shortDate} at ${e.venueName}, ${e.city}, ${stateCode}. ${e.title}.`,
+          sentences,
+          155,
+        );
 
   const jsonLd: Record<string, unknown>[] = [
     {
@@ -1626,30 +2002,7 @@ export function renderEventDetailHtml(e: SpecialEvent, opts: { past: boolean; ve
         { "@type": "ListItem", position: 3, name: e.title, item: `${SITE_ORIGIN}/events/${e.id}` },
       ],
     },
-    {
-      "@context": "https://schema.org",
-      "@type": "DanceEvent",
-      name: e.title,
-      url: `${SITE_ORIGIN}/events/${e.id}`,
-      startDate: e.date,
-      ...(e.endDate ? { endDate: e.endDate } : {}),
-      eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-      eventStatus: "https://schema.org/EventScheduled",
-      location: {
-        "@type": "Place",
-        name: e.venueName,
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: e.address,
-          addressLocality: e.city,
-          addressRegion: stateCode,
-          addressCountry: "US",
-        },
-      },
-      organizer: { "@type": "Organization", name: e.organizer, ...(safeHref(e.website) ? { url: e.website } : {}) },
-      ...(e.liveBand ? { performer: { "@type": "MusicGroup", name: e.liveBand } } : {}),
-      ...(e.description ? { description: e.description } : {}),
-    },
+    { "@context": "https://schema.org", ...specialEventJsonLd(e, { past: opts.past }) },
   ];
 
   const body = `  <nav class="breadcrumb" aria-label="Breadcrumb">
