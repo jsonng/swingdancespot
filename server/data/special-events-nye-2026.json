@@ -1475,6 +1475,45 @@
         "live-band"
       ],
       "lastVerified": "2026-12-25"
+    },
+    {
+      "id": "nye-2026-swingin-the-new-year-st-pete-coliseum",
+      "title": "Swingin' the New Year — 17th Annual New Year's Eve Bash at St. Pete Coliseum",
+      "eventType": "holiday_dance",
+      "organizer": "Swing Gang",
+      "venueName": "The Coliseum",
+      "venueId": null,
+      "city": "St. Petersburg",
+      "metro": "Tampa Bay",
+      "state": "FL",
+      "address": "535 4th Ave N, St. Petersburg, FL 33701",
+      "lat": 27.776431,
+      "lng": -82.64054,
+      "date": "2026-12-31",
+      "endDate": null,
+      "lessonTime": "8:00 PM",
+      "startTime": "7:30 PM",
+      "endTime": "12:15 AM",
+      "timezone": "America/New_York",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "musicType": "live_band",
+      "liveBand": "The Full Swingin' Jazz Phools Dance Band (feat. Iliana Lambe)",
+      "coverCharge": "Reserved seating online or at the door (lowest-cost tickets at The Torpedo Room Sunday Dance)",
+      "ageLimit": null,
+      "ticketUrl": "https://www.eventbrite.com/e/swingin-the-new-year-2026-2027-tickets-2004524687300",
+      "website": "https://www.swinginthenewyear.com",
+      "description": "17th Annual Swingin' the New Year celebration at the St. Petersburg Coliseum, hosted by Swing Gang. Doors open at 7:30 PM, beginner-friendly swing dance lesson 8:00–9:00 PM (no partner needed), and live music & dancing 9:00 PM–12:15 AM featuring The Full Swingin' Jazz Phools Dance Band plus guest star Iliana Lambe. Includes midnight countdown with 2,000-balloon drop, photo booth, party favors, free parking, full cash bar (no outside beverages or coolers; BYO food permitted), and New Year's/vintage attire encouraged. Info: (813) 579-4645.",
+      "tags": [
+        "nye-2026",
+        "live-band",
+        "ballroom",
+        "vintage"
+      ],
+      "lastVerified": "2026-12-28"
     }
   ]
 }

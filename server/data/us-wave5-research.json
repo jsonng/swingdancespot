@@ -2637,6 +2637,47 @@
       "lastVerified": "2026-12-20",
       "youtubeVideos": [],
       "description": "Tri-Cities ballroom and swing dance studio in Johnson City offering weekly Monday East Coast Swing and West Coast Swing classes along with regular social dances."
+    },
+    {
+      "id": "torpedo-room-sunday-swing-tampa",
+      "name": "The Torpedo Room Sunday Dance",
+      "organizer": "Swing Gang (Tampa Bay)",
+      "city": "Tampa",
+      "metro": "Tampa Bay",
+      "state": "FL",
+      "address": "The Torpedo Room (American Legion Post 5), 3810 W Kennedy Blvd, Tampa, FL 33609",
+      "lat": 27.944767,
+      "lng": -82.505966,
+      "venueType": "event_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing and rockin' dance music 8:00–11:00 PM (e.g., DJ Richy Scally).",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          0
+        ],
+        "lessonTime": "6:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Sunday · Group dance classes 6:00–8:00 PM (Lindy Hop 6–7 PM & East Coast Swing 7–8 PM with Forrest Phoenix; Swing Rueda group 7–8 PM with Pier Franco) · DJ'd social dance party 8:00–11:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "6:00–8:00 PM group classes (no partner required): Lindy Hop (6–7 PM) and East Coast Swing (7–8 PM) with instructor Forrest Phoenix, plus Swing Rueda group/tryouts (7–8 PM) with Pier Franco for experienced Lindy Hop dancers.",
+      "coverCharge": "$10 (includes classes, social dance, and complimentary bottle of water)",
+      "ageLimit": "All ages (BYOB age-appropriate)",
+      "parkingNotes": null,
+      "website": "https://www.meetup.com/Tampa-Bay-dancing/events/",
+      "calendarUrl": "https://www.facebook.com/SwingGang",
+      "sourcePlatform": "meetup",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Weekly Sunday swing dance hosted by Swing Gang at The Torpedo Room (U.S.S. Tampa American Legion Post 5) on W Kennedy Blvd in Tampa. Features two hours of group classes (Lindy Hop, East Coast Swing, and Swing Rueda) from 6:00–8:00 PM followed by a DJ'd social dance from 8:00–11:00 PM (including DJ Richy Scally) for $10 admission with a complimentary bottle of water; BYO food and age-appropriate beverages permitted."
     }
   ],
   "bands": [
@@ -3392,6 +3433,39 @@
       ],
       "sourceUrl": "https://www.barkinglegs.org/ourevents/monday-night-big-band-1",
       "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "the-swingin-jazz-phools",
+      "name": "The Swingin' Jazz Phools (The Jazz Phools)",
+      "city": "Tampa Bay",
+      "metro": "Tampa Bay",
+      "state": "FL",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Charleston"
+      ],
+      "subgenre": "Hot Vintage Jazz / Dixieland & Swing",
+      "bio": "Tampa Bay vintage jazz and swing ensemble (officially The Jazz Phools, billed as The Full Swingin' Jazz Phools Dance Band for big swing dances) devoted to energetic 1920s & 1930s hot jazz, Dixieland, New Orleans jazz, and classic swing standards for dancers. Flexible 3-to-8-piece lineup with female vocals, headlining Tampa Bay events including Swingin' the New Year at the St. Petersburg Coliseum.",
+      "members": [],
+      "website": "https://www.thejazzphools.com",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "The Coliseum (St. Petersburg)",
+          "city": "St. Petersburg",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "21:00",
+          "endTime": "00:15",
+          "scheduleText": "Thu Dec 31, 2026 — Swingin' the New Year 17th Annual NYE Bash at St. Petersburg Coliseum (Doors 7:30 PM, lesson 8–9 PM, live music 9:00 PM–12:15 AM, feat. guest vocalist Iliana Lambe)",
+          "cover": "Reserved seating online or at the door",
+          "notes": "The Full Swingin' Jazz Phools Dance Band with guest star Iliana Lambe. Tickets at swinginthenewyear.com."
+        }
+      ],
+      "sourceUrl": "https://www.thejazzphools.com",
+      "lastVerified": "2026-12-28"
     }
   ]
 }

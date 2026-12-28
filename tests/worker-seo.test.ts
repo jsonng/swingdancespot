@@ -109,21 +109,21 @@ function extractJsonLdBlocks(html: string): unknown[] {
 }
 
 describe("Cloudflare Worker API (D1)", () => {
-  it("GET /api/health returns approved venue count (654)", async () => {
+  it("GET /api/health returns approved venue count (655)", async () => {
     const res = await req("/api/health");
     expect(res.status).toBe(200);
     const body = (await res.json()) as { ok: boolean; venues: number; pendingSubmissions: number };
     expect(body.ok).toBe(true);
-    expect(body.venues).toBe(654);
+    expect(body.venues).toBe(655);
     expect(body.pendingSubmissions).toBe(0);
   });
 
-  it("GET /api/venues returns all 654 venues and supports state filtering", async () => {
+  it("GET /api/venues returns all 655 venues and supports state filtering", async () => {
     const allRes = await req("/api/venues");
     expect(allRes.status).toBe(200);
     expect(allRes.headers.get("cache-control")).toContain("public");
     const allBody = (await allRes.json()) as { venues: { id: string; state: string; bands: unknown[] }[] };
-    expect(allBody.venues.length).toBe(654);
+    expect(allBody.venues.length).toBe(655);
 
     const txRes = await req("/api/venues?state=TX");
     expect(txRes.status).toBe(200);
@@ -132,13 +132,13 @@ describe("Cloudflare Worker API (D1)", () => {
     expect(txBody.venues.every((v) => v.state === "TX")).toBe(true);
   });
 
-  it("GET /api/bands returns all 225 bands and 331 gigs", async () => {
+  it("GET /api/bands returns all 226 bands and 332 gigs", async () => {
     const res = await req("/api/bands");
     expect(res.status).toBe(200);
     const body = (await res.json()) as { bands: { id: string; gigs: unknown[] }[] };
-    expect(body.bands.length).toBe(225);
+    expect(body.bands.length).toBe(226);
     const totalGigs = body.bands.reduce((sum, b) => sum + b.gigs.length, 0);
-    expect(totalGigs).toBe(331);
+    expect(totalGigs).toBe(332);
   });
 
   it("GET /api/stats returns nationwide stats with all 41 states + DC", async () => {
@@ -148,17 +148,17 @@ describe("Cloudflare Worker API (D1)", () => {
       summary: { venues: number; bands: number; states: number };
       states: { key: string }[];
     };
-    expect(body.summary.venues).toBe(654);
-    expect(body.summary.bands).toBe(225);
+    expect(body.summary.venues).toBe(655);
+    expect(body.summary.bands).toBe(226);
     expect(body.summary.states).toBe(41);
     expect(body.states.length).toBe(41);
   });
 
-  it("GET /api/regions returns 41 jurisdictions and 654 totalVenues", async () => {
+  it("GET /api/regions returns 41 jurisdictions and 655 totalVenues", async () => {
     const res = await req("/api/regions");
     expect(res.status).toBe(200);
     const body = (await res.json()) as { totalVenues: number; states: { code: string }[] };
-    expect(body.totalVenues).toBe(654);
+    expect(body.totalVenues).toBe(655);
     expect(body.states.length).toBe(41);
   });
 });
