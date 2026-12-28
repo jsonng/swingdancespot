@@ -1337,6 +1337,221 @@
       "calendarUrl": "https://www.portlanddancing.com/moreinfo.aspx?moreinfo=6451",
       "sourcePlatform": "community_calendar",
       "description": "Weekly Monday West Coast Swing classes and social at Dance With Joy Studios in Sellwood, per PortlandDancing and the Eugene Swing Dance Club regional list. The studio also hosts Fast Feet Friday balboa/shag socials."
+    },
+    {
+      "id": "somerville-stomp-samba-bar-somerville",
+      "name": "Somerville Stomp (Boston Lindy Hop at Samba Bar)",
+      "organizer": "Boston Lindy Hop",
+      "city": "Somerville",
+      "metro": "Boston",
+      "state": "MA",
+      "address": "Samba Bar, 608 Somerville Ave, Somerville, MA 02143",
+      "lat": 42.383828,
+      "lng": -71.109419,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed swing jazz.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Usually the 3rd Wednesday of the month (dates sometimes move for holidays) · Community Hour 7:00–8:00 PM · Social dancing 8:00–11:00 PM · Confirmed on Boston Lindy Hop's calendar for Oct 21 and Dec 16, 2026; the next date was not yet posted as of Dec 28, 2026."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "No beginner lesson at this event; Boston Lindy Hop recommends knowing a little swing first.",
+      "coverCharge": "$5, cash or Venmo",
+      "ageLimit": "All ages (not 21+)",
+      "parkingNotes": "Street parking on Somerville Avenue and nearby streets; Porter Square (Red Line) is a 12-minute walk.",
+      "website": "https://bostonlindyhop.com/events/somerville-stomp/",
+      "calendarUrl": "https://bostonlindyhop.com/calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Boston Lindy Hop's monthly swing dance and hangout at Samba Bar in Somerville. Community Hour from 7 PM to meet other dancers over food or drinks, then three hours of social dancing to DJed swing jazz from 8 to 11 PM. Usually the third Wednesday of the month.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "monday-night-practice-first-church-cambridge",
+      "name": "Monday Night Practice (First Church in Cambridge)",
+      "organizer": "Monday Night Practice (volunteer-run)",
+      "city": "Cambridge",
+      "metro": "Boston",
+      "state": "MA",
+      "address": "First Church in Cambridge, 11 Garden Street, Cambridge, MA 02138",
+      "lat": 42.376631,
+      "lng": -71.122988,
+      "venueType": "church_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJed swing.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": null,
+        "socialTime": "9:00 PM",
+        "scheduleSummary": "About two Mondays a month (limited schedule) · Social dance from 9:00 PM, right after Boston Lindy Hop's Monday classes · Listed for Mon Dec 28, 2026 (8:00–10:00 PM) on DanceUs · Check the Monday Night Practice Facebook page for exact dates."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "A social dance despite the name; Boston Lindy Hop teaches Monday classes beforehand.",
+      "coverCharge": "$8, or $5 with a student ID if you're 23 or under (cash only); free for BLH students while their weekly class series is in session",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://mondaynightpractice.wordpress.com/",
+      "calendarUrl": "https://bostonlindyhop.com/events/swing-dancing-in-boston/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Volunteer-run Monday-night Lindy Hop social dance at First Church in Cambridge, across from Cambridge Common in Harvard Square, on a wood floor. Despite the name it is a social dance, held on a limited schedule of about two Mondays a month, right after Boston Lindy Hop's Monday classes. Bring clean, soft-soled shoes.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "westie-617-wednesday-wcs-dilboy-vfw-somerville",
+      "name": "Westie617 Wednesday West Coast Swing (George Dilboy VFW)",
+      "organizer": "Westie617",
+      "city": "Somerville",
+      "metro": "Boston",
+      "state": "MA",
+      "address": "George Dilboy VFW Post 529, 351 Summer St, Somerville, MA 02144",
+      "lat": 42.393701,
+      "lng": -71.119539,
+      "venueType": "vfw_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd blues, pop, R&B, soul, and contemporary hits.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "8:15 PM",
+        "socialTime": "9:15 PM – 11:45 PM",
+        "scheduleSummary": "Every Wednesday (no class Wed Dec 30, 2026; back Wed Jan 6, 2027) · Monthly progressive series 7:00 PM · Basics & Beyond drop-in lesson 8:15 PM · Open social dancing 9:15–11:45 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Weekly drop-in Basics (new) or Beyond (experienced) lesson at 8:15 PM; monthly Level 100 & 200 progressive series at 7:00 PM. No partner required.",
+      "coverCharge": "$12 drop-in lesson including social (students $10)",
+      "ageLimit": null,
+      "parkingNotes": "Dedicated lot (~40 spots) behind the building; Davis Square (Red Line) is a short walk.",
+      "website": "https://westie617.com/",
+      "calendarUrl": "https://westie617.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Boston's Wednesday West Coast Swing night in Davis Square, Somerville, at the George Dilboy VFW Post 529. Drop-in Basics and Beyond lessons at 8:15 PM, then open DJ'd social dancing from 9:15 to 11:45 PM. Westie617 took over the long-running Wednesday WCS night formerly run as The Dancing Fools, with its January 2026 grand opening at the same location.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "lorettas-last-call-monday-partner-swing-boston",
+      "name": "Monday Partner Swing Dancing at Loretta's Last Call",
+      "organizer": "Loretta's Last Call / Blackout Country Dancing",
+      "city": "Boston",
+      "metro": "Boston",
+      "state": "MA",
+      "address": "Loretta's Last Call, 1 Lansdowne Street, Boston, MA 02215",
+      "lat": 42.347215,
+      "lng": -71.094465,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Country Swing",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Instructor-led partner swing lesson followed by open-floor dancing.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": "8:00 PM – 11:00 PM",
+        "scheduleSummary": "Every Monday · Free beginner partner lesson 7:30 PM · Partner swing dancing and open floor 8:00–11:00 PM · Listed weekly, including Mon Dec 28, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free instructor-led beginner lesson covering basics, simple turns, and combos. No partner or experience needed.",
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.lorettaslastcall.com/events/",
+      "calendarUrl": "https://blackoutcountrydancing.com/",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Free weekly Monday partner swing night at Loretta's Last Call in Fenway, which bills itself as having the best dance floor in Fenway. Blackout Country Dancing teaches a free beginner partner lesson (country swing, country two-step, and barcoast swing), followed by open-floor partner swing dancing.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "blues-at-the-burren-first-sunday-somerville",
+      "name": "Blues at the Burren – Tiger Moan First Sunday Blues",
+      "organizer": "Amy Kucharik & Tiger Moan",
+      "city": "Somerville",
+      "metro": "Boston",
+      "state": "MA",
+      "address": "The Burren, 247 Elm Street, Somerville, MA 02144",
+      "lat": 42.395265,
+      "lng": -71.121725,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Blues",
+        "Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live blues and swing from Tiger Moan, with Amy Kucharik on vocals, ukulele, tenor guitar, and harmonica plus rotating guests.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "1st Sunday of each month · Doors 6:30 PM · Dance lesson 7:00 PM · Live music with dancing 7:30–10:00 PM · Tiger Moan First Sunday Blues listed on The Burren's calendar for Sun Jan 3, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Dance lesson at 7:00 PM before the live music. No partner required.",
+      "coverCharge": "$18 advance / $23 at the door (from the residency listing)",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://www.burren.com/music.html",
+      "calendarUrl": "https://bluesytuesy.com/boston.html",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly first-Sunday blues dance at The Burren in Davis Square, Somerville, with live music from Tiger Moan. Tables are pushed aside for dancing; a dance lesson starts at 7 PM and live blues and swing follows from 7:30 PM. Listed by Boston's blues dance community as a recurring live-music blues dance.",
+      "isCollegeClub": false
     }
   ],
   "bands": [
@@ -2112,6 +2327,74 @@
       ],
       "sourceUrl": "https://swingthingspdx.com/events/the-catnip-brothers-2026-12-21/",
       "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "tiger-moan-boston",
+      "name": "Tiger Moan",
+      "city": "Boston",
+      "metro": "Boston",
+      "state": "MA",
+      "styles": [
+        "Blues",
+        "Swing",
+        "Lindy Hop"
+      ],
+      "subgenre": "Blues & Swing",
+      "bio": "Boston-area blues and swing band led by Amy Kucharik (vocals, ukulele, tenor guitar, harmonica) with a rotating cast of keys, upright bass, horns, washboard, and kit percussion. Known for authentic swing and blues standards, funky mashups, and originals.",
+      "members": [
+        "Amy Kucharik (vocals, ukulele, tenor guitar, harmonica)"
+      ],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "blues-at-the-burren-first-sunday-somerville",
+          "venueName": "The Burren (Back Room)",
+          "city": "Somerville",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "19:30",
+          "endTime": "22:00",
+          "scheduleText": "Tiger Moan First Sunday Blues residency, 1st Sunday of each month, live music 7:30–10:00 PM with dancing (listed for Sun Jan 3, 2027)",
+          "cover": "$18 advance / $23 at the door",
+          "notes": "Dance lesson at 7:00 PM; tables pushed aside for dancing."
+        }
+      ],
+      "sourceUrl": "https://www.burren.com/music.html",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "roy-scott-big-band-sharon",
+      "name": "Roy Scott Big Band",
+      "city": "Sharon",
+      "metro": "Boston",
+      "state": "MA",
+      "styles": [
+        "East Coast Swing",
+        "Ballroom",
+        "Big Band"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Community big band from Sharon, MA, part of The Sharon Bands (founded 1988 by Roy Scott). Plays classic big band hits for dancing and listening, including the annual Jazzy Valentine dance.",
+      "members": [],
+      "website": "https://sharon-bands.org/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Canton Town Club",
+          "city": "Canton",
+          "frequency": "annual",
+          "dayOfWeek": "Saturday",
+          "startTime": "19:30",
+          "endTime": "22:00",
+          "scheduleText": "Jazzy Valentine Dance, Sat Feb 13, 2027, 7:30–10:00 PM, Canton Town Club, 300 Bailey St, Canton (new location for 2027)",
+          "cover": "$25",
+          "notes": "Live big band music for dancing and listening; cash bar and complimentary desserts."
+        }
+      ],
+      "sourceUrl": "https://sharon-bands.org/",
+      "lastVerified": "2026-12-28"
     }
   ]
 }
