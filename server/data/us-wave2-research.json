@@ -672,6 +672,847 @@
       "lastVerified": "2026-12-20",
       "youtubeVideos": [],
       "description": "Affectionately known as BUG, Seattle's longest-running blues dance night (since 2005), held monthly at Dance Underground on Capitol Hill."
+    },
+    {
+      "id": "moonlit-moves-wcs-polish-club-sf",
+      "name": "Moonlit Moves WCS (The Polish Club)",
+      "organizer": "Moonlit Moves WCS",
+      "city": "San Francisco",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "The Polish Club Inc. of San Francisco, 3040 22nd St, San Francisco, CA 94110",
+      "lat": 37.755705,
+      "lng": -122.415249,
+      "venueType": "lodge_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Guest DJs (e.g., DJ Ray Byun, DJ Angie Huang) and guest West Coast Swing instructors.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          5
+        ],
+        "lessonTime": "8:15 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Friday nights at least twice a month. Posted 2027 dates: Jan 22, Jan 29, Feb 5, Feb 19, Feb 26, Mar 5, Mar 19, Apr 2. Check-in 8:00 PM · drop-in open-level & beginner classes 8:15–9:00 PM · social dance 9:00 PM–midnight."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Drop-in beginner and open-level West Coast Swing classes 8:15–9:00 PM.",
+      "coverCharge": "$25 lesson + dance; $15 dance only",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.moonlitmoves.com/",
+      "calendarUrl": "https://www.moonlitmoves.com/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "West Coast Swing dance party held at least twice a month on Friday nights at The Polish Club in San Francisco's Mission District, with drop-in beginner and open-level classes followed by social dancing until midnight. 2027 dates are posted on the official calendar starting Jan 22, 2027. Surfaced by an X post describing the Polish Club as host of some of the city's biggest West Coast Swing parties.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "bootleggers-ball-community-music-center-sf",
+      "name": "The Bootleggers Ball (SF Community Music Center)",
+      "organizer": "The Bootleggers Ball",
+      "city": "San Francisco",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "SF Community Music Center, 544 Capp St, San Francisco, CA 94110",
+      "lat": 37.757971,
+      "lng": -122.417968,
+      "venueType": "arts_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Shag",
+        "Charleston",
+        "Blues",
+        "Solo Jazz"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live Bay Area jazz and swing bands every month (past bands include Nick Rossi's Swing Six, Clint Baker's Golden Gate Swing Band, The Hot Baked Goods, Le Jazz Hot). 2027 bands TBA.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "7:00 PM – 10:00 PM",
+        "scheduleSummary": "Monthly Saturday night, 7:00–10:00 PM, intro lesson included at 7:00 PM. 2027 dates: Jan 16, Feb 20, Mar 20, Apr 24, May 15, Jun 19. Holiday break Nov–Dec 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Intro dance lesson included with admission at 7:00 PM; beginners welcome.",
+      "coverCharge": "$25 general; $20 students/seniors; children 12 & under free",
+      "ageLimit": null,
+      "parkingNotes": "Mission Bartlett Garage, 3255 21st St (between Bartlett and Valencia).",
+      "website": "https://www.sfbootleggersball.com",
+      "calendarUrl": "https://www.sfbootleggersball.com",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly Saturday live-band swing dance party in the concert hall of the SF Community Music Center in the Mission, with an intro lesson and dancing to Lindy Hop, Balboa, Shag, Charleston, Blues and Solo Jazz. 2027 dates are posted on the official site.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "thursday-night-lindy-society-decodance-sf",
+      "name": "Thursday Night Lindy Society at DecoDance Bar",
+      "organizer": "San Francisco Lindy Society",
+      "city": "San Francisco",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "DecoDance Bar, 1160 Polk St, San Francisco, CA 94109",
+      "lat": 37.787618,
+      "lng": -122.420015,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing in an Art Deco cocktail bar.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "7:00 PM – 10:30 PM",
+        "scheduleSummary": "Every Thursday, 7:00–10:30 PM, free beginner swing class. Listed for Thu Dec 31, 2026 and Thursdays in January 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner swing dance class every Thursday; no partner or experience needed.",
+      "coverCharge": "No cover; 2-drink minimum encouraged",
+      "ageLimit": "21+",
+      "parkingNotes": null,
+      "website": "https://www.decodancesf.com/calendar",
+      "calendarUrl": "https://sfdance.com/dance/lindy-hop/san-francisco",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Weekly Thursday beginner swing class and social dancing hosted by the San Francisco Lindy Society at DecoDance Bar on Polk Street (formerly Upcider, at the same address). Listed on Hep Jen's December 2026 Bay Area weekly swing calendar and on the sfdance.com calendar into January 2027.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "sf-bal-haus-potrero-hill",
+      "name": "SF Bal Haus (First Saturday Balboa)",
+      "organizer": "San Francisco Bal Haus",
+      "city": "San Francisco",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "136 Missouri St, San Francisco, CA 94107",
+      "lat": 37.764641,
+      "lng": -122.396795,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Balboa",
+        "Shag",
+        "Lindy Hop"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ dance parties with occasional live bands (Budhrani Brothers Dec 5, 2026; Sean Krazit Quartet Nov 7, 2026; Nathan Tokunaga Quartet Aug 1, 2026).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": null,
+        "socialTime": "8:00 PM – 11:45 PM",
+        "scheduleSummary": "First Saturday of the month, about 8:00–11:45 PM, Balboa, Shag and fast Lindy. Held Oct 3, Nov 7 and Dec 5, 2026; check the organizer for 2027 dates."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Mini private lessons with experienced instructors sometimes available for a small fee; occasional workshops.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": null,
+      "calendarUrl": "https://allevents.in/org/san-francisco-bal-haus/12698391",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "San Francisco's monthly Balboa-focused swing dance in Potrero Hill, held on the first Saturday with DJ music and occasional live bands.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "blue-light-lounge-blues-sf",
+      "name": "The Blue Light Lounge (Monthly Blues Dance)",
+      "organizer": "The Blue Light Lounge",
+      "city": "San Francisco",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "Old First Presbyterian Church, 1751 Sacramento St, San Francisco, CA 94109",
+      "lat": 37.791342,
+      "lng": -122.421633,
+      "venueType": "church_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd blues; occasional live music.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 12:30 AM",
+        "scheduleSummary": "2nd Saturday of the month · all-levels drop-in lesson 7–8 PM · DJ'd blues social 8 PM–12:30 AM. Listed for Jan 9, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "All-levels drop-in blues lesson 7–8 PM; no partner required.",
+      "coverCharge": "$15",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://the-blue-light-lounge.square.site/",
+      "calendarUrl": "https://www.bayshoreblues.com/",
+      "sourcePlatform": "community_calendar",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly second-Saturday blues dance party in San Francisco at Old First Presbyterian Church, with an all-levels lesson and DJ'd social dancing. January 9, 2027 edition listed on the Bayshore Blues Dance calendar.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "lindy-on-sproul-uc-berkeley",
+      "name": "Lindy on Sproul (UC Berkeley)",
+      "organizer": "Lindy on Sproul (UC Berkeley student club)",
+      "city": "Berkeley",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "Upper Sproul Plaza, UC Berkeley, Bancroft Way & Telegraph Ave, Berkeley, CA 94720",
+      "lat": 37.868763,
+      "lng": -122.259323,
+      "venueType": "outdoor_public_space",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing outdoors; occasional live music events.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "11:45 AM – 12:30 PM",
+        "socialTime": "12:30 PM – 2:30 PM",
+        "scheduleSummary": "Saturdays during the UC Berkeley semester, free: beginner lesson 11:45 AM–12:30 PM, DJ'd social dancing until about 2:30 PM. The club says it returns with free Saturday lessons in the new year (spring 2027 semester). Hep Jen's December 2026 calendar lists noon–1:30 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner Lindy lesson; open to non-students.",
+      "coverCharge": "Free",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://berkeleyclubs.com/club/LindyOnSproul",
+      "calendarUrl": "https://allevents.in/org/lindy-on-sproul/13375533",
+      "sourcePlatform": "university_calendar",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "UC Berkeley's student Lindy Hop club hosts a free weekly outdoor DJ'd swing dance on Upper Sproul Plaza on Saturday afternoons during the semester, with a beginner lesson. The club also runs the monthly Lindy at Night social and the SnowBall swing social in Pauley Ballroom.",
+      "isCollegeClub": true,
+      "locationApproximate": true
+    },
+    {
+      "id": "bayshore-blues-starry-plough-berkeley",
+      "name": "Blues Night at The Starry Plough (Bayshore Blues Dance)",
+      "organizer": "Bayshore Blues Dance",
+      "city": "Berkeley",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "The Starry Plough, 3101 Shattuck Ave, Berkeley, CA 94705",
+      "lat": 37.853054,
+      "lng": -122.266113,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Blues"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live music with Margie Turner and her Outback Band.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": "7:00 PM – 11:00 PM",
+        "scheduleSummary": "2nd Friday of the month, 7:00–11:00 PM, lesson at 7:00 PM, live band. Listed for Dec 11, 2026 and Jan 8, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Blues lesson at 7:00 PM, included with cover.",
+      "coverCharge": "$12",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.bayshoreblues.com/",
+      "calendarUrl": "https://www.bayshoreblues.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly second-Friday blues dance night at The Starry Plough pub in Berkeley, with a lesson and live music from Margie Turner and her Outback Band.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "explore-community-space-wcs-oakland-mondays",
+      "name": "Explore Community Space Monday WCS (Lake Merritt Dance Center)",
+      "organizer": "Explore Community Space (formerly Explore WCS), facilitated by Riley Crozier",
+      "city": "Oakland",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "Lake Merritt Dance Center (Veterans' Memorial Building), 200 Grand Ave, Oakland, CA 94610",
+      "lat": 37.810959,
+      "lng": -122.262085,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing",
+        "Blues",
+        "Fusion"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd WCS + fusion social; volume kept around 75 dB.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:45 PM",
+        "socialTime": "8:30 PM – 10:30 PM",
+        "scheduleSummary": "Monday nights · doors 6:45 PM · Level 1 beginner drop-in class 7:00–7:45 PM · Level 2 all-levels class 8:00–8:45 PM · social dancing 8:30–10:30 PM. Listed for Mon Dec 28, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner drop-in West Coast Swing class 7:00–7:45 PM.",
+      "coverCharge": "Sliding scale $10–30",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://docs.google.com/presentation/d/1_Q4rGEWpzzJdxxY_2blX8BSAPQ2jQRLO2BfCUYizqM8/htmlpresent",
+      "calendarUrl": null,
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Queer-led, COVID-conscious Monday night West Coast Swing classes and social dancing at the Lake Merritt Dance Center in Oakland (masks required in the dance space).",
+      "isCollegeClub": false
+    },
+    {
+      "id": "nextgen-swing-dance-club-allegro-richmond",
+      "name": "NextGen Swing Dance Club Monthly Dance (Allegro Ballroom)",
+      "organizer": "The Next Generation Swing Dance Club",
+      "city": "Richmond",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "Allegro Ballroom, 12012 San Pablo Ave, Richmond, CA 94805",
+      "lat": 37.931283,
+      "lng": -122.322552,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 12:00 AM",
+        "scheduleSummary": "1st Saturday of the month · beginner and all-levels WCS lessons 7–8 PM · social dance 8 PM–midnight. Held monthly through Dec 5, 2026; January 2027 dance announced."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner West Coast Swing lesson at 7:00 PM for brand-new dancers, plus an all-levels lesson.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://nextgenswingdance.com/",
+      "calendarUrl": "https://allevents.in/org/the-next-generation-swing-dance-club/1599881",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly first-Saturday West Coast Swing club dance at the Allegro Ballroom in Richmond, with beginner and all-levels lessons, a social dance and a luck-of-the-draw contest. The club also runs the Boogie by the Bay WCS convention.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "swing-rays-corte-madera-community-center",
+      "name": "The Swing Rays Big Band Dance (Corte Madera Community Center)",
+      "organizer": "The Swing Rays / Corte Madera Parks & Recreation",
+      "city": "Corte Madera",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "Corte Madera Community Center, 498 Tamalpais Dr, Corte Madera, CA 94925",
+      "lat": 37.925466,
+      "lng": -122.523956,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Ballroom Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "The Swing Rays, a 17-piece big band playing swing and Latin jazz from the Big Band Era, with rotating vocalists.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": "6:00 PM – 6:45 PM",
+        "socialTime": "7:00 PM – 9:00 PM",
+        "scheduleSummary": "2nd Wednesday of the month · free dance lesson 6:00–6:45 PM · live big band dancing 7:00–9:00 PM. Next dance listed: Wednesday, Jan 13, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free dance lesson 6:00–6:45 PM before the band.",
+      "coverCharge": "$15",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.theswingrays.com/",
+      "calendarUrl": "https://www.theswingrays.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly second-Wednesday big band dance with The Swing Rays at the Corte Madera Community Center in Marin, with a free lesson beforehand.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "starduster-tuesdays-mill-valley-community-center",
+      "name": "Starduster Tuesdays Big Band Dance (Mill Valley Community Center)",
+      "organizer": "City of Mill Valley Recreation / Starduster Orchestra",
+      "city": "Mill Valley",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "Mill Valley Community Center, Cascade Room, 180 Camino Alto, Mill Valley, CA 94941",
+      "lat": 37.899312,
+      "lng": -122.529029,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Ballroom Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Starduster Orchestra, a 16-piece Marin big band playing swing and dance music of the 1930s–50s.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          2
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "7:30 PM – 9:30 PM",
+        "scheduleSummary": "3rd Tuesday of the month, 7:30–9:30 PM. Listed on the city calendar for Dec 15, 2026, Jan 19, 2027 and Feb 16, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$20 at the door (cash only)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.cityofmillvalley.gov/Calendar.aspx?EID=2950",
+      "calendarUrl": "https://www.cityofmillvalley.gov/calendar.aspx?month=1&year=2027",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly third-Tuesday big band dance with the Starduster Orchestra in the Cascade Room of the Mill Valley Community Center; vintage or evening attire encouraged.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "jasmine-worrell-larkspur-tuesday-swing",
+      "name": "Larkspur Tuesday Swing Dances (Jasmine Worrell Dance)",
+      "organizer": "Jasmine Worrell Dance",
+      "city": "Larkspur",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "American Legion Hall, 500 Magnolia Ave, Larkspur, CA 94939",
+      "lat": 37.936132,
+      "lng": -122.535089,
+      "venueType": "lodge_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd swing social after class.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "5:15 PM – 6:00 PM (beginning); 6:00 PM (intermediate)",
+        "socialTime": "6:00 PM – 8:00 PM",
+        "scheduleSummary": "Tuesday evenings during class series. First 2027 series: 6 Tuesdays starting Jan 12, 2027. Beginning swing 5:15 PM, intermediate swing 6:00 PM; DJ'd social dancing follows (about 6–8 PM)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginning swing class at 5:15 PM open to all; no partner or experience needed. Drop-ins $25.",
+      "coverCharge": "$25 drop-in; $140 for 6-week series",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://jasmineworrelldance.com/larkspur-swing-dance/",
+      "calendarUrl": "https://jasmineworrelldance.com/larkspur-swing-dance/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Weekly Tuesday East Coast Swing and Lindy Hop classes with social dancing at the American Legion Hall in Larkspur, run by Jasmine Worrell Dance. The January–February 2027 series starts Tuesday, Jan 12, 2027.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "b-street-boogie-piasc-san-mateo",
+      "name": "B-Street Boogie (Peninsula Italian American Social Club)",
+      "organizer": "Michelle's Swing Dance",
+      "city": "San Mateo",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "Peninsula Italian American Social Club, 100 N B St, San Mateo, CA 94401",
+      "lat": 37.568799,
+      "lng": -122.325684,
+      "venueType": "lodge_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing",
+        "Nightclub Two-Step",
+        "Country Two-Step"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ team plays a West Coast Swing mix of blues, R&B, pop and funk plus two-step, hustle and other social dances.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": "7:30 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:00 PM",
+        "scheduleSummary": "2nd & 4th Wednesdays · bonus class 7:00 PM · WCS class 7:30 PM · dance party 8:30–10:00 PM. 2027 dates: Jan 27 (Jan 13 closed), Feb 10 & 24, Mar 10 & 24, Apr 14 & 28, May 12 & 26, Jun 9 & 23, Jul 14 & 28, Aug 11 & 25, Sep 8 & 22, Oct 13 & 27, Nov 10 & 24, Dec 8 & 22."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner & intermediate West Coast Swing lessons at 7:30 PM; no partner necessary.",
+      "coverCharge": "$20",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://michelledance.com/b-street-boogie/",
+      "calendarUrl": "https://michelledance.com/b-street-boogie/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "West Coast Swing classes and dance party on the 2nd and 4th Wednesdays at the Peninsula Italian American Social Club in San Mateo, with a full bar. Full 2027 date list posted.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "for-dancers-only-sunnyvale-community-center",
+      "name": "For Dancers Only (Sunnyvale Community Center)",
+      "organizer": "For Dancers Only (South Bay)",
+      "city": "Sunnyvale",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "Sunnyvale Community Center, 950 Michelangelo Dr, Sunnyvale, CA 94087",
+      "lat": 37.358771,
+      "lng": -122.023815,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Shag",
+        "Charleston"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ'd swing; occasional live band nights (past bands include Clint Baker, Don Neely Swingtet, Le Jazz Hot, Hot Baked Goods).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          5
+        ],
+        "weekOfMonth": [
+          1,
+          3,
+          5
+        ],
+        "lessonTime": "8:30 PM – 9:00 PM (Lindy Lab)",
+        "socialTime": "9:00 PM – 11:45 PM",
+        "scheduleSummary": "1st, 3rd & 5th Fridays · Lindy Lab 8:30–9:00 PM · social dancing 9:00–11:45 PM. Held Dec 4, 2026; check the FDO Facebook page for upcoming dates."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Lindy Lab is a 30-minute practice/technique session before the social rather than a beginner lesson.",
+      "coverCharge": "$10 general; $8 Sunnyvale residents (credit card only); live band nights priced separately",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.fordancersonly.org/",
+      "calendarUrl": "https://www.facebook.com/ForDancersOnly",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "South Bay swing dance held on the 1st, 3rd and 5th Fridays in the dance studio of the Sunnyvale Community Center, popular with experienced Lindy, Balboa and Shag dancers.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "stanford-swing-dancers-tuesday-stanford",
+      "name": "Stanford Swing Dancers Tuesday Lessons & Social (SSD)",
+      "organizer": "Stanford Swing Dancers",
+      "city": "Stanford",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "A3C Ballroom, Old Union Clubhouse, 524 Lasuen Mall, Stanford, CA 94305",
+      "lat": 37.426139,
+      "lng": -122.168993,
+      "venueType": "university_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd social dancing with pizza social.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:30 PM – 9:30 PM",
+        "socialTime": "9:30 PM – 11:00 PM",
+        "scheduleSummary": "Tuesdays during the academic quarter, about 7:30–11:00 PM: intermediate and beginner swing lessons, pizza social, DJ'd social dancing. No SSD during finals or breaks. Location varies by quarter (A3C Ballroom in fall 2026)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free drop-in-friendly beginner Lindy Hop lesson; no experience needed.",
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://swing.stanford.edu/",
+      "calendarUrl": "https://dancebreak.stanford.edu/info/local/",
+      "sourcePlatform": "university_calendar",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Stanford's student Lindy Hop club holds free weekly Tuesday lessons and social dances on campus during the academic quarter, plus quarterly swing dance events.",
+      "isCollegeClub": true,
+      "locationApproximate": true
+    },
+    {
+      "id": "cardinal-west-coast-swing-stanford-thursday",
+      "name": "Cardinal West Coast Swing Thursday Lessons & Social",
+      "organizer": "Cardinal Swing (Stanford)",
+      "city": "Stanford",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "Roble Gym, Room 115, 375 Santa Teresa St, Stanford, CA 94305",
+      "lat": 37.42556,
+      "lng": -122.174481,
+      "venueType": "university_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:30 PM – 9:00 PM",
+        "socialTime": "9:00 PM – 10:30 PM",
+        "scheduleSummary": "Thursdays during the academic quarter · intermediate lesson 7:30 PM · beginner lesson about 8:15–8:20 PM · social dancing about 9:00–10:00/10:30 PM. Active through fall quarter 2026 (end-of-quarter social Dec 11, 2026)."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner West Coast Swing lesson with no prerequisites.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://dancebreak.stanford.edu/info/local/",
+      "calendarUrl": "https://mailman.stanford.edu/pipermail/cardinal-swing/",
+      "sourcePlatform": "university_calendar",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Stanford's student West Coast Swing club holds weekly Thursday lessons and social dancing in Roble Gym during the academic quarter.",
+      "isCollegeClub": true
+    },
+    {
+      "id": "do-your-own-swing-studio-m-san-jose",
+      "name": "Do Your Own Swing Thursday WCS (Studio M Ballroom)",
+      "organizer": "Do Your Own Swing (DYOS)",
+      "city": "San Jose",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "Studio M Ballroom Club, 3550 Stevens Creek Blvd, San Jose, CA 95117",
+      "lat": 37.323109,
+      "lng": -121.961536,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:30 PM – 9:15 PM",
+        "socialTime": "9:15 PM – 11:30 PM",
+        "scheduleSummary": "Thursday nights · leveled WCS classes 7:30–9:15 PM (Level 1 Foundations 8:30–9:15 PM) · social dancing 9:15–11:30 PM. Winter schedule lists Jan 7, 2027; closed Dec 24 & 31, 2026.",
+        "excludedDates": [
+          "2026-12-24",
+          "2026-12-31"
+        ]
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Level 1 West Coast Swing Foundations 8:30–9:15 PM.",
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.doyourownswing.com/",
+      "calendarUrl": "https://www.doyourownswing.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Queer-led, COVID-conscious Thursday night West Coast Swing classes and social dancing at Studio M Ballroom in San Jose.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "sharky-swing-dance-boulevard-san-jose",
+      "name": "Sharky Swing Monthly WCS Dance (Dance Boulevard)",
+      "organizer": "Sharky Swing (Shanna Porcari)",
+      "city": "San Jose",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "Dance Boulevard (1st Floor), 1824 Hillsdale Ave, San Jose, CA 95124",
+      "lat": 37.263096,
+      "lng": -121.917766,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Different guest DJs each month.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6,
+          0
+        ],
+        "lessonTime": "7:30 PM (Saturday) / 6:30 PM (Sunday)",
+        "socialTime": "8:30 PM – 12:00 AM (Saturday) / 7:30 PM – 11:00 PM (Sunday)",
+        "scheduleSummary": "Monthly weekend dance. Saturday: lesson 7:30 PM, dance 8:30 PM–midnight. Sunday: lesson 6:30 PM, dance 7:30–11:00 PM. Upcoming: 5th anniversary Sat Jan 23, 2027; February dance Sat Feb 27, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Open-level lesson assumes basic WCS patterns; no intro class currently.",
+      "coverCharge": "$25 lesson + dance; $20 dance only; $5 All-Stars",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.sharkyswing.com/",
+      "calendarUrl": "https://allevents.in/org/sharky-swing/19272432",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly West Coast Swing dance at Dance Boulevard in San Jose with an open-level lesson, guest DJs and themed specials such as an annual prom and brunch dance.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "valley-swing-livermore-monthly-wcs",
+      "name": "Valley Swing Monthly WCS Dance (Livermore)",
+      "organizer": "Valley Swing",
+      "city": "Livermore",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "address": "2160 First St, Livermore, CA 94550",
+      "lat": 37.681549,
+      "lng": -121.769361,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social with guest instructors.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "6:30 PM – 8:00 PM",
+        "socialTime": "8:00 PM – 10:30 PM",
+        "scheduleSummary": "Monthly Saturday evening (usually 3rd Saturday) · workshop 6:30 PM · free beginner class 7:20 PM · social dance 8:00–10:30 PM. Held Dec 19, 2026; check organizer for 2027 dates."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free beginner class at 7:20 PM.",
+      "coverCharge": "$25 workshop + dance; $15 dance only",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": null,
+      "calendarUrl": "https://allevents.in/org/valley-swing/20978662",
+      "sourcePlatform": "event_listing",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly West Coast Swing workshop, free beginner class and social dance in downtown Livermore, active through December 2026.",
+      "isCollegeClub": false
     }
   ],
   "bands": [
@@ -992,6 +1833,116 @@
       ],
       "sourceUrl": "https://www.swingitseattle.com/calendar",
       "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "swing-rays-big-band",
+      "name": "The Swing Rays",
+      "city": "Corte Madera",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Ballroom Swing"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Marin County 17-piece big band playing swing and Latin jazz from the Big Band Era, with rotating vocalists. Formerly billed with the Ray Simpson Band on Corte Madera's calendar.",
+      "members": [],
+      "website": "https://www.theswingrays.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "swing-rays-corte-madera-community-center",
+          "venueName": "Corte Madera Community Center",
+          "city": "Corte Madera",
+          "frequency": "monthly",
+          "dayOfWeek": "Wednesday",
+          "startTime": "19:00",
+          "endTime": "21:00",
+          "scheduleText": "2nd Wednesday of the month, 7:00–9:00 PM (free lesson 6:00–6:45 PM). Next dance listed: Jan 13, 2027.",
+          "cover": "$15",
+          "notes": "Monthly community center big band dance."
+        }
+      ],
+      "sourceUrl": "https://www.theswingrays.com/",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "starduster-orchestra",
+      "name": "Starduster Orchestra",
+      "city": "Mill Valley",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Ballroom Swing"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Marin County traditional 16-piece big band organized in 1996, specializing in swing and dance music of the 1930s, 40s and 50s.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "starduster-tuesdays-mill-valley-community-center",
+          "venueName": "Mill Valley Community Center (Cascade Room)",
+          "city": "Mill Valley",
+          "frequency": "monthly",
+          "dayOfWeek": "Tuesday",
+          "startTime": "19:30",
+          "endTime": "21:30",
+          "scheduleText": "3rd Tuesday 'Starduster Tuesdays', 7:30–9:30 PM (Dec 15, 2026; Jan 19 & Feb 16, 2027)",
+          "cover": "$20 cash",
+          "notes": "City of Mill Valley recreation event."
+        }
+      ],
+      "sourceUrl": "https://www.cityofmillvalley.gov/Calendar.aspx?EID=2950",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "death-and-taxes-swing-band",
+      "name": "Death and Taxes Swing Band",
+      "city": "San Francisco",
+      "metro": "SF Bay Area",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Swing / Big Band",
+      "bio": "Bay Area swing band with danceable arrangements and vocals, with roots in the Berkeley music program; plays swing dances around the Bay Area including the Sunday Swing Night at Hall of the Above in Petaluma and dances aboard the USS Hornet.",
+      "members": [],
+      "website": null,
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "sunday-swing-night-hall-of-the-above",
+          "venueName": "Hall of the Above",
+          "city": "Petaluma",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": null,
+          "endTime": null,
+          "scheduleText": "Sun Jan 10, 2027",
+          "cover": null,
+          "notes": "Listed on Bandsintown."
+        },
+        {
+          "venueId": null,
+          "venueName": "USS Hornet Sea, Air and Space Museum",
+          "city": "Alameda",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "19:00",
+          "endTime": "21:00",
+          "scheduleText": "Valentine's Day Swing Dance, Sun Feb 14, 2027, 7:00–9:00 PM",
+          "cover": "$30 advance / $35 door",
+          "notes": "Third annual 1940s Valentine's swing dance."
+        }
+      ],
+      "sourceUrl": "https://www.bandsintown.com/a/15515209-death-and-taxes-swing-band",
+      "lastVerified": "2026-12-28"
     }
   ]
 }

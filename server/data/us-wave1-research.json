@@ -1382,6 +1382,450 @@
       "lastVerified": "2026-12-28",
       "youtubeVideos": [],
       "description": "Weekly free community Lindy Hop class hosted by The Harlem Swing Dance Society at the Lt. Joseph P. Kennedy, Jr. Community Center in Central Harlem. Open to all ages with no partner required, celebrating Harlem's Savoy Ballroom swing dance heritage."
+    },
+    {
+      "id": "crown-city-dance-wednesday-night-swings-pasadena",
+      "name": "Wednesday Night Swings! (Crown City Dance at the Crown Theatre)",
+      "organizer": "Crown City Dance",
+      "city": "Pasadena",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "address": "Crown City Dance at the Crown Theatre, 140 S Rosemead Blvd, Pasadena, CA 91107",
+      "lat": 34.143984,
+      "lng": -118.073296,
+      "venueType": "dance_studio",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "both",
+      "musicNotes": "DJ most Wednesdays; live music every 3rd Wednesday.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          3
+        ],
+        "lessonTime": "7:45 PM",
+        "socialTime": "8:30 PM",
+        "scheduleSummary": "Every Wednesday (dark some holiday weeks, e.g., Dec 23 & 30, 2026) · Beginner & intermediate class 7:45 PM · DJ & music from 8:30 PM · Live music every 3rd Wednesday. Listed weekly on SwingDance.LA through Mar 31, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner & intermediate class at 7:45 PM before the social.",
+      "coverCharge": "$25 with class / $10 social only online / $15 social only at the door (live-music nights $25)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.crownpasadena.com",
+      "calendarUrl": "https://www.swingdance.la/crown-city-dance/",
+      "sourcePlatform": "regional_calendar",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Weekly Wednesday swing social at Crown City Dance in the renovated Crown Theatre in Pasadena, with a huge wooden dance floor and café-style bar. All-level class at 7:45 PM, then DJ dancing from 8:30 PM, with live music every 3rd Wednesday. No partner needed.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "mayflower-club-flight-584-big-band-north-hollywood",
+      "name": "Flight 584 Big Band Dance Nights (The Mayflower Club)",
+      "organizer": "The Mayflower Club",
+      "city": "North Hollywood",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "address": "The Mayflower Club, 11110 Victory Blvd, North Hollywood, CA 91606",
+      "lat": 34.186629,
+      "lng": -118.37285,
+      "venueType": "club",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Smooth tile",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live Flight 584 Big Band. The club also hosts the Woody James Legacy Big Band on Friday afternoons (1–3 PM, $10; more of a listening crowd) and Steven Sayers' Swingin' Soul Club on select evenings.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": null,
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "1st & 3rd Wednesday, 7:30–10:00 PM, live Flight 584 Big Band, $10. Confirmed on the Mayflower Club calendar for Jan 6, Jan 20, Feb 3 and Feb 17, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$10",
+      "ageLimit": "Evening dances 21+",
+      "parkingNotes": "Free parking behind the club; free street parking on Victory Blvd after 7 PM.",
+      "website": "https://mayflowerclub.com/",
+      "calendarUrl": "https://mayflowerclub.com/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "The Mayflower Club, a British-American social club on Victory Blvd in North Hollywood, hosts live big band dance nights with Flight 584 Big Band on the 1st and 3rd Wednesdays, 7:30–10 PM. Full bar; smooth tile floor.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "queen-mary-observation-bar-tuesday-swing-long-beach",
+      "name": "Meet Me at The Mary: Tuesday Swing with Ashley Anne and The Carnations (Queen Mary Observation Bar)",
+      "organizer": "Ashley Anne and The Carnations / The Queen Mary",
+      "city": "Long Beach",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "address": "Observation Bar, The Queen Mary, 1126 Queens Hwy, Long Beach, CA 90802",
+      "lat": 33.752257,
+      "lng": -118.19108,
+      "venueType": "bar_lounge",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Small dance area",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live jazz, swing, blues and vintage pop from the 1920s–1960s by Ashley Anne and The Carnations.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "6:30 PM",
+        "socialTime": "4:00 PM – 8:00 PM",
+        "scheduleSummary": "Every Tuesday, 4:00–8:00 PM, with a free swing dance lesson at 6:30 PM. Listed weekly on SwingDance.LA through Mar 30, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Free swing dance lesson at 6:30 PM.",
+      "coverCharge": "Free admission and parking for dancers with a reservation (queenmary.com/whatsondeck)",
+      "ageLimit": null,
+      "parkingNotes": "Free parking for dancers; ask the band for a parking sticker.",
+      "website": "https://www.queenmary.com/observation-bar/",
+      "calendarUrl": "https://www.swingdance.la/events/the-queen-mary-observation-bar-2027-03-30/",
+      "sourcePlatform": "regional_calendar",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Weekly Tuesday live swing residency aboard the historic Queen Mary in Long Beach, in the Art Deco Observation Bar. Ashley Anne and The Carnations play 4–8 PM with a free swing lesson at 6:30 PM; different dress-up theme each week.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "big-band-alumni-tuesday-morning-canoga-park-elks",
+      "name": "Big Band Alumni Tuesday Morning Rehearsal & Swing Dance (Canoga Park Elks Lodge)",
+      "organizer": "Big Band Alumni of Los Angeles",
+      "city": "Canoga Park",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "address": "Canoga Park Elks Lodge #2190, 20925 Osborne St, Canoga Park, CA 91304",
+      "lat": 34.233098,
+      "lng": -118.589099,
+      "venueType": "lodge_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live 17-piece Big Band Alumni plus vocalists Bill A. Jones and Nancy Osborne.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "11:00 AM – 1:00 PM",
+        "scheduleSummary": "Weekly Tuesday mornings, 11:00 AM–1:00 PM (occasional cancellations when the lodge is rented or for weather). Last 2026 dance Tue Dec 29, 2026; listed on SwingDance.LA every Tuesday in January 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$15 (includes a $5 food/drink voucher)",
+      "ageLimit": null,
+      "parkingNotes": "Free parking on site.",
+      "website": "https://bigbandalumni.com/tuesdays/",
+      "calendarUrl": "https://bigbandalumni.com/calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Weekly Tuesday-morning public rehearsal and swing dance by the 17-piece Big Band Alumni, formed in 1999 by musicians from the original Glenn Miller, Benny Goodman, Tommy Dorsey and other name bands. Held at the Canoga Park Elks Lodge in the West San Fernando Valley.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "big-band-alumni-hollywood-sundays-post-43",
+      "name": "Hollywood Sundays Big Band Series (American Legion Hollywood Post 43)",
+      "organizer": "Big Band Alumni of Los Angeles",
+      "city": "Los Angeles",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "address": "American Legion Hollywood Post 43, Cabaret Room, 2035 N Highland Ave, Los Angeles, CA 90068",
+      "lat": 34.10523,
+      "lng": -118.33754,
+      "venueType": "lodge_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live 17-piece Big Band Alumni plus vocalists Bill A. Jones and Nancy Osborne; 1940s–50s swing and pop standards.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "2:00 PM – 4:00 PM",
+        "scheduleSummary": "Usually the 2nd Sunday of the month, 2:00–4:00 PM (band says check its calendar before coming). Confirmed late-2026 dates: Oct 11, Nov 8 and Dec 13, 2026 ('A Big Band Series Christmas'). No 2027 dates posted yet as of Dec 28, 2026."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$20 cash at the door ($25 for the Dec 13, 2026 Christmas edition)",
+      "ageLimit": null,
+      "parkingNotes": "Free parking on site; overflow pass for the Hollywood Heritage lot across the street.",
+      "website": "https://bigbandalumni.com/second-sundays/",
+      "calendarUrl": "https://bigbandalumni.com/calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly Sunday-afternoon big band dance in the Cabaret Room of the historic Hollywood American Legion Post 43, with the 17-piece Big Band Alumni. Guests can dance the afternoon away or sit and listen. Surfaced via the band's X account (@BigBand_LA).",
+      "isCollegeClub": false
+    },
+    {
+      "id": "third-street-lindy-hoppers-santa-monica-promenade",
+      "name": "3rd St. Lindy Hoppers Outdoor Swing Dancing (Third Street Promenade)",
+      "organizer": "3rd St. Lindy Hoppers (DJ Dr. Doug)",
+      "city": "Santa Monica",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "address": "Third Street Promenade, Santa Monica, CA 90401",
+      "lat": 34.016327,
+      "lng": -118.4969,
+      "venueType": "outdoor_public_space",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Outdoor promenade (paved)",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Swing hits of the '30s, '40s and '50s DJ'd by Dr. Doug.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          2,
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "2:00 PM – 5:00 PM",
+        "scheduleSummary": "2nd & 4th Sunday, 2:00–5:00 PM, free outdoor dancing. Next listed: Sunday, Jan 10, 2027 (posted Dec 27, 2026); also held Dec 13, 2026."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.swingdance.la/events/3rd-st-lindy-hoppers-2/",
+      "calendarUrl": "https://www.swingdance.la/mobile/",
+      "sourcePlatform": "regional_calendar",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Free outdoor Lindy Hop dancing on Santa Monica's Third Street Promenade, three hours on the 2nd and 4th Sundays of the month with swing DJ Dr. Doug.",
+      "isCollegeClub": false,
+      "locationApproximate": true
+    },
+    {
+      "id": "west-la-swing-foshay-lodge-culver-city",
+      "name": "West L.A. Swing (Culver City Foshay Lodge)",
+      "organizer": "West L.A. Swing (G. Meyer)",
+      "city": "Culver City",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "address": "Culver City-Foshay Lodge No. 467, 9635 Venice Blvd, Culver City, CA 90232",
+      "lat": 34.024937,
+      "lng": -118.396469,
+      "venueType": "lodge_hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Wide wooden floor",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd music tailored to East Coast Swing and Lindy Hop, from Artie Shaw to Big Bad Voodoo Daddy.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": "7:30 PM",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "Monthly Thursday evening (held Nov 12 and Dec 10, 2026; next Thu Jan 14, 2027) · Half-hour East Coast Swing lesson included · Dancing 7:30–10:00 PM."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Half-hour East Coast Swing lesson included.",
+      "coverCharge": "$14",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.swingdance.la/events/west-l-a-swing-3/",
+      "calendarUrl": "https://www.swingdance.la/mobile/",
+      "sourcePlatform": "regional_calendar",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly Thursday East Coast Swing and Lindy Hop dance in the 1928 Culver City Foshay Lodge, with 14-foot ceilings and a wide wooden floor, a half-hour lesson and complimentary mocktails.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "cicada-restaurant-lounge-swing-nights-downtown-la",
+      "name": "Cicada Restaurant and Lounge Swing & Big Band Nights",
+      "organizer": "Cicada Restaurant and Lounge",
+      "city": "Los Angeles",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "address": "Cicada Restaurant and Lounge (Oviatt Building), 617 S Olive St, Los Angeles, CA 90014",
+      "lat": 34.047808,
+      "lng": -118.254482,
+      "venueType": "restaurant",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Wood dance floor in front of the band",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live swing and jazz orchestras such as the Esquires Small Band, Esquires Big Band, Johnny Holiday Orchestra, Maria De La Vega and The Wayward Five, Nanci Zhang Swingtet, The Pepper Moons and Benedikt Bryern's Orchestra.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          5,
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "Doors 6:30 PM · Showtime 8:00 PM (Fri) / 8:30 PM (Sat)",
+        "scheduleSummary": "Select Friday & Saturday dine-and-dance nights (open only on listed nights). Upcoming on the official calendar: Sat Jan 9, Fri Jan 15, Fri Jan 29, Sat Feb 6, Fri Feb 12, Sat Feb 13, Sun Feb 14 (Valentine's Day), Fri Feb 19, Sat Feb 20, Fri Feb 26, Sat Feb 27 and Fri Mar 5, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$25–$40 show cover (some orchestra nights $40, $35 discount); dinner $98 three-course; admission not included with dinner",
+      "ageLimit": "21+",
+      "parkingNotes": null,
+      "website": "https://www.cicadarestaurant.com/",
+      "calendarUrl": "https://www.cicadarestaurant.com/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Dine-and-dance supper club in the historic 1928 Art Deco Oviatt Building in downtown LA, with live swing and jazz dance orchestras on select Friday and Saturday nights. Vintage/formal dress suggested; best to bring a partner. Only its NYE parties were previously listed on SwingDanceSpot.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "south-bay-new-orleans-jazz-club-alvas-san-pedro",
+      "name": "South Bay New Orleans Jazz Club Monthly Dance (Alvas Showroom)",
+      "organizer": "South Bay New Orleans Jazz Club",
+      "city": "San Pedro",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "address": "Alvas Showroom, 1417 W 8th St, San Pedro, CA 90732",
+      "lat": 33.736955,
+      "lng": -118.308109,
+      "venueType": "jazz_club",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Dance floor",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Three sets of club and guest traditional/New Orleans jazz musicians plus a featured guest band.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "1:00 PM – 5:00 PM",
+        "scheduleSummary": "2nd Sunday of every month, 1:00–5:00 PM. Confirmed for Sun Jan 10, 2027 on the Alvas Showroom calendar; held Dec 13, 2026."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$15",
+      "ageLimit": null,
+      "parkingNotes": "Free parking.",
+      "website": "https://alvasshowroom.com/events/",
+      "calendarUrl": "https://alvasshowroom.com/events/",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly traditional/New Orleans jazz club meeting at Alvas Showroom in San Pedro, with several live bands described as 'all great for dancing' and a dance floor. Refreshments available.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "spdj-dixieland-4th-sunday-arcadia-elks",
+      "name": "Society for the Preservation of Dixieland Jazz 4th Sunday Dance (Arcadia Elks Lodge)",
+      "organizer": "Society for the Preservation of Dixieland Jazz (SPDJ)",
+      "city": "Arcadia",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "address": "Arcadia Elks Lodge #2025, 27 W Huntington Dr, Arcadia, CA 91007",
+      "lat": 34.140097,
+      "lng": -118.03253,
+      "venueType": "lodge_hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Large wooden dance floor",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Local traditional/Dixieland jazz musicians plus a featured band (e.g., Baldy Mountain Jazz Band on Dec 27, 2026).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": "1:00 PM – 5:00 PM",
+        "scheduleSummary": "4th Sunday of each month, 1:00–5:00 PM. Held Sun Dec 27, 2026; next listed Sun Jan 24, 2027 (SwingDance.LA)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$15 members / $20 nonmembers (free for Elks)",
+      "ageLimit": null,
+      "parkingNotes": "Easy parking.",
+      "website": "https://spdj.org/",
+      "calendarUrl": "https://spdj.org/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly 4th-Sunday Dixieland/traditional jazz society afternoon at the Arcadia Elks Lodge; the society invites dancers to 'bring your dancing shoes.' Dynamo Events also runs separate Sunday evening dances ('The New Club 2025') at the same lodge.",
+      "isCollegeClub": false
     }
   ],
   "bands": [
@@ -2112,6 +2556,86 @@
       ],
       "sourceUrl": "https://shakeemupjazzband.com/calendar",
       "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "big-band-alumni-los-angeles",
+      "name": "Big Band Alumni of Los Angeles",
+      "city": "Los Angeles",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Ballroom"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "17-piece big band formed in 1999 by musicians who performed with the original Glenn Miller, Benny Goodman, Tommy Dorsey, Harry James, Count Basie and Les Brown bands. It plays big band jazz, swing and classic vocal pop standards at danceable tempos, with vocalists Bill A. Jones and Nancy Osborne, and has played weekly public rehearsals for over 25 years.",
+      "members": [
+        "Bill A. Jones (band leader, vocals)",
+        "Nancy Osborne (vocals)"
+      ],
+      "website": "https://bigbandalumni.com/",
+      "instagram": "https://www.instagram.com/BigBand_LA",
+      "gigs": [
+        {
+          "venueId": "big-band-alumni-tuesday-morning-canoga-park-elks",
+          "venueName": "Canoga Park Elks Lodge #2190",
+          "city": "Canoga Park",
+          "frequency": "weekly",
+          "dayOfWeek": "Tuesday",
+          "startTime": "11:00",
+          "endTime": "13:00",
+          "scheduleText": "Weekly Tuesday morning rehearsal & swing dance, 11:00 AM–1:00 PM (Dec 29, 2026; Tuesdays in January 2027)",
+          "cover": "$15 (includes $5 food/drink voucher)",
+          "notes": "Occasional cancellations when the lodge is rented or for weather."
+        },
+        {
+          "venueId": "big-band-alumni-hollywood-sundays-post-43",
+          "venueName": "American Legion Hollywood Post 43 (Cabaret Room)",
+          "city": "Los Angeles",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "14:00",
+          "endTime": "16:00",
+          "scheduleText": "Hollywood Sundays Big Band Series, usually 2nd Sunday, 2:00–4:00 PM (Oct 11, Nov 8, Dec 13, 2026)",
+          "cover": "$20 cash",
+          "notes": "Surfaced via X posts from @BigBand_LA (June 2026)."
+        }
+      ],
+      "sourceUrl": "https://bigbandalumni.com/",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "flight-584-big-band-la",
+      "name": "Flight 584 Big Band",
+      "city": "North Hollywood",
+      "metro": "Los Angeles",
+      "state": "CA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Los Angeles big band that plays regular Wednesday-evening dance nights at The Mayflower Club in North Hollywood.",
+      "members": [],
+      "website": "https://mayflowerclub.com/events/flight-584-big-band/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "mayflower-club-flight-584-big-band-north-hollywood",
+          "venueName": "The Mayflower Club",
+          "city": "North Hollywood",
+          "frequency": "monthly (1st & 3rd Wednesday)",
+          "dayOfWeek": "Wednesday",
+          "startTime": "19:30",
+          "endTime": "22:00",
+          "scheduleText": "1st & 3rd Wednesday, 7:30–10:00 PM (Jan 6, Jan 20, Feb 3, Feb 17, 2027)",
+          "cover": "$10",
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://mayflowerclub.com/",
+      "lastVerified": "2026-12-28"
     }
   ]
 }
