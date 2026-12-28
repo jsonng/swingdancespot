@@ -1,6 +1,7 @@
 import { BarChart3, Mail, Plus, Search, SlidersHorizontal, X } from "lucide-react";
 import type { MouseEvent as ReactMouseEvent, ReactNode } from "react";
 import { BrandLogo } from "./BrandLogo";
+import { X_PROFILE_URL, XLogo } from "./XLink";
 
 /** Client-side navigation to /stats (keeps Back/Forward working); modified clicks fall back to a normal link. */
 function goToStats(event: ReactMouseEvent<HTMLAnchorElement>) {
@@ -125,6 +126,18 @@ export function Header({ query, onQuery, dateControls, filterBar, onSubmitDance,
         >
           <BarChart3 className="size-4" />
           <span className="hidden lg:inline">Stats</span>
+        </a>
+        {/* Desktop-only X profile link; mobile reaches it via the Contact modal so the 320px header stays uncluttered. */}
+        <a
+          href={X_PROFILE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-testid="header-x-link"
+          aria-label="SwingDanceSpot on X"
+          title="@SwingDanceSpot on X"
+          className="order-2 hidden size-10 shrink-0 place-items-center rounded-full border border-line-2 bg-card text-ink-2 transition hover:border-ink hover:text-ink lg:grid md:order-3 xl:order-4"
+        >
+          <XLogo className="size-[15px]" />
         </a>
         <button
           type="button"

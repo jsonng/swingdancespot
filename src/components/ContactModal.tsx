@@ -3,6 +3,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import { CONTACT_TOPIC_OPTIONS, type ContactTopic } from "../../shared/contact";
 import { ApiError, api } from "../lib/api";
 import { Modal } from "./Modal";
+import { X_PROFILE_URL, XLogo } from "./XLink";
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -83,6 +84,20 @@ export function ContactModal({ open, onClose }: ContactModalProps) {
         )
       }
     >
+      <div className="mb-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-ink-2">
+        <span>Follow us on X:</span>
+        <a
+          href={X_PROFILE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="SwingDanceSpot on X"
+          data-testid="contact-x-link"
+          className="inline-flex items-center gap-1.5 rounded-full border border-line-2 bg-card px-2.5 py-1 font-semibold text-ink transition hover:border-ink"
+        >
+          <XLogo className="size-3.5" />
+          @SwingDanceSpot
+        </a>
+      </div>
       {sent ? (
         <div className="py-6 text-center" data-testid="contact-success">
           <CheckCircle2 className="mx-auto size-12 text-sage" />

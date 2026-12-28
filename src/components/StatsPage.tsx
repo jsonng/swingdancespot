@@ -23,6 +23,7 @@ import { MusicDot } from "./Badges";
 import { CitySelect } from "./CitySelect";
 import { Popover } from "./Popover";
 import { BrandLogo } from "./BrandLogo";
+import { X_PROFILE_URL, XLogo } from "./XLink";
 import { SubmitDanceModal } from "./SubmitDanceModal";
 import { useToast } from "./Toasts";
 
@@ -1058,6 +1059,20 @@ export function StatsPage() {
             </p>
           </div>
         </footer>
+        <p className="mt-4 flex items-center justify-center gap-1.5 text-xs text-ink-3">
+          <span>Follow SwingDanceSpot on X:</span>
+          <a
+            href={X_PROFILE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="SwingDanceSpot on X"
+            data-testid="stats-x-link"
+            className="inline-flex items-center gap-1 font-semibold text-ink-2 hover:text-ink hover:underline"
+          >
+            <XLogo className="size-3" />
+            @SwingDanceSpot
+          </a>
+        </p>
       </main>
 
       <StatsFilterSheet

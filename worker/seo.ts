@@ -426,7 +426,7 @@ ${opts.body}
   <footer class="footer">
     <div class="footer-inner">
       <span>SwingDanceSpot — Verified swing dancing venues, weekly socials &amp; live bands across the USA.</span>
-      <span><a href="/">Map</a> · <a href="/events">Special Events</a> · <a href="/states">States</a> · <a href="/stats">Stats</a> · <a href="/sitemap.xml">Sitemap</a></span>
+      <span><a href="/">Map</a> · <a href="/events">Special Events</a> · <a href="/states">States</a> · <a href="/stats">Stats</a> · <a href="/sitemap.xml">Sitemap</a></span> · <a href="https://x.com/SwingDanceSpot" target="_blank" rel="noopener noreferrer" aria-label="SwingDanceSpot on X"><svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true" focusable="false" style="vertical-align:-1px"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> @SwingDanceSpot</a>
     </div>
   </footer>
 </body>
@@ -1280,6 +1280,7 @@ export function injectSpaSeoHtml(html: string, route: "/" | "/stats"): string {
         name: "SwingDanceSpot",
         url: canonical,
         description,
+        sameAs: ["https://x.com/SwingDanceSpot"],
         potentialAction: {
           "@type": "SearchAction",
           target: `${SITE_ORIGIN}/?q={search_term_string}`,
