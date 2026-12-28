@@ -278,7 +278,7 @@ export function MobileFilterSheet(props: MobileFilterSheetProps) {
             </div>
           </Section>
 
-          <Section title="College">
+          <Section title="College Scene">
             <div className="flex flex-wrap gap-2">
               <button
                 type="button"
@@ -289,7 +289,7 @@ export function MobileFilterSheet(props: MobileFilterSheetProps) {
                 className={pill(filters.college)}
               >
                 {filters.college ? <Check className="size-3.5" strokeWidth={3} /> : <GraduationCap className="size-4" />}
-                College clubs
+                College Scene
               </button>
             </div>
           </Section>

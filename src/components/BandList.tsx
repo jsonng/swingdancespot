@@ -21,10 +21,63 @@ function bandMetroKey(value: string): string {
   return v;
 }
 
+/**
+ * College Scene band detection. A band counts when it is itself a college / university
+ * ensemble, judged from bio phrasing such as "based at Mesa Community College",
+ * "jazz band at Rose State College" or "University of Nebraska Omaha jazz ensemble".
+ * Loose mentions (faculty members, directors who teach) deliberately do not count.
+ */
+const COLLEGE_BAND_PATTERNS = [
+  /\b(based|in residence) at [^.|]{0,40}\b(college|university)\b/i,
+  /\b(band|ensemble|orchestra) (at|of) [^.|]{0,40}\b(college|university)\b/i,
+  /\buniversity of [^.|]{0,40}\b(jazz |swing )?(band|ensemble|orchestra)\b/i,
+  /\b(college|university) (jazz |swing )?(band|ensemble|orchestra)\b/i,
+];
+
+export function isCollegeSceneBand(band: Pick<Band, "name" | "bio">): boolean {
+  const text = `${band.name} | ${band.bio ?? ""}`;
+  return COLLEGE_BAND_PATTERNS.some((p) => p.test(text));
+}
+
+/** Gig venue names that place the gig on a college / university campus ("College Station" is a city, not a campus). */
+const CAMPUS_GIG_PATTERN = /\b(college|university|campus)\b(?! station)/i;
+
+function escapeRegExp(value: string): string {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+interface CollegeSceneMatcher {
+  venueIds: Set<string>;
+  organizerPatterns: RegExp[];
+}
+
+function buildCollegeSceneMatcher(venues: Venue[]): CollegeSceneMatcher {
+  const collegeVenues = venues.filter(isCollegeClub);
+  // Organizer names (text before any parenthetical) let unlinked gigs such as
+  // "Wesley Foundation Great Hall (Bubble City Swing Holiday Live Band Dance)" match.
+  const organizers = new Set(
+    collegeVenues.map((v) => (v.organizer ?? "").split(" (")[0].trim()).filter((o) => o.length >= 6),
+  );
+  return {
+    venueIds: new Set(collegeVenues.map((v) => v.id)),
+    organizerPatterns: [...organizers].map((o) => new RegExp(`\\b${escapeRegExp(o)}\\b`, "i")),
+  };
+}
+
+function bandInCollegeScene(band: Band, m: CollegeSceneMatcher): boolean {
+  if (isCollegeSceneBand(band)) return true;
+  return band.gigs.some(
+    (g) =>
+      (g.venueId && m.venueIds.has(g.venueId)) ||
+      CAMPUS_GIG_PATTERN.test(g.venueName ?? "") ||
+      m.organizerPatterns.some((p) => p.test(g.venueName ?? "")),
+  );
+}
+
 /** Bands tab filtering: shared search box, metro pills and dance-style filter. */
 export function filterBands(bands: Band[], filters: FilterState, venues: Venue[] = []): Band[] {
-  // College clubs toggle: keep bands with a verified gig at a college club venue.
-  const collegeVenueIds = filters.college ? new Set(venues.filter(isCollegeClub).map((v) => v.id)) : null;
+  // College Scene toggle: keep college bands and bands with a gig at a college-scene venue or on campus.
+  const collegeScene = filters.college ? buildCollegeSceneMatcher(venues) : null;
   const terms = normalizeText(filters.query).split(/\s+/).filter(Boolean);
   return bands.filter((band) => {
     if (filters.region !== "all" && filters.region !== "college" && !regionByKey(filters.region).match({ metro: band.metro } as never)) return false;
@@ -35,7 +88,7 @@ export function filterBands(bands: Band[], filters: FilterState, venues: Venue[]
       if (bandMetroKey(band.metro) !== bandMetroKey(filters.metro) || (st && bandState !== st)) return false;
     }
     if (filters.styles.length && !filters.styles.some((s) => band.styles.includes(s))) return false;
-    if (collegeVenueIds && !band.gigs.some((g) => g.venueId && collegeVenueIds.has(g.venueId))) return false;
+    if (collegeScene && !bandInCollegeScene(band, collegeScene)) return false;
     if (terms.length) {
       const text = normalizeText(
         [
@@ -271,7 +324,7 @@ export function BandList({ bands, venues, filters, status, activeBandId, onOpenV
         </h2>
         {filters.college && (
           <p className="mt-1 text-xs text-ink-3" data-testid="band-college-note">
-            College clubs only — showing bands that play at a college club.
+            College Scene only — showing college bands and bands that play on campus or at college dances.
           </p>
         )}
         {filters.query && (
@@ -285,7 +338,7 @@ export function BandList({ bands, venues, filters, status, activeBandId, onOpenV
           <p className="p-5 text-sm text-ink-3">Loading bands…</p>
         ) : shown.length === 0 ? (
           <div className="p-6 text-center text-sm text-ink-2">
-            <p>{filters.college ? "No swing bands listed at college clubs match." : "No swing bands match."}</p>
+            <p>{filters.college ? "No college-scene swing bands match." : "No swing bands match."}</p>
             <button type="button" onClick={onClearFilters} className="mt-2 inline-flex items-center gap-1 font-semibold text-ember hover:underline">
               <X className="size-3.5" /> Clear search & filters
             </button>

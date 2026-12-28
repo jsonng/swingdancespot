@@ -209,10 +209,10 @@ export function FilterBar({ filters, onChange, regions, onState, onCity, onNearM
         aria-pressed={filters.college}
         onClick={() => onChange({ college: !filters.college })}
         className={chipClass(filters.college)}
-        title="Show only college / university swing clubs"
+        title="Show college & university clubs, student clubs, and on-campus dances"
       >
         <GraduationCap className="size-3.5" />
-        College clubs
+        College Scene
       </button>
       {count > 0 && (
         <button

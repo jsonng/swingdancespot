@@ -442,10 +442,10 @@ function StatsDesktopFilters({ filters, regions, onChange, onState, onCity, onCl
           aria-pressed={filters.college}
           onClick={() => onChange({ college: !filters.college })}
           className={chipClass(filters.college)}
-          title="Show only college / university swing clubs"
+          title="Show college & university clubs, on-campus dances, and college bands"
         >
           <GraduationCap className="size-3.5" />
-          College clubs
+          College Scene
         </button>
         {count > 0 && (
           <button
@@ -658,7 +658,7 @@ function StatsFilterSheet({
             </div>
             <p className="mt-2 text-xs text-ink-3">{MUSIC_NOTE}</p>
           </SheetSection>
-          <SheetSection title="College">
+          <SheetSection title="College Scene">
             <div className="flex flex-wrap gap-2">
               <button
                 type="button"
@@ -669,7 +669,7 @@ function StatsFilterSheet({
                 className={sheetPill(filters.college)}
               >
                 {filters.college ? <Check className="size-3.5" strokeWidth={3} /> : <GraduationCap className="size-4" />}
-                College clubs
+                College Scene
               </button>
             </div>
           </SheetSection>

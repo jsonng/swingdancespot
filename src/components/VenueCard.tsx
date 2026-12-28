@@ -97,7 +97,7 @@ function VenueCardInner({ result, now, selected, dateActive, distanceMiles, onSe
         {isCollegeClub(venue) && (
           <span className="inline-flex items-center gap-1 rounded-full bg-ocean-soft px-2 py-0.5 text-[11px] font-semibold text-ocean">
             <GraduationCap className="size-3" />
-            College
+            College scene
           </span>
         )}
       </div>

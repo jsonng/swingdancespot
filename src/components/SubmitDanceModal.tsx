@@ -336,7 +336,7 @@ export function SubmitDanceModal({ open, onClose, onSubmit }: SubmitDanceModalPr
                 onChange={(e) => set("isCollegeClub", e.target.checked)}
                 className="size-4 accent-[var(--color-ink)]"
               />
-              This is a college / university club
+              Part of a college / university scene (student club or on-campus dance)
             </label>
           </div>
         </Step>

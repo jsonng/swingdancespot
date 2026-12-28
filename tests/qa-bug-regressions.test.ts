@@ -110,16 +110,31 @@ describe("Bug 2: college clubs", () => {
     expect(isSemesterBased({ schedule: { ...venue("swing-dance-at-uci-tuesday-lessons").schedule, scheduleSummary: "Every Sunday", socialTime: null } })).toBe(false);
   });
 
-  it("Bands tab honours the College clubs toggle via linked college venues", () => {
+  it("Bands tab honours the College Scene toggle via linked college venues, college bands and campus gigs", () => {
     const all = filterBands(bands, DEFAULT_FILTERS, venues);
     const college = filterBands(bands, { ...DEFAULT_FILTERS, college: true }, venues);
     const collegeIds = new Set(venues.filter(isCollegeClub).map((v) => v.id));
+    const ids = college.map((b) => b.id).sort();
     expect(college.length).toBeLessThanOrEqual(all.length);
-    for (const band of college) {
-      expect(band.gigs.some((g) => g.venueId && collegeIds.has(g.venueId)), band.id).toBe(true);
+    // Bands with a verified gig at a college-scene venue are still included.
+    const linked = all.filter((band) => band.gigs.some((g) => g.venueId && collegeIds.has(g.venueId)));
+    expect(linked.length).toBeGreaterThan(0);
+    for (const band of linked) expect(ids, band.id).toContain(band.id);
+    // College / university ensembles and bands playing on campus or at college dances.
+    for (const id of [
+      "new-guard-big-band-phoenix",
+      "rose-state-community-jazz-band",
+      "uno-jazz-band-omaha",
+      "compaq-big-band-boston",
+      "django-wrangle-urbana",
+    ]) {
+      if (all.some((b) => b.id === id)) expect(ids, id).toContain(id);
     }
-    const expected = all.filter((band) => band.gigs.some((g) => g.venueId && collegeIds.has(g.venueId)));
-    expect(college.map((b) => b.id).sort()).toEqual(expected.map((b) => b.id).sort());
+    // Loose college mentions (faculty members, educator directors) are not college bands.
+    for (const id of ["johns-jazz", "swing-shift-indy", "kentucky-jazz-repertory-orchestra-lexington"]) {
+      const band = all.find((b) => b.id === id);
+      if (band && !band.gigs.some((g) => g.venueId && collegeIds.has(g.venueId))) expect(ids, id).not.toContain(id);
+    }
   });
 });
 
