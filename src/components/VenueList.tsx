@@ -125,7 +125,8 @@ export function VenueList(props: VenueListProps) {
         className="flex shrink-0 items-center justify-between gap-2 border-b border-line bg-paper px-4 py-1.5 text-xs font-medium text-ink-3 lg:hidden"
         data-testid="mobile-list-header"
       >
-        <p className="min-w-0 truncate">
+        <p className="flex min-w-0 items-baseline gap-1">
+          <span className="min-w-0 truncate">
           <span className="font-semibold text-ink-2" data-testid="mobile-result-count">
             {dateActive ? confirmed.length : results.listed.length}
           </span>{" "}
@@ -139,7 +140,8 @@ export function VenueList(props: VenueListProps) {
               : formatRange(results.window)
             : formatShortDate(now.date).replace(" ", ", ")}
           {dateActive && possible.length > 0 ? ` · +${possible.length} select-date` : ""}
-          {specialNote}
+          </span>
+          {specialNote && <span className="shrink-0 whitespace-nowrap">{specialNote}</span>}
         </p>
         {(filters.bounds || regionActive || filterCount > 0 || filters.query) && (
           <button
