@@ -1341,6 +1341,47 @@
       "lastVerified": "2026-12-20",
       "youtubeVideos": [],
       "description": "Frenchmen Street bar and live-music club. Tuba Skinny plays a weekly Saturday 6 PM set, listed for Dec 26, 2026 and every Saturday through Feb 20, 2027 (plus Mar 13, 2027)."
+    },
+    {
+      "id": "harlem-swing-dance-society-tuesdays-nyc",
+      "name": "Tuesdays in Harlem: Free Swinging Lindy Hop Class (The Harlem Swing Dance Society)",
+      "organizer": "The Harlem Swing Dance Society",
+      "city": "New York",
+      "metro": "New York City",
+      "state": "NY",
+      "address": "Lt. Joseph P. Kennedy, Jr. Community Center, 34 W 134th St, New York, NY 10037",
+      "lat": 40.812374,
+      "lng": -73.940361,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Recorded classic Savoy-era swing and Lindy Hop music.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 8:00 PM",
+        "socialTime": null,
+        "scheduleSummary": "Every Tuesday · Free 1-hour drop-in Savoy-style Lindy Hop class 7:00–8:00 PM, no partner necessary; confirmed on Eventbrite for Dec 29, 2026 and Jan 5, 2027 + 9 more Tuesdays. Check Facebook (@HarlemSwingDance) for occasional summer pop-up venue changes."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "1-hour drop-in Savoy-style Lindy Hop class at 7:00 PM; no partner necessary. Questions: 347-709-7022.",
+      "coverCharge": "Free (donations appreciated)",
+      "ageLimit": "All ages (12 and under must be accompanied by an adult)",
+      "parkingNotes": "Located between Lenox Ave and Fifth Ave in Central Harlem; accessible via 2/3 subway at 135th St.",
+      "website": "https://www.theharlemswingdancesociety.org/harlem-swing-dance-classes",
+      "calendarUrl": "https://www.eventbrite.com/o/the-harlem-swing-dance-society-10662501681",
+      "sourcePlatform": "eventbrite",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Weekly free community Lindy Hop class hosted by The Harlem Swing Dance Society at the Lt. Joseph P. Kennedy, Jr. Community Center in Central Harlem. Open to all ages with no partner required, celebrating Harlem's Savoy Ballroom swing dance heritage."
     }
   ],
   "bands": [
@@ -1873,9 +1914,9 @@
           "dayOfWeek": "Sunday",
           "startTime": "19:00",
           "endTime": null,
-          "scheduleText": "2nd Sunday residency (Jan 10, Feb 14, Mar 14, Apr 11, 2027 listed), 7:00 PM",
+          "scheduleText": "2nd Sunday residency (Jan 10, Feb 14 Valentine's Day, Mar 14, Apr 11, 2027), 7:00 PM",
           "cover": null,
-          "notes": "Promoted as 'Big Band & BBQ'."
+          "notes": "Promoted as 'Big Band & BBQ'; confirmed through April 2027 on official calendar."
         },
         {
           "venueId": null,
@@ -1885,13 +1926,37 @@
           "dayOfWeek": "Monday",
           "startTime": "18:00",
           "endTime": "21:30",
-          "scheduleText": "Monthly Monday residency, 2 sets, 6:00–9:30 PM (Dec 28, 2026; Jan 25, Feb 22, Mar 22, Apr 26, 2027)",
+          "scheduleText": "Monthly Monday residency, 2 sets, 6:00-9:30 PM (Dec 28, 2026; Jan 25, Feb 22, Mar 22, Apr 26, 2027)",
           "cover": null,
           "notes": "Concert club setting."
+        },
+        {
+          "venueId": null,
+          "venueName": "The Venue",
+          "city": "Aurora",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "17:30",
+          "endTime": "21:00",
+          "scheduleText": "Monthly Sunday show, 5:30-9:00 PM (Jan 24, Feb 28, Mar 21, Apr 25, 2027)",
+          "cover": null,
+          "notes": "Often paired with local school jazz bands plus Shout Section Big Band."
+        },
+        {
+          "venueId": null,
+          "venueName": "Roxy Theater and Events",
+          "city": "Lockport",
+          "frequency": "monthly",
+          "dayOfWeek": "Sunday",
+          "startTime": "18:00",
+          "endTime": "21:00",
+          "scheduleText": "1st Sunday show, 6:00-9:00 PM (Feb 7, Mar 7, Apr 4, 2027)",
+          "cover": null,
+          "notes": "Paired with local school jazz bands plus Shout Section Big Band."
         }
       ],
       "sourceUrl": "https://shoutsection.com/calendar-tickets",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-28"
     },
     {
       "id": "tuba-skinny",
