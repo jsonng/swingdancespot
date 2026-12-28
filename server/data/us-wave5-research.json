@@ -2850,6 +2850,184 @@
       "youtubeVideos": [],
       "description": "Occasional Saturday Lindy Hop / East Coast Swing dance party in Boca Raton at Fred Astaire Dance Studios, listed on Swing Out South Florida's calendar. Beginner lesson at 7:15 PM, then social dancing to DJ'd (sometimes live) swing music until 11 PM. Light snacks, door-prize raffle, no partner necessary. Just north of the Broward–Palm Beach county line.",
       "isCollegeClub": false
+    },
+    {
+      "id": "second-sunday-groove-crazy-gnome-nashville",
+      "name": "Second Sunday Groove — Swing Dancing at Crazy Gnome Brewery",
+      "organizer": "Crazy Gnome Brewery",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "state": "TN",
+      "address": "Crazy Gnome Brewery, 1005 W Kirkland Ave, Nashville, TN 37216",
+      "lat": 36.209612,
+      "lng": -86.738316,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Swing music in the taproom; the brewery's earlier 'Gnomadic Grooves' swing nights paired a beginner swing class with swing music.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "4:00 PM – 8:00 PM",
+        "scheduleSummary": "2nd Sunday of the month, 4:00–8:00 PM · Swing dancing, all ages and all experience levels. Confirmed on Crazy Gnome Brewery's events page for Sun Jan 10, Sun Feb 14 (Valentine's Day) and Sun Mar 14, 2027; also held Oct 11 and Dec 13, 2026."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": null,
+      "ageLimit": "All ages",
+      "parkingNotes": "Free parking at the brewery.",
+      "website": "https://www.cgbrewing.com/events",
+      "calendarUrl": "https://www.cgbrewing.com/event-details/second-sunday-groove-2027-01-10-16-00",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly Sunday-afternoon swing dance in the East Nashville (Five Points) taproom of Crazy Gnome Brewery. The brewery bills it as a night of swing dancing open to all ages and experience levels — 'if you can lindy hop or just like to groove to music, come out and join the fun every second Sunday of the month.' In-house kitchen and rotating taps.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "music-city-bop-club-maxwell-house-nashville",
+      "name": "Music City Bop Club — Bop, Shag & Swing Dances at Maxwell's Lounge",
+      "organizer": "Music City Bop Club",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "state": "TN",
+      "address": "Maxwell's Lounge, Millennium Maxwell House Hotel, 2025 Rosa L Parks Blvd, Nashville, TN 37228",
+      "lat": 36.189318,
+      "lng": -86.800108,
+      "venueType": "hotel",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Bop",
+        "Carolina Shag",
+        "East Coast Swing",
+        "Jitterbug"
+      ],
+      "musicType": "dj",
+      "musicNotes": "Club DJs spin bop, beach/shag, rhythm & blues, jitterbug and swing; occasional guest DJs (e.g., Mike Hall at the Dec 5, 2026 Christmas Party).",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": null,
+        "socialTime": "6:00 PM – 10:00 PM",
+        "scheduleSummary": "Every other Saturday, 6:00–10:00 PM, at Maxwell's Lounge in the Millennium Maxwell House Hotel. December 2026 newsletter lists Dec 5 and Dec 19, 2026, then Jan 9, 2027 (first dance of 2027) and Jan 23, 2027. Monthly theme parties (birthday bash, Fall Ball, Christmas party)."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": null,
+      "ageLimit": null,
+      "parkingNotes": "On-site self-parking at the hotel.",
+      "website": "https://www.musiccitybopclub.com/",
+      "calendarUrl": "https://www.musiccitybopclub.com/_files/ugd/0b2fa5_a09ee4cb4bc84b33b40711c8a8923367.pdf",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Nonprofit dance club formed in 1988 and dedicated to bop, Carolina shag and swing dancing. The club now dances every other Saturday night in Maxwell's Lounge at the downtown Millennium Maxwell House Hotel, with club DJs, monthly theme parties and a casual dress code. Guests are welcome.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "honky-tonk-tuesday-eastside-bowl-madison",
+      "name": "Honky Tonk Tuesday with The Cowpokes (Eastside Bowl)",
+      "organizer": "Honky Tonk Tuesday Nights / Eastside Bowl",
+      "city": "Madison",
+      "metro": "Nashville",
+      "state": "TN",
+      "address": "Eastside Bowl, 1508A Gallatin Pike S, Madison, TN 37115",
+      "lat": 36.240344,
+      "lng": -86.72363,
+      "venueType": "bar",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Western Swing",
+        "Country Two-Step",
+        "Country Swing"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "House band The Cowpokes play classic honky-tonk, western swing and dancehall country with rotating special guests; after party with Todd Day Wait. Occasional 'Soul Tonk' editions.",
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM",
+        "scheduleSummary": "Every Tuesday · Doors 6:30 PM, show 7:00 PM (organizer lists live music from 8 PM) · Live music and dancing with The Cowpokes, after party with Todd Day Wait. Listed on Eastside Bowl's calendar for Tue Dec 29, 2026 and Jan 5, 12, 19, 26, 2027, and through Feb 9, 2027."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "$10 (veterans & active-duty military free)",
+      "ageLimit": "18+",
+      "parkingNotes": "Free parking.",
+      "website": "https://honkytonkroundup.com/pages/honky-tonk-tuesday-nights",
+      "calendarUrl": "https://shows.eastsidebowl.com/",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Weekly Tuesday-night traditional country dance party, running for more than a decade (formerly in the back room of American Legion Post 82, now at Eastside Bowl in Madison). The Cowpokes anchor the night with classic honky-tonk, western swing and dancehall country while couples two-step and swing on the floor; experienced dancers often help beginners between songs.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "joshua-hedley-western-wednesday-skinny-dennis-nashville",
+      "name": "Joshua Hedley's Western Wednesday (Skinny Dennis)",
+      "organizer": "Skinny Dennis Nashville / Joshua Hedley",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "state": "TN",
+      "address": "Skinny Dennis, 2635 Gallatin Pike, Nashville, TN 37216",
+      "lat": 36.196894,
+      "lng": -86.742459,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Western Swing",
+        "Country Two-Step"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live honky-tonk and western swing from Joshua Hedley & The Hedliners; Hedley's 2025 western swing LP 'All Hat' was produced by Ray Benson of Asleep at the Wheel.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          3
+        ],
+        "weekOfMonth": [
+          1,
+          3
+        ],
+        "lessonTime": "7:00 PM",
+        "socialTime": null,
+        "scheduleSummary": "1st & 3rd Wednesday · Doors/spaghetti-western supper from 6:00 PM · Dance lesson with JB and Caitlin at 7:00 PM · Live music from Joshua Hedley & The Hedliners. Listed on Skinny Dennis's calendar for Jan 6, Jan 20, Feb 3 and Feb 17, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Dance lesson with JB and Caitlin (Hello Honky Tonk) before the band; at Hedley's Skinny Dennis shows the floor fills with two-steppers and swing dancers.",
+      "coverCharge": "No cover",
+      "ageLimit": "21+",
+      "parkingNotes": "On-site parking very limited; rideshare or nearby public/paid parking recommended.",
+      "website": "https://skinnydennisnashville.com/calendar/",
+      "calendarUrl": "https://skinnydennisnashville.com/calendar/",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Twice-monthly western night hosted by country artist Joshua Hedley at East Nashville honky-tonk Skinny Dennis. The evening starts with a spaghetti-western supper (from 6 PM), followed by a dance lesson and live honky-tonk and western swing from Hedley & The Hedliners, with dancers two-stepping and swinging on the floor.",
+      "isCollegeClub": false
     }
   ],
   "bands": [
@@ -3728,6 +3906,179 @@
         }
       ],
       "sourceUrl": "https://revelryfla.com/event-organizer/revelry/",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "the-cowpokes-nashville",
+      "name": "The Cowpokes",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "state": "TN",
+      "styles": [
+        "Western Swing",
+        "Country Two-Step",
+        "Country Swing"
+      ],
+      "subgenre": "Western Swing / Honky-Tonk",
+      "bio": "Nashville traditional-country band led by Brendan Malone (bass/vocals) and Kevin Martin, playing old-school honky-tonk, western swing and dancehall country 'that you can dance to.' House band of the weekly Honky Tonk Tuesday dance night.",
+      "members": [
+        "Brendan Malone (bass/vocals)",
+        "Kevin Martin (vocals)",
+        "Brandon Birkedahl (guitar/vocals)",
+        "Andy Gibson (pedal steel guitar)"
+      ],
+      "website": "https://honkytonkroundup.com/pages/honky-tonk-tuesday-nights",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "honky-tonk-tuesday-eastside-bowl-madison",
+          "venueName": "Eastside Bowl",
+          "city": "Madison",
+          "frequency": "weekly",
+          "dayOfWeek": "Tuesday",
+          "startTime": "7:00 PM",
+          "endTime": null,
+          "scheduleText": "Honky Tonk Tuesday, every Tuesday, doors 6:30 PM / show 7:00 PM (listed Dec 29, 2026; Jan 5, 12, 19, 26, 2027; through Feb 9, 2027)",
+          "cover": "$10 (veterans & active-duty military free)",
+          "notes": "With special guests and an after party with Todd Day Wait; 18+."
+        }
+      ],
+      "sourceUrl": "https://shows.eastsidebowl.com/",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "joshua-hedley-and-the-hedliners-nashville",
+      "name": "Joshua Hedley & The Hedliners",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "state": "TN",
+      "styles": [
+        "Western Swing",
+        "Country Two-Step"
+      ],
+      "subgenre": "Western Swing / Traditional Country",
+      "bio": "Country singer and fiddler Joshua Hedley ('Mr. Jukebox'), a longtime Robert's Western World fixture, fronts The Hedliners. His 2025 western swing album 'All Hat' was produced by Ray Benson of Asleep at the Wheel; Hedley describes western swing as, at its core, dance music.",
+      "members": [
+        "Joshua Hedley (vocals/fiddle)"
+      ],
+      "website": "https://skinnydennisnashville.com/calendar/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "joshua-hedley-western-wednesday-skinny-dennis-nashville",
+          "venueName": "Skinny Dennis",
+          "city": "Nashville",
+          "frequency": "monthly",
+          "dayOfWeek": "Wednesday",
+          "startTime": "6:00 PM",
+          "endTime": null,
+          "scheduleText": "Joshua Hedley's Western Wednesday, 1st & 3rd Wednesday, from 6:00 PM, dance lesson 7:00 PM (Jan 6, Jan 20, Feb 3, Feb 17, 2027)",
+          "cover": "No cover",
+          "notes": "21+."
+        }
+      ],
+      "sourceUrl": "https://skinnydennisnashville.com/calendar/",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "eddie-slide-and-the-cowtown-dozen-nashville",
+      "name": "Eddie Slide & His Cowtown Dozen",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "state": "TN",
+      "styles": [
+        "Western Swing",
+        "Country Swing",
+        "Country Two-Step"
+      ],
+      "subgenre": "Western Swing Big Band",
+      "bio": "Nashville western swing big band led by steel guitarist Eddie Slide, with fiddles, saxes, trumpet, trombone, vibes, piano/accordion and rotating guest vocalists. Hosts the monthly Starlight Jamboree western swing dance at Skinny Dennis and played Skinny Dennis's NYE Cowtown Countdown.",
+      "members": [
+        "Eddie Slide (steel guitar, bandleader)"
+      ],
+      "website": "https://skinnydennisnashville.com/calendar/",
+      "instagram": "https://www.instagram.com/starlightjamboree/",
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Skinny Dennis (The Starlight Jamboree)",
+          "city": "Nashville",
+          "frequency": "monthly",
+          "dayOfWeek": null,
+          "startTime": "7:00 PM",
+          "endTime": null,
+          "scheduleText": "The Starlight Jamboree, billed as a monthly western swing dance: Sat Dec 5, 2026 and Wed Feb 10, 2027 (7 PM beginner partner dance lesson, band from 8 PM)",
+          "cover": "$10 (Dec 5, 2026) / $20 (Feb 10, 2027)",
+          "notes": "2635 Gallatin Pike, Nashville, TN 37216. 21+."
+        }
+      ],
+      "sourceUrl": "https://skinnydennisnashville.com/calendar/",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "moonlighters-big-band-nashville",
+      "name": "Moonlighters Big Band",
+      "city": "Nashville",
+      "metro": "Nashville",
+      "state": "TN",
+      "styles": [
+        "East Coast Swing",
+        "Ballroom",
+        "Lindy Hop"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Nonprofit 20-piece Nashville big band performing for over 25 years, playing swing-era standards of Dorsey, Glenn Miller, Sinatra and Bobby Darin for dancing — waltz, two-step, foxtrot and swing. Played Metro Parks' 2026 Centennial Park Big Band Dance series (Aug 15, 2026).",
+      "members": [],
+      "website": "http://www.moonlighterstn.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Hendersonville First United Methodist Church (Snow Ball Dance)",
+          "city": "Hendersonville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "7:00 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Snow Ball Dance with The Moonlighters Big Band, Sat Jan 30, 2027, 7:00–10:00 PM",
+          "cover": "$15 advance",
+          "notes": "217 E Main St, Hendersonville, TN 37075. Organized by Stepping Out Social Dance / Sumner Ballroom, Latin and Swing."
+        }
+      ],
+      "sourceUrl": "https://www.meetup.com/steppingoutsocialdance/events/317404763/",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "merchants-of-cool-big-band",
+      "name": "Merchants of Cool Big Band",
+      "city": "Columbia",
+      "metro": "Nashville",
+      "state": "TN",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Ballroom"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Columbia, TN (Maury County) volunteer big band formed in 2006 and a member of the American Big Band Preservation Society, with a repertoire of more than 260 songs of the 1930s and 40s. Past performer in Metro Parks' Centennial Park Big Band Dance series.",
+      "members": [],
+      "website": "https://mocbigband458463180.wordpress.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": null,
+          "venueName": "Sevier Park Community Center (Sweetheart Big Band Dance)",
+          "city": "Nashville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "7:00 PM",
+          "endTime": "10:00 PM",
+          "scheduleText": "Sweetheart Big Band Dance, Sat Feb 13, 2027, 7:00–10:00 PM (free dance lesson; Dave Eastman MC)",
+          "cover": "$17.50–$20",
+          "notes": "3021 Lealand Ln, Nashville, TN 37204. Presented by Creative Parks Nashville and Metro Parks Music."
+        }
+      ],
+      "sourceUrl": "https://www.eventbrite.com/e/sweetheart-big-band-dance-tickets-2005108349048",
       "lastVerified": "2026-12-28"
     }
   ]

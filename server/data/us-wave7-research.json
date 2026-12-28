@@ -2626,6 +2626,133 @@
       "beginnerLesson": false,
       "website": "https://ladansecleveland.com/",
       "sourcePlatform": "official_website"
+    },
+    {
+      "id": "swingadelphia-monthly-wcs-concierge-ballroom-philadelphia",
+      "name": "Swingadelphia Monthly West Coast Swing Social (Concierge Ballroom)",
+      "organizer": "Swingadelphia Socials (Concierge Ballroom)",
+      "city": "Philadelphia",
+      "metro": "Philadelphia",
+      "state": "PA",
+      "address": "Concierge Ballroom, 30 S 7th St, Philadelphia, PA 19106",
+      "lat": 39.949866,
+      "lng": -75.152311,
+      "venueType": "ballroom",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "West Coast Swing"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd West Coast Swing social dancing with visiting and resident pro instructors; occasional mini Jack & Jill contests.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          6
+        ],
+        "lessonTime": "7:00 PM – 9:00 PM (workshops; 8:00 PM – 9:00 PM on some nights)",
+        "socialTime": "9:00 PM – 12:00 AM",
+        "scheduleSummary": "Monthly Saturday socials · Workshops 7:00–9:00 PM (Jan 30, 2027 starts 8:00 PM) · Social dancing 9:00 PM–12:00 AM. Verified 2027 dates: Sat Jan 30, Sat Feb 27, Sat Mar 27, 2027; site also lists Apr 16–18, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Workshops by visiting WSDC pros before the social (e.g., Erica Smith Feb 27, Steve Wilder Mar 27, 2027); Jan 30, 2027 'Back to Our Roots' night features the Waskos and Lindy Hopper Aaron Jones.",
+      "coverCharge": "$20 social only ($15 students) · $35–$50 with workshops ($25–$40 students)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://swingadelphia.com/",
+      "calendarUrl": "https://swingadelphia.com/events/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly West Coast Swing social in Center City created by Concierge Ballroom, with workshops by visiting pro-dancers, themed parties, friendly competitions, and DJ'd social dancing from 9 PM to midnight. Took over the monthly Philly WCS social slot after Philly Westie ended its socials in February 2026.",
+      "isCollegeClub": false
+    },
+    {
+      "id": "philly-bal-night-venetian-club-chestnut-hill",
+      "name": "Philly Bal Night – Monday Balboa (Venetian Club, Chestnut Hill)",
+      "organizer": "Philly Balboa",
+      "city": "Philadelphia",
+      "metro": "Philadelphia",
+      "state": "PA",
+      "address": "Venetian Club, 8030 Germantown Ave, Philadelphia, PA 19118",
+      "lat": 40.071412,
+      "lng": -75.201437,
+      "venueType": "hall",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Balboa"
+      ],
+      "musicType": "dj",
+      "musicNotes": "DJ'd social Balboa dance; all swing styles welcome, Balboa strongly encouraged.",
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 8:30 PM",
+        "socialTime": "8:30 PM – 10:00 PM",
+        "scheduleSummary": "Every other Monday · Topics lesson 7:00–7:45 PM, progressive foundations series 7:45–8:30 PM, open practice 7:00–8:30 PM · DJ'd social Balboa dance 8:30–10:00 PM. Listed dates: Nov 9 & 23, Dec 7 & 21, 2026; 2027 dates not yet posted as of Dec 28, 2026."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Progressive 4-class foundations series (no Balboa experience or partner required; not drop-in for brand-new dancers mid-series) plus an intermediate+ drop-in topics lesson.",
+      "coverCharge": "$20 lesson(s) + dance · $10 open practice + dance · sliding scale available",
+      "ageLimit": null,
+      "parkingNotes": "Parking lot behind the Venetian Club plus street parking out front.",
+      "website": "https://www.phillybalboa.com/",
+      "calendarUrl": "https://www.phillybalboa.com/services-8",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Philadelphia's Balboa hub, held every other Monday at the Venetian Club in Chestnut Hill. The revamped Philly Bal Night format offers a progressive foundations series, intermediate topics lessons, open practice, and a DJ'd social Balboa dance. Philly Balboa also hosts the Philly Balboa Weekend workshop (October).",
+      "isCollegeClub": false
+    },
+    {
+      "id": "sunnybrook-ballroom-first-sunday-swing-dance-pottstown",
+      "name": "1st Sunday Swing Dance at the Historic SunnyBrook Ballroom",
+      "organizer": "SoulJoel's at SunnyBrook",
+      "city": "Pottstown",
+      "metro": "Philadelphia",
+      "state": "PA",
+      "address": "The Historic SunnyBrook Ballroom, 50 Sunnybrook Rd, Pottstown, PA 19464",
+      "lat": 40.250252,
+      "lng": -75.611434,
+      "venueType": "ballroom",
+      "sizeTier": "large",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live bands rotate monthly: big bands such as Swing Fever Dance Band (WWII Dance, Mar 7, 2027) and M&J Big Band, plus 1950s–60s rock 'n' roll sock-hop bands (Flamin' Dick & the Hot Rods Feb 7, 2027; Richie and the High Street Rockers May 2, 2027).",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          1
+        ],
+        "lessonTime": "3:00 PM – 4:00 PM",
+        "socialTime": "4:00 PM – 7:00 PM",
+        "scheduleSummary": "1st Sunday of the month (select months) · Dance instruction 3:00–4:00 PM (free with ticket) · Open dance with live band 4:00–7:00 PM. Verified 2027 dates: Sun Feb 7 (sock hop), Sun Mar 7 (WWII Dance w/ Swing Fever), Sun May 2 (Richie & the High Street Rockers); plus a special Saturday swing dance with M&J Big Band on Jul 31, 2027."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly dance instruction 3:00–4:00 PM included with ticket purchase.",
+      "coverCharge": "$15 advance / $20 door (May 2, 2027: $20 advance / $25 door)",
+      "ageLimit": null,
+      "parkingNotes": "Free parking.",
+      "website": "https://souljoels.com/souljoels-at-sunnybrook/",
+      "calendarUrl": "https://souljoels.com/upcoming-events/",
+      "sourcePlatform": "venue_website",
+      "lastVerified": "2026-12-28",
+      "youtubeVideos": [],
+      "description": "Monthly Sunday afternoon swing dance series in the historic SunnyBrook Ballroom (built 1931) in Pottstown, Montgomery County. Each edition starts with beginner-friendly dance instruction, followed by open dancing to a live band on the ballroom's large dance floor. Some months are big-band swing dances and others are 1950s rock 'n' roll sock hops.",
+      "isCollegeClub": false
     }
   ],
   "bands": [
@@ -3436,6 +3563,96 @@
       ],
       "sourceUrl": "https://www.kcjo.org/tickets",
       "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "parlour-noir-philadelphia",
+      "name": "Parlour Noir",
+      "city": "Philadelphia",
+      "metro": "Philadelphia",
+      "state": "PA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "Vintage Swing / Traditional Jazz",
+      "bio": "Swinging six-piece vintage jazz ensemble from Philadelphia's Mt. Airy district, formed in 2017, with vocals, horns, piano, banjo/guitar, drums and upright bass. Plays repertoire from 1922–1945 plus originals written for the dance floor, and performs at swing dance weekends across the region.",
+      "members": [],
+      "website": "https://parlournoirjazz.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "sunnybrook-ballroom-first-sunday-swing-dance-pottstown",
+          "venueName": "The Historic SunnyBrook Ballroom",
+          "city": "Pottstown",
+          "frequency": "select_dates",
+          "dayOfWeek": "Thursday",
+          "startTime": "13:00",
+          "endTime": "16:00",
+          "scheduleText": "New Year's Eve Matinee dance with Parlour Noir, Thu Dec 31, 2026, 1:00–4:00 PM",
+          "cover": "$15 advance / $20 door",
+          "notes": "Afternoon dance party; doors 12 noon."
+        },
+        {
+          "venueId": null,
+          "venueName": "Advent Lutheran Church",
+          "city": "Harleysville",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "11:00",
+          "endTime": null,
+          "scheduleText": "Swing Dance at Advent Lutheran Church, Sun Jun 27, 2027, 11:00 AM (listed on Parlour Noir's schedule)",
+          "cover": null,
+          "notes": null
+        }
+      ],
+      "sourceUrl": "https://parlournoirjazz.com/schedule",
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "swing-fever-dance-band",
+      "name": "Swing Fever Dance Band",
+      "city": "Limekiln",
+      "metro": "Philadelphia",
+      "state": "PA",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "subgenre": "Big Band Swing",
+      "bio": "Nonprofit 19-piece big band, swinging since 1983, with vocalists and an emcee, recreating the big band sound of the 1930s and 1940s for swing dances across southeastern Pennsylvania.",
+      "members": [],
+      "website": "https://swingfeverband.com/",
+      "instagram": null,
+      "gigs": [
+        {
+          "venueId": "sunnybrook-ballroom-first-sunday-swing-dance-pottstown",
+          "venueName": "The Historic SunnyBrook Ballroom",
+          "city": "Pottstown",
+          "frequency": "select_dates",
+          "dayOfWeek": "Sunday",
+          "startTime": "16:00",
+          "endTime": "19:00",
+          "scheduleText": "World War II Dance w/ Swing Fever (1st Sunday Swing Dance), Sun Mar 7, 2027, open dance 4:00–7:00 PM",
+          "cover": "$15 advance / $20 door",
+          "notes": "Band dresses as Glenn Miller's US Army Air Corps Band; dance instruction 3:00–4:00 PM."
+        },
+        {
+          "venueId": null,
+          "venueName": "Mid-Atlantic Air Museum",
+          "city": "Reading",
+          "frequency": "select_dates",
+          "dayOfWeek": "Saturday",
+          "startTime": "19:00",
+          "endTime": "22:00",
+          "scheduleText": "WWII Hangar Dance, Sat Jun 5, 2027, 7:00–10:00 PM",
+          "cover": null,
+          "notes": "Outside the Philadelphia metro (Reading, PA)."
+        }
+      ],
+      "sourceUrl": "https://swingfeverband.com/performances",
+      "lastVerified": "2026-12-28"
     }
   ]
 }
