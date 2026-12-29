@@ -12,7 +12,7 @@ import { computeStats } from "../shared/stats";
 import type { SubmissionFilter, Venue } from "../shared/types";
 import { nominatimGeocode, type Geocoder } from "../server/geocode";
 import { getSceneViews, recordSceneView, resolveViewTarget } from "./views";
-import type { SpecialEvent } from "../shared/types";
+import type { Band, SpecialEvent } from "../shared/types";
 import { CLIENT_ID_PATTERN, formatIssues, reportSchema, submitSchema, voteSchema } from "../server/validation";
 import {
   CONTACT_STATUSES,
@@ -409,8 +409,8 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
   app.get("/events", async (c) => {
     return withEdgeCache(c, SEO_CACHE, async () => {
       const store = createD1Store(c.env.DB);
-      const events = await store.listSpecialEvents();
-      return c.html(renderEventsPageHtml(events), 200);
+      const [events, bands] = await Promise.all([store.listSpecialEvents(), store.listPerformerBands()]);
+      return c.html(renderEventsPageHtml(events, bands), 200);
     });
   });
 
@@ -443,7 +443,16 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
           venue = null;
         }
       }
-      return c.html(renderEventDetailHtml(event, { past: isSpecialEventPast(event), venue }), 200);
+      let bands: Band[] | undefined;
+      if (event.liveBand) {
+        try {
+          bands = await createD1Store(c.env.DB).listPerformerBands();
+        } catch {
+          // Performer URLs are optional; still render the event.
+          bands = undefined;
+        }
+      }
+      return c.html(renderEventDetailHtml(event, { past: isSpecialEventPast(event), venue, bands }), 200);
     });
   });
 
@@ -494,7 +503,8 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
           404,
         );
       }
-      return c.html(renderStatePageHtml(state), 200);
+      const extraVenues = await store.listCrossStateGigVenues(code, bands, venues);
+      return c.html(renderStatePageHtml(state, { extraVenues }), 200);
     }).then(async (res) => {
       if (res.status === 200) await scheduleSceneView(c, "state", code);
       return res;
@@ -532,7 +542,8 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
         );
       }
       const state = stateMap.get(city.state)!;
-      return c.html(renderCityPageHtml(city, state), 200);
+      const extraVenues = await store.listCrossStateGigVenues(stateCode, bands, venues);
+      return c.html(renderCityPageHtml(city, state, { extraVenues }), 200);
     }).then(async (res) => {
       if (res.status === 200) await scheduleSceneView(c, "city", rawSlug);
       return res;

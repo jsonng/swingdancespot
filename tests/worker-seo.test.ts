@@ -3,6 +3,7 @@ import path from "node:path";
 import { DatabaseSync, type SQLInputValue } from "node:sqlite";
 import type { D1Database, D1PreparedStatement, D1Result } from "@cloudflare/workers-types";
 import { beforeAll, describe, expect, it } from "vitest";
+import { citySlug } from "../worker/seo";
 import { createWorkerApp, type WorkerEnv } from "../worker/index";
 
 /**
@@ -315,5 +316,77 @@ describe("Cloudflare Worker SEO, Sitemap, Robots & Redirects", () => {
     const statsLd = extractJsonLdBlocks(statsHtml);
     expect(statsLd.length).toBe(1);
     expect((statsLd[0] as { "@type": string })["@type"]).toBe("CollectionPage");
+  });
+});
+
+describe("Cloudflare Worker event structured data", () => {
+  function collect(value: unknown, out: Record<string, unknown>[] = []): Record<string, unknown>[] {
+    if (Array.isArray(value)) value.forEach((v) => collect(v, out));
+    else if (value && typeof value === "object") {
+      const obj = value as Record<string, unknown>;
+      if (obj["@type"] === "DanceEvent") out.push(obj);
+      Object.values(obj).forEach((v) => collect(v, out));
+    }
+    return out;
+  }
+  async function load(url: string) {
+    const res = await req(url);
+    expect(res.status).toBe(200);
+    return collect(extractJsonLdBlocks(await res.text()));
+  }
+
+  it("serves enriched event data from D1 on listing, detail, city and state pages", async () => {
+    const row = sqlite.prepare("SELECT data FROM venues WHERE moderation_status = 'approved' AND state = 'ME' LIMIT 1").get() as { data: string } | undefined;
+    const bandRow = sqlite.prepare("SELECT id, data FROM bands WHERE state = 'MA' LIMIT 1").get() as { id: string; data: string };
+    const away = row ? JSON.parse(row.data) : null;
+    expect(away).not.toBeNull();
+    const gig = {
+      venueId: away.id, venueName: "Structured Data Test Venue", city: away.city,
+      frequency: "one-off", dayOfWeek: "Friday", startTime: "20:00", endTime: "23:00",
+      scheduleText: "December 31, 2027", cover: "$12", notes: null,
+    };
+    const band = { ...JSON.parse(bandRow.data), website: "https://performer.example.com/" };
+    const home = sqlite.prepare("SELECT data FROM venues WHERE moderation_status = 'approved' AND state = 'MA' LIMIT 1").get() as { data: string };
+    const homeVenue = JSON.parse(home.data);
+    const localGig = { ...gig, venueId: homeVenue.id, venueName: "Local Structured Data Test Venue", city: homeVenue.city };
+
+    const eventRow = sqlite.prepare("SELECT data FROM special_events LIMIT 1").get() as { data: string };
+    const e = {
+      ...JSON.parse(eventRow.data), id: "structured-data-test-event", date: "2027-12-31", endDate: null,
+      startTime: "8:00 PM", endTime: null, liveBand: band.name, coverCharge: "Free",
+    };
+    sqlite.prepare("UPDATE bands SET data = ? WHERE id = ?").run(JSON.stringify(band), bandRow.id);
+    const ins = sqlite.prepare("INSERT INTO band_gigs (band_id, venue_id, sort_order, data) VALUES (?, ?, -100, ?)");
+    const ids = [ins.run(bandRow.id, gig.venueId, JSON.stringify(gig)), ins.run(bandRow.id, localGig.venueId, JSON.stringify(localGig))]
+      .map((r) => r.lastInsertRowid);
+    sqlite.prepare("INSERT INTO special_events (id, data, date, end_date, state, venue_id) VALUES (?, ?, ?, NULL, ?, NULL)")
+      .run(e.id, JSON.stringify(e), e.date, e.state);
+    try {
+      const list = (await load("/events")).find((x) => String(x.url).endsWith("/" + e.id));
+      expect(list).toMatchObject({
+        endDate: "2027-12-31",
+        image: ["https://swingdancespot.com/icon-512.png"],
+        performer: { name: band.name, url: "https://performer.example.com/" },
+        offers: { price: "0", priceCurrency: "USD" },
+      });
+      const detail = await load("/events/" + e.id);
+      expect(detail[0]).toMatchObject({ endDate: "2027-12-31", offers: { price: "0" } });
+
+      const state = await load("/states/massachusetts");
+      const cross = state.find((x) => String(x.name).includes("Structured Data Test Venue") && !String(x.name).includes("Local Structured"));
+      expect((cross?.location as { address: unknown }).address).toMatchObject({ addressRegion: "ME", addressLocality: away.city });
+
+      const city = await load("/cities/" + citySlug(homeVenue.city, "MA"));
+      const local = city.find((x) => String(x.name).includes("Local Structured Data Test Venue"));
+      expect(local).toMatchObject({
+        startDate: "2027-12-31T20:00:00-05:00",
+        endDate: "2027-12-31T23:00:00-05:00",
+        offers: { price: "12", priceCurrency: "USD" },
+      });
+    } finally {
+      for (const id of ids) sqlite.prepare("DELETE FROM band_gigs WHERE id = ?").run(id);
+      sqlite.prepare("UPDATE bands SET data = ? WHERE id = ?").run(bandRow.data, bandRow.id);
+      sqlite.prepare("DELETE FROM special_events WHERE id = ?").run(e.id);
+    }
   });
 });

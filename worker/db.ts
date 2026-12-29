@@ -282,6 +282,26 @@ export function createD1Store(db: D1Database) {
     return toVenue(row, await communityFor(venueId, clientId));
   }
 
+  /** Approved venues outside the given state that are referenced by its bands' gigs. */
+  async function listCrossStateGigVenues(state: string, bands: Array<{ gigs: Array<{ venueId: string | null }> }>, known: Venue[]): Promise<Venue[]> {
+    const knownIds = new Set(known.map((v) => v.id));
+    const ids = [...new Set(bands.flatMap((b) => b.gigs.map((g) => g.venueId)).filter((id): id is string => !!id && !knownIds.has(id)))];
+    if (ids.length === 0) return [];
+    const res = await db
+      .prepare(
+        "SELECT " + VENUE_COLUMNS + " FROM venues WHERE moderation_status = 'approved' AND state <> ? AND id IN (SELECT value FROM json_each(?))",
+      )
+      .bind(state.trim().toUpperCase(), JSON.stringify(ids))
+      .all<VenueRow>();
+    return res.results.map((row) => toVenue(row, emptyCommunity()));
+  }
+
+  /** Band names and links, for matching performers in special-event structured data. */
+  async function listPerformerBands(): Promise<Band[]> {
+    const res = await db.prepare("SELECT data FROM bands ORDER BY sort_order ASC, rowid ASC").all<{ data: string }>();
+    return res.results.map((row) => ({ ...(JSON.parse(row.data) as Band), gigs: [] }));
+  }
+
   async function listVenuesByStateLight(state: string): Promise<Venue[]> {
     const code = state.trim().toUpperCase();
     const res = await db
@@ -985,6 +1005,8 @@ export function createD1Store(db: D1Database) {
   return {
     listVenues,
     listVenuesByStateLight,
+    listCrossStateGigVenues,
+    listPerformerBands,
     listRegions,
     listSitemapLocations,
     listStatesDirectoryCounts,

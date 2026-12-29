@@ -4,7 +4,12 @@
  */
 import { slugify } from "../shared/slug";
 import { activeNotice } from "../shared/notice";
-import { US_STATES, stateName } from "../shared/states";
+import { US_STATES, getStateTimeZone, stateName } from "../shared/states";
+import { zonedNow } from "../shared/schedule";
+import {
+  DEFAULT_EVENT_IMAGE, bandUrl, cityTimeZone, eventImage, eventOffer,
+  eventPerformers, eventStatus, postalAddress,
+} from "./event-ld";
 import { STATEWIDE_STATES } from "../shared/stats";
 import type { Band, BandGig, SpecialEvent, Venue } from "../shared/types";
 
@@ -376,6 +381,7 @@ interface PageShellOptions {
   description: string;
   canonicalPath: string;
   jsonLd: unknown[];
+  image?: string;
   currentNav?: "states" | "stats" | "map" | "events";
   body: string;
 }
@@ -400,9 +406,11 @@ function renderPageShell(opts: PageShellOptions): string {
   <meta property="og:title" content="${escapeHtml(opts.title)}" />
   <meta property="og:description" content="${escapeHtml(opts.description)}" />
   <meta property="og:url" content="${escapeHtml(canonical)}" />
+  <meta property="og:image" content="${escapeHtml(opts.image || DEFAULT_EVENT_IMAGE)}" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="${escapeHtml(opts.title)}" />
   <meta name="twitter:description" content="${escapeHtml(opts.description)}" />
+  <meta name="twitter:image" content="${escapeHtml(opts.image || DEFAULT_EVENT_IMAGE)}" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <style>${SHARED_CSS}</style>
@@ -585,45 +593,169 @@ function parseClock(value: string | null | undefined): string | null {
   return `${String(h).padStart(2, "0")}:${String(min).padStart(2, "0")}`;
 }
 
-function gigToEventJsonLd(band: Band, gig: BandGig): Record<string, unknown> {
+/** End of an event from its recorded end time, or the same date when no end is known. */
+function datesWithEnd(date: string, start: string | null, end: string | null, tz: string): { startDate: string; endDate: string } {
+  const startDate = eventDateTime(date, start, tz);
+  if (!end) return { startDate, endDate: date };
+  const endDay = start && end < start ? addDaysIso(date, 1) : date;
+  return { startDate, endDate: eventDateTime(endDay, end, tz) };
+}
+
+function endClock(value: string | null | undefined): string | null {
+  if (!value) return null;
+  const s = value.trim();
+  if (/^midnight$/i.test(s)) return "00:00";
+  if (/^noon$/i.test(s)) return "12:00";
+  return parseClock(s.replace(/\s*\((?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\)\s*$/i, ""));
+}
+
+function validIsoDate(date: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return false;
+  const d = new Date(date + "T00:00:00Z");
+  return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === date;
+}
+
+/** Dates for gigs whose stored schedule identifies a specific day or a continuous date range. */
+function gigScheduleDates(gig: BandGig): { date: string; endDate?: string } | null {
+  const existing = oneOffGigDate(gig);
+  if (existing) return validIsoDate(existing) ? { date: existing } : null;
+
+  const frequency = (gig.frequency || "").toLowerCase();
+  const text = gig.scheduleText || "";
+  const found = [...text.matchAll(MONTH_DAY_RE)];
+  if (found.length !== 1) return null;
+  const m = found[0];
+  const rest = text.slice(0, m.index ?? 0) + text.slice((m.index ?? 0) + m[0].length);
+  if (MONTH_DAY_ANY_RE.test(rest)) return null;
+
+  const month = MONTHS[m[1].slice(0, 3).toLowerCase()];
+  const prefix = m[4] + "-" + String(month).padStart(2, "0") + "-";
+  const date = prefix + String(Number(m[2])).padStart(2, "0");
+  if (m[3]) {
+    if (!["one-off", "annual", "select_dates"].includes(frequency)) return null;
+    if (/e[.]g[.]|for example|verified|usually/i.test(text)) return null;
+    const endDate = prefix + String(Number(m[3])).padStart(2, "0");
+    return validIsoDate(date) && validIsoDate(endDate) && endDate >= date ? { date, endDate } : null;
+  }
+  if (!["select_dates", "annual", "occasional"].includes(frequency)) return null;
+  // Skip examples, verification dates and dates mentioned as history within a series.
+  if (/e[.]g[.]|for example|verified|usually|roughly|select|played|through|until|also listed|early show|late show|cancel|updated|no upcoming|including/i.test(text)) return null;
+  return validIsoDate(date) ? { date } : null;
+}
+
+function gigToEventJsonLd(band: Band, gig: BandGig, ctx: { venues: Map<string, Venue>; pagePath: string }): Record<string, unknown> {
   const url = safeHref(band.website) || safeHref(band.sourceUrl);
-  const date = oneOffGigDate(gig);
+  const linkedVenue = gig.venueId ? ctx.venues.get(gig.venueId) : undefined;
+  // Some gigs link to a dance series held in different cities; don't copy another city's address.
+  const alternateMatch = /(?:^|[,;(] )([A-Z][A-Za-z]+(?: [A-Z][A-Za-z]+)*),? ([A-Z]{2}) venue(?=[ ;,)])/.exec(gig.scheduleText || "");
+  const alternate = alternateMatch && US_STATES[alternateMatch[2]] && linkedVenue &&
+    alternateMatch[2] !== (linkedVenue.state || "").toUpperCase()
+      ? { city: alternateMatch[1], state: alternateMatch[2] }
+      : null;
+  const differentCity = !!alternate || (!!linkedVenue && !!gig.city && slugify(linkedVenue.city) !== slugify(gig.city));
+  const venue = differentCity ? undefined : linkedVenue;
+  let city = venue?.city || gig.city;
+  let state = (venue?.state || band.state || "TX").toUpperCase();
+  let country = "US";
+  if (!venue && gig.city) {
+    const explicit = /^(.+?),\s*(.+)$/.exec(gig.city.trim());
+    if (explicit && US_STATES[explicit[2].trim().toUpperCase()] && explicit[2].trim().length === 2) {
+      city = explicit[1].trim();
+      state = explicit[2].trim().toUpperCase();
+    } else if (explicit && /^Taiwan$/i.test(explicit[2].trim())) {
+      city = explicit[1].trim();
+      state = "";
+      country = "TW";
+    }
+  }
+  if (alternate) {
+    city = alternate.city;
+    state = alternate.state;
+  }
+  const tz = country === "TW" ? "Asia/Taipei" : cityTimeZone(state, city, getStateTimeZone(state));
+  const days = gigScheduleDates(gig);
   const clock = parseClock(gig.startTime);
+  const end = endClock(gig.endTime);
+  let dates: { startDate: string; endDate: string } | null = null;
+  if (days?.endDate) {
+    dates = {
+      startDate: eventDateTime(days.date, clock, tz),
+      endDate: end ? eventDateTime(days.endDate, end, tz) : days.endDate,
+    };
+  } else if (days) {
+    dates = datesWithEnd(days.date, clock, end, tz);
+  }
   const weekly = gig.frequency === "weekly" && gig.dayOfWeek && SCHEMA_DAYS.has(gig.dayOfWeek);
+  const performerUrl = bandUrl(band);
+  const pageUrl = SITE_ORIGIN + ctx.pagePath;
+  const venueUrl = venue
+    ? SITE_ORIGIN + "/cities/" + citySlug(venue.city, (venue.state || state).toUpperCase()) + "#venue-" + encodeURIComponent(venue.id)
+    : null;
+  const organizer = venue?.organizer?.trim();
+  const organizerUrl = organizer && venue
+    ? (organizer.toLowerCase() === venue.name.trim().toLowerCase() ? safeHref(venue.website) : null)
+    : null;
+  const past = dates ? dates.endDate.slice(0, 10) < addDaysIso(zonedNow(new Date(), tz).date, -1) : false;
+  // A different location may give its full street address at the start of the gig notes.
+  const notesAddress = differentCity && gig.notes ? gig.notes.split(". ")[0].trim().replace(/[.]$/, "") : "";
+  const useNotesAddress = !!notesAddress && /^[0-9].+/.test(notesAddress) &&
+    notesAddress.toLowerCase().includes(", " + city.toLowerCase() + ", " + state.toLowerCase());
+  const address = postalAddress(
+    venue && !venue.locationApproximate ? venue.address : useNotesAddress ? notesAddress : null,
+    city, state,
+  );
+  if (country !== "US") delete address.addressRegion;
+  address.addressCountry = country;
+
   return {
     "@type": "DanceEvent",
-    ...(date ? { startDate: clock ? `${date}T${clock}` : date } : {}),
+    ...(dates ?? {}),
     ...(weekly
       ? {
           eventSchedule: {
             "@type": "Schedule",
             repeatFrequency: "P1W",
-            byDay: `https://schema.org/${gig.dayOfWeek}`,
+            byDay: "https://schema.org/" + gig.dayOfWeek,
             ...(clock ? { startTime: clock } : {}),
+            ...(end ? { endTime: end } : {}),
           },
         }
       : {}),
-    name: `${band.name} Live Swing Dance at ${gig.venueName}`,
-    description: gig.notes || `${band.name} (${band.subgenre}) performing live swing music at ${gig.venueName} — ${gig.scheduleText}.`,
+    name: band.name + " Live Swing Dance at " + gig.venueName,
+    description: gig.notes || band.name + " (" + band.subgenre + ") performing live swing music at " + gig.venueName + " — " + gig.scheduleText + ".",
+    image: eventImage(gig),
+    eventStatus: eventStatus(gig, gig.scheduleText),
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     location: {
       "@type": "Place",
       name: gig.venueName,
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: gig.city,
-        addressRegion: band.state,
-        addressCountry: "US",
-      },
+      address,
+      ...(venue && !venue.locationApproximate && typeof venue.lat === "number" && typeof venue.lng === "number" && Number.isFinite(venue.lat) && Number.isFinite(venue.lng)
+        ? { geo: { "@type": "GeoCoordinates", latitude: venue.lat, longitude: venue.lng } }
+        : {}),
     },
-    performer: {
-      "@type": "MusicGroup",
-      name: band.name,
-      genre: band.subgenre,
-    },
+    ...(organizer ? { organizer: { "@type": "Organization", name: organizer, ...(organizerUrl ? { url: organizerUrl } : {}) } } : {}),
+    ...(band.name?.trim()
+      ? {
+          performer: {
+            "@type": "MusicGroup",
+            name: band.name,
+            ...(band.subgenre ? { genre: band.subgenre } : {}),
+            ...(performerUrl ? { url: performerUrl } : {}),
+          },
+        }
+      : {}),
+    offers: eventOffer({
+      record: gig,
+      cover: gig.cover,
+      url: url || venueUrl || pageUrl,
+      date: days?.date ?? null,
+      past,
+    }),
     ...(url ? { url } : {}),
   };
 }
+
 
 /** CollectionPage wrapper describing a city/state directory page, using only that page's own data. */
 function collectionPageLd(opts: {
@@ -884,7 +1016,18 @@ export function stateSeoDescription(state: StateSummary, weeklyCount: number, to
   return out;
 }
 
-export function renderStatePageHtml(state: StateSummary): string {
+export interface GigSeoContext {
+  /** Approved venues in other states that host gigs by this state's bands. */
+  extraVenues?: Venue[];
+}
+
+function gigLdContext(state: StateSummary, pagePath: string, ctx?: GigSeoContext): { venues: Map<string, Venue>; pagePath: string } {
+  const venues = new Map<string, Venue>();
+  for (const v of [...state.venues, ...(ctx?.extraVenues ?? [])]) venues.set(v.id, v);
+  return { venues, pagePath };
+}
+
+export function renderStatePageHtml(state: StateSummary, ctx?: GigSeoContext): string {
   const weeklyCount = state.venues.filter((v) => v.schedule.frequency === "weekly").length;
   const title = stateSeoTitle(state);
   const topCityNames = state.cities
@@ -900,6 +1043,7 @@ export function renderStatePageHtml(state: StateSummary): string {
     )
     .join("\n");
 
+  const stateGigContext = gigLdContext(state, "/states/" + state.slug, ctx);
   const venueCards = state.venues.map((v) => renderVenueCard(v, true)).join("\n");
   const bandCards = state.bands.map((b) => renderBandCard(b)).join("\n");
   const gigEntries: { band: Band; gig: BandGig }[] = [];
@@ -949,7 +1093,7 @@ export function renderStatePageHtml(state: StateSummary): string {
       itemListElement: gigEntries.slice(0, 30).map(({ band, gig }, idx) => ({
         "@type": "ListItem",
         position: idx + 1,
-        item: gigToEventJsonLd(band, gig),
+        item: gigToEventJsonLd(band, gig, stateGigContext),
       })),
     });
   }
@@ -1008,7 +1152,7 @@ ${gigCards}
   });
 }
 
-export function renderCityPageHtml(city: CitySummary, state: StateSummary): string {
+export function renderCityPageHtml(city: CitySummary, state: StateSummary, ctx?: GigSeoContext): string {
   const weeklyCount = city.venues.filter((v) => v.schedule.frequency === "weekly").length;
   const normCity = slugify(city.city);
   const normMetro = slugify(city.metro);
@@ -1027,6 +1171,7 @@ export function renderCityPageHtml(city: CitySummary, state: StateSummary): stri
   const title = citySeoTitle(city, cityBands.length);
   const description = citySeoDescription(city, state.name, weeklyCount, cityBands.length);
 
+  const cityGigContext = gigLdContext(state, "/cities/" + city.slug, ctx);
   const venueCards = city.venues.map((v) => renderVenueCard(v, false)).join("\n");
   const bandCards = cityBands.map((b) => renderBandCard(b)).join("\n");
   const gigCards = gigEntries.map(({ band, gig }) => renderGigCard(band, gig)).join("\n");
@@ -1082,7 +1227,7 @@ export function renderCityPageHtml(city: CitySummary, state: StateSummary): stri
       itemListElement: gigEntries.slice(0, 20).map(({ band, gig }, idx) => ({
         "@type": "ListItem",
         position: idx + 1,
-        item: gigToEventJsonLd(band, gig),
+        item: gigToEventJsonLd(band, gig, cityGigContext),
       })),
     });
   }
@@ -1532,6 +1677,7 @@ export function injectSpaSeoHtml(
     `    <meta property="og:title" content="${escapeHtml(title)}" />`,
     `    <meta property="og:description" content="${escapeHtml(description)}" />`,
     `    <meta property="og:url" content="${escapeHtml(canonical)}" />`,
+`    <meta property="og:image" content="${DEFAULT_EVENT_IMAGE}" />`,
     `    <meta name="twitter:card" content="summary" />`,
     `    <meta name="twitter:title" content="${escapeHtml(title)}" />`,
     `    <meta name="twitter:description" content="${escapeHtml(description)}" />`,
@@ -1685,66 +1831,79 @@ function eventDateTime(date: string, clock: string | null, tz: string | null | u
   return `${date}T${clock}:00${sign}${String(Math.floor(abs / 60)).padStart(2, "0")}:${String(abs % 60).padStart(2, "0")}`;
 }
 
-function specialEventDates(e: SpecialEvent): { startDate: string; endDate?: string } {
-  const start = parseClock(e.startTime);
-  const startDate = eventDateTime(e.date, start, e.timezone);
-  const end = parseClock(e.endTime);
-  if (!end) return e.endDate ? { startDate, endDate: e.endDate } : { startDate };
-  let endDay = e.endDate ?? e.date;
+function specialEventDates(e: SpecialEvent): { startDate: string; endDate: string } {
+  const tz = e.timezone || getStateTimeZone(e.state || "TX");
+  let start = parseClock(e.startTime);
+  // A weekday-prefixed time such as "Fri 7:15 PM" is usable when it matches the start date.
+  if (!start && e.startTime && validIsoDate(e.date)) {
+    const m = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\s+(.+)$/i.exec(e.startTime.trim());
+    if (m) {
+      const day = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][new Date(e.date + "T00:00:00Z").getUTCDay()];
+      if (day.toLowerCase() === m[1].toLowerCase()) start = parseClock(m[2]);
+    }
+  }
+  const startDate = eventDateTime(e.date, start, tz);
+  const end = endClock(e.endTime);
+  if (!end) {
+    if (e.endDate) return { startDate, endDate: e.endDate };
+    // Use a time range recorded in the start field itself, when present.
+    const range = e.startTime ? /^.+?\s*[–—]\s*(.+)$/.exec(e.startTime) : null;
+    const rangeEnd = range ? endClock(range[1]) : null;
+    if (rangeEnd && start) return datesWithEnd(e.date, start, rangeEnd, tz);
+    return { startDate, endDate: e.date };
+  }
+  let endDay = e.endDate || e.date;
   // An end time earlier than the start time on a single-day event means it finishes after midnight.
-  if (!e.endDate && start && end < start) endDay = addDaysIso(e.date, 1);
-  return { startDate, endDate: eventDateTime(endDay, end, e.timezone) };
+  if (!e.endDate && end < (start ?? "") && start) endDay = addDaysIso(e.date, 1);
+  // With no known start, an end shortly after midnight still follows an implied evening event.
+  if (!e.endDate && !start && end === "00:00") endDay = addDaysIso(e.date, 1);
+  return { startDate, endDate: eventDateTime(endDay, end, tz) };
 }
 
-/** Offer only from unambiguous cover text ("$10", "$10/person", "Free", "No cover") or a ticket link. */
-function specialEventOffers(e: SpecialEvent): Record<string, unknown> | null {
-  const ticket = safeHref(e.ticketUrl);
-  let price: string | null = null;
-  const cover = (e.coverCharge ?? "").trim();
-  if (/^(free|free entry|free admission|no cover)\.?$/i.test(cover)) price = "0";
-  const m = /^\$(\d+(?:\.\d{1,2})?)(?:\s*(?:\/|per)\s*person)?$/i.exec(cover);
-  if (m) price = m[1];
-  if (price === null && !ticket) return null;
-  return {
-    "@type": "Offer",
-    ...(ticket ? { url: ticket } : {}),
-    ...(price !== null ? { price, priceCurrency: "USD" } : {}),
-  };
-}
-
-function specialEventJsonLd(e: SpecialEvent, opts: { past: boolean }): Record<string, unknown> {
+function specialEventJsonLd(e: SpecialEvent, opts: { past: boolean; bands?: Band[] }): Record<string, unknown> {
   const stateCode = (e.state || "TX").toUpperCase();
   const dates = specialEventDates(e);
-  const offers = opts.past ? null : specialEventOffers(e);
+  const pageUrl = SITE_ORIGIN + "/events/" + e.id;
   const organizerUrl = safeHref(e.website);
+  const offers = eventOffer({
+    record: e,
+    cover: e.coverCharge,
+    url: (opts.past ? null : safeHref(e.ticketUrl)) || safeHref(e.website) || pageUrl,
+    date: e.date,
+    past: opts.past,
+    description: e.description,
+  });
+  const performers = eventPerformers(e.liveBand, opts.bands ?? []);
+  const uncertainVenue = /\bTBA\b|to be announced/i.test((e.venueName || "") + " " + (e.address || ""));
+  const address = uncertainVenue
+    ? postalAddress(null, e.city, stateCode)
+    : postalAddress(e.address, e.city, stateCode);
   return {
     "@type": "DanceEvent",
     name: e.title,
-    url: `${SITE_ORIGIN}/events/${e.id}`,
+    url: pageUrl,
+    image: eventImage(e),
     startDate: dates.startDate,
-    ...(dates.endDate ? { endDate: dates.endDate } : {}),
+    endDate: dates.endDate,
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-    eventStatus: "https://schema.org/EventScheduled",
+    eventStatus: eventStatus(e, e.title),
     location: {
       "@type": "Place",
-      name: e.venueName,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: e.address,
-        addressLocality: e.city,
-        addressRegion: stateCode,
-        addressCountry: "US",
-      },
-      ...(Number.isFinite(e.lat) && Number.isFinite(e.lng)
+      name: e.venueName || e.city,
+      address,
+      ...(!uncertainVenue && typeof e.lat === "number" && typeof e.lng === "number" && Number.isFinite(e.lat) && Number.isFinite(e.lng)
         ? { geo: { "@type": "GeoCoordinates", latitude: e.lat, longitude: e.lng } }
         : {}),
     },
-    organizer: { "@type": "Organization", name: e.organizer, ...(organizerUrl ? { url: organizerUrl } : {}) },
-    ...(e.liveBand ? { performer: { "@type": "MusicGroup", name: e.liveBand } } : {}),
+    ...(e.organizer?.trim()
+      ? { organizer: { "@type": "Organization", name: e.organizer, ...(organizerUrl ? { url: organizerUrl } : {}) } }
+      : {}),
+    ...(performers.length === 1 ? { performer: performers[0] } : performers.length > 1 ? { performer: performers } : {}),
     ...(e.description ? { description: e.description } : {}),
-    ...(offers ? { offers } : {}),
+    offers,
   };
 }
+
 
 function shortMonthDay(iso: string): string {
   const parts = iso.split("-").map(Number);
@@ -1774,7 +1933,7 @@ export function eventSeoTitle(e: SpecialEvent, past: boolean): string {
   return clampWords(e.title, 60);
 }
 
-export function renderEventsPageHtml(events: SpecialEvent[]): string {
+export function renderEventsPageHtml(events: SpecialEvent[], bands: Band[] = []): string {
   const statesSet = new Set(events.map((e) => (e.state || "TX").toUpperCase()));
   const byDate = new Map<string, SpecialEvent[]>();
   for (const e of events) {
@@ -1834,7 +1993,7 @@ ${dayEvents.map(renderSpecialEventCard).join("\n")}
   const eventJsonLdItems = events.map((e, i) => ({
     "@type": "ListItem",
     position: i + 1,
-    item: specialEventJsonLd(e, { past: false }),
+    item: specialEventJsonLd(e, { past: false, bands }),
   }));
 
   const jsonLd: Record<string, unknown>[] = [
@@ -1909,7 +2068,7 @@ export interface EventVenueLink {
   state: string;
 }
 
-export function renderEventDetailHtml(e: SpecialEvent, opts: { past: boolean; venue: EventVenueLink | null }): string {
+export function renderEventDetailHtml(e: SpecialEvent, opts: { past: boolean; venue: EventVenueLink | null; bands?: Band[] }): string {
   const stateCode = (e.state || "TX").toUpperCase();
   const cSlug = citySlug(e.city, stateCode);
   const sSlug = stateSlugFromCode(stateCode);
@@ -2004,7 +2163,7 @@ export function renderEventDetailHtml(e: SpecialEvent, opts: { past: boolean; ve
         { "@type": "ListItem", position: 3, name: e.title, item: `${SITE_ORIGIN}/events/${e.id}` },
       ],
     },
-    { "@context": "https://schema.org", ...specialEventJsonLd(e, { past: opts.past }) },
+    { "@context": "https://schema.org", ...specialEventJsonLd(e, { past: opts.past, bands: opts.bands }) },
   ];
 
   const body = `  <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -2036,6 +2195,7 @@ ${banner}
     title,
     description,
     canonicalPath: `/events/${e.id}`,
+    image: eventImage(e)[0],
     jsonLd,
     currentNav: "events",
     body,
