@@ -41,11 +41,11 @@ describe("nationwide state support", () => {
     const bcols = (db.prepare("PRAGMA table_info(bands)").all() as { name: string }[]).map((c) => c.name);
     expect(vcols).toContain("state");
     expect(bcols).toContain("state");
-    expect(db.prepare("SELECT COUNT(*) AS n FROM venues WHERE state = 'TX'").get()).toEqual({ n: 71 });
-    expect(db.prepare("SELECT COUNT(*) AS n FROM bands WHERE state = 'TX'").get()).toEqual({ n: 15 });
+    expect(db.prepare("SELECT COUNT(*) AS n FROM venues WHERE state = 'TX'").get()).toEqual({ n: 72 });
+    expect(db.prepare("SELECT COUNT(*) AS n FROM bands WHERE state = 'TX'").get()).toEqual({ n: 16 });
     // Idempotent.
     migrateStates(db);
-    expect(db.prepare("SELECT COUNT(*) AS n FROM venues").get()).toEqual({ n: 722 });
+    expect(db.prepare("SELECT COUNT(*) AS n FROM venues").get()).toEqual({ n: 723 });
     db.close();
   });
 
@@ -98,8 +98,8 @@ describe("nationwide state support", () => {
     }
     // Pending submissions stay hidden until approved.
     let regions = await request(app).get("/api/regions").expect(200);
-    expect(regions.body.totalVenues).toBe(722);
-    expect(regions.body.states.find((s: { code: string }) => s.code === "TX")).toMatchObject({ code: "TX", name: "Texas", count: 71 });
+    expect(regions.body.totalVenues).toBe(723);
+    expect(regions.body.states.find((s: { code: string }) => s.code === "TX")).toMatchObject({ code: "TX", name: "Texas", count: 72 });
     expect(regions.body.states.map((s: { code: string }) => s.code).sort()).toEqual(["AL", "AR", "AZ", "CA", "CO", "CT", "DC", "FL", "GA", "IA", "ID", "IL", "IN", "KS", "KY", "LA", "MA", "MD", "ME", "MI", "MN", "MO", "NC", "NE", "NJ", "NM", "NV", "NY", "OH", "OK", "OR", "PA", "RI", "SC", "TN", "TX", "UT", "VA", "WA", "WI", "WV"]);
 
     for (const id of ids) {
@@ -107,7 +107,7 @@ describe("nationwide state support", () => {
     }
 
     const all = await request(app).get("/api/venues").expect(200);
-    expect(all.body.venues).toHaveLength(724);
+    expect(all.body.venues).toHaveLength(725);
     expect(all.body.venues.every((v: { state: string }) => typeof v.state === "string")).toBe(true);
 
     const ny = await request(app).get("/api/venues?state=NY").expect(200);
@@ -115,7 +115,7 @@ describe("nationwide state support", () => {
     expect(ny.body.venues.every((v: { state: string }) => v.state === "NY")).toBe(true);
 
     const tx = await request(app).get("/api/venues?state=tx").expect(200);
-    expect(tx.body.venues).toHaveLength(71);
+    expect(tx.body.venues).toHaveLength(72);
 
     const metro = await request(app).get("/api/venues?metro=New%20York%20City").expect(200);
     expect(metro.body.venues).toHaveLength(18); // 17 seeded NYC venues + the approved test submission
@@ -143,16 +143,16 @@ describe("nationwide state support", () => {
     expect(ne.body.venues.some((v: { state: string }) => v.state === "NY")).toBe(true);
     expect(ne.body.venues.some((v: { state: string }) => v.state === "MA")).toBe(true);
     const texas = await request(app).get("/api/venues?bounds=25.8,-106.7,36.6,-93.5").expect(200);
-    expect(texas.body.venues).toHaveLength(91); // 71 Texas + 11 New Mexico venues inside the box (Wave 6) + 7 Oklahoma + 2 Arkansas (Fayetteville)
+    expect(texas.body.venues).toHaveLength(92); // 72 Texas + 11 New Mexico venues inside the box (Wave 6) + 7 Oklahoma + 2 Arkansas (Fayetteville)
 
     await request(app).get("/api/venues?bounds=1,2,3").expect(400);
     await request(app).get("/api/venues?state=ZZ").expect(400);
 
     regions = await request(app).get("/api/regions").expect(200);
-    expect(regions.body.totalVenues).toBe(724);
+    expect(regions.body.totalVenues).toBe(725);
     expect(regions.body.states.map((s: { code: string; count: number }) => [s.code, s.count])).toEqual([
       ["CA", 103],
-      ["TX", 71],
+      ["TX", 72],
       ["NY", 33],
       ["CO", 28],
       ["IL", 27],
@@ -194,10 +194,10 @@ describe("nationwide state support", () => {
       ["DC", 2],
     ]);
     const txState = regions.body.states.find((s: { code: string }) => s.code === "TX");
-    expect(txState.metros.reduce((a: number, m: { count: number }) => a + m.count, 0)).toBe(71);
+    expect(txState.metros.reduce((a: number, m: { count: number }) => a + m.count, 0)).toBe(72);
 
     const bandsTx = await request(app).get("/api/bands?state=TX").expect(200);
-    expect(bandsTx.body.bands).toHaveLength(15);
+    expect(bandsTx.body.bands).toHaveLength(16);
     expect(bandsTx.body.bands[0].state).toBe("TX");
     const bandsNy = await request(app).get("/api/bands?state=NY").expect(200);
     expect(bandsNy.body.bands).toHaveLength(12);
@@ -236,15 +236,15 @@ describe("nationwide state support", () => {
 });
 
 describe("nationwide US seed (Wave 1 + Wave 2 + regional expansions)", () => {
-  it("seeds 722 approved venues and 249 bands across 41 states/DC, idempotently", async () => {
+  it("seeds 723 approved venues and 250 bands across 41 states/DC, idempotently", async () => {
     const { file, db } = makeApp();
     db.close();
     const reopened = openDatabase(file); // second startup must not duplicate anything
     const count = (sql: string) => (reopened.prepare(sql).get() as { n: number }).n;
-    expect(count("SELECT COUNT(*) AS n FROM venues")).toBe(722);
-    expect(count("SELECT COUNT(*) AS n FROM venues WHERE moderation_status = 'approved' AND origin = 'seed'")).toBe(722);
-    expect(count("SELECT COUNT(*) AS n FROM bands")).toBe(249);
-    expect(count("SELECT COUNT(DISTINCT id) AS n FROM venues")).toBe(722);
+    expect(count("SELECT COUNT(*) AS n FROM venues")).toBe(723);
+    expect(count("SELECT COUNT(*) AS n FROM venues WHERE moderation_status = 'approved' AND origin = 'seed'")).toBe(723);
+    expect(count("SELECT COUNT(*) AS n FROM bands")).toBe(250);
+    expect(count("SELECT COUNT(DISTINCT id) AS n FROM venues")).toBe(723);
     expect(
       reopened.prepare("SELECT state, COUNT(*) AS n FROM venues GROUP BY state ORDER BY state").all(),
     ).toEqual([
@@ -283,7 +283,7 @@ describe("nationwide US seed (Wave 1 + Wave 2 + regional expansions)", () => {
       { state: "RI", n: 6 },
       { state: "SC", n: 24 },
       { state: "TN", n: 18 },
-      { state: "TX", n: 71 },
+      { state: "TX", n: 72 },
       { state: "UT", n: 19 },
       { state: "VA", n: 21 },
       { state: "WA", n: 20 },
@@ -327,7 +327,7 @@ describe("nationwide US seed (Wave 1 + Wave 2 + regional expansions)", () => {
       { state: "RI", n: 3 },
       { state: "SC", n: 2 },
       { state: "TN", n: 10 },
-      { state: "TX", n: 15 },
+      { state: "TX", n: 16 },
       { state: "UT", n: 3 },
       { state: "VA", n: 5 },
       { state: "WA", n: 9 },
@@ -346,12 +346,12 @@ describe("nationwide US seed (Wave 1 + Wave 2 + regional expansions)", () => {
   it("lists all 41 states/DC in /api/regions and filters venues by each new state", async () => {
     const { db, app } = makeApp();
     const regions = await request(app).get("/api/regions").expect(200);
-    expect(regions.body.totalVenues).toBe(722);
+    expect(regions.body.totalVenues).toBe(723);
     const counts = Object.fromEntries(
       regions.body.states.map((s: { code: string; count: number }) => [s.code, s.count]),
     );
-    expect(counts).toEqual({ TX: 71, CA: 102, NY: 32, IL: 27, WA: 20, LA: 10, CO: 28, MA: 23, DC: 2, MD: 14, VA: 21, GA: 13, OR: 18, FL: 20, NC: 17, MN: 16, TN: 18, AZ: 17, UT: 19, NV: 12, NM: 12, PA: 19, MI: 16, OH: 15, MO: 14, OK: 7, KY: 10, NJ: 10, SC: 24, WI: 8, IN: 7, IA: 5, ID: 17, CT: 10, AL: 11, NE: 6, KS: 8, AR: 7, ME: 4, RI: 6, WV: 6 });
-    for (const [state, n] of [["NY", 32], ["CA", 102], ["CO", 28], ["IL", 27], ["LA", 10], ["WA", 20], ["TX", 71], ["MA", 23], ["DC", 2], ["MD", 14], ["VA", 21], ["GA", 13], ["OR", 18], ["FL", 20], ["NC", 17], ["MN", 16], ["TN", 18], ["AZ", 17], ["UT", 19], ["NV", 12], ["NM", 12], ["PA", 19], ["MI", 16], ["OH", 15], ["MO", 14], ["OK", 7], ["KY", 10], ["NJ", 10], ["SC", 24], ["WI", 8], ["IN", 7], ["IA", 5], ["ID", 17], ["CT", 10], ["AL", 11], ["NE", 6], ["KS", 8], ["AR", 7], ["ME", 4], ["RI", 6], ["WV", 6]] as const) {
+    expect(counts).toEqual({ TX: 72, CA: 102, NY: 32, IL: 27, WA: 20, LA: 10, CO: 28, MA: 23, DC: 2, MD: 14, VA: 21, GA: 13, OR: 18, FL: 20, NC: 17, MN: 16, TN: 18, AZ: 17, UT: 19, NV: 12, NM: 12, PA: 19, MI: 16, OH: 15, MO: 14, OK: 7, KY: 10, NJ: 10, SC: 24, WI: 8, IN: 7, IA: 5, ID: 17, CT: 10, AL: 11, NE: 6, KS: 8, AR: 7, ME: 4, RI: 6, WV: 6 });
+    for (const [state, n] of [["NY", 32], ["CA", 102], ["CO", 28], ["IL", 27], ["LA", 10], ["WA", 20], ["TX", 72], ["MA", 23], ["DC", 2], ["MD", 14], ["VA", 21], ["GA", 13], ["OR", 18], ["FL", 20], ["NC", 17], ["MN", 16], ["TN", 18], ["AZ", 17], ["UT", 19], ["NV", 12], ["NM", 12], ["PA", 19], ["MI", 16], ["OH", 15], ["MO", 14], ["OK", 7], ["KY", 10], ["NJ", 10], ["SC", 24], ["WI", 8], ["IN", 7], ["IA", 5], ["ID", 17], ["CT", 10], ["AL", 11], ["NE", 6], ["KS", 8], ["AR", 7], ["ME", 4], ["RI", 6], ["WV", 6]] as const) {
       const res = await request(app).get("/api/venues").query({ state }).expect(200);
       expect(res.body.venues).toHaveLength(n);
       for (const v of res.body.venues as { state: string; lat: number; lng: number }[]) {
@@ -360,7 +360,7 @@ describe("nationwide US seed (Wave 1 + Wave 2 + regional expansions)", () => {
       }
     }
     const health = await request(app).get("/api/health").expect(200);
-    expect(health.body.venues).toBe(722);
+    expect(health.body.venues).toBe(723);
     db.close();
   });
 
@@ -374,7 +374,7 @@ describe("nationwide US seed (Wave 1 + Wave 2 + regional expansions)", () => {
     const stout = await request(app).get("/api/bands").query({ q: "Jonathan Stout" }).expect(200);
     expect((stout.body.bands as { state: string }[]).map((b) => b.state)).toEqual(["CA"]);
     const bands = (await request(app).get("/api/bands").expect(200)).body.bands as { id: string }[];
-    expect(bands).toHaveLength(249);
+    expect(bands).toHaveLength(250);
     const venues = (await request(app).get("/api/venues").expect(200)).body.venues as {
       id: string;
       bands?: { id: string }[];

@@ -193,8 +193,8 @@ describe("seed dataset", () => {
   it("has the expected metro breakdown and four college clubs", () => {
     const counts: Record<string, number> = {};
     for (const v of SEED_VENUES) counts[v.metro] = (counts[v.metro] ?? 0) + 1;
-    expect(SEED_VENUES).toHaveLength(52);
-    expect(counts).toMatchObject({ Austin: 16, "Dallas-Fort Worth": 18, Houston: 4, "San Antonio": 9, Fredericksburg: 1, "Hill Country": 1 });
+    expect(SEED_VENUES).toHaveLength(53);
+    expect(counts).toMatchObject({ Austin: 17, "Dallas-Fort Worth": 18, Houston: 4, "San Antonio": 9, Fredericksburg: 1, "Hill Country": 1 });
     expect(SEED_VENUES.filter(isCollegeClub).map((v) => v.id).sort()).toEqual([
       "aggiewesties-college-station",
       "texas-tech-country-swing-lubbock",

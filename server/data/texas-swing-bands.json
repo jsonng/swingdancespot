@@ -381,5 +381,41 @@
     ],
     "sourceUrl": "https://www.dirtyriverjazzband.com/shows",
     "lastVerified": "2026-12-20"
+  },
+  {
+    "id": "republic-of-texas-big-band",
+    "name": "Republic of Texas Big Band",
+    "city": "Austin",
+    "metro": "Austin",
+    "state": "TX",
+    "styles": [
+      "East Coast Swing",
+      "Lindy Hop",
+      "Ballroom"
+    ],
+    "subgenre": "Big Band Swing",
+    "bio": "17+ piece big band playing swing, jazz and dance tunes around Austin, featuring David Cummings on vocals. Appears at the Texas Community Music Festival, weddings, private events and local venues, with a standing monthly gig at the Lakeway Big Band Bash.",
+    "members": [
+      "David Cummings (vocals)"
+    ],
+    "website": "https://republicoftexasbigband.com/",
+    "instagram": null,
+    "gigs": [
+      {
+        "venueId": "lakeway-big-band-bash-republic-of-texas-big-band",
+        "venueName": "Lakeway Activity Center",
+        "city": "Lakeway",
+        "frequency": "monthly",
+        "dayOfWeek": "Monday",
+        "weekOfMonth": [2],
+        "startTime": "19:00",
+        "endTime": "21:00",
+        "scheduleText": "Lakeway Big Band Bash, 2nd Monday of every month, 7:00-9:00 PM (Dec 14, 2026; Jan 11, 2027)",
+        "cover": "Free (donations accepted)",
+        "notes": "Presented by City of Lakeway Arts Committee."
+      }
+    ],
+    "sourceUrl": "https://republicoftexasbigband.com/",
+    "lastVerified": "2026-12-29"
   }
 ]

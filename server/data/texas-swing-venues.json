@@ -2384,6 +2384,52 @@
       "youtubeVideos": [],
       "description": "Weekly Thursday midday swing-out and line dancing session in the activity room of Fort Worth's Andrew Doc Session Community Center, run by City of Fort Worth Parks & Recreation. Winter session runs Dec 3, 2026 through Feb 25, 2027; requires a community center membership or day pass.",
       "isCollegeClub": false
+    },
+    {
+      "id": "lakeway-big-band-bash-republic-of-texas-big-band",
+      "name": "Lakeway Big Band Bash (Republic of Texas Big Band at Lakeway Activity Center)",
+      "organizer": "City of Lakeway Arts Committee",
+      "city": "Lakeway",
+      "metro": "Austin",
+      "state": "TX",
+      "address": "Lakeway Activity Center, 105 Cross Creek, Lakeway, TX 78734",
+      "lat": 30.362931,
+      "lng": -97.979613,
+      "venueType": "community_center",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Ballroom"
+      ],
+      "musicType": "live_band",
+      "musicNotes": "Live 17-piece Republic of Texas Big Band with David Cummings on vocals; swing, jazz and dance tunes.",
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          1
+        ],
+        "weekOfMonth": [
+          2
+        ],
+        "lessonTime": null,
+        "socialTime": "7:00 PM – 9:00 PM",
+        "scheduleSummary": "2nd Monday of every month, 7:00-9:00 PM (next: Jan 11, 2027). Free, all ages; bring your own beverages and snacks."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": null,
+      "coverCharge": "Free (band accepts donations after the show)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://republicoftexasbigband.com/",
+      "calendarUrl": "https://www.lakeway-tx.gov/calendar.aspx?EID=5658",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-29",
+      "youtubeVideos": [],
+      "description": "Free monthly Big Band Bash at the Lakeway Activity Center, presented by the City of Lakeway Arts Committee. The 17-piece Republic of Texas Big Band plays swing, jazz and dance music 7-9 PM on the 2nd Monday of each month. 'Put on your dancing shoes'; all ages, BYO drinks and snacks. Info: 512-261-1010.",
+      "isCollegeClub": false
     }
   ]
 }

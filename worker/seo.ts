@@ -5,7 +5,7 @@
 import { slugify } from "../shared/slug";
 import { activeNotice } from "../shared/notice";
 import { US_STATES, getStateTimeZone, stateName } from "../shared/states";
-import { zonedNow } from "../shared/schedule";
+import { occurrenceOn, zonedNow } from "../shared/schedule";
 import {
   DEFAULT_EVENT_IMAGE, bandUrl, cityTimeZone, eventImage, eventOffer,
   eventPerformers, eventStatus, postalAddress,
@@ -502,6 +502,12 @@ function renderBandCard(b: Band): string {
       </article>`;
 }
 
+function renderMonthlyGigNextDate(band: Band, gig: BandGig): string {
+  const state = (band.state || "TX").toUpperCase();
+  const date = nextMonthlyGigDate(gig, cityTimeZone(state, gig.city, getStateTimeZone(state)));
+  return date ? '<p class="meta" data-testid="gig-next-date"><strong>Next date:</strong> ' + escapeHtml(formatIsoDateLong(date)) + "</p>" : "";
+}
+
 function renderGigCard(band: Band, gig: BandGig): string {
   const eventUrl = safeHref(band.website) || safeHref(band.sourceUrl);
   return `      <article class="card">
@@ -513,6 +519,7 @@ function renderGigCard(band: Band, gig: BandGig): string {
           <span class="badge">${escapeHtml(gig.frequency || "Live Gig")}</span>
         </div>
         <p class="meta"><strong>When:</strong> ${escapeHtml(gig.scheduleText)}</p>
+        ${gig.frequency === "monthly" && gig.weekOfMonth?.length ? renderMonthlyGigNextDate(band, gig) : ""}
         ${gig.notes ? `<p class="meta">${escapeHtml(gig.notes)}</p>` : ""}
         ${eventUrl ? `<div class="card-foot"><a href="${escapeHtml(eventUrl)}" target="_blank" rel="noopener noreferrer">Event Details &rarr;</a></div>` : ""}
       </article>`;
@@ -615,6 +622,37 @@ function validIsoDate(date: string): boolean {
   return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === date;
 }
 
+function nextMonthlyGigDate(gig: BandGig, tz: string, venue?: Venue): string | null {
+  if (gig.frequency !== "monthly" || !gig.weekOfMonth?.length || !gig.dayOfWeek) return null;
+  const day = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"].indexOf(gig.dayOfWeek);
+  if (day < 0) return null;
+  const now = zonedNow(new Date(), tz);
+  const schedule = {
+    frequency: "monthly",
+    daysOfWeek: [day],
+    weekOfMonth: gig.weekOfMonth,
+    lessonTime: null,
+    socialTime: null,
+    scheduleSummary: gig.scheduleText,
+    excludedDates: venue?.schedule.excludedDates,
+  };
+  const start = parseClock(gig.startTime);
+  const end = endClock(gig.endTime);
+  const toMinutes = (s: string) => Number(s.slice(0, 2)) * 60 + Number(s.slice(3, 5));
+  for (let i = 0; i <= 62; i++) {
+    const date = addDaysIso(now.date, i);
+    if (occurrenceOn(schedule, date) !== "confirmed") continue;
+    if (i === 0) {
+      // After today's gig ends, move on to the next monthly occurrence.
+      const finish = end ? toMinutes(end) : start ? toMinutes(start) : null;
+      const overnight = !!start && !!end && end < start;
+      if (!overnight && finish !== null && now.minutes >= finish) continue;
+    }
+    return date;
+  }
+  return null;
+}
+
 /** Dates for gigs whose stored schedule identifies a specific day or a continuous date range. */
 function gigScheduleDates(gig: BandGig): { date: string; endDate?: string } | null {
   const existing = oneOffGigDate(gig);
@@ -673,7 +711,8 @@ function gigToEventJsonLd(band: Band, gig: BandGig, ctx: { venues: Map<string, V
     state = alternate.state;
   }
   const tz = country === "TW" ? "Asia/Taipei" : cityTimeZone(state, city, getStateTimeZone(state));
-  const days = gigScheduleDates(gig);
+  const monthlyDate = nextMonthlyGigDate(gig, tz, venue);
+  const days: { date: string; endDate?: string } | null = monthlyDate ? { date: monthlyDate } : gigScheduleDates(gig);
   const clock = parseClock(gig.startTime);
   const end = endClock(gig.endTime);
   let dates: { startDate: string; endDate: string } | null = null;

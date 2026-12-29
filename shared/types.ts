@@ -108,6 +108,8 @@ export interface Venue extends VenueRecord {
 
 /** One appearance of a swing band at a venue or event. */
 export interface BandGig {
+  /** Nth occurrence of dayOfWeek in the month, for monthly gigs with a confirmed recurrence. */
+  weekOfMonth?: number[];
   /** SwingDanceSpot venue id, or null when the gig is at a place not on SwingDanceSpot. */
   venueId: string | null;
   venueName: string;
