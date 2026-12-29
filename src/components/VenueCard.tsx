@@ -128,6 +128,12 @@ function VenueCardInner({ result, now, selected, dateActive, distanceMiles, onSe
         </span>
       </p>
 
+      {venue.showDescriptionOnCard && venue.description && (
+        <p className="mt-2 text-[13px] leading-relaxed text-ink-2" data-testid="card-description">
+          {venue.description}
+        </p>
+      )}
+
       {/* Mobile: single-line metadata (music + size + top styles) */}
       <div className="mt-2 flex flex-wrap items-center gap-1.5 lg:hidden" data-testid="card-meta-mobile">
         <span className="shrink-0"><MusicBadge type={venue.musicType} /></span>

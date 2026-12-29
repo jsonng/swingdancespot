@@ -52,6 +52,8 @@ export interface VenueRecord {
   lastVerified: string;
   youtubeVideos: YouTubeVideo[];
   description: string | null;
+  /** Show the venue description on the compact venue card as well as in details. */
+  showDescriptionOnCard?: boolean;
   /** Optional temporary notice shown prominently on the venue. */
   notice?: string | null;
   /** Last day (ISO YYYY-MM-DD, venue local time) to show the notice. Hidden after this date. */
