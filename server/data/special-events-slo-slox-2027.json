@@ -1,0 +1,44 @@
+{
+  "events": [
+    {
+      "id": "festival-2027-slox-cal-poly-swing-exchange-san-luis-obispo",
+      "title": "SLOx 2027 Swing Exchange",
+      "eventType": "festival",
+      "organizer": "Cal Poly Swing Club",
+      "venueName": "Chumash Auditorium, Julian A. McPhee University Union (Cal Poly)",
+      "venueId": null,
+      "city": "San Luis Obispo",
+      "metro": "San Luis Obispo",
+      "state": "CA",
+      "address": "Julian A. McPhee University Union, 1 Grand Ave, San Luis Obispo, CA 93405",
+      "lat": 35.300217,
+      "lng": -120.658722,
+      "date": "2027-04-16",
+      "endDate": "2027-04-17",
+      "lessonTime": "11:00 AM (Sat)",
+      "startTime": "7:00 PM",
+      "endTime": "11:00 PM",
+      "timezone": "America/Los_Angeles",
+      "styles": [
+        "Lindy Hop",
+        "East Coast Swing",
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "liveBand": "Rob Dehlinger & His Alpha Rhythm Kings (Fri); Nick Rossi's Swing Six (Sat)",
+      "coverCharge": null,
+      "ageLimit": null,
+      "ticketUrl": "https://www.eventbrite.com/e/slox-2027-tickets-2004553831471",
+      "website": "https://www.eventbrite.com/e/slox-2027-tickets-2004553831471",
+      "description": "Cal Poly Swing Club's annual SLOx swing exchange. Fri Apr 16: social dance 7-11 PM with Rob Dehlinger & His Alpha Rhythm Kings in Chumash Auditorium. Sat Apr 17: lessons 11 AM-12 PM and Lindy Lawn Games 12-4 PM in Cal Poly Architecture building room 225, then social dance 7-11 PM with Nick Rossi's Swing Six in Chumash Auditorium.",
+      "tags": [
+        "festival-2027",
+        "swing-exchange",
+        "live-band",
+        "college-scene",
+        "university"
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ]
+}

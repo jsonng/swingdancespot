@@ -1718,6 +1718,34 @@ const EVENT_TYPE_LABELS: Record<string, string> = {
   special_social: "Special Social",
 };
 
+function isConcertOnly(e: SpecialEvent): boolean {
+  return e.tags?.includes("concert-only") ?? false;
+}
+
+function specialEventTypeLabel(e: SpecialEvent): string {
+  if (isConcertOnly(e)) return "Concert only";
+  return EVENT_TYPE_LABELS[e.eventType] ?? "Special Event";
+}
+
+function specialEventTimeParts(e: SpecialEvent): string[] {
+  const parts: string[] = [];
+  if (e.lessonTime) parts.push(`Lesson ${e.lessonTime}`);
+  if (e.startTime) {
+    if (!e.endTime) parts.push(`Starts ${e.startTime}`);
+    else {
+      const start = parseClock(e.startTime);
+      const end = endClock(e.endTime);
+      if (e.endDate && e.endDate > e.date && start && end && end < start) {
+        // Opening and closing times are on different days.
+        parts.push(`Starts ${e.startTime} · Ends ${e.endTime} on ${formatIsoDateShort(e.endDate)}`);
+      } else {
+        parts.push(`${isConcertOnly(e) ? "Concert" : "Dance"} ${e.startTime}–${e.endTime}`);
+      }
+    }
+  }
+  return parts;
+}
+
 function formatIsoDateLong(iso: string): string {
   const parts = iso.split("-").map(Number);
   if (parts.length !== 3 || parts.some((n) => !Number.isFinite(n))) return iso;
@@ -1749,8 +1777,8 @@ function renderSpecialEventCard(e: SpecialEvent): string {
   const sSlug = stateSlugFromCode(e.state);
   const ticket = safeHref(e.ticketUrl);
   const website = safeHref(e.website);
-  const typeLabel = EVENT_TYPE_LABELS[e.eventType] ?? "Special Event";
-  const datePill = e.tags?.some((t) => /^nye-\d{4}$/.test(t))
+  const typeLabel = specialEventTypeLabel(e);
+  const datePill = !isConcertOnly(e) && e.tags?.some((t) => /^nye-\d{4}$/.test(t))
     ? `NYE · ${formatIsoDateShort(e.date)}`
     : `${typeLabel} · ${formatIsoDateShort(e.date)}`;
   const styleBadges = (e.styles ?? [])
@@ -1764,10 +1792,7 @@ function renderSpecialEventCard(e: SpecialEvent): string {
         : e.musicType === "both"
           ? "Live Band & DJ"
           : "DJ";
-  const timeParts = [
-    e.lessonTime ? `Lesson ${e.lessonTime}` : null,
-    e.startTime ? (e.endTime ? `Dance ${e.startTime}–${e.endTime}` : `Starts ${e.startTime}`) : null,
-  ].filter(Boolean);
+  const timeParts = specialEventTimeParts(e);
 
   return `      <article class="card">
         <div class="card-head">
@@ -1879,7 +1904,7 @@ function specialEventJsonLd(e: SpecialEvent, opts: { past: boolean; bands?: Band
     ? postalAddress(null, e.city, stateCode)
     : postalAddress(e.address, e.city, stateCode);
   return {
-    "@type": "DanceEvent",
+    "@type": isConcertOnly(e) ? "MusicEvent" : "DanceEvent",
     name: e.title,
     url: pageUrl,
     image: eventImage(e),
@@ -2081,7 +2106,7 @@ export function renderEventDetailHtml(e: SpecialEvent, opts: { past: boolean; ve
   const bannerDate = e.endDate && e.endDate !== e.date ? formatIsoDateLong(endIso) : formatIsoDateLong(e.date);
   const ticket = safeHref(e.ticketUrl);
   const website = safeHref(e.website);
-  const typeLabel = EVENT_TYPE_LABELS[e.eventType] ?? "Special Event";
+  const typeLabel = specialEventTypeLabel(e);
   const venueHref = opts.venue
     ? `/cities/${citySlug(opts.venue.city, opts.venue.state)}#venue-${encodeURIComponent(opts.venue.id)}`
     : null;
@@ -2106,10 +2131,7 @@ export function renderEventDetailHtml(e: SpecialEvent, opts: { past: boolean; ve
       : e.musicType === "both"
         ? "Live Band & DJ"
         : "DJ";
-  const timeParts = [
-    e.lessonTime ? `Lesson ${e.lessonTime}` : null,
-    e.startTime ? (e.endTime ? `Dance ${e.startTime}–${e.endTime}` : `Starts ${e.startTime}`) : null,
-  ].filter(Boolean);
+  const timeParts = specialEventTimeParts(e);
 
   const title = eventSeoTitle(e, opts.past);
   const shortDate = shortMonthDay(e.date);
@@ -2128,7 +2150,7 @@ export function renderEventDetailHtml(e: SpecialEvent, opts: { past: boolean; ve
     e.liveBand || e.musicType === "live_band" || e.musicType === "both"
       ? `${typeLabel} with live band${lessonBit}.`
       : `${typeLabel} with ${music}.`,
-    styles.length ? `Dance ${joinStyles(styles)}.` : "",
+    styles.length && !isConcertOnly(e) ? `Dance ${joinStyles(styles)}.` : "",
     e.lessonTime ? `Lesson at ${e.lessonTime}.` : "",
     `More swing dancing in ${e.city} & ${sName}.`,
     `More swing dancing in ${e.city}.`,

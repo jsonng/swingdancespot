@@ -84,7 +84,7 @@ export function formatEventDateHeading(iso: string): string {
 export function eventBadgeLabel(event: SpecialEvent): string {
   const shortDate = formatEventDateShort(event.date);
   if (event.tags?.some((t) => /^nye-\d{4}$/.test(t))) return `NYE · ${shortDate}`;
-  const typeLabel = EVENT_TYPE_LABELS[event.eventType] ?? "Special Event";
+  const typeLabel = event.tags?.includes("concert-only") ? "Concert only" : EVENT_TYPE_LABELS[event.eventType] ?? "Special Event";
   return `${typeLabel} · ${shortDate}`;
 }
 

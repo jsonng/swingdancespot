@@ -1,0 +1,43 @@
+{
+  "events": [
+    {
+      "id": "festival-2027-swing-city-chicago-schaumburg",
+      "title": "Swing City Chicago 2027 – 20th Anniversary",
+      "eventType": "festival",
+      "organizer": "Dance Floor Productions LLC",
+      "venueName": "Hyatt Regency Schaumburg",
+      "venueId": null,
+      "city": "Schaumburg",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "1800 E Golf Rd, Schaumburg, IL 60173",
+      "lat": 42.050815,
+      "lng": -88.033603,
+      "date": "2027-10-21",
+      "endDate": "2027-10-24",
+      "lessonTime": null,
+      "startTime": null,
+      "endTime": null,
+      "timezone": "America/Chicago",
+      "styles": [
+        "West Coast Swing",
+        "Country Swing"
+      ],
+      "musicType": "dj",
+      "liveBand": null,
+      "coverCharge": null,
+      "ageLimit": null,
+      "ticketUrl": null,
+      "website": "https://swingcitychicago.com/",
+      "description": "The 20th anniversary of Swing City Chicago, a four-day West Coast Swing Halloween dance event with social dancing, workshops, WSDC competitions, a Country Swing contest, a Halloween parade and a costume contest. Dancing confirmed.",
+      "tags": [
+        "festival-2027",
+        "west-coast-swing",
+        "halloween",
+        "wsdc",
+        "dance-confirmed"
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ]
+}

@@ -65,6 +65,7 @@ export const SEED_VENUES: VenueRecord[] = dedupeById([...TEXAS_SEED_VENUES, ...U
 function loadSpecialEventFiles(): SpecialEvent[] {
   const bundled = ((nye2026EventsFile as unknown as { events?: SpecialEvent[] }).events ?? []);
   const discovered: SpecialEvent[] = [];
+  const localBackfill: SpecialEvent[] = [];
   const candidateDirs = [
     path.resolve(import.meta.dirname, "data"),
     path.resolve(process.cwd(), "server", "data"),
@@ -75,14 +76,18 @@ function loadSpecialEventFiles(): SpecialEvent[] {
     for (const file of files) {
       try {
         const raw = JSON.parse(fs.readFileSync(path.join(dir, file), "utf8")) as { events?: SpecialEvent[] };
-        if (Array.isArray(raw.events)) discovered.push(...raw.events);
+        if (Array.isArray(raw.events)) {
+          // Local backfill files are source copies; curated event files take precedence.
+          if (/^special-events-.*-backfill-[0-9]{4}[.]json$/.test(file)) localBackfill.push(...raw.events);
+          else discovered.push(...raw.events);
+        }
       } catch {
         // Ignore unreadable files; bundled import remains intact.
       }
     }
-    if (discovered.length > 0) break;
+    if (discovered.length > 0 || localBackfill.length > 0) break;
   }
-  return dedupeById([...discovered, ...bundled]);
+  return dedupeById([...discovered, ...bundled, ...localBackfill]);
 }
 
 export const SEED_SPECIAL_EVENTS: SpecialEvent[] = loadSpecialEventFiles();
