@@ -7,6 +7,7 @@ import "leaflet.markercluster/dist/MarkerCluster.css";
 import type { SizeTier, SpecialEvent, Venue } from "../../shared/types";
 import { occurrenceLabel, type CentralNow } from "../../shared/schedule";
 import { musicLabel } from "../../shared/venue-utils";
+import { activeNotice } from "../../shared/notice";
 import type { BoundsBox, VenueResult } from "../lib/filters";
 import { USA_VIEW } from "../lib/regions";
 import { BaseMap } from "./BaseMap";
@@ -282,8 +283,11 @@ function VenueLayer({
         : dateActive
           ? "Not dancing " + windowLabel
           : venue.schedule.scheduleSummary;
+      const notice = activeNotice(venue, now);
       marker.bindTooltip(
-        "<strong>" + escapeHtml(venue.name) + "</strong><br />" + escapeHtml(when) +
+        "<strong>" + escapeHtml(venue.name) + "</strong><br />" +
+          (notice ? '<span data-testid="venue-notice" style="display:block;margin:3px 0 5px;padding:4px 6px;border-radius:6px;background:#fef3c7;color:#7a5410;font-weight:600;white-space:normal;">' + escapeHtml(notice) + "</span>" : "") +
+          escapeHtml(when) +
           '<br /><span style="opacity:.75">' + escapeHtml(venue.city + ", " + (venue.state || "TX")) + " · " +
           escapeHtml(musicLabel(venue.musicType)) + "</span>",
         { direction: "top", className: "swing-tooltip", opacity: 1 },

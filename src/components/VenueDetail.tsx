@@ -42,6 +42,7 @@ import { BeginnerBadge, CollegeBadge, CommunityBadge, MusicBadge, SizeBadge, Sty
 import { confirmationLine, ConfirmButton, TagVoter, type CommunityActions } from "./Community";
 import { DateChip } from "./VenueCard";
 import { ReportBanner } from "./Reports";
+import { VenueNotice } from "./VenueNotice";
 import { YouTubeClip } from "./YouTubeClip";
 
 export type MissingField = "coverCharge" | "parkingNotes" | "calendarUrl" | "website" | "ageLimit" | "lessonTime";
@@ -225,6 +226,7 @@ export function VenueDetail({ result, now, dateActive, onClose, actions, onRepor
             <span className="font-semibold text-ink">{venue.organizer}</span> · {cityState(venue.city, venue.state)}
             {venue.metro !== venue.city ? ` · ${venue.metro}` : ""}
           </p>
+          <VenueNotice venue={venue} now={now} className="mt-3" />
           {venue.description && <p className="mt-3 text-[15px] leading-relaxed text-ink-2">{venue.description}</p>}
 
           <div className="mt-4 flex flex-wrap gap-2">

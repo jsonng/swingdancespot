@@ -1186,6 +1186,9 @@
         ],
         "lessonTime": "6:30 PM – 8:30 PM",
         "socialTime": null,
+        "excludedDates": [
+          "2026-12-28"
+        ],
         "scheduleSummary": "Mondays · West Coast Swing · Level 2 Intermediate WCS 6:30–7:30 PM · Level 1 Beginner WCS 7:30–8:30 PM"
       },
       "beginnerLesson": true,
@@ -1209,7 +1212,9 @@
           "url": "https://www.youtube.com/watch?v=t64FYXghpgM"
         }
       ],
-      "description": "Swing Junction's Monday night West Coast Swing classes at The Attic Dance Hall, serving New Braunfels, San Marcos, and North San Antonio. Tuesday nights are Swing & Lindy Hop."
+      "description": "Swing Junction's Monday night West Coast Swing classes at The Attic Dance Hall, serving New Braunfels, San Marcos, and North San Antonio. Tuesday nights are Swing & Lindy Hop.",
+      "notice": "Closed for the holidays. Classes resume Jan 4, 2027 (4 nights a week).",
+      "noticeUntil": "2027-01-04"
     },
     {
       "id": "swing-junction-tuesday-swing-lindy-new-braunfels",
@@ -1238,6 +1243,9 @@
         ],
         "lessonTime": "6:30 PM – 8:30 PM",
         "socialTime": null,
+        "excludedDates": [
+          "2026-12-29"
+        ],
         "scheduleSummary": "Tuesdays · Swing & Lindy Hop · Level 2 Intermediate Swing/Lindy Hop 6:30–7:30 PM · Level 1 Beginners Swing 7:30–8:30 PM"
       },
       "beginnerLesson": true,
@@ -1261,7 +1269,9 @@
           "url": "https://www.youtube.com/watch?v=t64FYXghpgM"
         }
       ],
-      "description": "Swing Junction's Tuesday night Swing & Lindy Hop classes at The Attic Dance Hall, serving New Braunfels, San Marcos, and North San Antonio. Monday nights are West Coast Swing."
+      "description": "Swing Junction's Tuesday night Swing & Lindy Hop classes at The Attic Dance Hall, serving New Braunfels, San Marcos, and North San Antonio. Monday nights are West Coast Swing.",
+      "notice": "Closed for the holidays. Classes resume Jan 4, 2027 (4 nights a week).",
+      "noticeUntil": "2027-01-04"
     },
     {
       "id": "aggiewesties-college-station",

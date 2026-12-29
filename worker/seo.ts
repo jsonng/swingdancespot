@@ -3,6 +3,7 @@
  * and robots.txt for SwingDanceSpot (https://swingdancespot.com).
  */
 import { slugify } from "../shared/slug";
+import { activeNotice } from "../shared/notice";
 import { US_STATES, stateName } from "../shared/states";
 import { STATEWIDE_STATES } from "../shared/stats";
 import type { Band, BandGig, SpecialEvent, Venue } from "../shared/types";
@@ -454,6 +455,7 @@ function renderVenueCard(v: Venue, showCityLink: boolean): string {
           </div>
           <span class="badge">${escapeHtml(freqLabel)}</span>
         </div>
+        ${activeNotice(v) ? '<p class="venue-notice" role="note" data-testid="venue-notice" style="margin:0;padding:8px 12px;border:1px solid #d6a536;border-radius:10px;background:#fef3c7;color:#7a5410;font-size:.9rem;font-weight:600;">' + escapeHtml(activeNotice(v)) + '</p>' : ""}
         <div class="tags">${styleBadges}</div>
         <p class="meta"><strong>Schedule:</strong> ${escapeHtml(v.schedule.scheduleSummary)}</p>
         <p class="meta"><strong>Music:</strong> ${escapeHtml(musicLabel)}${v.beginnerLesson ? " · Beginner lesson included" : ""}${v.coverCharge ? ` · Cover: ${escapeHtml(v.coverCharge)}` : ""}</p>

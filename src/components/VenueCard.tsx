@@ -17,6 +17,7 @@ import { cityState } from "../lib/regions";
 import { BeginnerBadge, CommunityBadge, MusicBadge, SizeBadge, StyleTags } from "./Badges";
 import { ConfirmButton, TagChip, type CommunityActions } from "./Community";
 import { headlineReport, ReportBanner } from "./Reports";
+import { VenueNotice } from "./VenueNotice";
 
 interface VenueCardProps {
   result: VenueResult;
@@ -114,6 +115,7 @@ function VenueCardInner({ result, now, selected, dateActive, distanceMiles, onSe
           {venue.name}
         </button>
       </h3>
+      <VenueNotice venue={venue} now={now} className="my-2" />
       <p className="mt-0.5 flex items-center gap-1 text-[13px] text-ink-3">
         <MapPin className="size-3.5 shrink-0" />
         <span className="truncate">

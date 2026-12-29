@@ -46,7 +46,12 @@ describe("per-venue excludedDates", () => {
   });
 
   it("venues without excludedDates behave identically to before", () => {
-    const others = TEXAS_SEED_VENUES.filter((v) => v.id !== "austin-swing-syndicate-thursday");
+    const holidays = new Set([
+      "austin-swing-syndicate-thursday",
+      "swing-junction-new-braunfels",
+      "swing-junction-tuesday-swing-lindy-new-braunfels",
+    ]);
+    const others = TEXAS_SEED_VENUES.filter((v) => !holidays.has(v.id));
     expect(others.length).toBeGreaterThan(0);
     for (const venue of others) {
       expect(venue.schedule.excludedDates).toBeUndefined();
