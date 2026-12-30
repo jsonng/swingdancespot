@@ -8,6 +8,7 @@ import type { SizeTier, SpecialEvent, Venue } from "../../shared/types";
 import { occurrenceLabel, type CentralNow } from "../../shared/schedule";
 import { musicLabel } from "../../shared/venue-utils";
 import { activeNotice } from "../../shared/notice";
+import { multiDayEventTimeLabel } from "../../shared/special-event-time";
 import type { BoundsBox, VenueResult } from "../lib/filters";
 import { USA_VIEW } from "../lib/regions";
 import { BaseMap } from "./BaseMap";
@@ -358,7 +359,7 @@ function eventPopupHtml(ev: SpecialEvent): string {
   const badge = ev.tags?.includes("concert-only") ? `★ Concert only · ${shortDate}` : ev.tags?.some((t) => /^nye-\d{4}$/.test(t)) ? `★ NYE · ${shortDate}` : `★ Special Event · ${shortDate}`;
   const timeStr = [
     ev.lessonTime ? `Lesson ${ev.lessonTime}` : null,
-    ev.startTime ? (ev.endTime ? `${ev.startTime}–${ev.endTime}` : ev.startTime) : null,
+    multiDayEventTimeLabel(ev) ?? (ev.startTime ? (ev.endTime ? `${ev.startTime}–${ev.endTime}` : ev.startTime) : null),
   ]
     .filter(Boolean)
     .join(" · ");
@@ -384,10 +385,12 @@ function eventPopupHtml(ev: SpecialEvent): string {
     escapeHtml(ev.venueName + " · " + ev.city + ", " + ev.state) +
     "</div>" +
     (timeStr ? '<div style="font-size:12px;color:#4b433b"><strong>Time:</strong> ' + escapeHtml(timeStr) + "</div>" : "") +
-    '<div style="font-size:12px;color:#4b433b"><strong>Music:</strong> ' +
-    escapeHtml(musicStr) +
-    (ev.coverCharge ? " · " + escapeHtml(ev.coverCharge) : "") +
-    "</div>" +
+    ((ev.musicType === null && !ev.liveBand)
+      ? (ev.coverCharge ? '<div style="font-size:12px;color:#4b433b">' + escapeHtml(ev.coverCharge) + "</div>" : "")
+      : '<div style="font-size:12px;color:#4b433b"><strong>Music:</strong> ' +
+        escapeHtml(musicStr) +
+        (ev.coverCharge ? " · " + escapeHtml(ev.coverCharge) : "") +
+        "</div>") +
     '<div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center">' +
     '<a href="/events/' +
     encodeURIComponent(ev.id) +

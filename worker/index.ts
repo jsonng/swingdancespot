@@ -542,8 +542,11 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
         );
       }
       const state = stateMap.get(city.state)!;
-      const extraVenues = await store.listCrossStateGigVenues(stateCode, bands, venues);
-      return c.html(renderCityPageHtml(city, state, { extraVenues }), 200);
+      const [extraVenues, specialEvents] = await Promise.all([
+        store.listCrossStateGigVenues(stateCode, bands, venues),
+        store.listSpecialEvents({ state: stateCode }),
+      ]);
+      return c.html(renderCityPageHtml(city, state, { extraVenues, specialEvents }), 200);
     }).then(async (res) => {
       if (res.status === 200) await scheduleSceneView(c, "city", rawSlug);
       return res;

@@ -4,6 +4,7 @@ import { activeFilterCount, type FilterState, type Results } from "../lib/filter
 import { distanceMiles, regionByKey } from "../lib/regions";
 import { stateName } from "../../shared/states";
 import type { SpecialEvent } from "../../shared/types";
+import { multiDayEventTimeLabel } from "../../shared/special-event-time";
 import type { CommunityActions } from "./Community";
 import { VenueCard } from "./VenueCard";
 import { eventBadgeLabel, formatEventDateShort } from "./SpecialEventsList";
@@ -351,7 +352,7 @@ function SpecialEventListCard({
   const floor = eventFloorLabel(event);
   const timeStr = [
     event.lessonTime ? `Lesson ${event.lessonTime}` : null,
-    event.startTime ? (event.endTime ? `${event.startTime}–${event.endTime}` : `Starts ${event.startTime}`) : null,
+    multiDayEventTimeLabel(event) ?? (event.startTime ? (event.endTime ? `${event.startTime}–${event.endTime}` : `Starts ${event.startTime}`) : null),
   ]
     .filter(Boolean)
     .join(" · ");

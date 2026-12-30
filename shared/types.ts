@@ -258,9 +258,12 @@ export interface SpecialEvent {
   lessonTime: string | null;
   startTime: string | null;
   endTime: string | null;
+  /** Start and end times are the opening and closing times of a multi-day event, not daily hours. */
+  timesSpanEvent?: boolean;
   timezone: string;
   styles: string[];
-  musicType: MusicType;
+  /** Null when the organizer has not published the music details. */
+  musicType: MusicType | null;
   liveBand: string | null;
   coverCharge: string | null;
   ageLimit: string | null;

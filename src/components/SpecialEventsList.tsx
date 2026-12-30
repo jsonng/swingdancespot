@@ -1,6 +1,7 @@
 import { CalendarDays, Clock, ExternalLink, MapPin, Music, Sparkles, Star, Ticket, Users, X } from "lucide-react";
 import { useMemo, useState } from "react";
 import type { SpecialEvent } from "../../shared/types";
+import { multiDayEventTimeLabel } from "../../shared/special-event-time";
 import type { CentralNow } from "../../shared/schedule";
 import { stateName } from "../../shared/states";
 import { activeWindow, type FilterState } from "../lib/filters";
@@ -345,11 +346,11 @@ export function SpecialEventsList({
                   const isSelected = selectedEventId === event.id;
                   const timeStr = [
                     event.lessonTime ? `Lesson ${event.lessonTime}` : null,
-                    event.startTime
+                    multiDayEventTimeLabel(event) ?? (event.startTime
                       ? event.endTime
                         ? `${event.startTime}–${event.endTime}`
                         : `Starts ${event.startTime}`
-                      : null,
+                      : null),
                   ]
                     .filter(Boolean)
                     .join(" · ");
@@ -396,6 +397,7 @@ export function SpecialEventsList({
                             <span>{timeStr}</span>
                           </p>
                         )}
+                        {(event.musicType !== null || event.liveBand) && (
                         <p className="flex items-start gap-1.5">
                           <Music className="mt-[1px] size-3.5 shrink-0 text-ink-3" />
                           <span>
@@ -412,6 +414,7 @@ export function SpecialEventsList({
                             )}
                           </span>
                         </p>
+                        )}
                         {(event.coverCharge || event.ageLimit) && (
                           <p className="flex items-start gap-1.5">
                             <Ticket className="mt-[1px] size-3.5 shrink-0 text-ink-3" />

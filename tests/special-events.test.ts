@@ -21,11 +21,11 @@ function makeApp() {
 afterAll(() => fs.rmSync(tmp, { recursive: true, force: true }));
 
 describe("special events API & SEO", () => {
-  it("lists all 200 seeded special events (42 NYE 2026 + 27 Wave 10 + CT, AL, NE, KS, ID, AR, ME, WV, RI holiday events + 42 Glenn Miller 2027 stops + 8 SF Bay Area & LA 2027 backfill events + 13 NYC, Chicago, Minneapolis, Dallas & Fort Lauderdale 2027 backfill events + 14 Nashville & Philadelphia 2027 backfill events + 9 Boston 2027 backfill events + 21 Austin, San Luis Obispo, Florida & Chicago 2027 events) with state and tag filters", async () => {
+  it("lists all 201 seeded special events (42 NYE 2026 + 27 Wave 10 + CT, AL, NE, KS, ID, AR, ME, WV, RI holiday events + 42 Glenn Miller 2027 stops + 8 SF Bay Area & LA 2027 backfill events + 13 NYC, Chicago, Minneapolis, Dallas & Fort Lauderdale 2027 backfill events + 14 Nashville & Philadelphia 2027 backfill events + 9 Boston 2027 backfill events + 21 Austin, San Luis Obispo, Florida & Chicago 2027 events + Alamo Stomp 2027) with state and tag filters", async () => {
     const { db, app } = makeApp();
     try {
       const all = await request(app).get("/api/events").expect(200);
-      expect(all.body.events).toHaveLength(200);
+      expect(all.body.events).toHaveLength(201);
       expect(all.body.events.some((e: { id: string }) => /swing-?46/i.test(e.id))).toBe(false);
 
       const counts: Record<string, number> = {};
@@ -34,11 +34,11 @@ describe("special events API & SEO", () => {
         counts[e.state] = (counts[e.state] || 0) + 1;
         if (e.venueId) linked++;
       }
-      expect(counts).toEqual({ TX: 20, CA: 24, FL: 31, SC: 12, IL: 14, IA: 8, NJ: 5, AL: 4, NE: 4, CT: 3, NY: 5, MN: 7, TN: 8, WI: 3, MO: 2, NC: 2, VT: 2, PA: 11, ID: 4, IN: 2, KS: 2, MA: 9, GA: 1, MS: 1, AR: 5, NH: 1, MI: 1, VA: 1, MD: 1, CO: 1, RI: 3, ME: 2, WV: 1 });
+      expect(counts).toEqual({ TX: 21, CA: 24, FL: 31, SC: 12, IL: 14, IA: 8, NJ: 5, AL: 4, NE: 4, CT: 3, NY: 5, MN: 7, TN: 8, WI: 3, MO: 2, NC: 2, VT: 2, PA: 11, ID: 4, IN: 2, KS: 2, MA: 9, GA: 1, MS: 1, AR: 5, NH: 1, MI: 1, VA: 1, MD: 1, CO: 1, RI: 3, ME: 2, WV: 1 });
       expect(linked).toBe(54);
 
       const tx = await request(app).get("/api/events?state=tx").expect(200);
-      expect(tx.body.events).toHaveLength(20);
+      expect(tx.body.events).toHaveLength(21);
       expect(tx.body.events.every((e: { state: string }) => e.state === "TX")).toBe(true);
 
       const nyeEve = await request(app).get("/api/events?tag=nye-eve").expect(200);
@@ -46,7 +46,7 @@ describe("special events API & SEO", () => {
       expect(nyeEve.body.events.every((e: { tags: string[] }) => e.tags.includes("nye-eve"))).toBe(true);
 
       const stats = await request(app).get("/api/stats").expect(200);
-      expect(stats.body.specialEventCount).toBe(200);
+      expect(stats.body.specialEventCount).toBe(201);
     } finally {
       db.close();
     }

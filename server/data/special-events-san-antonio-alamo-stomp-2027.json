@@ -1,0 +1,42 @@
+{
+  "events": [
+    {
+      "id": "workshop-2027-alamo-stomp-san-antonio",
+      "title": "Alamo Stomp 2027",
+      "eventType": "workshop",
+      "organizer": "San Antonio Swing Dance Society and Alamo Stomp",
+      "venueName": "New Living Spiritual Center",
+      "venueId": null,
+      "city": "San Antonio",
+      "metro": "San Antonio",
+      "state": "TX",
+      "address": "702 Donaldson Ave, San Antonio, TX 78201-4851",
+      "lat": 29.463431,
+      "lng": -98.537181,
+      "date": "2027-04-02",
+      "endDate": "2027-04-04",
+      "lessonTime": null,
+      "startTime": "7:30 PM",
+      "endTime": "8:30 PM",
+      "timesSpanEvent": true,
+      "timezone": "America/Chicago",
+      "styles": [
+        "Lindy Hop"
+      ],
+      "musicType": null,
+      "liveBand": null,
+      "coverCharge": null,
+      "ageLimit": null,
+      "ticketUrl": "https://sasds.org",
+      "website": "https://sasds.org",
+      "description": "Alamo Stomp 2027 is a weekend of Lindy Hop and swing workshops and social dancing in San Antonio, hosted by the San Antonio Swing Dance Society and Alamo Stomp and featuring Nathan Bugh. The annual event has been running for about 20 years. It starts Friday, April 2 at 7:30 PM CDT and ends Sunday, April 4 at 8:30 PM CDT. See sasds.org for tickets.",
+      "tags": [
+        "festival-2027",
+        "workshop-weekend",
+        "lindy-hop",
+        "dance-confirmed"
+      ],
+      "lastVerified": "2026-12-30"
+    }
+  ]
+}

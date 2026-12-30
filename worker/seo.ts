@@ -1,3 +1,4 @@
+import { multiDayEventTimeLabel } from "../shared/special-event-time";
 /**
  * Server-rendered SEO pages, Schema.org JSON-LD structured data, sitemap.xml,
  * and robots.txt for SwingDanceSpot (https://swingdancespot.com).
@@ -1058,6 +1059,8 @@ export function stateSeoDescription(state: StateSummary, weeklyCount: number, to
 export interface GigSeoContext {
   /** Approved venues in other states that host gigs by this state's bands. */
   extraVenues?: Venue[];
+  /** Special events to list on a city page. */
+  specialEvents?: SpecialEvent[];
 }
 
 function gigLdContext(state: StateSummary, pagePath: string, ctx?: GigSeoContext): { venues: Map<string, Venue>; pagePath: string } {
@@ -1215,6 +1218,15 @@ export function renderCityPageHtml(city: CitySummary, state: StateSummary, ctx?:
   const bandCards = cityBands.map((b) => renderBandCard(b)).join("\n");
   const gigCards = gigEntries.map(({ band, gig }) => renderGigCard(band, gig)).join("\n");
 
+  const citySpecialEvents = (ctx?.specialEvents ?? [])
+    .filter((e) => {
+      if (isSpecialEventPast(e)) return false;
+      if ((e.state || "TX").toUpperCase() !== city.state.toUpperCase()) return false;
+      // Show events in this city, plus wider-metro events on the metro's main city page.
+      return slugify(e.city) === normCity || (normCity === normMetro && slugify(e.metro || "") === normMetro);
+    })
+    .sort((a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title));
+
   const nearbyCities = state.cities
     .filter((c) => c.slug !== city.slug)
     .slice(0, 12)
@@ -1289,7 +1301,15 @@ export function renderCityPageHtml(city: CitySummary, state: StateSummary, ctx?:
       <div class="stat-card"><div class="stat-num">${gigEntries.length}</div><div class="stat-label">Local Gigs</div></div>
     </section>
 
-    <h2>Swing Dance Venues in ${escapeHtml(city.city)}, ${escapeHtml(city.state)}</h2>
+${
+  citySpecialEvents.length > 0
+    ? `<h2>Upcoming Special Events in ${escapeHtml(city.city)} (${citySpecialEvents.length})</h2>
+    <section class="grid" aria-label="Upcoming special events in ${escapeHtml(city.city)}">
+${citySpecialEvents.map(renderSpecialEventCard).join(String.fromCharCode(10))}
+    </section>
+    `
+    : ""
+}<h2>Swing Dance Venues in ${escapeHtml(city.city)}, ${escapeHtml(city.state)}</h2>
     <section class="grid" aria-label="Venues in ${escapeHtml(city.city)}">
 ${venueCards}
     </section>
@@ -1769,7 +1789,10 @@ function specialEventTypeLabel(e: SpecialEvent): string {
 function specialEventTimeParts(e: SpecialEvent): string[] {
   const parts: string[] = [];
   if (e.lessonTime) parts.push(`Lesson ${e.lessonTime}`);
-  if (e.startTime) {
+  const spanning = multiDayEventTimeLabel(e);
+  if (spanning) {
+    parts.push(spanning);
+  } else if (e.startTime) {
     if (!e.endTime) parts.push(`Starts ${e.startTime}`);
     else {
       const start = parseClock(e.startTime);
@@ -1843,7 +1866,7 @@ function renderSpecialEventCard(e: SpecialEvent): string {
         </div>
         ${styleBadges ? `<div class="tags">${styleBadges}</div>` : ""}
         ${timeParts.length ? `<p class="meta"><strong>Schedule:</strong> ${escapeHtml(timeParts.join(" · "))}</p>` : ""}
-        <p class="meta"><strong>Music:</strong> ${escapeHtml(musicLabel)}${e.coverCharge ? ` · Cover: ${escapeHtml(e.coverCharge)}` : ""}${e.ageLimit ? ` · ${escapeHtml(e.ageLimit)}` : ""}</p>
+        ${e.musicType === null && !e.liveBand ? (e.coverCharge || e.ageLimit ? `<p class="meta">${escapeHtml([e.coverCharge ? `Cover: ${e.coverCharge}` : "", e.ageLimit || ""].filter(Boolean).join(" · "))}</p>` : "") : `<p class="meta"><strong>Music:</strong> ${escapeHtml(musicLabel)}${e.coverCharge ? ` · Cover: ${escapeHtml(e.coverCharge)}` : ""}${e.ageLimit ? ` · ${escapeHtml(e.ageLimit)}` : ""}</p>`}
         <p class="meta"><strong>Organizer:</strong> ${escapeHtml(e.organizer)} · <strong>Address:</strong> ${escapeHtml(e.address)}</p>
         ${e.description ? `<p class="meta">${escapeHtml(e.description)}</p>` : ""}
         <div class="card-foot">
@@ -2180,15 +2203,17 @@ export function renderEventDetailHtml(e: SpecialEvent, opts: { past: boolean; ve
       ? "a live band"
       : e.musicType === "both"
         ? "live band & DJ"
-        : "DJ music";
+        : e.musicType === null
+          ? ""
+          : "DJ music";
   const lessonBit = e.lessonTime ? `, lesson ${e.lessonTime}` : "";
   const styles = (e.styles ?? []).slice(0, 2);
   const sentences = [
-    `${typeLabel} with ${music}${lessonBit}.`,
+    music ? `${typeLabel} with ${music}${lessonBit}.` : `${typeLabel} event${lessonBit}.`,
     // Shorter fallbacks when the full band name doesn't fit the snippet.
     e.liveBand || e.musicType === "live_band" || e.musicType === "both"
       ? `${typeLabel} with live band${lessonBit}.`
-      : `${typeLabel} with ${music}.`,
+      : music ? `${typeLabel} with ${music}.` : `${typeLabel} event.`,
     styles.length && !isConcertOnly(e) ? `Dance ${joinStyles(styles)}.` : "",
     e.lessonTime ? `Lesson at ${e.lessonTime}.` : "",
     `More swing dancing in ${e.city} & ${sName}.`,
@@ -2239,7 +2264,7 @@ ${banner}
   <article class="card">
     ${styleBadges ? `<div class="tags">${styleBadges}</div>` : ""}
     ${timeParts.length ? `<p class="meta"><strong>Schedule:</strong> ${escapeHtml(timeParts.join(" · "))}</p>` : ""}
-    <p class="meta"><strong>Music:</strong> ${escapeHtml(musicLabel)}${e.coverCharge ? ` · Cover: ${escapeHtml(e.coverCharge)}` : ""}${e.ageLimit ? ` · ${escapeHtml(e.ageLimit)}` : ""}</p>
+    ${e.musicType === null && !e.liveBand ? (e.coverCharge || e.ageLimit ? `<p class="meta">${escapeHtml([e.coverCharge ? `Cover: ${e.coverCharge}` : "", e.ageLimit || ""].filter(Boolean).join(" · "))}</p>` : "") : `<p class="meta"><strong>Music:</strong> ${escapeHtml(musicLabel)}${e.coverCharge ? ` · Cover: ${escapeHtml(e.coverCharge)}` : ""}${e.ageLimit ? ` · ${escapeHtml(e.ageLimit)}` : ""}</p>`}
     <p class="meta"><strong>Organizer:</strong> ${escapeHtml(e.organizer)} · <strong>Address:</strong> ${escapeHtml(e.address)}</p>
     ${e.description ? `<p class="meta">${escapeHtml(e.description)}</p>` : ""}
     <div class="card-foot">
