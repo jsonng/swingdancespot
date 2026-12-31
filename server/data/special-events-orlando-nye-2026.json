@@ -1,0 +1,123 @@
+{
+  "events": [
+    {
+      "venueId": null,
+      "metro": "Orlando",
+      "state": "FL",
+      "endDate": null,
+      "lessonTime": null,
+      "timezone": "America/New_York",
+      "ageLimit": "21+",
+      "lastVerified": "2026-12-31",
+      "id": "nye-2026-orlando-museum-of-art-swingerhead-orlando",
+      "title": "New Years Eve Party at the Museum",
+      "eventType": "holiday_dance",
+      "organizer": "Orlando Museum of Art",
+      "venueName": "Orlando Museum of Art",
+      "city": "Orlando",
+      "address": "2416 N. Mills Ave., Orlando, FL 32803",
+      "lat": 28.572793,
+      "lng": -81.365157,
+      "date": "2026-12-31",
+      "startTime": "9:00 PM",
+      "endTime": "12:30 AM",
+      "styles": [
+        "Swing"
+      ],
+      "musicType": "both",
+      "liveBand": "Michael Andrew and Swingerhead",
+      "coverCharge": "General admission $215.26; VIP $375.32 (fees included); couples $188.58 per ticket; groups of 10 or more $161.90 per ticket",
+      "ticketUrl": "https://omart.org/events/new-years-eve-party-at-the-museum/",
+      "website": "https://omart.org/events/new-years-eve-party-at-the-museum/",
+      "description": "A 21+ swing-era New Year's Eve party at the Orlando Museum of Art, from 9:00 PM to 12:30 AM EST. Dance to big-band classics played by the eight-piece band Michael Andrew and Swingerhead with vocalist Ebony, and a DJ keeping the dance floor going between sets. Includes hors d'oeuvres by Arthur's, after-hours access to the galleries, a photo booth, and a midnight champagne toast.",
+      "tags": [
+        "nye-2026",
+        "swing",
+        "big-band",
+        "live-band",
+        "dj",
+        "dance-confirmed"
+      ]
+    },
+    {
+      "venueId": null,
+      "metro": "Orlando",
+      "state": "FL",
+      "endDate": null,
+      "lessonTime": "5:00 PM – 6:00 PM",
+      "timezone": "America/New_York",
+      "ageLimit": null,
+      "lastVerified": "2026-12-31",
+      "id": "nye-2026-first-dance-of-the-year-2027-venetian-ballroom-orlando",
+      "title": "First Dance of the Year 2027",
+      "eventType": "special_social",
+      "organizer": "Winterpark Ballroom",
+      "venueName": "Venetian Ballroom at Salsa Heat",
+      "city": "Orlando",
+      "address": "10685 E. Colonial Drive, Orlando, FL 32817",
+      "lat": 28.569605,
+      "lng": -81.230321,
+      "date": "2027-01-01",
+      "startTime": "5:00 PM",
+      "endTime": "8:00 PM",
+      "styles": [
+        "Ballroom",
+        "Latin",
+        "Swing"
+      ],
+      "musicType": null,
+      "liveBand": null,
+      "coverCharge": "$20",
+      "ticketUrl": "https://www.winterparkballroom.com/public-dance-events",
+      "website": "https://www.winterparkballroom.com/public-dance-events",
+      "description": "Start 2027 with ballroom, Latin and swing dancing hosted by Winterpark Ballroom at the Venetian Ballroom at Salsa Heat. An all-levels Quickstep class runs from 5:00 to 6:00 PM EST, followed by social dancing from 6:00 to 8:00 PM EST. Admission is $20, including the class, dancing and light appetizers. Beginners and solo guests are welcome; no reservations required.",
+      "tags": [
+        "nye-2026",
+        "new-years-day",
+        "ballroom",
+        "latin",
+        "swing",
+        "mixed-ballroom",
+        "beginner-friendly",
+        "dance-confirmed"
+      ]
+    },
+    {
+      "venueId": null,
+      "metro": "Orlando",
+      "state": "FL",
+      "endDate": null,
+      "lessonTime": null,
+      "timezone": "America/New_York",
+      "ageLimit": null,
+      "lastVerified": "2026-12-31",
+      "id": "nye-2026-noir-years-eve-enzian-theater-maitland",
+      "title": "Noir Year’s Eve 2026: A Black & White Affair",
+      "eventType": "holiday_dance",
+      "organizer": "Enzian Theater",
+      "venueName": "Enzian Theater",
+      "city": "Maitland",
+      "address": "1300 South Orlando Ave, Maitland, FL 32751",
+      "lat": 28.616478,
+      "lng": -81.364361,
+      "date": "2026-12-31",
+      "startTime": "8:00 PM",
+      "endTime": null,
+      "styles": [
+        "Swing"
+      ],
+      "musicType": "live_band",
+      "liveBand": "Soul Reply",
+      "coverCharge": "General admission $99; VIP tables $350 for 2 or $695 for 4",
+      "ticketUrl": "https://enzian.org/index.php/film/noir-years-eve",
+      "website": "https://enzian.org/index.php/film/noir-years-eve",
+      "description": "Enzian Theater's 1940s film-noir New Year's Eve party features live music from Soul Reply, an open bar, passed hors d'oeuvres and a costume contest. The venue invites guests to \"swing your way into the New Year\". The venue says its VIP tables are sold out.",
+      "tags": [
+        "nye-2026",
+        "swing",
+        "vintage",
+        "live-band"
+      ]
+    }
+  ]
+}
