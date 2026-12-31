@@ -1,3 +1,4 @@
+import { renderEventActions, renderEventActionsScript, renderNearbyEvents } from "./event-enhancements";
 import { multiDayEventTimeLabel } from "../shared/special-event-time";
 /**
  * Server-rendered SEO pages, Schema.org JSON-LD structured data, sitemap.xml,
@@ -245,7 +246,7 @@ a:hover { text-decoration: underline; }
   letter-spacing: -0.01em;
 }
 .brand:hover { text-decoration: none; color: var(--accent); }
-.nav { display: flex; gap: 18px; align-items: center; font-size: 0.94rem; font-weight: 500; }
+.nav { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 0.94rem; font-weight: 500; }
 .nav a { color: var(--muted); }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--ink); text-decoration: none; }
 .btn {
@@ -2155,7 +2156,7 @@ export interface EventVenueLink {
   state: string;
 }
 
-export function renderEventDetailHtml(e: SpecialEvent, opts: { past: boolean; venue: EventVenueLink | null; bands?: Band[] }): string {
+export function renderEventDetailHtml(e: SpecialEvent, opts: { past: boolean; venue: EventVenueLink | null; bands?: Band[]; otherEvents?: SpecialEvent[]; now?: Date }): string {
   const stateCode = (e.state || "TX").toUpperCase();
   const cSlug = citySlug(e.city, stateCode);
   const sSlug = stateSlugFromCode(stateCode);
@@ -2275,7 +2276,10 @@ ${banner}
       ${venueHref && opts.venue ? `<a href="${escapeHtml(venueHref)}">${escapeHtml(opts.venue.name)}</a>` : ""}
       <a href="/events">All upcoming special events</a>
     </div>
-  </article>`;
+    ${renderEventActions(e)}
+  </article>
+  ${renderNearbyEvents(e, opts.otherEvents ?? [], opts.now)}
+  ${renderEventActionsScript()}`;
 
   return renderPageShell({
     title,

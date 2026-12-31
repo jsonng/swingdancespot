@@ -1,3 +1,4 @@
+import { eventIcs } from "./event-calendar";
 import type { D1Database, ExecutionContext } from "@cloudflare/workers-types";
 /**
  * Cloudflare Workers entrypoint for SwingDanceSpot (https://swingdancespot.com).
@@ -18,6 +19,7 @@ import {
   CONTACT_STATUSES,
   CONTACT_TOPICS,
   createD1Store,
+  listSpecialEvents,
   LocationError,
   NotFoundError,
   type ContactStatus,
@@ -427,6 +429,18 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
       return c.html(renderNotFoundHtml("Event Not Found", "We couldn't find that special event."), 404);
     }
     return withEdgeCache(c, SEO_CACHE, async () => {
+      if (rawId.endsWith(".ics")) {
+        const calendarEvent = await getSpecialEventById(c.env.DB, rawId.slice(0, -4));
+        const ics = calendarEvent ? eventIcs(calendarEvent) : null;
+        if (!calendarEvent || !ics) return c.text("Event not found", 404);
+        return new Response(ics, {
+          status: 200,
+          headers: {
+            "Content-Type": "text/calendar; charset=utf-8",
+            "Content-Disposition": 'inline; filename="' + calendarEvent.id.replace(/[^a-z0-9._-]/gi, "") + '.ics"',
+          },
+        });
+      }
       const event = await getSpecialEventById(c.env.DB, rawId);
       if (!event) {
         return c.html(
@@ -434,6 +448,7 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
           404,
         );
       }
+      const otherEventsPromise = listSpecialEvents(c.env.DB).catch(() => [] as SpecialEvent[]);
       let venue: { id: string; name: string; city: string; state: string } | null = null;
       if (event.venueId) {
         try {
@@ -452,7 +467,8 @@ export function createWorkerApp(options: WorkerAppOptions = {}) {
           bands = undefined;
         }
       }
-      return c.html(renderEventDetailHtml(event, { past: isSpecialEventPast(event), venue, bands }), 200);
+      const otherEvents = await otherEventsPromise;
+      return c.html(renderEventDetailHtml(event, { past: isSpecialEventPast(event), venue, bands, otherEvents }), 200);
     });
   });
 
