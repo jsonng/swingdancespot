@@ -38,7 +38,8 @@ export interface VenueRecord {
   crowdSizeLabel: string | null;
   floorType: string | null;
   styles: string[];
-  musicType: MusicType;
+  /** Null when the organizer has not published the music details. */
+  musicType: MusicType | null;
   musicNotes: string | null;
   schedule: Schedule;
   beginnerLesson: boolean;

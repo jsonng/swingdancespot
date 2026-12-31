@@ -856,6 +856,219 @@
       "lastVerified": "2026-12-27",
       "youtubeVideos": [],
       "description": "Monthly swing and blues social hosted by Vintage Swing South Bend at The Hammer & Quill, a craft cocktail bar on South Bend's East Bank that serves small plates (sister business of The General Deli & Cafe). The club says it partners with The General Deli and The Hammer & Quill 'to bring you social dancing every month' with food and drink; the group's own posts describe 'a hot dance floor.' Note: music is DJ'd, not live, and one Visit South Bend listing gives the address as 609 E Jefferson Blvd (bar's own directory listing and South Bend Tribune give 613)."
+    },
+    {
+      "id": "cream-city-swing-monday-falcon-bowl-milwaukee",
+      "name": "Cream City Swing Dance – Monday Lessons and Social Hour",
+      "organizer": "Cream City Swing Dance",
+      "city": "Milwaukee",
+      "metro": "Milwaukee",
+      "state": "WI",
+      "address": "Falcon Bowl, 801 E Clarke St, Milwaukee, WI 53212",
+      "lat": 43.065579,
+      "lng": -87.901522,
+      "venueType": "bowling_lounge",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": "Hardwood",
+      "styles": [
+        "Lindy Hop",
+        "Charleston"
+      ],
+      "musicType": null,
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          1
+        ],
+        "lessonTime": "7:00 PM – 9:15 PM",
+        "socialTime": "9:15 PM – 10:15 PM",
+        "scheduleSummary": "Mondays during monthly lesson series · 7:00–8:00 PM Lindy Hop 200 · 8:15–9:15 PM Lindy Hop 100 series · 9:15–10:15 PM free social hour. Winter series starts Jan 4, 2027; check the calendar for breaks."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Lindy Hop 200 (7:00–8:00 PM) has prerequisites. Lindy Hop 101 begins Jan 4, 2027 at 8:15 PM; no experience or partner needed. Check-in starts at 6:45 PM.",
+      "coverCharge": "$10 per class / $30 for 4-class series; social hour free (donations welcome)",
+      "ageLimit": "18+",
+      "parkingNotes": null,
+      "website": "https://www.ccswing.com/",
+      "calendarUrl": "https://www.ccswing.com/calendar",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-30",
+      "youtubeVideos": [],
+      "description": "Cream City Swing Dance hosts monthly Monday swing lesson series followed by a free, low-pressure social hour at Falcon Bowl in Riverwest. Anyone can join the social hour without taking a class."
+    },
+    {
+      "id": "jumptown-swing-thursday-madison-circus-space-madison",
+      "name": "Jumptown Swing – Thursday Swing Classes",
+      "organizer": "Jumptown Swing",
+      "city": "Madison",
+      "metro": "Madison",
+      "state": "WI",
+      "address": "Madison Circus Space, 2082 Winnebago St, Madison, WI 53704",
+      "lat": 43.093967,
+      "lng": -89.353745,
+      "venueType": "studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Charleston"
+      ],
+      "musicType": null,
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": null,
+        "scheduleSummary": "Thursday class series in the Lower Studio at Madison Circus Space · January series: Jan 7, 14, 21 & 28, 2027 · Jumptown's calendar lists 6:15–7:45 PM and 7:45–9:00 PM; class descriptions give 7:00 PM and 8:00 PM start times. Confirm start times with Jumptown."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "January 2027: Level 1 Balboa Fundamentals (no partner or experience required) and Level 2 Connection & Partnering (prerequisites apply). No drop-ins.",
+      "coverCharge": "$40 per class series; no drop-ins",
+      "ageLimit": null,
+      "parkingNotes": "Madison Circus Space shares a small parking lot with Ford’s Gym; additional parking is available on Winnebago Street.",
+      "website": "https://jumptownswing.com/classes/",
+      "calendarUrl": "https://jumptownswing.com/event/level-1-balboa-fundamentals/2027-01-07/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-30",
+      "youtubeVideos": [],
+      "description": "Jumptown Swing runs Thursday evening swing dance class series in the Lower Studio at Madison Circus Space in Madison.",
+      "notice": "Jumptown's calendar and class descriptions list different start times for the January 2027 Thursday classes. Confirm times with Jumptown before attending."
+    },
+    {
+      "id": "jumptown-swing-balboa-cardinal-bar-madison",
+      "name": "Jumptown Swing – Third Sunday Balboa Social",
+      "organizer": "Jumptown Swing",
+      "city": "Madison",
+      "metro": "Madison",
+      "state": "WI",
+      "address": "The Cardinal Bar, 418 E Wilson St, Madison, WI 53703",
+      "lat": 43.075355,
+      "lng": -89.377404,
+      "venueType": "bar",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Balboa",
+        "Lindy Hop"
+      ],
+      "musicType": null,
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "monthly",
+        "daysOfWeek": [
+          0
+        ],
+        "weekOfMonth": [
+          3
+        ],
+        "lessonTime": "1:00 PM – 2:30 PM",
+        "socialTime": "2:30 PM – 4:00 PM",
+        "scheduleSummary": "Third Sunday of each month · 1:00–2:00 PM Balboa Fundamentals · 2:00–2:30 PM Balboa Improvers · 2:30–4:00 PM social dancing at The Cardinal Bar. Check Jumptown's calendar for current dates."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "Beginner-friendly Balboa fundamentals lesson followed by an improvers lesson.",
+      "coverCharge": "$10 suggested donation ($5 for students)",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://jumptownswing.com/",
+      "calendarUrl": "https://jumptownswing.com/event/jumptown-sunday-balboa-social-5/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-30",
+      "youtubeVideos": [],
+      "description": "Jumptown Swing's monthly third-Sunday Balboa social at The Cardinal Bar in Madison, with lessons followed by social dancing to Balboa and Lindy Hop music. Based on Jumptown's 2026 schedule; check the organizer for 2027 dates.",
+      "notice": "Jumptown has not yet posted 2027 dates for this monthly social on its calendar. Check with Jumptown before attending."
+    },
+    {
+      "id": "celebrate-swing-horticultural-hall-lake-geneva",
+      "name": "Celebrate Swing – Tuesday Swing Dance",
+      "organizer": "Celebrate Swing",
+      "city": "Lake Geneva",
+      "metro": "Lake Geneva / Southern Wisconsin",
+      "state": "WI",
+      "address": "Horticultural Hall, 330 Broad St, Lake Geneva, WI 53147",
+      "lat": 42.593666,
+      "lng": -88.435385,
+      "venueType": "hall",
+      "sizeTier": "medium",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "Swing"
+      ],
+      "musicType": null,
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "weekly",
+        "daysOfWeek": [
+          2
+        ],
+        "lessonTime": "7:00 PM – 7:30 PM",
+        "socialTime": "7:30 PM – 10:00 PM",
+        "scheduleSummary": "Every Tuesday · Doors 6:45 PM · 7:00–7:30 PM beginner swing lesson · 7:30 PM to around 10:00 PM open dancing."
+      },
+      "beginnerLesson": true,
+      "lessonNotes": "30-minute beginner lesson starting with basic footwork, then a new move or two. No partner required.",
+      "coverCharge": "$5–$10 pay what you can",
+      "ageLimit": "All ages",
+      "parkingNotes": null,
+      "website": "https://celebrateswing.com/",
+      "calendarUrl": "https://www.facebook.com/CelebrateSwingLG",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-30",
+      "youtubeVideos": [],
+      "description": "Weekly Tuesday swing dancing at Horticultural Hall in Lake Geneva, with a beginner lesson followed by open dancing for all skill levels."
+    },
+    {
+      "id": "valley-social-dance-studio-appleton",
+      "name": "Valley Social Dance Studio – Swing Classes",
+      "organizer": "Valley Social Dance Studio",
+      "city": "Appleton",
+      "metro": "Appleton / Fox Valley",
+      "state": "WI",
+      "address": "Valley Social Dance Studio, 1331 W Wisconsin Ave, Appleton, WI 54914",
+      "lat": 44.273027,
+      "lng": -88.426463,
+      "venueType": "dance_studio",
+      "sizeTier": "small",
+      "crowdSizeLabel": null,
+      "floorType": null,
+      "styles": [
+        "East Coast Swing",
+        "West Coast Swing",
+        "Jitterbug"
+      ],
+      "musicType": null,
+      "musicNotes": null,
+      "schedule": {
+        "frequency": "select_dates",
+        "daysOfWeek": [
+          2,
+          3,
+          4
+        ],
+        "lessonTime": null,
+        "socialTime": null,
+        "scheduleSummary": "Rotating swing class series · Intermediate West Coast Swing: Thursdays Jan 28, Feb 4 & 11, 2027, 6:00–6:45 PM · Advanced West Coast Swing: Tuesdays Feb 16, Feb 23 & Mar 2, 2027, 6:00–6:45 PM · Basic Swing & Jitterbug: Wednesdays in May–June 2027, 5:45–6:45 PM. Other weeks feature general ballroom classes; check the studio calendar."
+      },
+      "beginnerLesson": false,
+      "lessonNotes": "Swing classes rotate with other ballroom styles. Beginner Swing & Jitterbug starts May 26, 2027. Intermediate East Coast Swing is scheduled for August 2027.",
+      "coverCharge": "Intermediate/advanced: $35 per 3-week series; basic: $45 per 4-week series; $15 per single class",
+      "ageLimit": null,
+      "parkingNotes": null,
+      "website": "https://www.valleysocial.com/",
+      "calendarUrl": "https://www.valleysocial.com/calendar/",
+      "sourcePlatform": "official_website",
+      "lastVerified": "2026-12-30",
+      "youtubeVideos": [],
+      "description": "Appleton ballroom studio that runs East Coast Swing, West Coast Swing, and Jitterbug class series on a rotating schedule."
     }
   ],
   "bands": [
@@ -953,6 +1166,18 @@
       "website": null,
       "instagram": null,
       "gigs": [
+          {
+            "venueId": null,
+            "venueName": "Transfer Pizzeria Café",
+            "city": "Milwaukee",
+            "frequency": "select_dates",
+            "dayOfWeek": "Thursday",
+            "startTime": "6:30 PM",
+            "endTime": "9:00 PM",
+            "scheduleText": "New Year's Eve, Thu Dec 31, 2026 — Martini Jazz Lounge, 6:30–9:00 PM",
+            "cover": "Free (no cover)",
+            "notes": "101 W Mitchell St, Milwaukee, WI 53204. Reservations are strongly encouraged. Source: https://transfermke.com/events"
+          },
         {
           "venueId": null,
           "venueName": "Mitchell Park Domes",
@@ -967,7 +1192,7 @@
         }
       ],
       "sourceUrl": "https://milwaukeedomes.org/event/cream-city-hotclub/",
-      "lastVerified": "2026-12-27"
+      "lastVerified": "2026-12-30"
     },
     {
       "id": "ladies-must-swing",

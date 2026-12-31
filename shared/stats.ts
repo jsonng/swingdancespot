@@ -83,6 +83,7 @@ export interface MusicSplit {
   live_band: number;
   both: number;
   dj: number;
+  unknown?: number;
 }
 export interface StyleCount {
   style: string;
@@ -136,7 +137,7 @@ export function venueMonthlyNights(v: Pick<VenueRecord, "schedule">): number {
   return 0.5;
 }
 
-export function liveMusicWeight(musicType: string): number {
+export function liveMusicWeight(musicType: string | null): number {
   if (musicType === "live_band") return 1;
   if (musicType === "both") return 0.6;
   return 0;
@@ -176,7 +177,8 @@ export function sceneMusicSplit(venues: Pick<VenueRecord, "musicType">[]): Music
   for (const v of venues) {
     if (v.musicType === "live_band") split.live_band += 1;
     else if (v.musicType === "both") split.both += 1;
-    else split.dj += 1;
+    else if (v.musicType !== null) split.dj += 1;
+    else split.unknown = (split.unknown ?? 0) + 1;
   }
   return split;
 }
@@ -260,8 +262,10 @@ function computeScene(
     } else if (v.musicType === "both") {
       liveWeightSum += 0.6;
       musicSplit.both += 1;
-    } else {
+    } else if (v.musicType !== null) {
       musicSplit.dj += 1;
+    } else {
+      musicSplit.unknown = (musicSplit.unknown ?? 0) + 1;
     }
 
     if (v.beginnerLesson) beginnerCount += 1;
@@ -425,11 +429,12 @@ export function computeStats(venues: VenueLike[], bands: BandLike[]): StatsRespo
   );
   const styleCounts = new Map<string, number>();
   for (const v of venues) for (const s of new Set(v.styles ?? [])) styleCounts.set(s, (styleCounts.get(s) ?? 0) + 1);
-  const musicSplit = { live_band: 0, both: 0, dj: 0 };
+  const musicSplit: MusicSplit = { live_band: 0, both: 0, dj: 0 };
   for (const v of venues) {
     if (v.musicType === "live_band") musicSplit.live_band += 1;
     else if (v.musicType === "both") musicSplit.both += 1;
-    else musicSplit.dj += 1;
+    else if (v.musicType !== null) musicSplit.dj += 1;
+    else musicSplit.unknown = (musicSplit.unknown ?? 0) + 1;
   }
   const allStates = new Set([...venues.map(stateOf), ...bands.map(stateOf)]);
 

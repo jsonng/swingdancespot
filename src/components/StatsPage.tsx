@@ -144,6 +144,7 @@ function ScenePanel({ scene }: { scene: SceneStats }) {
             { label: "Live band", value: music.live_band },
             { label: "Both", value: music.both },
             { label: "DJ", value: music.dj },
+            ...(music.unknown ? [{ label: "Not listed", value: music.unknown }] : []),
           ]}
         />
         {scene.topStyles.length > 0 && (

@@ -323,7 +323,7 @@ export function VenueDetail({ result, now, dateActive, onClose, actions, onRepor
           </div>
         </Section>
 
-        <Section title="Music & styles" testId="detail-music">
+        <Section title={venue.musicType === null && !venue.musicNotes ? "Styles" : "Music & styles"} testId="detail-music">
           <div className="flex flex-wrap items-center gap-1.5">
             <MusicBadge type={venue.musicType} />
             {venue.beginnerLesson && <BeginnerBadge />}

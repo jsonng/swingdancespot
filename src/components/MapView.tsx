@@ -104,7 +104,7 @@ function pinIcon(p: PinState): L.DivIcon {
     .join(" ");
   const key = `${classes}|${size}|${p.dx}|${p.dy}`;
   return cachedIcon(key, () => {
-    const glyph = p.venue.sizeTier === "small" ? "" : p.venue.musicType === "dj" ? ICON_DJ : ICON_LIVE;
+    const glyph = p.venue.sizeTier === "small" || p.venue.musicType === null ? "" : p.venue.musicType === "dj" ? ICON_DJ : ICON_LIVE;
     return L.divIcon({
       className: "sm-marker",
       html: `<div class="${classes}">${glyph}</div>`,
@@ -289,8 +289,7 @@ function VenueLayer({
         "<strong>" + escapeHtml(venue.name) + "</strong><br />" +
           (notice ? '<span data-testid="venue-notice" style="display:block;margin:3px 0 5px;padding:4px 6px;border-radius:6px;background:#fef3c7;color:#7a5410;font-weight:600;white-space:normal;">' + escapeHtml(notice) + "</span>" : "") +
           escapeHtml(when) +
-          '<br /><span style="opacity:.75">' + escapeHtml(venue.city + ", " + (venue.state || "TX")) + " · " +
-          escapeHtml(musicLabel(venue.musicType)) + "</span>",
+          '<br /><span style="opacity:.75">' + escapeHtml(venue.city + ", " + (venue.state || "TX")) + (venue.musicType === null ? "" : " · " + escapeHtml(musicLabel(venue.musicType))) + "</span>",
         { direction: "top", className: "swing-tooltip", opacity: 1 },
       );
       marker.on("click", () => onSelectRef.current(venue.id));

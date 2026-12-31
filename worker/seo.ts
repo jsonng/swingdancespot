@@ -467,7 +467,7 @@ function renderVenueCard(v: Venue, showCityLink: boolean): string {
         ${activeNotice(v) ? '<p class="venue-notice" role="note" data-testid="venue-notice" style="margin:0;padding:8px 12px;border:1px solid #d6a536;border-radius:10px;background:#fef3c7;color:#7a5410;font-size:.9rem;font-weight:600;">' + escapeHtml(activeNotice(v)) + '</p>' : ""}
         <div class="tags">${styleBadges}</div>
         <p class="meta"><strong>Schedule:</strong> ${escapeHtml(v.schedule.scheduleSummary)}</p>
-        <p class="meta"><strong>Music:</strong> ${escapeHtml(musicLabel)}${v.beginnerLesson ? " · Beginner lesson included" : ""}${v.coverCharge ? ` · Cover: ${escapeHtml(v.coverCharge)}` : ""}</p>
+        ${v.musicType === null ? (v.beginnerLesson || v.coverCharge ? '<p class="meta">' + [v.beginnerLesson ? "Beginner lesson included" : "", v.coverCharge ? "Cover: " + escapeHtml(v.coverCharge) : ""].filter(Boolean).join(" · ") + '</p>' : "") : `<p class="meta"><strong>Music:</strong> ${escapeHtml(musicLabel)}${v.beginnerLesson ? " · Beginner lesson included" : ""}${v.coverCharge ? ` · Cover: ${escapeHtml(v.coverCharge)}` : ""}</p>`}
         <p class="meta"><strong>Address:</strong> ${escapeHtml(v.address)}</p>
         ${v.description ? `<p class="meta">${escapeHtml(v.description)}</p>` : ""}
         <div class="card-foot">

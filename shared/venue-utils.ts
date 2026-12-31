@@ -14,7 +14,8 @@ export function isCollegeClub(venue: VenueRecord): boolean {
   return COLLEGE_PATTERN.test(haystack);
 }
 
-export function musicLabel(type: MusicType): string {
+export function musicLabel(type: MusicType | null): string {
+  if (type === null) return "";
   return type === "live_band" ? "Live band" : type === "dj" ? "DJ" : "Live band + DJ";
 }
 

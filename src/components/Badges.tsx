@@ -10,7 +10,8 @@ export function MusicDot({ type, className = "size-2.5" }: { type: MusicType; cl
   return <span aria-hidden className={`inline-block shrink-0 rounded-full ${className}`} style={style} />;
 }
 
-export function MusicBadge({ type }: { type: MusicType }) {
+export function MusicBadge({ type }: { type: MusicType | null }) {
+  if (type === null) return null;
   const tone =
     type === "live_band"
       ? "bg-ember-soft text-ember"

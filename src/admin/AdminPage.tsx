@@ -154,7 +154,7 @@ function SubmissionCard({
         <Detail label="Schedule">{sub.schedule.scheduleSummary}</Detail>
         <Detail label="Styles">{sub.styles.join(", ") || "—"}</Detail>
         <Detail label="Music">
-          {MUSIC_LABELS[sub.musicType] ?? sub.musicType}
+          {sub.musicType === null ? "Not listed" : MUSIC_LABELS[sub.musicType] ?? sub.musicType}
           {sub.musicNotes ? ` — ${sub.musicNotes}` : ""}
         </Detail>
         <Detail label="Beginner lesson">

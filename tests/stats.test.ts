@@ -308,7 +308,7 @@ describe("per-scene breakdowns", () => {
         expect(scene.weeklyVenueCount).toBeLessThanOrEqual(scene.venueCount);
         expect(scene.nightsOfWeek).toHaveLength(7);
         const split = scene.musicSplit;
-        expect(split.live_band + split.both + split.dj).toBe(scene.venueCount);
+        expect(split.live_band + split.both + split.dj + (split.unknown ?? 0)).toBe(scene.venueCount);
         expect(scene.topStyles.length).toBeGreaterThan(0);
         expect(scene.topStyles.length).toBeLessThanOrEqual(6);
       }

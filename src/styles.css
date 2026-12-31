@@ -230,6 +230,9 @@
 .sm-pin--both {
   background: linear-gradient(135deg, var(--color-ember) 0 50%, var(--color-ocean) 50% 100%);
 }
+.sm-pin--null {
+  background: #6b6560;
+}
 .sm-pin--possible {
   --ring: var(--color-mustard-soft);
   border-style: dashed;
