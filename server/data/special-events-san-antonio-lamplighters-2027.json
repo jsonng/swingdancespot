@@ -1,0 +1,47 @@
+{
+  "events": [
+    {
+      "id": "special-2027-01-09-lamplighters-big-band-new-years-swing-sway-san-antonio",
+      "title": "Lamplighters Big Band New Year's Swing Dance at Sway Dance Studio",
+      "eventType": "holiday_dance",
+      "organizer": "Lamplighters Big Band",
+      "venueName": "Sway Dance Studio",
+      "venueId": "san-antonio-social-tuesday-wcs",
+      "city": "San Antonio",
+      "metro": "San Antonio",
+      "state": "TX",
+      "address": "Sway Dance Studio, 8123 Broadway St, San Antonio, TX 78209",
+      "lat": 29.510749,
+      "lng": -98.466255,
+      "date": "2027-01-09",
+      "endDate": null,
+      "lessonTime": null,
+      "startTime": "7:15 PM",
+      "endTime": "10:30 PM",
+      "timezone": "America/Chicago",
+      "styles": [
+        "East Coast Swing",
+        "Lindy Hop",
+        "Ballroom"
+      ],
+      "musicType": "live_band",
+      "liveBand": "Lamplighters Big Band",
+      "coverCharge": null,
+      "ageLimit": "All ages",
+      "ticketUrl": "https://lamplightersbigband.com/events/",
+      "website": "https://lamplightersbigband.com/",
+      "description": "Lamplighters Big Band New Year's kick-off swing dance, Saturday Jan 9, 2027, hosted by Rob & Diane at the band's new location, Sway Dance Studio. A night of live big band music and dancing; come solo, bring friends, or celebrate birthdays and anniversaries. All ages; reserve tickets in advance. Dance-confirmed. 7:15–10:30 PM CT; time source: https://www.swingjunction.org/. Info: 210-509-7000.",
+      "tags": [
+        "holiday-2027",
+        "new-year",
+        "live-band",
+        "big-band",
+        "dance-confirmed",
+        "east-coast-swing",
+        "lindy-hop",
+        "ballroom"
+      ],
+      "lastVerified": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "events": [
+    {
+      "id": "festival-2027-great-southwest-lindyfest-houston",
+      "title": "The Great Southwest Lindyfest 2027",
+      "eventType": "festival",
+      "organizer": "Houston Swing Dance Society",
+      "venueName": "Houston Marriott Westchase",
+      "venueId": null,
+      "city": "Houston",
+      "metro": "Houston",
+      "state": "TX",
+      "address": "Houston Marriott Westchase, 2900 Briarpark Dr, Houston, TX 77042",
+      "lat": 29.735868,
+      "lng": -95.548507,
+      "date": "2027-03-11",
+      "endDate": "2027-03-14",
+      "lessonTime": null,
+      "startTime": null,
+      "endTime": null,
+      "timezone": "America/Chicago",
+      "styles": [
+        "Lindy Hop",
+        "Balboa",
+        "Shag",
+        "Solo Jazz"
+      ],
+      "musicType": "both",
+      "liveBand": "Golden Hour Heptet (Fri); Golden Hour Orchestra led by Lauryn Gould (Sat)",
+      "coverCharge": "Weekend Party Pass $200; Weekend Class Pass $325; Fri night (after 8 PM) $50 and Sat night (after 8 PM) $60 at the door; Thursday night at Everton Hall free",
+      "ageLimit": null,
+      "ticketUrl": "https://www.lindyfest.org/registration",
+      "website": "https://www.lindyfest.org/",
+      "description": "Houston Swing Dance Society's annual Lindy Hop festival, Mar 11-14, 2027, at the Houston Marriott Westchase, with a free Thursday night dance at Everton Hall. Live bands: Golden Hour Heptet on Friday and the 10-piece Golden Hour Orchestra led by Lauryn Gould on Saturday, plus DJs led by head DJ Keli Hawthorne. Leveled workshops with Naomi Uyama, Peter Strom, Erin Morris, Nathan Bugh and more, plus competitions. Dance-confirmed. Passes went up in price Jan 1, 2027.",
+      "tags": [
+        "festival-2027",
+        "lindy-hop-festival",
+        "lindy-hop",
+        "balboa",
+        "shag",
+        "solo-jazz",
+        "live-band",
+        "dance-confirmed",
+        "workshops",
+        "competitions"
+      ],
+      "lastVerified": "2027-01-01"
+    }
+  ]
+}

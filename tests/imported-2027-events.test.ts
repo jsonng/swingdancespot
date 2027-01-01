@@ -13,6 +13,8 @@ const imported = {
   "special-events-slo-slox-2027.json": 1,
   "special-events-florida-festivals-2027.json": 15,
   "special-events-chicago-festivals-2027.json": 3,
+  "special-events-houston-lindyfest-2027.json": 1,
+  "special-events-san-antonio-lamplighters-2027.json": 1,
 };
 const readEvents = (file: string): SpecialEvent[] =>
   (JSON.parse(fs.readFileSync(path.join(dataDir, file), "utf8")) as { events: SpecialEvent[] }).events;
