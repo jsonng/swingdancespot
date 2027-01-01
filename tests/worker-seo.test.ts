@@ -133,13 +133,13 @@ describe("Cloudflare Worker API (D1)", () => {
     expect(txBody.venues.every((v) => v.state === "TX")).toBe(true);
   });
 
-  it("GET /api/bands returns all 250 bands and 370 gigs", async () => {
+  it("GET /api/bands returns all 251 bands and 371 gigs", async () => {
     const res = await req("/api/bands");
     expect(res.status).toBe(200);
     const body = (await res.json()) as { bands: { id: string; gigs: unknown[] }[] };
-    expect(body.bands.length).toBe(250);
+    expect(body.bands.length).toBe(251);
     const totalGigs = body.bands.reduce((sum, b) => sum + b.gigs.length, 0);
-    expect(totalGigs).toBe(370);
+    expect(totalGigs).toBe(371);
   });
 
   it("GET /api/stats returns nationwide stats with all 41 states + DC", async () => {
@@ -150,7 +150,7 @@ describe("Cloudflare Worker API (D1)", () => {
       states: { key: string }[];
     };
     expect(body.summary.venues).toBe(728);
-    expect(body.summary.bands).toBe(250);
+    expect(body.summary.bands).toBe(251);
     expect(body.summary.states).toBe(41);
     expect(body.states.length).toBe(41);
   });

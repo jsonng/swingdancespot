@@ -208,7 +208,8 @@ export function createBandStore(db: DatabaseSync) {
     const map = new Map<string, VenueBandSummary[]>();
     const rows = linkedGigs.all() as { band_id: string; venue_id: string; data: string; band_data: string }[];
     for (const row of rows) {
-      const gig = JSON.parse(row.data) as BandGig;
+      const originalGig = JSON.parse(row.data) as BandGig;
+      const gig = originalGig.specialEventId ? { ...originalGig, scheduleText: "See special event at " + originalGig.venueName } : originalGig;
       const meta = JSON.parse(row.band_data) as Omit<Band, "gigs">;
       const list = map.get(row.venue_id) ?? [];
       const existing = list.find((b) => b.id === row.band_id);

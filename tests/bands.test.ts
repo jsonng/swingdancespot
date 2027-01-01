@@ -21,11 +21,11 @@ afterAll(() => {
 });
 
 describe("swing bands API", () => {
-  it("GET /api/bands returns the 250 verified bands, starting with Golden Hour Quartet", async () => {
+  it("GET /api/bands returns the 251 verified bands, starting with Golden Hour Quartet", async () => {
     const res = await request(app).get("/api/bands");
     expect(res.status).toBe(200);
     const bands = res.body.bands as Band[];
-    expect(bands).toHaveLength(250);
+    expect(bands).toHaveLength(251);
     expect(bands[0].id).toBe("golden-hour-quartet");
     expect(bands[0].gigs[0].venueId).toBe("radio-coffee-beer-south-austin");
     expect(new Set(bands.map((b) => b.metro))).toEqual(
@@ -74,8 +74,8 @@ describe("swing bands API", () => {
     db = openDatabase(dbFile);
     app = createApp({ store: createStore(db) });
     const bands = (await request(app).get("/api/bands")).body.bands as Band[];
-    expect(bands).toHaveLength(250);
-    expect(bands.reduce((n, b) => n + b.gigs.length, 0)).toBe(370);
+    expect(bands).toHaveLength(251);
+    expect(bands.reduce((n, b) => n + b.gigs.length, 0)).toBe(371);
     expect((await request(app).get("/api/health")).body.venues).toBe(728);
   });
 });

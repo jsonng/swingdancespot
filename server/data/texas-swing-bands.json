@@ -417,5 +417,41 @@
     ],
     "sourceUrl": "https://republicoftexasbigband.com/",
     "lastVerified": "2026-12-29"
+  },
+  {
+    "id": "lamplighters-big-band-san-antonio",
+    "name": "Lamplighters Big Band",
+    "city": "San Antonio",
+    "metro": "San Antonio",
+    "state": "TX",
+    "styles": [
+      "East Coast Swing",
+      "Lindy Hop",
+      "Ballroom"
+    ],
+    "subgenre": "Big Band Swing",
+    "bio": "San Antonio big band since 1994 (originally the St Andy's Big Band) with 5 saxophones, 4 trumpets, 5 trombones, a 5-piece rhythm section and vocalists. Plays danceable music from the '30s and the Glenn Miller WWII era through the Rat Pack, Latin and Broadway, at public dances, festivals and private events around San Antonio.",
+    "members": [
+      "Rob & Diane (event hosts)"
+    ],
+    "website": "https://lamplightersbigband.com/",
+    "instagram": null,
+    "gigs": [
+      {
+        "venueId": "san-antonio-social-tuesday-wcs",
+        "venueName": "Sway Dance Studio",
+        "city": "San Antonio",
+        "frequency": "select_dates",
+        "dayOfWeek": "Saturday",
+        "startTime": "19:15",
+        "endTime": "22:30",
+        "scheduleText": "New Year's Swing Dance kick-off, Sat Jan 9, 2027, 7:15–10:30 PM CT (band's new dance location)",
+        "cover": null,
+        "notes": "Tickets: reserve in advance. All ages. Check lamplightersbigband.com/events for further dances at Sway. Time source: https://www.swingjunction.org/.",
+        "specialEventId": "special-2027-01-09-lamplighters-big-band-new-years-swing-sway-san-antonio"
+      }
+    ],
+    "sourceUrl": "https://lamplightersbigband.com/",
+    "lastVerified": "2027-01-01"
   }
 ]

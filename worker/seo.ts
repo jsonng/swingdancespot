@@ -479,17 +479,17 @@ function renderVenueCard(v: Venue, showCityLink: boolean): string {
       </article>`;
 }
 
-function renderBandCard(b: Band): string {
+function renderBandCard(b: Band, linkSpecialEvents = false): string {
   const website = safeHref(b.website);
   const styleBadges = b.styles.map((s) => `<span class="badge badge-style">${escapeHtml(s)}</span>`).join("");
   const gigsHtml = b.gigs.length
     ? `<p class="meta"><strong>Gigs (${b.gigs.length}):</strong> ${b.gigs
         .slice(0, 3)
-        .map((g) => `${escapeHtml(g.venueName)} (${escapeHtml(g.scheduleText)})`)
+        .map((g) => linkSpecialEvents && g.specialEventId ? `<a href="/events/${escapeHtml(encodeURIComponent(g.specialEventId))}">View event at ${escapeHtml(g.venueName)}</a>` : `${escapeHtml(g.venueName)} (${escapeHtml(g.scheduleText)})`)
         .join(" · ")}${b.gigs.length > 3 ? ` + ${b.gigs.length - 3} more` : ""}</p>`
     : "";
 
-  return `      <article class="card">
+  return `      <article class="card"${linkSpecialEvents ? ` id="band-${escapeHtml(b.id)}"` : ""}>
         <div class="card-head">
           <div>
             <h3 class="card-title">${escapeHtml(b.name)}</h3>
@@ -1205,6 +1205,7 @@ export function renderCityPageHtml(city: CitySummary, state: StateSummary, ctx?:
   const gigEntries: { band: Band; gig: BandGig }[] = [];
   for (const band of state.bands) {
     for (const gig of band.gigs) {
+      if (gig.specialEventId && (ctx?.specialEvents ?? []).some((e) => e.id === gig.specialEventId)) continue;
       if (slugify(gig.city) === normCity || city.venues.some((v) => v.id === gig.venueId)) {
         gigEntries.push({ band, gig });
       }
@@ -1216,7 +1217,7 @@ export function renderCityPageHtml(city: CitySummary, state: StateSummary, ctx?:
 
   const cityGigContext = gigLdContext(state, "/cities/" + city.slug, ctx);
   const venueCards = city.venues.map((v) => renderVenueCard(v, false)).join("\n");
-  const bandCards = cityBands.map((b) => renderBandCard(b)).join("\n");
+  const bandCards = cityBands.map((b) => renderBandCard(b, true)).join("\n");
   const gigCards = gigEntries.map(({ band, gig }) => renderGigCard(band, gig)).join("\n");
 
   const citySpecialEvents = (ctx?.specialEvents ?? [])
@@ -2267,6 +2268,7 @@ ${banner}
     ${timeParts.length ? `<p class="meta"><strong>Schedule:</strong> ${escapeHtml(timeParts.join(" · "))}</p>` : ""}
     ${e.musicType === null && !e.liveBand ? (e.coverCharge || e.ageLimit ? `<p class="meta">${escapeHtml([e.coverCharge ? `Cover: ${e.coverCharge}` : "", e.ageLimit || ""].filter(Boolean).join(" · "))}</p>` : "") : `<p class="meta"><strong>Music:</strong> ${escapeHtml(musicLabel)}${e.coverCharge ? ` · Cover: ${escapeHtml(e.coverCharge)}` : ""}${e.ageLimit ? ` · ${escapeHtml(e.ageLimit)}` : ""}</p>`}
     <p class="meta"><strong>Organizer:</strong> ${escapeHtml(e.organizer)} · <strong>Address:</strong> ${escapeHtml(e.address)}</p>
+    ${(opts.bands ?? []).filter((b) => b.gigs.some((g) => g.specialEventId === e.id)).map((b) => ` <p class="meta"><a href="/cities/${escapeHtml(citySlug(b.city, b.state))}#band-${escapeHtml(encodeURIComponent(b.id))}">About ${escapeHtml(b.name)}</a></p>`).join("")}
     ${e.description ? `<p class="meta">${escapeHtml(e.description)}</p>` : ""}
     <div class="card-foot">
       ${!opts.past && ticket ? `<a href="${escapeHtml(ticket)}" target="_blank" rel="noopener noreferrer">Tickets / RSVP ↗</a>` : ""}

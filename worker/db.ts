@@ -299,7 +299,11 @@ export function createD1Store(db: D1Database) {
   /** Band names and links, for matching performers in special-event structured data. */
   async function listPerformerBands(): Promise<Band[]> {
     const res = await db.prepare("SELECT data FROM bands ORDER BY sort_order ASC, rowid ASC").all<{ data: string }>();
-    return res.results.map((row) => ({ ...(JSON.parse(row.data) as Band), gigs: [] }));
+    const bands = res.results.map((row) => ({ ...(JSON.parse(row.data) as Band), gigs: [] as BandGig[] }));
+    const linked = await db.prepare("SELECT band_id, data FROM band_gigs WHERE json_extract(data, '$.specialEventId') IS NOT NULL ORDER BY sort_order ASC, id ASC").all<{ band_id: string; data: string }>();
+    const byId = new Map(bands.map((b) => [b.id, b]));
+    for (const row of linked.results) byId.get(row.band_id)?.gigs.push(JSON.parse(row.data) as BandGig);
+    return bands;
   }
 
   async function listVenuesByStateLight(state: string): Promise<Venue[]> {
@@ -898,7 +902,7 @@ export function createD1Store(db: D1Database) {
             `SELECT
                g.band_id,
                g.venue_id,
-               json_extract(g.data, '$.scheduleText') AS schedule_text,
+               CASE WHEN json_extract(g.data, '$.specialEventId') IS NOT NULL THEN 'See special event at ' || coalesce(json_extract(g.data, '$.venueName'), 'this venue') ELSE json_extract(g.data, '$.scheduleText') END AS schedule_text,
                json_extract(b.data, '$.name') AS band_name,
                json_extract(b.data, '$.subgenre') AS subgenre
              FROM band_gigs g JOIN bands b ON b.id = g.band_id
@@ -912,7 +916,7 @@ export function createD1Store(db: D1Database) {
             `SELECT
                g.band_id,
                g.venue_id,
-               json_extract(g.data, '$.scheduleText') AS schedule_text,
+               CASE WHEN json_extract(g.data, '$.specialEventId') IS NOT NULL THEN 'See special event at ' || coalesce(json_extract(g.data, '$.venueName'), 'this venue') ELSE json_extract(g.data, '$.scheduleText') END AS schedule_text,
                json_extract(b.data, '$.name') AS band_name,
                json_extract(b.data, '$.subgenre') AS subgenre
              FROM band_gigs g JOIN bands b ON b.id = g.band_id
