@@ -38,6 +38,84 @@
         "dance-confirmed"
       ],
       "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "festival-2027-chicagoland-dance-festival-rosemont",
+      "title": "Chicagoland Country & Swing Dance Festival 2027",
+      "eventType": "festival",
+      "organizer": "DanceMax Productions",
+      "venueName": "Crowne Plaza Chicago O'Hare",
+      "venueId": null,
+      "city": "Rosemont",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "5440 N River Rd, Rosemont, IL 60018",
+      "lat": 41.976984,
+      "lng": -87.862808,
+      "date": "2027-08-19",
+      "endDate": "2027-08-22",
+      "lessonTime": null,
+      "startTime": "8:00 PM",
+      "endTime": null,
+      "timezone": "America/Chicago",
+      "styles": [
+        "Country Swing",
+        "West Coast Swing",
+        "Country Two-Step",
+        "Hustle"
+      ],
+      "musicType": null,
+      "liveBand": null,
+      "coverCharge": "Weekend Pass $90 early / $120 after July 15; Max Pass $125 early / $160 after July 15",
+      "ageLimit": null,
+      "ticketUrl": "https://www.chicagolanddancefestival.com/visit.html#register",
+      "website": "https://chicagolanddancefestival.com/",
+      "description": "Dance-confirmed. UCWDC sanctioned country and swing festival and WSDC points event. Opens with a welcome dance party on Thursday, Aug 19 at 8 PM and runs through Sunday, Aug 22. Country, swing, and line dancing, workshops, and competitions. Detailed schedule is tentative; online registration opens April 15, 2027.",
+      "tags": [
+        "festival-2027",
+        "country-swing",
+        "west-coast-swing",
+        "wsdc",
+        "dance-confirmed"
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "festival-2027-great-lakes-balboa-escape-chicago",
+      "title": "Great Lakes Balboa Escape 2027",
+      "eventType": "festival",
+      "organizer": "Chicago Balboa Underground",
+      "venueName": "Irish American Heritage Center",
+      "venueId": null,
+      "city": "Chicago",
+      "metro": "Chicago",
+      "state": "IL",
+      "address": "4626 N Knox Ave, Chicago, IL 60630",
+      "lat": 41.964927,
+      "lng": -87.744036,
+      "date": "2027-09-24",
+      "endDate": "2027-09-27",
+      "lessonTime": null,
+      "startTime": null,
+      "endTime": null,
+      "timezone": "America/Chicago",
+      "styles": [
+        "Balboa"
+      ],
+      "musicType": "live_band",
+      "liveBand": null,
+      "coverCharge": "Full weekend pass $250 (current tier); party passes $150–$175, available in June",
+      "ageLimit": null,
+      "ticketUrl": "https://www.greatlakesbalboaescape.com/registration/",
+      "website": "https://www.greatlakesbalboaescape.com/",
+      "description": "Dance-confirmed. Chicago Balboa Underground's Balboa weekend, with classes for beginners through advanced dancers, competitions, and social dances with live swing bands. All events take place at the Irish American Heritage Center.",
+      "tags": [
+        "festival-2027",
+        "balboa",
+        "live-band",
+        "dance-confirmed"
+      ],
+      "lastVerified": "2027-01-01"
     }
   ]
 }
